@@ -33,4 +33,28 @@ ServerEvents.tags('item', event => {
 		'deeperdarker:soul_dust',
 		'better_end:ender_dust'
 	])
+
+	// colorful azaleas only tags the blocks, not the items
+	let azaleas = [
+		'azule',
+		'bright',
+		'bromelia',
+		'cerulean',
+		'dusk',
+		'earthen',
+		'fiss',
+		'lethe',
+		'pastoral',
+		'pitch',
+		'pluvial',
+		'roze',
+		'tecal',
+		'titanium',
+		'verdant',
+		'walnut'
+	]
+	azaleas.forEach(wood => {
+		event.add('minecraft:planks', 'colorfulazaleas:' + wood + '_azalea_planks')
+		event.add('minecraft:logs_that_burn', '#colorfulazaleas:' + wood + '_azalea_logs')
+	})
 })

@@ -1,0 +1,11 @@
+{
+  "placement": {
+    "type": "minecraft:concentric_rings",
+    "count": 1,
+    "distance": 42,
+    "preferred_biomes": "#minecraft:stronghold_biased_to",
+    "salt": 170159968,
+    "spread": 3
+  },
+  "structures": []
+}

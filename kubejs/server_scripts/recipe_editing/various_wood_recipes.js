@@ -167,11 +167,6 @@ ServerEvents.recipes((e) => {
 			signSkip = true;
 		}
 
-		// cutting board skips (existing)
-		if (modID == "environmental:") {
-			boardSkip = true;
-		}
-
 		// mushrooms
 		const mushrooms = [
 			"quark:vertical_crimson_planks",

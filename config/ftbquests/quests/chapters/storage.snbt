@@ -1042,6 +1042,26 @@
 		}
 		{
 			dependencies: ["3D7070B95990779A"]
+			id: "4C17A9D3E85B2F60"
+			preset: "item"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2E90B7C46A1D58F3"
+				table_id: 5770973074849872376L
+				type: "random"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "5A3F8E12C7046BD9"
+				item: { components: { "ftbfiltersystem:filter": "or(item(sophisticatedbackpacks:mob_catcher_upgrade)item(sophisticatedbackpacks:advanced_mob_catcher_upgrade))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 19.4d
+			y: -4.3d
+		}
+		{
+			dependencies: ["3D7070B95990779A"]
 			id: "4B879A11C0823832"
 			preset: "progression"
 			quest_enhance_disable_scroll_paging: false

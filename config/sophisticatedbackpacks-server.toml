@@ -528,7 +528,7 @@
 		#Maximum slot cost a mob may have to be captured by the basic mob catcher. This is a hard limit, not a clamp.
 		# Default: 18
 		# Range: 1 ~ 120
-		basicMaxSlotCost = 18
+		basicMaxSlotCost = 27
 		#Maximum slot cost a mob may have to be captured by the advanced mob catcher. This is a hard limit, not a clamp.
 		# Default: 72
 		# Range: 1 ~ 120
@@ -536,7 +536,7 @@
 		#Multiplier applied to animal mob slot cost.
 		# Default: 1.0
 		# Range: 0.1 ~ 10.0
-		animalMultiplier = 1.0
+		animalMultiplier = 0.25
 		#Multiplier applied to hostile mob slot cost.
 		# Default: 2.0
 		# Range: 0.1 ~ 10.0
