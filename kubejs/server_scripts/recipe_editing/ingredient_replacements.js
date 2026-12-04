@@ -93,10 +93,6 @@ ServerEvents.recipes(event => {
 	//acorns
 
 	event.replaceInput({},
-	'adorablehamsterpets:acorn',
-	'#fabled_wylds:acorns')
-
-	event.replaceInput({},
 	'crittersandcompanions:acorn',
 	'#fabled_wylds:acorns')
 
@@ -175,7 +171,7 @@ ServerEvents.recipes(event => {
 	event.replaceInput({
 			input: 'farm_and_charm:strawberry'
 		}, 
-		'farm_and_charm:strawberry', 
+		{ match: 'farm_and_charm:strawberry', exact: true }, // or it eats c:crops and c:foods/berry
 		'#c:fruits/strawberries' 
 	)
 
@@ -266,14 +262,5 @@ ServerEvents.recipes(event => {
 		'quark:calcite_bricks_slab',
 		'architects_palette:calcite_brick_slab'
 	)
-
-	//hamster cheese (cheese disc)
-	event.replaceInput({
-			input: 'adorablehamsterpets:cheese'
-		},
-		'adorablehamsterpets:cheese',
-		'#c:cheese_slices'
-	)
-
 
 })

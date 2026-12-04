@@ -1157,7 +1157,7 @@
 	quest.293AFFA188D96753.quest_desc: [
 		"Introspection is a good thing - why not &ado some Soul searching&r? Literally. Use the &bSoul Key&r to enter a tiny pocket dimension &ainside yourself&r."
 		""
-		"With the &bSoulKey&r in your main hand, &6hold down right click&r for a few seconds to open a portal to your innermost being."
+		"With the &bSoulKey&r in your main hand, &6hold down right click&r for a few seconds to open a portal to your innermost being. *"
 		""
 		"It's a surprisingly pleasant place! Some sunshine, grass, flowers, and even a small pond. It's an excellent place to &abegin a garden&r or &borganize your goods&r as you explore. And you can easily put down a &bCrafting Table&r and a &bFurnace&r without the need to pick them back up when it's time to move on!"
 		""
@@ -1166,6 +1166,8 @@
 		"This quest's reward allows you to choose the mailbox in the color of your dreams~! Once you place the mailbox, &6crouch right click with empty hands&r to claim it."
 		""
 		"And don't forget to check out the quest on &dLoading Chunks&r to keep your garden and furnace active while you're away!"
+		""
+		"* Once you're done hanging out in your innermost being, you can return to your last location by &6holding down right click with the &bKey&r in your hand. Or...you know...just &ajump off the edge&r."
 		""
 		"🔗 Click below to view the relevant quest:"
 		"[{\"text\": \"Loading Chunks\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"26D8EAD9D892805E\"}}]"
@@ -2393,6 +2395,8 @@
 		"- Dark Oak"
 		"- Cottonwood"
 		"- Willow"
+		""
+		"Note that &bRowan&r trees can be found growing wild in &cForests&r and &cTaigas&r, but &bAlder&r and &bHawthorn&r saplings &dmust be created through mutation&r. You can do this by &6using &bMutandis&6 on an Oak, Birch, or Acacia Sapling&r with a &bmagical herb&r like &bBelladonna&r or &bWolfsbane&r growing nearby."
 	]
 	quest.546DF8992DABB86A.title: "Obtain Some Tree Resin"
 	quest.5470141CF083E30C.quest_desc: [
@@ -2520,7 +2524,7 @@
 	quest.5842543AA1FF2F36.quest_desc: [
 		"If you're lucky enough to be playing with a friend, you can use a &bHeartstone&r to keep track of them. This item will allow you to &alink with another player&r and &6right click to locate them&r."
 		""
-		"Additionally, the &bTwinbound Feather&r will allow you to &ateleport to a matching player&r - if both players &6hold their &bFeathers&6, face one another, and hold right click&r, the &bTwinbound Feathers&r will link, and each player will become a &aWaystone Location&r for the other&r. The feathers can be &alinked to multiple people&r. A player must have the item in their inventory for the teleportation option to appear."
+		"Additionally, the &bTwinbound Feather&r will allow you to &ateleport to a matching player&r - if both players &6hold their &bFeathers&6, face one another, and hold right click&r, the &bTwinbound Feathers&r will link, and each player will become a &aWaystone Location&r for the other&r. The feathers can be &alinked to multiple people&r. A player must have the item in their inventory (or a &bCurio slot&r) for the teleportation option to appear. You will need a &bWaystone&r to travel to your Twinbound friends."
 	]
 	quest.5842543AA1FF2F36.title: "Keeping Track of One Another"
 	quest.58AA2A38728EC475.title: "Catch Cherry Blossom Fish"

@@ -1,5 +1,12 @@
 ServerEvents.tags('item', event => {
 
+	// delicious in maze, replaceInput breaks the compound ingredient
+	event.add('fabled_wylds:maze_mushrooms',
+		'minecraft:brown_mushroom',
+		'minecraft:red_mushroom',
+		'twilightforest:mushgloom'
+	)
+
 	//Raw Bacon
 	event.add('farm_and_charm:raw_bacon',
 		'farmersdelight:bacon'
@@ -181,6 +188,21 @@ ServerEvents.tags('item', event => {
 		'farm_and_charm:strawberry'
 	)
 
+	event.add('c:dough',
+		'farmersdelight:wheat_dough',
+		'bakery:sweet_dough'
+	)
+
+	// no sweet dough pasta
+	event.remove('farm_and_charm:dough', '#c:dough')
+	event.add('farm_and_charm:dough',
+		'farmersdelight:wheat_dough'
+	)
+
+	event.add('farm_and_charm:strawberry',
+		'mysticsbiomes:sweet_strawberry'
+	)
+
 	//bun tag to bun
 
 	event.add('c:bread_or_bun',
@@ -233,7 +255,50 @@ ServerEvents.tags('item', event => {
 		'mysticsbiomes:lime_egg',
 		'mysticsbiomes:cyan_egg',
 		'mysticsbiomes:purple_egg',
-		'autumnity:turkey_egg'
+		'autumnity:turkey_egg',
+		'reanimal:pigeon_egg',
+		'reanimal:kiwi_egg',
+		'reanimal:ostrich_egg',
+		'reanimal:vulture_egg',
+		'reanimal:penguin_egg'
+	)
+
+	// or the egg replaceInput eats every strider egg recipe
+	event.remove('c:eggs', 'mynethersdelight:strider_egg')
+
+	//re:animal birds are poultry
+	event.add('c:foods/raw_chicken',
+		'reanimal:raw_pigeon_meat',
+		'reanimal:raw_kiwi_meat',
+		'reanimal:raw_ostrich_meat'
+	)
+	event.add('c:raw_chicken',
+		'reanimal:raw_pigeon_meat',
+		'reanimal:raw_kiwi_meat',
+		'reanimal:raw_ostrich_meat'
+	)
+	event.add('c:foods/cooked_chicken',
+		'reanimal:cooked_pigeon_meat',
+		'reanimal:cooked_kiwi_meat',
+		'reanimal:cooked_ostrich_meat'
+	)
+
+	//other re:animal meats
+	event.add('c:foods/raw_meat',
+		'reanimal:raw_capybara_meat',
+		'reanimal:raw_crocodile_meat',
+		'reanimal:raw_giraffe_meat',
+		'reanimal:raw_hedgehog_meat',
+		'reanimal:raw_hippopotamus_meat',
+		'reanimal:raw_seal_meat'
+	)
+	event.add('c:foods/cooked_meat',
+		'reanimal:cooked_capybara_meat',
+		'reanimal:cooked_crocodile_meat',
+		'reanimal:cooked_giraffe_meat',
+		'reanimal:cooked_hedgehog_meat',
+		'reanimal:cooked_hippopotamus_meat',
+		'reanimal:cooked_seal_meat'
 	)
 
 	//Clovers

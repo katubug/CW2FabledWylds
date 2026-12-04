@@ -978,11 +978,15 @@ global.NUKED_ITEMS = [
     'hollowmarch:bamboo_bookshelf',
     //enchanted mandrake
     'enchanted:mandrake_root',
-    'enchanted:mandrake_seeds',
+    'enchanted:mandrake_seeds'
+]
+
+// specific variants, only hidden from creative + JEI
+// keep out of the main list, component strings break Item.exists
+global.HIDDEN_VARIANTS = [
     //colored witch hats
     'mgn_witch_hat:witch_hat[mgn_witch_hat:witch_hat_color="coral"]',
-    'mgn_witch_hat:witch_hat[mgn_witch_hat:witch_hat_color="umber"]', 
-    'mgn_witch_hat:witch_hat[mgn_witch_hat:witch_hat_color="coral"]', 
+    'mgn_witch_hat:witch_hat[mgn_witch_hat:witch_hat_color="umber"]',
     'mgn_witch_hat:witch_hat[mgn_witch_hat:witch_hat_color="canary"]',
     'mgn_witch_hat:witch_hat[mgn_witch_hat:witch_hat_color="wasabi"]',
     'mgn_witch_hat:witch_hat[mgn_witch_hat:witch_hat_color="sacramento"]',

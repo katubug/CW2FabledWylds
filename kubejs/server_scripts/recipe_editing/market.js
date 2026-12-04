@@ -34,9 +34,6 @@ const MARKET_STOCK = [
 		currency: 'overworld',
 		tab: 'farmingforblockheads:seeds',
 		items: [
-			'adorablehamsterpets:cucumber_seeds',
-			'adorablehamsterpets:green_bean_seeds',
-			'adorablehamsterpets:sunflower_seeds',
 			'autumnity:foul_berry_pips',
 			'delighto_flight:lotus_seeds',
 			'enchanted:garlic',

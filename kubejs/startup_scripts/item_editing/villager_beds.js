@@ -11,7 +11,6 @@ const VILLAGER_BED_MODS = [
 	'arts_and_crafts',
 	'dawnoftimebuilder',
 	'delicate_dyes',
-	'delighto_flight',
 	'handcrafted',
 	'meadow'
 ]

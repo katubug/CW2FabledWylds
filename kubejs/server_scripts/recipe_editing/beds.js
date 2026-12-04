@@ -52,7 +52,7 @@ ServerEvents.recipes(event => {
         event.shapeless(
 			Item.of('delicate_dyes:'+ color +'_bed'),
 			[
-			'#c:dyes/'+color,
+			'delicate_dyes:'+color+'_dye',
             '#c:simple_beds'
 		    ]
 		)

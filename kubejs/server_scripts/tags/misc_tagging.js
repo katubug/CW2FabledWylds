@@ -5,6 +5,9 @@ ServerEvents.tags('item', event => {
 		'hexerei:sage_seed'
 	)
 
+	//pigeons eat any seeds
+	event.add('reanimal:pigeon_food', '#c:seeds')
+
 	//witch hat tagging
 	event.add('minecraft:small_flowers',
 		'betterend:small_amaranita_mushroom',
@@ -63,7 +66,6 @@ ServerEvents.tags('item', event => {
 
 	//acorns to tags
 	event.add('fabled_wylds:acorns',
-		'adorablehamsterpets:acorn',
 		'crittersandcompanions:acorn'
 	)
 

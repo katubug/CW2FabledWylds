@@ -52,6 +52,15 @@
 	quest_links: [ ]
 	quests: [
 		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "19ED6330FD3E968C"
 			preset: "start"
 			quest_enhance_disable_scroll_paging: false
@@ -59,6 +68,7 @@
 				{
 					count: 4
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "019C47F7E8CCBCE0"
 					is_ender: false
 					is_team_reward: false
@@ -72,6 +82,7 @@
 				}
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "7D363A8A78FDBA64"
 					is_ender: false
 					is_team_reward: false
@@ -84,6 +95,17 @@
 			shape: "rsquare"
 			size: 2.0d
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "74CC99CDD7A85AA2"
 				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:eyes)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
@@ -93,12 +115,22 @@
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "1689A10C4DBBE5B0"
 			preset: "item"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "28340D93B904D718"
 					is_ender: false
 					is_team_reward: false
@@ -109,6 +141,7 @@
 				}
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "64D0525F02FCDB23"
 					is_ender: false
 					is_team_reward: false
@@ -120,6 +153,17 @@
 			]
 			shape: "hexagon"
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "0AB9F107629AD0F7"
 				item: { count: 1, id: "endrem:old_eye" }
 				type: "item"
@@ -129,12 +173,22 @@
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "2C24C18C174AD842"
 			preset: "item"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "3B51536F66435F54"
 					is_ender: false
 					is_team_reward: false
@@ -145,6 +199,7 @@
 				}
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "574266CC45338E69"
 					is_ender: false
 					is_team_reward: false
@@ -156,6 +211,17 @@
 			]
 			shape: "hexagon"
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "1F5C79ECEC9F9E1D"
 				item: { count: 1, id: "endrem:nether_eye" }
 				type: "item"
@@ -165,6 +231,15 @@
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "468D0B739D93E018"
 			preset: "item"
 			quest_enhance_disable_scroll_paging: false
@@ -175,6 +250,17 @@
 				type: "choice"
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "3D5D03F3351D90DA"
 				item: { count: 1, id: "endrem:cold_eye" }
 				type: "item"
@@ -184,12 +270,22 @@
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "59B0992CDA1B5797"
 			preset: "item"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "1176D169DDE9F9E6"
 					is_ender: false
 					is_team_reward: false
@@ -200,6 +296,7 @@
 				}
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "4FD594540932C0A3"
 					is_ender: false
 					is_team_reward: false
@@ -211,6 +308,17 @@
 			]
 			shape: "hexagon"
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "4503BA50320D6096"
 				item: { count: 1, id: "endrem:rogue_eye" }
 				type: "item"
@@ -220,12 +328,22 @@
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "3278B2F717A8F374"
 			preset: "item"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "25D25D55806BBDFE"
 					is_ender: false
 					is_team_reward: false
@@ -236,6 +354,7 @@
 				}
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "632AA93C9C4D0237"
 					is_ender: false
 					is_team_reward: false
@@ -247,6 +366,17 @@
 			]
 			shape: "hexagon"
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "1FBCA3F2D130D48F"
 				item: { count: 1, id: "endrem:black_eye" }
 				type: "item"
@@ -256,12 +386,22 @@
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "2DCD3962DBC7E1F4"
 			preset: "item"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "79650B7AD7C3AC48"
 					is_ender: false
 					is_team_reward: false
@@ -272,6 +412,7 @@
 				}
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "68C03F1600D09E59"
 					is_ender: false
 					is_team_reward: false
@@ -283,6 +424,17 @@
 			]
 			shape: "hexagon"
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "6F5AB50C27E984E7"
 				item: { count: 1, id: "endrem:magical_eye" }
 				type: "item"
@@ -292,12 +444,22 @@
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "393FED910B541631"
 			preset: "item"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "0A098AC922D3F484"
 					is_ender: false
 					is_team_reward: false
@@ -308,6 +470,7 @@
 				}
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "6B007EBD3BC26FA3"
 					is_ender: false
 					is_team_reward: false
@@ -319,6 +482,17 @@
 			]
 			shape: "hexagon"
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "6EB8191E6422D6E8"
 				item: { count: 1, id: "endrem:lost_eye" }
 				type: "item"
@@ -328,12 +502,22 @@
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "513067CD571D369E"
 			preset: "item"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "22DBCCE762252C63"
 					is_ender: false
 					is_team_reward: false
@@ -344,6 +528,7 @@
 				}
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "6E959A89EBB7E348"
 					is_ender: false
 					is_team_reward: false
@@ -355,6 +540,17 @@
 			]
 			shape: "hexagon"
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "21DFE47B30E241A4"
 				item: { count: 1, id: "endrem:corrupted_eye" }
 				type: "item"
@@ -364,12 +560,22 @@
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "0ED4E7CE946E5F48"
 			preset: "item"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "7BD6BF9F036C7E98"
 					is_ender: false
 					is_team_reward: false
@@ -380,6 +586,7 @@
 				}
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "724554DCBC10A9CA"
 					is_ender: false
 					is_team_reward: false
@@ -391,6 +598,17 @@
 			]
 			shape: "hexagon"
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "277FB00BFBEBAC58"
 				item: { count: 1, id: "endrem:guardian_eye" }
 				type: "item"
@@ -400,12 +618,22 @@
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "13555E89D6122D88"
 			preset: "item"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "6A87E48C92B84168"
 					is_ender: false
 					is_team_reward: false
@@ -416,6 +644,7 @@
 				}
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "15E90FD45858FAC1"
 					is_ender: false
 					is_team_reward: false
@@ -427,6 +656,17 @@
 			]
 			shape: "hexagon"
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "64CC7ACA72208D69"
 				item: { count: 1, id: "endrem:witch_eye" }
 				type: "item"
@@ -436,12 +676,22 @@
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "2356716DE94666CF"
 			preset: "item"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "0E98888731827315"
 					is_ender: false
 					is_team_reward: false
@@ -452,6 +702,7 @@
 				}
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "5B1B73C323C24254"
 					is_ender: false
 					is_team_reward: false
@@ -463,6 +714,17 @@
 			]
 			shape: "hexagon"
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "55EA9926AAA426E9"
 				item: { count: 1, id: "endrem:cursed_eye" }
 				type: "item"
@@ -472,6 +734,15 @@
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "605D30BFA0C1C6A7"
 			preset: "item"
 			quest_enhance_disable_scroll_paging: false
@@ -482,6 +753,17 @@
 				type: "choice"
 			}]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5CC3D5714841ADDB"
 				item: { count: 1, id: "endrem:evil_eye" }
 				type: "item"
@@ -491,12 +773,22 @@
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "3AADAC34ECDEF891"
 			preset: "item"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "3DCCFEF36B80DE6D"
 					is_ender: false
 					is_team_reward: false
@@ -507,6 +799,7 @@
 				}
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "27A1FEFA61CCA397"
 					is_ender: false
 					is_team_reward: false
@@ -518,6 +811,17 @@
 			]
 			shape: "hexagon"
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "1698112600C02176"
 				item: { count: 1, id: "endrem:undead_eye" }
 				type: "item"
@@ -527,12 +831,22 @@
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "537CCA9E121868CC"
 			preset: "item"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "7276360589345234"
 					is_ender: false
 					is_team_reward: false
@@ -543,6 +857,7 @@
 				}
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "0F06072EF30EC87D"
 					is_ender: false
 					is_team_reward: false
@@ -554,6 +869,17 @@
 			]
 			shape: "hexagon"
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "34B655A1388E1E57"
 				item: { count: 1, id: "endrem:exotic_eye" }
 				type: "item"
@@ -563,6 +889,15 @@
 		}
 		{
 			dependencies: ["09ED0DFEB72DFD71"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "2499CAE3934539A8"
 			preset: "boss"
 			quest_enhance_disable_scroll_paging: false
@@ -584,6 +919,17 @@
 			shape: "diamond"
 			tasks: [{
 				entity: "minecraft:ender_dragon"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:dragon_head"
 				}
@@ -596,6 +942,15 @@
 		}
 		{
 			dependencies: ["2499CAE3934539A8"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "73EAABCF703B9DC9"
 			preset: "boss"
 			quest_enhance_disable_scroll_paging: false
@@ -610,6 +965,7 @@
 				}
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "64B81F2B42D1A1EC"
 					is_ender: false
 					is_team_reward: false
@@ -622,6 +978,17 @@
 			shape: "diamond"
 			tasks: [{
 				entity: "minecraft:ender_dragon"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				icon: {
 					id: "minecraft:dragon_head"
 				}
@@ -634,6 +1001,15 @@
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			icon: {
 				id: "minecraft:end_stone"
 			}
@@ -648,6 +1024,7 @@
 				}
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "38DAFD3834B08F43"
 					is_ender: false
 					is_team_reward: false
@@ -659,6 +1036,17 @@
 			]
 			tasks: [{
 				dimension: "minecraft:the_end"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "4B187CE8DA0DF7C5"
 				type: "dimension"
 			}]
@@ -667,6 +1055,15 @@
 		}
 		{
 			dependencies: ["09ED0DFEB72DFD71"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "26E52D95C9C75019"
 			preset: "turnin"
 			quest_enhance_disable_scroll_paging: false
@@ -681,6 +1078,17 @@
 			shape: "pentagon"
 			tasks: [{
 				consume_items: true
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5E03B62FE26BC617"
 				item: { count: 1, id: "minecraft:dragon_egg" }
 				type: "item"
@@ -690,11 +1098,21 @@
 		}
 		{
 			dependencies: ["09ED0DFEB72DFD71"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "47639E492B01312E"
 			preset: "advancement"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				exclude_from_claim_all: true
+				hide_contents: false
 				id: "6FD5D5A851D87166"
 				is_ender: false
 				is_team_reward: false
@@ -707,6 +1125,17 @@
 			tasks: [{
 				advancement: "minecraft:end/find_end_city"
 				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "754AB385A44018C4"
 				type: "advancement"
 			}]
@@ -714,11 +1143,21 @@
 			y: -7.5d
 		}
 		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "5D1EFA0ECBE9891C"
 			preset: "item"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				exclude_from_claim_all: true
+				hide_contents: false
 				id: "5980009048850117"
 				is_ender: false
 				is_team_reward: false
@@ -732,6 +1171,17 @@
 			}]
 			shape: "hexagon"
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "58AC8A0AD0C246B4"
 				item: { count: 1, id: "minecraft:ender_eye" }
 				type: "item"
@@ -741,12 +1191,22 @@
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "26FD7EF75B2303E8"
 			preset: "item"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "418E332841718C66"
 					is_ender: false
 					is_team_reward: false
@@ -757,6 +1217,7 @@
 				}
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "2DA94A44CA232FB7"
 					is_ender: false
 					is_team_reward: false
@@ -767,6 +1228,17 @@
 				}
 			]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "5716CDD158CFB059"
 				item: { count: 1, id: "endrem:trial_eye" }
 				type: "item"
@@ -776,12 +1248,22 @@
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "126325966A77DF87"
 			preset: "item"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "5322C38D84A8DC7D"
 					is_ender: false
 					is_team_reward: false
@@ -792,6 +1274,7 @@
 				}
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "45981F2952B0604B"
 					is_ender: false
 					is_team_reward: false
@@ -802,6 +1285,17 @@
 				}
 			]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "53E9EDD60A036094"
 				item: { count: 1, id: "endrem:sculk_eye" }
 				type: "item"
@@ -811,12 +1305,22 @@
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "2DB9642460401BB0"
 			preset: "item"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "6B0182F192EE6A30"
 					is_ender: false
 					is_team_reward: false
@@ -827,6 +1331,7 @@
 				}
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "0E1A6DEA3231801E"
 					is_ender: false
 					is_team_reward: false
@@ -837,6 +1342,17 @@
 				}
 			]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "464F4017A842ECB1"
 				item: { count: 1, id: "endrem:potato_eye" }
 				type: "item"
@@ -846,12 +1362,22 @@
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "68F4901B115FF9E0"
 			preset: "item"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "0FA30F2297BFB077"
 					is_ender: false
 					is_team_reward: false
@@ -862,6 +1388,7 @@
 				}
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "485B3DF76C9EDB3C"
 					is_ender: false
 					is_team_reward: false
@@ -872,6 +1399,17 @@
 				}
 			]
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "3A80F478FB7526DB"
 				item: { count: 1, id: "endrem:fishing_eye" }
 				type: "item"
@@ -881,10 +1419,30 @@
 		}
 		{
 			always_invisible: true
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
 			id: "295EEED15324F710"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
 				id: "6C6D82EC40E2451F"
 				type: "custom"
 			}]

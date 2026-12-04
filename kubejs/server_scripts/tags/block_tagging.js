@@ -44,4 +44,29 @@ ServerEvents.tags('block', event => {
 
 	//Waystones need a Netherite pickaxe to break
 	event.add('neoforge:needs_netherite_tool', '#waystones:waystones')
+
+	//Field Guide doesn't see these as plants
+	event.add('fieldguide:plants',
+		'dreamwoods:gray_bark_shroom',
+		'dreamwoods:glimmering_bluecap',
+		'dreamwoods:shiitake',
+		'dreamwoods:twilight_bark_shroom',
+		'dreamwoods:chicken_of_the_woods',
+		'dreamwoods:beefsteak_fungus',
+		'dreamwoods:bog_glimmer',
+		'dreamwoods:swamp_moonpuff',
+		'dreamwoods:hydrangea_pink_flowers',
+		'dreamwoods:hydrangea_white_flowers',
+		'dreamwoods:icy_wisteria_flowers',
+		'dreamwoods:willow_vine',
+		'dreamwoods:spanish_moss',
+		'dreamwoods:ground_moss',
+		'dreamwoods:giant_horsetail',
+		'wetland_whimsy:aria_mushroom_block'
+	)
+
+	//scan the whole mushroom
+	event.add('fieldguide:multiblock_scan',
+		'wetland_whimsy:aria_mushroom_block'
+	)
 })
