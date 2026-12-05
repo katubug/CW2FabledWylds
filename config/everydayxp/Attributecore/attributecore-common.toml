@@ -5,7 +5,7 @@
 
 [combat]
 	#Allows normal vanilla melee critical hits when AttributeCore does not trigger its own critical hit logic.
-	allowVanillaCriticals = false
+	allowVanillaCriticals = true
 
 [xp]
 	#XP multipliers by source.

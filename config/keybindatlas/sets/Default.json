@@ -270,7 +270,7 @@
       "modifier": "NONE"
     },
     "key.attributecore.open_attributes": {
-      "key": "key.keyboard.k",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.back": {
@@ -294,6 +294,10 @@
       "modifier": "NONE"
     },
     "key.blockfinder.toggle_hologram": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.blockfinder.toggle_hologram_hud": {
       "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
@@ -425,12 +429,80 @@
       "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
+    "key.fantasy.ability_1": {
+      "key": "key.mouse.5",
+      "modifier": "NONE"
+    },
+    "key.fantasy.ability_2": {
+      "key": "key.keyboard.keypad.7",
+      "modifier": "NONE"
+    },
+    "key.fantasy.ability_3": {
+      "key": "key.keyboard.home",
+      "modifier": "NONE"
+    },
+    "key.fantasy.descend": {
+      "key": "key.keyboard.apostrophe",
+      "modifier": "NONE"
+    },
+    "key.fantasy.edit_hud": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.fantasy.encyclopedia": {
+      "key": "key.keyboard.right.bracket",
+      "modifier": "NONE"
+    },
+    "key.fantasy.gunner": {
+      "key": "key.keyboard.end",
+      "modifier": "NONE"
+    },
+    "key.fantasy.mount_attack": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.fantasy.mount_profile": {
+      "key": "key.keyboard.left.bracket",
+      "modifier": "NONE"
+    },
+    "key.fantasy.quest_journal": {
+      "key": "key.keyboard.equal",
+      "modifier": "NONE"
+    },
+    "key.fantasy.quest_tracker": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.fantasy.seat_scroll": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.fantasy.switch_seat": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.fantasy.world_settings": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
     "key.fieldguide.open": {
       "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.fieldguide.scan": {
       "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.fieldguide_overhaul.index": {
+      "key": "key.keyboard.k",
+      "modifier": "NONE"
+    },
+    "key.fieldguide_overhaul.recipes": {
+      "key": "key.keyboard.r",
+      "modifier": "NONE"
+    },
+    "key.fieldguide_overhaul.usages": {
+      "key": "key.keyboard.u",
       "modifier": "NONE"
     },
     "key.findme.pull_one": {
@@ -476,6 +548,14 @@
     "key.ftbchunks.waypoint_manager": {
       "key": "key.keyboard.unknown",
       "modifier": "NONE"
+    },
+    "key.ftbfiltersystem.get_or_filter_hotbar": {
+      "key": "key.keyboard.keypad.add",
+      "modifier": "NONE"
+    },
+    "key.ftbfiltersystem.get_or_filter_inv": {
+      "key": "key.keyboard.keypad.add",
+      "modifier": "SHIFT"
     },
     "key.ftbquests.cycle_pinned_tracker": {
       "key": "key.keyboard.unknown",
@@ -1153,6 +1233,10 @@
       "key": "key.mouse.middle",
       "modifier": "NONE"
     },
+    "key.playerinteraction.open_menu": {
+      "key": "key.keyboard.i",
+      "modifier": "NONE"
+    },
     "key.playerlist": {
       "key": "key.keyboard.tab",
       "modifier": "NONE"
@@ -1175,6 +1259,22 @@
     },
     "key.punchy.triggerable.punchy_sword_inspect_rework": {
       "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.punchy_moves.camera_editor": {
+      "key": "key.keyboard.f7",
+      "modifier": "NONE"
+    },
+    "key.punchy_moves.camera_toggle_v": {
+      "key": "key.keyboard.v",
+      "modifier": "NONE"
+    },
+    "key.punchy_moves.emote_menu": {
+      "key": "key.keyboard.c",
+      "modifier": "NONE"
+    },
+    "key.punchy_moves.free_camera": {
+      "key": "key.keyboard.b",
       "modifier": "NONE"
     },
     "key.refinedstorage.clear_crafting_grid_matrix_to_inventory": {
@@ -1506,6 +1606,10 @@
       "modifier": "NONE"
     },
     "key.toggleVisualItemContents": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.togglecleanview": {
       "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },

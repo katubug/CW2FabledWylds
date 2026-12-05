@@ -1,0 +1,70 @@
+{
+  "enabled": true,
+  "mod_name": "MoogsTemplesReimagined",
+  "mod_id": "mtr",
+  "achievements": {
+    "jungle_puzzle": {
+      "display_name": "Puzzle me this",
+      "original_name": "Puzzle me this",
+      "icon": "minecraft:totem_of_undying",
+      "enabled": true,
+      "rewards": {
+        "attributes": {}
+      }
+    },
+    "nether_temple": {
+      "display_name": "Some like it hot",
+      "original_name": "Some like it hot",
+      "icon": "minecraft:gilded_blackstone",
+      "enabled": true,
+      "rewards": {
+        "attributes": {}
+      }
+    },
+    "all_temples": {
+      "display_name": "Pilgrim\u0027s progress",
+      "original_name": "Pilgrim\u0027s progress",
+      "icon": "minecraft:enchanted_golden_apple",
+      "enabled": true,
+      "rewards": {
+        "attributes": {}
+      }
+    },
+    "jungle_temple": {
+      "display_name": "Vine and dandy",
+      "original_name": "Vine and dandy",
+      "icon": "minecraft:mossy_cobblestone",
+      "enabled": true,
+      "rewards": {
+        "attributes": {}
+      }
+    },
+    "stronghold": {
+      "display_name": "Way down we go...",
+      "original_name": "Way down we go...",
+      "icon": "minecraft:ender_eye",
+      "enabled": true,
+      "rewards": {
+        "attributes": {}
+      }
+    },
+    "desert_temple": {
+      "display_name": "Pharaoh enough",
+      "original_name": "Pharaoh enough",
+      "icon": "minecraft:chiseled_sandstone",
+      "enabled": true,
+      "rewards": {
+        "attributes": {}
+      }
+    },
+    "root": {
+      "display_name": "Moog\u0027s Temples Reimagined",
+      "original_name": "Moog\u0027s Temples Reimagined",
+      "icon": "minecraft:brush",
+      "enabled": true,
+      "rewards": {
+        "attributes": {}
+      }
+    }
+  }
+}

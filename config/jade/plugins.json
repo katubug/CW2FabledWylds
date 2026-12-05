@@ -56,6 +56,9 @@
     "painting": true,
     "chiseled_bookshelf": true
   },
+  "fantasy": {
+    "mount_info": true
+  },
   "refineddelight": {
     "wireless_cooking_pot": true
   },
@@ -83,12 +86,6 @@
     "registry_name": "OFF",
     "block_properties": false,
     "mod_name": true
-  },
-  "adorablehamsterpets": {
-    "hamster_debug_info": true,
-    "hamster_bed_info": true,
-    "wild_bush_tooltips": true,
-    "hamster_genetics": true
   },
   "redomesticate": {
     "collar_tag": true,

@@ -1,0 +1,70 @@
+{
+  "enabled": true,
+  "mod_name": "MoogsSoaringStructures",
+  "mod_id": "mss",
+  "achievements": {
+    "castle_top": {
+      "display_name": "Top of the castle to ya",
+      "original_name": "Top of the castle to ya",
+      "icon": "minecraft:diamond",
+      "enabled": true,
+      "rewards": {
+        "attributes": {}
+      }
+    },
+    "arena": {
+      "display_name": "Arena-line rush",
+      "original_name": "Arena-line rush",
+      "icon": "minecraft:bow",
+      "enabled": true,
+      "rewards": {
+        "attributes": {}
+      }
+    },
+    "volcano": {
+      "display_name": "Lava-ly view",
+      "original_name": "Lava-ly view",
+      "icon": "minecraft:magma_block",
+      "enabled": true,
+      "rewards": {
+        "attributes": {}
+      }
+    },
+    "root": {
+      "display_name": "Moog\u0027s Soaring Structures",
+      "original_name": "Moog\u0027s Soaring Structures",
+      "icon": "minecraft:feather",
+      "enabled": true,
+      "rewards": {
+        "attributes": {}
+      }
+    },
+    "cloud_nine": {
+      "display_name": "Cloud nine",
+      "original_name": "Cloud nine",
+      "icon": "minecraft:elytra",
+      "enabled": true,
+      "rewards": {
+        "attributes": {}
+      }
+    },
+    "trees": {
+      "display_name": "Tree-mendous",
+      "original_name": "Tree-mendous",
+      "icon": "minecraft:oak_sapling",
+      "enabled": true,
+      "rewards": {
+        "attributes": {}
+      }
+    },
+    "high_life": {
+      "display_name": "Living the high life",
+      "original_name": "Living the high life",
+      "icon": "minecraft:stone_bricks",
+      "enabled": true,
+      "rewards": {
+        "attributes": {}
+      }
+    }
+  }
+}

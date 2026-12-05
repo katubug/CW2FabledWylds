@@ -25,7 +25,7 @@
 			"scale_xp": true,
 			"scale_health": "square",
 			"scale_damage": "none",
-			"scale_speed": "inverse_square"
+			"scale_speed": "none"
 		},
 		"minecraft:cow": {
 			"type": "gaussian",

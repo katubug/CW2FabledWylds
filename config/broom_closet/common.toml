@@ -13,6 +13,5 @@ soulhomeSleep = true
 #Doesn't require SoulHome or Midnight Thoughts.s
 soulhomeResetPhantomTimer = true
 #Whether a player's first soul key use opens the island picker instead of SoulHome's random island.
-#Turning this off doesn't undo picks players already made, those still get used.
 #Requires SoulHome.
 soulhomeIslandPicker = true

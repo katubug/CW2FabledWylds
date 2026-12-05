@@ -11,3 +11,9 @@
 	# Default: 0.01
 	# Range: [0.0, inf]
 	hideMultiplier = 0.01
+
+[Spawning]
+	# Spawn weight of End Whales in the End. Lower is rarer, 0 disables natural spawning.
+	# Default: 35
+	# Range: [0, inf]
+	endWhaleSpawnWeight = 35

@@ -594,9 +594,8 @@
 					timer_enabled: 0b
 					timer_start: "FIRST_PROGRESS"
 				}
-				id: "3155708C4E3D8956"
-				item: { count: 1, id: "ftbquests:barrier" }
-				type: "item"
+				id: "35529B023E3B5FE4"
+				type: "custom"
 			}]
 			x: 0.0d
 			y: -9.5d

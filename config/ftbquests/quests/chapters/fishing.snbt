@@ -3400,5 +3400,46 @@
 			x: 4.5d
 			y: -4.5d
 		}
+		{
+			dependencies: ["62F2784763AD1938"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "30F902927AAC1B8E"
+			preset: "item"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "763657F63CDBF18C"
+				item: {
+					count: 1
+					id: "starcatcher:tackle_box_black"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "6AF5ACEBEBD9888F"
+				item: { components: { "ftbfiltersystem:filter": "or(item_tag(starcatcher:baits))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -11.0d
+		}
 	]
 }

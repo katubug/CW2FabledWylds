@@ -338,7 +338,7 @@
 		enabled = true
 
 	[building.barnacles]
-		enabled = true
+		enabled = false
 
 	[building.blackboard]
 		enabled = true
@@ -671,9 +671,6 @@
 		allow_enderpearls = false
 
 	[tools.antique_ink]
-		enabled = true
-
-	[tools.orichalcum]
 		enabled = true
 
 	[tools.enchantments]

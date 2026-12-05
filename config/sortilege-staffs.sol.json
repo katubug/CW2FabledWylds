@@ -1,0 +1,912 @@
+// This config file uses a custom defined parser.
+//   That's why there are comments here and stray values below, they wouldn't be valid in any other .json file
+//   To add a comment yourself, just start a line with // like here
+
+version: 9.0
+reset: false
+
+// OVERCHARGE
+"overcharge": {
+  // Default overcharge configs, unless custom behavior is set for a staff
+  //   by following the same structure in `cost.overcharge`
+  
+  // Maximal overcharge a staff can hold at any given time
+  "max": 20,
+  // Color for the overcharge bar. Hexadecimal format
+  "bar_color": "0x0000ff",
+  // Should overcharged staffs ignore durability cost when firing
+  "ignore_durability": true,
+  // Should overcharged staffs ignore resource cost when firing
+  "ignore_cost": true,
+  // If true, staffs can't be fired unless they have overcharge
+  "required": false,
+  // Which items can be used to overcharge staffs. Must be formatted as "modid:itemid": value
+  "ingredients": {
+    "minecraft:lapis_lazuli": 2,
+    "minecraft:lapis_block": 20
+  }
+},
+
+// BEHAVIOR
+"behavior": {
+  // If true, staff beams will pass through blocks up to their pierce value
+  "pierce_blocks": false
+},
+
+// ENTRIES
+"entries": [
+  // An example staff. Won't be loaded in game, but shows pretty much every configuration possible
+  {
+    "id": "example_staff",
+    "sort_index": 40,
+    "type": "sortilege:experience",
+    "dependency": "nah",
+    
+    "properties": {
+      "parent": "GOLD",
+      
+      "fireproof": false,
+      "durability": 112,
+      "repair_material": "minecraft:gold_ingot",
+      "enchantability": 18,
+      
+      "damage": 3,
+      "piercing": 2,
+      "range": 12,
+      "charge_time": 1,
+      "cooldown": 20
+    },
+    
+    "cost": {
+      "overcharge": {
+      },
+      "value": 3
+    },
+    
+    "effects": {
+      "commands": {
+        "on_shoot": "",
+        "on_hit_self": "",
+        "on_hit_target": ""
+      },
+      
+      "enchants": {
+      }
+    },
+    
+    "display": {
+      "particle": "sortilege:wisp",
+      "sound": "minecraft:block.amethyst_block.hit",
+      "colors": [
+      ]
+    },
+    
+    "recipes": [
+    ]
+  },
+  // And this one is a good example of "thinking outside the box" things you can do
+  {
+    "id": "fireball_rod",
+    "type": "sortilege:ammo",
+    "properties": {
+      "fireproof": true,
+      "durability": 666,
+      "repair_material": "minecraft:blaze_rod",
+      "enchantability": 6,
+      "damage": 6,
+      "piercing": 1,
+      "range": 0,
+      "charge_time": 20,
+      "cooldown": 60
+    },
+    "cost": {
+      "overcharge": {
+        "max": 8,
+        "bar_color": "#ff9900",
+        "ingredients": {
+          "minecraft:lava_bucket": 8
+        }
+      },
+      "item": "minecraft:blaze_powder",
+      "count": 1
+    },
+    "effects": {
+      "commands": {
+        "on_shoot": "/summon minecraft:fireball ~ ~1 ~ {ExplosionPower: 2, power: [{direction.x}, {direction.y}, {direction.z}], Motion: [{direction.x}, {direction.y}, {direction.z}]}"
+      }
+    },
+    "display": {
+      "particle": "minecraft:flame",
+      "sound": "minecraft:entity.ghast.shoot"
+    }
+  },
+  // Minecraft
+  {
+    "id": "wooden_staff",
+    "sort_index": 10,
+    "type": "sortilege:experience",
+    "properties": {
+      "parent": "WOOD",
+      "damage": 3,
+      "piercing": 2,
+      "range": 6,
+      "cooldown": 20
+    },
+    "cost": {
+      "value": 1
+    },
+    "recipes": [
+      "sortilege:staff/wooden_staff"
+    ]
+  },
+  {
+    "id": "stone_staff",
+    "sort_index": 20,
+    "type": "sortilege:experience",
+    "properties": {
+      "parent": "STONE",
+      "damage": 4,
+      "piercing": 1,
+      "range": 8,
+      "cooldown": 25
+    },
+    "cost": {
+      "value": 2,
+      "mana": 300,
+      "mana_per_durability": 60
+    },
+    "recipes": [
+      "sortilege:staff/stone_staff"
+    ]
+  },
+  {
+    "id": "iron_staff",
+    "sort_index": 30,
+    "type": "sortilege:experience",
+    "properties": {
+      "parent": "IRON",
+      "damage": 5,
+      "piercing": 1,
+      "range": 10,
+      "cooldown": 20
+    },
+    "cost": {
+      "value": 3
+    },
+    "recipes": [
+      "sortilege:staff/iron_staff"
+    ]
+  },
+  {
+    "id": "golden_staff",
+    "sort_index": 40,
+    "type": "sortilege:experience",
+    "properties": {
+      "parent": "GOLD",
+      "damage": 2,
+      "piercing": 2,
+      "range": 14,
+      "cooldown": 15
+    },
+    "cost": {
+      "value": 2
+    },
+    "recipes": [
+      "sortilege:staff/golden_staff"
+    ]
+  },
+  {
+    "id": "diamond_staff",
+    "sort_index": 50,
+    "type": "sortilege:experience",
+    "properties": {
+      "parent": "DIAMOND",
+      "damage": 5,
+      "piercing": 2,
+      "range": 12,
+      "cooldown": 20
+    },
+    "cost": {
+      "value": 3
+    },
+    "recipes": [
+      "sortilege:staff/diamond_staff"
+    ]
+  },
+  {
+    "id": "netherite_staff",
+    "sort_index": 60,
+    "type": "sortilege:experience",
+    "properties": {
+      "parent": "NETHERITE",
+      "damage": 6,
+      "piercing": 3,
+      "range": 16,
+      "cooldown": 25,
+      "fireproof": true
+    },
+    "cost": {
+      "value": 4
+    },
+    "recipes": [
+      "sortilege:staff/netherite_staff"
+    ]
+  },
+  // End's Phantasm
+  {
+    "id": "crystalline_staff",
+    "sort_index": 35,
+    "dependency": "phantasm",
+    "type": "sortilege:experience",
+    "properties": {
+      "enchantability": 19,
+      "damage": 4,
+      "piercing": 3,
+      "range": 10,
+      "cooldown": 20,
+      "durability": 612,
+      "repair_material": "phantasm:crystal_shard"
+    },
+    "cost": {
+      "value": 3
+    },
+    "recipes": [
+      "sortilege:staff/crystalline_staff"
+    ]
+  },
+  // Dungeon Now Loading
+  {
+    "id": "spawner_staff",
+    "sort_index": 1055,
+    "dependency": "dungeonnowloading",
+    "type": "sortilege:health",
+    "properties": {
+      "parent": "DIAMOND",
+      "damage": 4,
+      "piercing": 3,
+      "range": 14,
+      "cooldown": 25,
+      "repair_material": "dungeonnowloading:spawner_blade"
+    },
+    "cost": {
+      "value": 2
+    },
+    "effects": {
+      "commands": {
+        "on_hit_self": "/effect give @s minecraft:regeneration 8 1 true"
+      }
+    },
+    "display": {
+      "colors": [
+        "#883388",
+        "#661566",
+        "#400040"
+      ]
+    },
+    "recipes": [
+      "sortilege:staff/spawner_staff"
+    ]
+  },
+  // Mining Master
+  {
+    "id": "divine_beryl_staff",
+    "sort_index": 1051,
+    "dependency": "miningmaster",
+    "type": "sortilege:experience",
+    "properties": {
+      "enchantability": 15,
+      "durability": 1851,
+      "damage": 5,
+      "piercing": 3,
+      "range": 14,
+      "cooldown": 25,
+      "repair_material": "miningmaster:divine_beryl"
+    },
+    "cost": {
+      "value": 3
+    },
+    "effects": {
+      "enchants": {
+        "sortilege:blessing": 4
+      }
+    },
+    "display": {
+      "colors": [
+        "#007715"
+      ]
+    },
+    "recipes": [
+      "sortilege:staff/divine_beryl_staff"
+    ]
+  },
+  {
+    "id": "heart_rhodonite_staff",
+    "sort_index": 1052,
+    "dependency": "miningmaster",
+    "type": "sortilege:experience",
+    "properties": {
+      "enchantability": 15,
+      "durability": 1851,
+      "damage": 5,
+      "piercing": 3,
+      "range": 14,
+      "cooldown": 25,
+      "repair_material": "miningmaster:heart_rhodonite"
+    },
+    "cost": {
+      "value": 3
+    },
+    "effects": {
+      "commands": {
+        "on_hit_self": "/effect give @s minecraft:instant_health"
+      }
+    },
+    "display": {
+      "colors": [
+        "#ff7788"
+      ]
+    },
+    "recipes": [
+      "sortilege:staff/heart_rhodonite_staff"
+    ]
+  },
+  {
+    "id": "spider_kunzite_staff",
+    "sort_index": 1053,
+    "dependency": "miningmaster",
+    "type": "sortilege:experience",
+    "properties": {
+      "enchantability": 15,
+      "durability": 1851,
+      "damage": 5,
+      "piercing": 3,
+      "range": 14,
+      "cooldown": 25,
+      "repair_material": "miningmaster:spider_kunzite"
+    },
+    "cost": {
+      "value": 3
+    },
+    "effects": {
+      "commands": {
+        "on_hit_target": "/effect give @s minecraft:poison 3 1"
+      }
+    },
+    "display": {
+      "colors": [
+        "#ffdddd"
+      ]
+    },
+    "recipes": [
+      "sortilege:staff/spider_kunzite_staff"
+    ]
+  },
+  {
+    "id": "ultima_staff",
+    "sort_index": 1061,
+    "dependency": "miningmaster",
+    "type": "sortilege:experience",
+    "properties": {
+      "enchantability": 20,
+      "durability": 2341,
+      "damage": 6,
+      "piercing": 4,
+      "range": 16,
+      "cooldown": 30,
+      "repair_material": "minecraft:diamond"
+    },
+    "cost": {
+      "value": 4
+    },
+    "effects": {
+      "enchants": {
+        "sortilege:blessing": 4
+      },
+      "commands": {
+        "on_hit_self": "/effect give @s minecraft:instant_health",
+        "on_hit_target": "/effect give @s minecraft:poison 3 1"
+      }
+    },
+    "display": {
+      "colors": [
+        "#007715",
+        "#ff7788",
+        "#ffdddd"
+      ]
+    },
+    "recipes": [
+      "sortilege:staff/ultima_staff_1",
+      "sortilege:staff/ultima_staff_2",
+      "sortilege:staff/ultima_staff_3",
+      "sortilege:staff/ultima_staff_4"
+    ]
+  },
+  // Oreganized
+  {
+    "id": "electrum_staff",
+    "sort_index": 51,
+    "dependency": "oreganized",
+    "type": [
+      "feathers:feathers",
+      "sortilege:experience"
+    ],
+    "properties": {
+      "enchantability": 14,
+      "durability": 1851,
+      "damage": 2,
+      "piercing": 2,
+      "range": 16,
+      "cooldown": 15,
+      "repair_material": "oreganized:electrum_ingot"
+    },
+    "cost": {
+      "value": 2
+    },
+    "effects": {
+      "commands": {
+        "on_shoot": "/effect give @s minecraft:speed 5 0",
+        "on_hit_self": "/effect give @s minecraft:haste 3 0",
+        "on_hit_target": "/effect give @s minecraft:slowness 3 0"
+      }
+    },
+    "recipes": [
+      "sortilege:staff/electrum_staff"
+    ]
+  },
+  // Botania
+  {
+    "id": "manasteel_staff",
+    "sort_index": 1035,
+    "dependency": "botania",
+    "type": "botania:mana",
+    "properties": {
+      "enchantability": 20,
+      "durability": 300,
+      "damage": 5,
+      "piercing": 1,
+      "range": 10,
+      "cooldown": 20,
+      "repair_material": "botania:manasteel_ingot"
+    },
+    "cost": {
+      "mana": 120,
+      "mana_per_durability": 60
+    },
+    "display": {
+      "particle": "botania:wisp"
+    },
+    "recipes": [
+      "sortilege:staff/manasteel_staff"
+    ]
+  },
+  {
+    "id": "elementium_staff",
+    "sort_index": 1036,
+    "dependency": "botania",
+    "type": "botania:mana",
+    "properties": {
+      "enchantability": 20,
+      "durability": 720,
+      "damage": 5,
+      "piercing": 2,
+      "range": 12,
+      "cooldown": 20,
+      "repair_material": "botania:elementium_ingot"
+    },
+    "cost": {
+      "mana": 120,
+      "mana_per_durability": 60
+    },
+    "display": {
+      "particle": "botania:wisp"
+    },
+    "recipes": [
+      "sortilege:staff/elementium_staff"
+    ]
+  },
+  {
+    "id": "terrasteel_staff",
+    "sort_index": 1075,
+    "dependency": "botania",
+    "type": "botania:mana",
+    "properties": {
+      "fireproof": true,
+      "enchantability": 26,
+      "durability": 2300,
+      "damage": 7,
+      "piercing": 3,
+      "range": 18,
+      "cooldown": 25,
+      "repair_material": "botania:terrasteel_ingot"
+    },
+    "cost": {
+      "mana": 500,
+      "mana_per_durability": 100
+    },
+    "display": {
+      "colors": [
+        "#20ff20"
+      ],
+      "particle": "botania:wisp",
+      "rarity": "UNCOMMON"
+    },
+    "recipes": [
+      "sortilege:staff/terrasteel_staff"
+    ]
+  },
+  // Caverns & Chasms
+  {
+    "id": "copper_staff",
+    "sort_index": 25,
+    "dependency": "caverns_and_chasms",
+    "type": "caverns_and_chasms:weathering_experience",
+    "properties": {
+      "enchantability": 13,
+      "damage": 4,
+      "piercing": 1,
+      "range": 8,
+      "durability": 3191,
+      "repair_material": "#c:storage_blocks/all_copper",
+      "unaffected": {
+        "cooldown": 20
+      },
+      "exposed": {
+        "cooldown": 27
+      },
+      "weathered": {
+        "cooldown": 33
+      },
+      "oxidized": {
+        "cooldown": 40
+      }
+    },
+    "cost": {
+      "unaffected": {
+        "value": 3
+      },
+      "exposed": {
+        "value": 2
+      },
+      "weathered": {
+        "value": 1
+      },
+      "oxidized": {
+        "value": 0
+      }
+    },
+    "effects": {
+      "enchants": {
+        "sortilege:blitz": 1
+      }
+    },
+    "display": {
+      "particle": "minecraft:electric_spark",
+      "colors": [
+        "#004400",
+        "#002200",
+        "#000000"
+      ]
+    },
+    "recipes": [
+      "sortilege:staff/copper_staff",
+      "sortilege:staff/exposed_copper_staff",
+      "sortilege:staff/weathered_copper_staff",
+      "sortilege:staff/oxidized_copper_staff",
+      "sortilege:staff/waxed_copper_staff",
+      "sortilege:staff/waxed_exposed_copper_staff",
+      "sortilege:staff/waxed_weathered_copper_staff",
+      "sortilege:staff/waxed_oxidized_copper_staff"
+    ]
+  },
+  {
+    "id": "silver_staff",
+    "sort_index": 45,
+    "dependency": "caverns_and_chasms",
+    "type": "sortilege:ammo",
+    "properties": {
+      "enchantability": 18,
+      "damage": 4,
+      "piercing": 2,
+      "range": 15,
+      "cooldown": 20,
+      "durability": 157,
+      "repair_material": "#forge:ingots/silver"
+    },
+    "cost": {
+      "overcharge": {
+        "max": 100,
+        "ignore_durability": true,
+        "ignore_cost": true,
+        "ingredients": {
+          "minecraft:lapis_lazuli": 1,
+          "minecraft:lapis_block": 10
+        }
+      },
+      "item": "minecraft:lapis_lazuli",
+      "count": 1
+    },
+    "recipes": [
+      "sortilege:staff/silver_staff"
+    ]
+  },
+  {
+    "id": "necromium_staff",
+    "sort_index": 65,
+    "dependency": "caverns_and_chasms",
+    "type": "sortilege:hunger",
+    "properties": {
+      "fireproof": true,
+      "enchantability": 15,
+      "damage": 5,
+      "piercing": 2,
+      "range": 16,
+      "cooldown": 25,
+      "durability": 2031,
+      "repair_material": "#forge:ingots/necromium"
+    },
+    "cost": {
+      "overcharge": {
+        "ignore_durability": true,
+        "ignore_cost": true,
+        "ingredients": {
+          "minecraft:lapis_lazuli": 1,
+          "minecraft:lapis_block": 10
+        }
+      },
+      "value": 2
+    },
+    "effects": {
+      "commands": {
+        "on_hit_target": "/effect give @e[distance=..2] slowness 5 2"
+      }
+    },
+    "recipes": [
+      "sortilege:staff/necromium_staff"
+    ]
+  },
+  // Unseen World
+  {
+    "id": "gripcrystal_staff",
+    "dependency": "unseen_world",
+    "type": "sortilege:health",
+    "properties": {
+      "enchantability": 18,
+      "damage": 5,
+      "piercing": 2,
+      "range": 12,
+      "cooldown": 15,
+      "durability": 157,
+      "repair_material": "unseen_world:gripcrystal"
+    },
+    "cost": {
+      "value": 1
+    },
+    "effects": {
+    },
+    "display": {
+      "colors": [
+        "#4000ff",
+        "#5540ff"
+      ]
+    },
+    "recipes": [
+      "sortilege:staff/gripcrystal_staff"
+    ]
+  },
+  // Unusual End
+  {
+    "id": "pearlescent_staff",
+    "sort_index": 1067,
+    "dependency": "unusualend",
+    "type": "sortilege:experience",
+    "properties": {
+      "enchantability": 10,
+      "damage": 7,
+      "piercing": 1,
+      "range": 20,
+      "cooldown": 25,
+      "durability": 1000,
+      "repair_material": "unusualend:pearlescent_ingot"
+    },
+    "cost": {
+      "value": 4
+    },
+    "effects": {
+      "commands": {
+        "on_shoot": "/effect give @s minecraft:speed 3 0 true"
+      }
+    },
+    "display": {
+      "colors": [
+        "#8800d0",
+        "#d040ff"
+      ]
+    },
+    "recipes": [
+      "sortilege:staff/pearlescent_staff"
+    ]
+  },
+  // Enderite
+  {
+    "id": "enderite_staff",
+    "sort_index": 1070,
+    "dependency": "enderitemod",
+    "type": "sortilege:experience",
+    "properties": {
+      "fireproof": true,
+      "enchantability": 17,
+      "damage": 7,
+      "piercing": 3,
+      "range": 16,
+      "cooldown": 25,
+      "durability": 4096,
+      "repair_material": "enderitemod:enderite_ingot"
+    },
+    "cost": {
+      "value": 5
+    },
+    "effects": {
+      "commands": {
+        "on_hit_target": "/tp @s ~ ~5 ~"
+      }
+    },
+    "recipes": [
+      "sortilege:staff/enderite_staff"
+    ]
+  },
+  // Aquaculture 2
+  {
+    "id": "neptunium_staff",
+    "sort_index": 1066,
+    "dependency": "aquaculture",
+    "type": "sortilege:experience",
+    "properties": {
+      "enchantability": 14,
+      "damage": 6,
+      "piercing": 1,
+      "range": 12,
+      "cooldown": 20,
+      "durability": 4096,
+      "repair_material": "aquaculture:neptunium_ingot"
+    },
+    "cost": {
+      "value": 3
+    },
+    "effects": {
+      "commands": {
+        "on_hit_target": "/setblock ~ ~ ~ minecraft:water[level=15] keep"
+      }
+    },
+    "display": {
+      "colors": [
+        "#4075e2",
+        "#44aaf2",
+        "#3d56d6"
+      ]
+    },
+    "recipes": [
+      "sortilege:staff/neptunium_staff"
+    ]
+  },
+  // The Undergarden
+  {
+    "id": "cloggrum_staff",
+    "sort_index": 2025,
+    "dependency": "undergarden",
+    "type": "sortilege:ammo",
+    "properties": {
+      "enchantability": 8,
+      "damage": 7,
+      "piercing": 1,
+      "range": 12,
+      "cooldown": 30,
+      "durability": 286,
+      "repair_material": "#forge:ingots/cloggrum"
+    },
+    "cost": {
+      "item": "undergarden:depthrock_pebble",
+      "count": 1
+    },
+    "recipes": [
+      "sortilege:staff/cloggrum_staff"
+    ]
+  },
+  {
+    "id": "froststeel_staff",
+    "sort_index": 2035,
+    "dependency": "undergarden",
+    "type": "sortilege:experience",
+    "properties": {
+      "enchantability": 20,
+      "damage": 5,
+      "piercing": 1,
+      "range": 10,
+      "cooldown": 20,
+      "durability": 575,
+      "repair_material": "#forge:ingots/froststeel"
+    },
+    "cost": {
+      "value": 2
+    },
+    "effects": {
+      "commands": {
+        "on_hit_target": "/effect give @s undergarden:chilly 30 2 true"
+      }
+    },
+    "recipes": [
+      "sortilege:staff/froststeel_staff"
+    ]
+  },
+  {
+    "id": "utherium_staff",
+    "sort_index": 2045,
+    "dependency": "undergarden",
+    "type": "sortilege:experience",
+    "properties": {
+      "enchantability": 17,
+      "damage": 5.5,
+      "piercing": 2,
+      "range": 12,
+      "cooldown": 25,
+      "durability": 1279,
+      "repair_material": "#forge:ingots/utherium"
+    },
+    "cost": {
+      "value": 3
+    },
+    "recipes": [
+      "sortilege:staff/utherium_staff"
+    ]
+  },
+  {
+    "id": "forgotten_staff",
+    "sort_index": 2065,
+    "dependency": "undergarden",
+    "type": "sortilege:experience",
+    "properties": {
+      "enchantability": 2,
+      "damage": 6,
+      "piercing": 4,
+      "range": 14,
+      "cooldown": 25,
+      "durability": 1279,
+      "repair_material": "#forge:ingots/forgotten_metal"
+    },
+    "cost": {
+      "value": 3
+    },
+    "recipes": [
+      "sortilege:staff/forgotten_staff"
+    ]
+  },
+  // Goety
+  {
+    "id": "dark_staff",
+    "sort_index": 1054,
+    "dependency": "goety",
+    "type": "goety:soul_energy",
+    "properties": {
+      "enchantability": 20,
+      "damage": 4.5,
+      "piercing": 4,
+      "range": 12,
+      "cooldown": 25,
+      "durability": 166,
+      "repair_material": "goety:dark_ingot"
+    },
+    "cost": {
+      "value": 6
+    },
+    "effects": {
+      "persists": true
+    },
+    "display": {
+      "colors": [
+        "#000000"
+      ]
+    },
+    "recipes": [
+      "sortilege:staff/dark_staff"
+    ]
+  }
+]

@@ -1438,6 +1438,15 @@
 	]
 	quest.30EA6BEFEEBF9650.quest_subtitle: "its brewin time"
 	quest.30EA6BEFEEBF9650.title: "Buy an Apothecary Cauldron \\& Mortar"
+	quest.30F902927AAC1B8E.quest_desc: [
+		"In order to fish effectively, you'll need &bBait&r. You'll probably want to begin with &bworms&r, which can be obtained by &6bonemealing farmland or breaking dirt blocks&r. Your chances of receiving &bworms&r increase with &bFortune&r!"
+		""
+		"Later, you can craft &amore specific baits&r to catch, well, specific fish."
+		""
+		"To apply &bBait&r to your &bStarcatcher Rod&r, you'll need a &bTackle Box&r. "
+	]
+	quest.30F902927AAC1B8E.quest_subtitle: "get baited"
+	quest.30F902927AAC1B8E.title: "Obtain Bait"
 	quest.318C7124088632D3.quest_desc: [
 		"The &bBobbers&r from &lStarcatcher&r have many different effects. The &bBasic Bobber&r is the exception - it's just here for the food."
 		""
@@ -2247,6 +2256,7 @@
 	]
 	quest.4FEE0688A44D8421.quest_subtitle: "He even carved the Roast Beast!"
 	quest.4FEE0688A44D8421.title: "Carve the Stuffed Hoglin"
+	quest.504E46F5A1DCF256.title: "quest anchor"
 	quest.505C0E55270CBFBC.quest_desc: [
 		"Looking for something to spend some time on? Why not &aa Scavenger Hunt?&r. Obtain these items for the ability to claim an incredible prize!"
 		""
