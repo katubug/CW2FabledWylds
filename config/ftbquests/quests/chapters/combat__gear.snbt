@@ -80,6 +80,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -129,6 +130,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -250,6 +252,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -384,6 +387,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -514,6 +518,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -606,6 +611,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -698,6 +704,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -743,6 +750,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -788,6 +796,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -820,6 +829,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -930,6 +940,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -1023,6 +1034,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -1121,6 +1133,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -1218,6 +1231,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -1262,6 +1276,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -1310,6 +1325,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -1355,6 +1371,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -1384,7 +1401,7 @@
 						timer_start: "FIRST_PROGRESS"
 					}
 					id: "79F236A7AF3D64C0"
-					item: { count: 1, id: "seamsandstitches:tailoring_bench" }
+					item: { components: { "ftbquests:missing_item": "seamsandstitches:tailoring_bench" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 				{
@@ -1400,7 +1417,7 @@
 						timer_start: "FIRST_PROGRESS"
 					}
 					id: "729F57FB1D5444AF"
-					item: { count: 1, id: "seamsandstitches:needle" }
+					item: { components: { "ftbquests:missing_item": "seamsandstitches:needle" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 				{
@@ -1416,7 +1433,7 @@
 						timer_start: "FIRST_PROGRESS"
 					}
 					id: "5836AB63D15DE107"
-					item: { count: 1, id: "seamsandstitches:scissors" }
+					item: { components: { "ftbquests:missing_item": "seamsandstitches:scissors" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 			]
@@ -1427,6 +1444,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -1441,8 +1459,11 @@
 					count: 4
 					id: "00EF388330CF5AD8"
 					item: {
+						components: {
+							"ftbquests:missing_item": "seamsandstitches:lye"
+						}
 						count: 1
-						id: "seamsandstitches:lye"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
@@ -1468,7 +1489,7 @@
 					timer_start: "FIRST_PROGRESS"
 				}
 				id: "553F6C46982EB602"
-				item: { count: 1, id: "seamsandstitches:tanning_rack" }
+				item: { components: { "ftbquests:missing_item": "seamsandstitches:tanning_rack" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 16.5d
@@ -1478,6 +1499,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"

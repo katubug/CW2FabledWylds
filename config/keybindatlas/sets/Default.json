@@ -442,7 +442,7 @@
       "modifier": "NONE"
     },
     "key.fantasy.descend": {
-      "key": "key.keyboard.apostrophe",
+      "key": "key.keyboard.left.alt",
       "modifier": "NONE"
     },
     "key.fantasy.edit_hud": {
@@ -450,7 +450,7 @@
       "modifier": "NONE"
     },
     "key.fantasy.encyclopedia": {
-      "key": "key.keyboard.right.bracket",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.fantasy.gunner": {
@@ -462,11 +462,11 @@
       "modifier": "NONE"
     },
     "key.fantasy.mount_profile": {
-      "key": "key.keyboard.left.bracket",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.fantasy.quest_journal": {
-      "key": "key.keyboard.equal",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.fantasy.quest_tracker": {
@@ -550,12 +550,12 @@
       "modifier": "NONE"
     },
     "key.ftbfiltersystem.get_or_filter_hotbar": {
-      "key": "key.keyboard.keypad.add",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.ftbfiltersystem.get_or_filter_inv": {
-      "key": "key.keyboard.keypad.add",
-      "modifier": "SHIFT"
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
     },
     "key.ftbquests.cycle_pinned_tracker": {
       "key": "key.keyboard.unknown",
@@ -614,60 +614,60 @@
       "modifier": "NONE"
     },
     "key.ftbquests.gui_editor.complete_object": {
-      "key": "key.keyboard.c",
-      "modifier": "ALT"
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
     },
     "key.ftbquests.gui_editor.copy": {
-      "key": "key.keyboard.c",
-      "modifier": "CONTROL"
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
     },
     "key.ftbquests.gui_editor.delete": {
-      "key": "key.keyboard.delete",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.ftbquests.gui_editor.force_delete": {
-      "key": "key.keyboard.delete",
-      "modifier": "SHIFT"
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
     },
     "key.ftbquests.gui_editor.paste": {
-      "key": "key.keyboard.v",
-      "modifier": "CONTROL"
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
     },
     "key.ftbquests.gui_editor.redo": {
-      "key": "key.keyboard.y",
-      "modifier": "CONTROL"
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
     },
     "key.ftbquests.gui_editor.reload_theme": {
-      "key": "key.keyboard.f5",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.ftbquests.gui_editor.reset_object": {
-      "key": "key.keyboard.r",
-      "modifier": "ALT"
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
     },
     "key.ftbquests.gui_editor.reward_tables": {
-      "key": "key.keyboard.t",
-      "modifier": "CONTROL"
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
     },
     "key.ftbquests.gui_editor.save": {
-      "key": "key.keyboard.s",
-      "modifier": "CONTROL"
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
     },
     "key.ftbquests.gui_editor.select_all": {
-      "key": "key.keyboard.a",
-      "modifier": "CONTROL"
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
     },
     "key.ftbquests.gui_editor.select_none": {
-      "key": "key.keyboard.d",
-      "modifier": "CONTROL"
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
     },
     "key.ftbquests.gui_editor.toggle_crosshairs": {
-      "key": "key.keyboard.r",
-      "modifier": "CONTROL"
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
     },
     "key.ftbquests.gui_editor.undo": {
-      "key": "key.keyboard.z",
-      "modifier": "CONTROL"
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
     },
     "key.ftbquests.gui_quest_panel.add_image": {
       "key": "key.keyboard.unknown",
@@ -1498,7 +1498,7 @@
       "modifier": "NONE"
     },
     "key.sophisticatedbackpacks.inventory_interaction": {
-      "key": "key.keyboard.c",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.sophisticatedbackpacks.open_backpack": {
@@ -1534,11 +1534,11 @@
       "modifier": "NONE"
     },
     "key.sophisticatedcore.transfer_to_inventory": {
-      "key": "key.keyboard.right.bracket",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.sophisticatedcore.transfer_to_storage": {
-      "key": "key.keyboard.left.bracket",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.spectatorOutlines": {
@@ -1554,7 +1554,7 @@
       "modifier": "NONE"
     },
     "key.starcatcher.expand_tournament": {
-      "key": "key.keyboard.tab",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.starcatcher.minigame_hit": {
@@ -1663,6 +1663,10 @@
     },
     "key.usetiab": {
       "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.yukamibackpacktab.toggle_offset_editor": {
+      "key": "key.keyboard.f9",
       "modifier": "NONE"
     },
     "keybind.luggage.call": {
@@ -1850,7 +1854,7 @@
       "modifier": "NONE"
     },
     "weaversparadise.keybind.open_upper_wear": {
-      "key": "key.keyboard.left.bracket",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "weaversparadise.keybind.right_minigame": {
@@ -1858,7 +1862,7 @@
       "modifier": "NONE"
     },
     "weaversparadise.keybind.trinket_sound": {
-      "key": "key.keyboard.x",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "weaversparadise.keybind.up_minigame": {

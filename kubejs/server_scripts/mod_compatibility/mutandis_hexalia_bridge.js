@@ -10,6 +10,11 @@ const MUTAVIS_SWAPS = {
 	'minecraft:dirt': 'minecraft:rooted_dirt',
 	'minecraft:rooted_dirt': 'minecraft:podzol',
 	'minecraft:dripstone_block': 'minecraft:tuff',
+	// limestone loop (FB-015)
+	'meadow:limestone': 'create:limestone',
+	'create:limestone': 'dawnoftimebuilder:puuc_limestone',
+	'dawnoftimebuilder:puuc_limestone': 'quark:limestone',
+	'quark:limestone': 'meadow:limestone',
 	'minecraft:cherry_sapling': 'hexalia:cottonwood_sapling',
 	'minecraft:mangrove_propagule': 'hexalia:willow_sapling',
 	'minecraft:warped_fungus': 'hexalia:dreamshroom',

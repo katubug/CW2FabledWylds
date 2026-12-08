@@ -544,7 +544,7 @@
 		#When true, mobs that expose inventories or container menus are not capturable.
 		disallowInventoryEntities = false
 		#Entity types or entity tags prefixed with # that cannot be captured.
-		entityBlockList = []
+		entityBlockList = ["#fabled_wylds:catcher_banned"]
 		#Entity types or entity tags prefixed with # treated as hostile by mob catcher slot cost and tier rules.
 		hostileOverrides = []
 		#Entity types or entity tags prefixed with # treated as passive by mob catcher slot cost and tier rules.

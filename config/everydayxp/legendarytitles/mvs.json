@@ -1,0 +1,70 @@
+{
+  "enabled": true,
+  "mod_name": "MoogsVoyagerStructures",
+  "mod_id": "mvs",
+  "achievements": {
+    "cathedral": {
+      "display_name": "Holy moly",
+      "original_name": "Holy moly",
+      "icon": "minecraft:bell",
+      "enabled": true,
+      "rewards": {
+        "attributes": {}
+      }
+    },
+    "cartographer_tower": {
+      "display_name": "Map quest",
+      "original_name": "Map quest",
+      "icon": "minecraft:filled_map",
+      "enabled": true,
+      "rewards": {
+        "attributes": {}
+      }
+    },
+    "landmarks": {
+      "display_name": "Well-travelled",
+      "original_name": "Well-travelled",
+      "icon": "minecraft:nether_star",
+      "enabled": true,
+      "rewards": {
+        "attributes": {}
+      }
+    },
+    "root": {
+      "display_name": "Moog\u0027s Voyager Structures",
+      "original_name": "Moog\u0027s Voyager Structures",
+      "icon": "minecraft:compass",
+      "enabled": true,
+      "rewards": {
+        "attributes": {}
+      }
+    },
+    "ocean_tower": {
+      "display_name": "Sea-ing is believing",
+      "original_name": "Sea-ing is believing",
+      "icon": "minecraft:prismarine_shard",
+      "enabled": true,
+      "rewards": {
+        "attributes": {}
+      }
+    },
+    "floating_islands": {
+      "display_name": "Head in the clouds",
+      "original_name": "Head in the clouds",
+      "icon": "minecraft:amethyst_shard",
+      "enabled": true,
+      "rewards": {
+        "attributes": {}
+      }
+    },
+    "duck": {
+      "display_name": "What the duck",
+      "original_name": "What the duck",
+      "icon": "minecraft:feather",
+      "enabled": true,
+      "rewards": {
+        "attributes": {}
+      }
+    }
+  }
+}

@@ -89,6 +89,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -139,6 +140,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -190,6 +192,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -232,6 +235,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -277,6 +281,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -325,6 +330,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -484,6 +490,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -617,6 +624,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -665,6 +673,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -722,6 +731,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -903,6 +913,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -996,6 +1007,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -1045,6 +1057,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -1079,6 +1092,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -1124,6 +1138,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -1173,6 +1188,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -1348,23 +1364,6 @@
 					value: 1L
 				}
 				{
-					block_item: { count: 1, id: "farm_and_charm:wild_beetroots" }
-					extraquests_options: {
-						aggregation: "AUTO"
-						duration: 600L
-						minimum_contribution: 0L
-						reset_damage: 0b
-						reset_death: 1b
-						reset_logout: 0b
-						shared: 0b
-						timer_enabled: 0b
-						timer_start: "FIRST_PROGRESS"
-					}
-					id: "51120175C7043D83"
-					type: "break_block"
-					value: 1L
-				}
-				{
 					block_item: { count: 1, id: "farm_and_charm:wild_barley" }
 					extraquests_options: {
 						aggregation: "AUTO"
@@ -1382,7 +1381,7 @@
 					value: 1L
 				}
 				{
-					block_item: { count: 1, id: "farm_and_charm:wild_corn" }
+					block_item: { count: 1, id: "hearthandharvest:corn_kernels" }
 					extraquests_options: {
 						aggregation: "AUTO"
 						duration: 600L
@@ -1393,6 +1392,9 @@
 						shared: 0b
 						timer_enabled: 0b
 						timer_start: "FIRST_PROGRESS"
+					}
+					icon: {
+						id: "hearthandharvest:corn"
 					}
 					id: "4F2FBE539DFDE88D"
 					type: "break_block"
@@ -1449,40 +1451,6 @@
 					type: "break_block"
 					value: 1L
 				}
-				{
-					block_item: { components: { "ftbquests:missing_item": "adorablehamsterpets:wild_cucumber_bush" }, count: 1, id: "ftbquests:missing_item" }
-					extraquests_options: {
-						aggregation: "AUTO"
-						duration: 600L
-						minimum_contribution: 0L
-						reset_damage: 0b
-						reset_death: 1b
-						reset_logout: 0b
-						shared: 0b
-						timer_enabled: 0b
-						timer_start: "FIRST_PROGRESS"
-					}
-					id: "2B2D647BF242880B"
-					type: "break_block"
-					value: 1L
-				}
-				{
-					block_item: { components: { "ftbquests:missing_item": "adorablehamsterpets:wild_green_bean_bush" }, count: 1, id: "ftbquests:missing_item" }
-					extraquests_options: {
-						aggregation: "AUTO"
-						duration: 600L
-						minimum_contribution: 0L
-						reset_damage: 0b
-						reset_death: 1b
-						reset_logout: 0b
-						shared: 0b
-						timer_enabled: 0b
-						timer_start: "FIRST_PROGRESS"
-					}
-					id: "374F0E4575F009B8"
-					type: "break_block"
-					value: 1L
-				}
 			]
 			x: -5.0d
 			y: 1.0d
@@ -1492,6 +1460,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -1553,6 +1522,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -1662,6 +1632,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -1787,6 +1758,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -1928,6 +1900,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -1948,40 +1921,22 @@
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel_random"
 			}]
-			tasks: [
-				{
-					extraquests_options: {
-						aggregation: "AUTO"
-						duration: 600L
-						minimum_contribution: 0L
-						reset_damage: 0b
-						reset_death: 1b
-						reset_logout: 0b
-						shared: 0b
-						timer_enabled: 0b
-						timer_start: "FIRST_PROGRESS"
-					}
-					id: "235A587BF876B440"
-					item: { count: 1, id: "hearthandharvest:peanut_crate" }
-					type: "item"
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
 				}
-				{
-					extraquests_options: {
-						aggregation: "AUTO"
-						duration: 600L
-						minimum_contribution: 0L
-						reset_damage: 0b
-						reset_death: 1b
-						reset_logout: 0b
-						shared: 0b
-						timer_enabled: 0b
-						timer_start: "FIRST_PROGRESS"
-					}
-					id: "773E3205F3642A8A"
-					item: { components: { "ftbquests:missing_item": "adorablehamsterpets:acorn_crate" }, count: 1, id: "ftbquests:missing_item" }
-					type: "item"
-				}
-			]
+				id: "235A587BF876B440"
+				item: { count: 1, id: "hearthandharvest:peanut_crate" }
+				type: "item"
+			}]
 			x: 2.5d
 			y: 5.5d
 		}
@@ -1989,6 +1944,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -2101,6 +2057,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -2259,6 +2216,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -2319,6 +2277,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -2363,6 +2322,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -2425,6 +2385,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -2481,6 +2442,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -2524,6 +2486,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -2567,6 +2530,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -2610,6 +2574,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -2653,6 +2618,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -2697,6 +2663,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -2743,6 +2710,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"

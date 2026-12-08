@@ -190,16 +190,6 @@
 	]
 	quest.04E69B80121E8192.title: "Connected at a Distance"
 	quest.04EA0AA493E41274.title: "High Sensitivity B\\&W Film"
-	quest.04FD578146464FA6.quest_desc: [
-		"The &eHamster&r is a surprisingly complex creature. You may think of them as small, brainless balls of fluff, and you're partly right. But did you know they are also &avicious warriors&r who will &aeat their own offspring if threatened&r? Pretty metal."
-		""
-		"Anyway, in nature as with witchcraft, there are many layers of nuance, but I am getting ahead of myself."
-		""
-		"Find a cute little &eHamster&r, and &6crouch, then approach it and right click with these &bCucumber Slices&r, and you'll make a little friend!"
-		""
-		"You can reference the &bHamster Guide&r in your &bEccentric Tome&r for more information!"
-	]
-	quest.04FD578146464FA6.quest_subtitle: "hampter"
 	quest.0545DF70043D964A.quest_desc: ["Crops can be easily compacted into Bags or Crates in order to &asave on storage space&r. &6Place 9 of each material in a Crafting Grid&r to obtain a Crate or Bag of it!"]
 	quest.0545DF70043D964A.quest_subtitle: "Crops but compact"
 	quest.0545DF70043D964A.title: "Compact Your Crops"
@@ -402,7 +392,11 @@
 	quest.0C72B71937E0F79F.quest_desc: [
 		"You can use &bpowdered or magical herbs&r to create &bMutandis&r, a powerful mutagen with the ability to &atransform a mundane plant into a magical one&r. In fact, there are many capabilities of this bizarre powder, but you'll have to experiment with those for yourself."
 		""
-		"Why not &atry clicking it on blocks&r?"
+		"Some blocks change &ainstantly&r! Try clicking it on &bGranite&r, &bAndesite&r, &bDiorite&r, &bNetherrack&r, or any kind of &bLimestone&r."
+		""
+		"Plants are a little more reticent. Mutandis &6marks them to change&r, but the real transformation happens &aslowly over time&r, and only if &bmagical plants&r are growing nearby to guide it. The more helpers around, the sooner it happens, so don't be afraid to plant a lot of herbs."
+		""
+		"&7Saplings may grow up before they get the chance to change. Keeping them somewhere dark or obstructed gives the magic a chance to work.&r"
 	]
 	quest.0C72B71937E0F79F.title: "Mutating Plants"
 	quest.0C7EA86F283677BB.quest_desc: [
@@ -641,7 +635,11 @@
 	]
 	quest.15781BD4547097E9.quest_desc: ["Your bed might be a little bare-bones as is. Why not make a &bsheet&r and &bCushion&r to go on top? These can be &adyed any color you like&r."]
 	quest.15781BD4547097E9.title: "Make Your Bed"
-	quest.160EE610C4B660D8.quest_desc: ["&eGoblin Traders&r are friendly fellows who are always happy to do business with humans! They're not the smartest, though, so they tend to &aoffer deals&r that are quite good."]
+	quest.160EE610C4B660D8.quest_desc: [
+		"&eGoblin Traders&r are friendly fellows who are always happy to do business with humans! They're not the smartest, though, so they tend to &aoffer deals&r that are quite good."
+		""
+		"Goblins are also flighty! They'll &cslip right out of cages&r, and they &cwander off after about a day&r. Want one to stick around? Give it a &bName Tag&r."
+	]
 	quest.160EE610C4B660D8.quest_subtitle: "Eager but not too bright"
 	quest.160EE610C4B660D8.title: "Meet the Goblin Trader"
 	quest.1641BFB24F43B94B.quest_desc: [
@@ -910,7 +908,7 @@
 		""
 		"&bOats&r are found in &cTaiga&r biomes."
 		""
-		"&bCorn&r can be found in &cSavannah&r and &cBadlands&r biomes."
+		"&bCorn&r grows in the &cCorn Mazes&r out on the &cPlains&r. Any corn stalk counts, even one you planted yourself!"
 		""
 		"&bNettles&r and &bRibwort&r spawn in &cSwamps&r and &cMangrove Swamps&r."
 		""
@@ -919,8 +917,6 @@
 		"&bWild Green Grapes&r come from &chot biomes&r: savannas, deserts, badlands, jungles."
 		""
 		"&bWild Red Grapes&r are from &ccold biomes&r: taiga, snowy plains, etc."
-		""
-		"&bWild Cotton&r can be found in &csavanna&r, &cbadlands&r, etc."
 	]
 	quest.2093240CD42882CF.title: "Forage Wild Crops"
 	quest.20BAF307F1556BC5.quest_desc: [
@@ -1061,7 +1057,11 @@
 		"...."
 		"...oh, you're staying. Well, hooray! Maybe check out the other quests, since you're here!"
 	]
-	quest.24C19E2033095FFA.quest_desc: ["The &bMortar and Pestle&r is a tool for grinding herbs. It will allow you to &amake &bSeed Mixture&r for taming &eRavens&r, craft &bmagical ingredients&r, and most importantly - &aconcoct new spells&r!"]
+	quest.24C19E2033095FFA.quest_desc: [
+		"The &bMortar and Pestle&r is a tool for grinding herbs. It will allow you to &amake &bSeed Mixture&r for taming &eRavens&r, craft &bmagical ingredients&r, and most importantly - &aconcoct new spells&r!"
+		""
+		"It can't be crafted, so you'll have to &6buy it from the &bQuest Shoppe&r."
+	]
 	quest.24C19E2033095FFA.quest_subtitle: "pester a mortal"
 	quest.24C19E2033095FFA.title: "Obtain a Pestle and Mortar"
 	quest.252C5BD652764DB8.quest_desc: ["You've found a &aLittle Joy&r! The &lLittle Joys&r mod provides little &adig spots&r, &afishing boost spots&r, and more! Seek them out and get a little extra reward out of your day. :)"]
@@ -1138,7 +1138,7 @@
 		""
 		"The reward from this quest is a &bHearth Recall&r - a rune which, when activated, will &aallow you to either set your home or teleport there&r. In order to switch between Binding and Teleporting modes, &6shift right click&r the item."
 		""
-		"&dHave an FTB Teams Team?&r This quest also gives you a &bTeam Binding Card&r, which you can &6crouch-click onto your mailbox&r to have your team's winnings sent there! Anything mailed before then will wait and arrive once it's bound. Lost the card? Grab another from the &6sidebar button&r in your questbook."
+		"&dHave an FTB Teams Team?&r This quest also gives you a &bTeam Binding Card&r, which you can &6crouch-click onto your mailbox&r to have your team's winnings sent there! &cUse the card instead of claiming with empty hands&r, or it won't be able to bind. Already claimed it? Just break the mailbox, place it again, and use the card. Anything mailed before then will wait and arrive once it's bound. Lost the card? Grab another from the &6sidebar button&r in your questbook."
 	]
 	quest.289832F0B384ABA7.title: "Choose a Mailbox"
 	quest.28ABA60CD070005E.quest_desc: [
@@ -1163,7 +1163,7 @@
 		""
 		"&dWant to invite others to your &bSoulHome&r? Craft a &bBound Soul Key&r and gift it to them (perhaps via mailbox)!"
 		""
-		"This quest's reward allows you to choose the mailbox in the color of your dreams~! Once you place the mailbox, &6crouch right click with empty hands&r to claim it."
+		"This quest's reward allows you to choose the mailbox in the color of your dreams~! Once you place the mailbox, &6crouch right click with both hands empty&r to claim it. &dIn an FTB Team?&r Use your &bTeam Binding Card&r on it instead of your empty hands!"
 		""
 		"And don't forget to check out the quest on &dLoading Chunks&r to keep your garden and furnace active while you're away!"
 		""
@@ -1306,10 +1306,10 @@
 		""
 		"Then &6click the &bRitual Table&r with your &bHex Focus&r, wait for the offerings to be accepted, and then &6slay a hostile creature within 8 blocks&r of the Ritual Table &6using an &bAthame&r."
 		""
-		"Be aware that &dthe summoned entity will be wild&r - be prepared with a &bLasso&r or other way to contain it!"
+		"Be aware that &dthe summoned entity will be wild&r - be prepared with a &bMob Catcher Upgrade&r on your backpack or some other way to contain it!"
 	]
 	quest.2D0CDD91CFAA0937.title: "To Summon Silk"
-	quest.2D137E6E0AD9F560.quest_desc: ["&eApple Cows&r are delightful creatures which grow &bApples&r upon their backs. You can &ashear them&r to obtain these tasty treats, but beware that &dthey do not regrow&r."]
+	quest.2D137E6E0AD9F560.quest_desc: ["&eApple Cows&r are delightful creatures which grow &bApples&r upon their backs. You can &ashear them&r to obtain these tasty treats, but beware that &dthey do not regrow&r. Or, perhaps they might, but no one really understands how or why..."]
 	quest.2D8511D462DFF413.quest_desc: [
 		"&eStonelings&r are very timid creatures! They can be found &cin caves underground&r, and will often be carrying &asomething shiny they found&r."
 		""
@@ -1443,7 +1443,9 @@
 		""
 		"Later, you can craft &amore specific baits&r to catch, well, specific fish."
 		""
-		"To apply &bBait&r to your &bStarcatcher Rod&r, you'll need a &bTackle Box&r. "
+		"To apply &bBait&r to your &bStarcatcher Rod&r, you'll need a &bTackle Box&r. &6Right click&r one (placed, or just in your hand), pop your &bRod&r into the rod slot, then put your &bBait&r in the bait slot. &bHooks&r and &bBobbers&r go on the same way!"
+		""
+		"Need to move your &bTackle Box&r? &6Crouch right click it with both hands empty&r to scoop it up, contents and all!"
 	]
 	quest.30F902927AAC1B8E.quest_subtitle: "get baited"
 	quest.30F902927AAC1B8E.title: "Obtain Bait"
@@ -1597,6 +1599,8 @@
 		"{image:quest_enhance:textures/ftb/clipboard_1792621465828.png width:345 height:196 align:center fit:false}"
 		""
 		"Then, &6shift+right click this onto your &bMailbox&r to bind the mailbox to your team. This will ensure that you never miss out on quest rewards!"
+		""
+		"&cDon't claim the mailbox with empty hands first&r, or the card won't be able to bind it. If that already happened, just break the mailbox, place it again, and use the card."
 	]
 	quest.3616B1DD943ADB00.title: "Mailbox Intricacies"
 	quest.3657239C35390F17.quest_desc: [
@@ -2042,6 +2046,13 @@
 		"In this &bCatalogue&r, you can spend &bNumismatic Coins&r &adirectly from your bank balance&r - although of course you can also pay &avia your inventory&r. Simply &6click the quest task&r to place your order, then &6click the reward&r to have it &asent automatically to your mailbox&r. You &odo&r have a mailbox, don't you?"
 	]
 	quest.4971EB753FE0E6CC.title: "The Savvy Witch's Sundry"
+	quest.49CDE7A37CA100C0.quest_desc: [
+		"Tired of rummaging through chests for ingredients? &bPull It&r is here to help!"
+		""
+		"Open a &bCrafting Table&r, find the recipe you want in &bJEI&r or the &brecipe book&r, and &6click the little Pull button&r. The ingredients will &ahop into the grid&r all by themselves, first from your pockets and then from &aany chests within 16 blocks&r of the table!"
+	]
+	quest.49CDE7A37CA100C0.quest_subtitle: "no more chest diving"
+	quest.49CDE7A37CA100C0.title: "Ingredients, Come Hither!"
 	quest.49EA7F3135E2CC74.quest_desc: [
 		"The Blue &cSempiternal Sanctum&r grants a chance at the &bEssence of Calming&r."
 		""
@@ -2626,9 +2637,6 @@
 		"&aF&r: This section determines whether you are &abuying or selling&r. "
 	]
 	quest.5C5768D4346FD3FE.title: "Multiplayer Bartering"
-	quest.5C59C06355C7DC77.quest_desc: ["Your &eHamster&r can wear a cute little &bAcorn Hat&r, so why shouldn't you?"]
-	quest.5C59C06355C7DC77.quest_subtitle: "matchy matchy"
-	quest.5C59C06355C7DC77.title: "Get Matching Hats"
 	quest.5CC06EBF8D36316A.quest_desc: ["Use your &bSpyglass&r to research 100 &bPlants&r! You madman!"]
 	quest.5D02706F32B44B08.title: "The Simmer Pot"
 	quest.5D1EFA0ECBE9891C.quest_desc: [
@@ -3023,11 +3031,7 @@
 	]
 	quest.6AF9BE2037D01B2A.quest_subtitle: "you could say you're...altaring it"
 	quest.6AF9BE2037D01B2A.title: "Upgrading Your Space"
-	quest.6B0E280BDBD4ACF5.quest_desc: [
-		"The &bPet Bed&r allows your pets to &arespawn&r in the morning, should anything unpleasant happen to them. Simply have your pet &6set their spawn point&r by pushing them onto the &bPet Bed&r."
-		""
-		"Note that &eHamsters&r have their own beds!"
-	]
+	quest.6B0E280BDBD4ACF5.quest_desc: ["The &bPet Bed&r allows your pets to &arespawn&r in the morning, should anything unpleasant happen to them. Simply have your pet &6set their spawn point&r by pushing them onto the &bPet Bed&r."]
 	quest.6B0E280BDBD4ACF5.title: "Get your Pet a Bed"
 	quest.6B3AD3CDE8EC90F1.quest_desc: ["Mushrooms are rad as hell. Why not try collecting all of them? Then you can have a super beautiful mushroom glade."]
 	quest.6B3AD3CDE8EC90F1.quest_subtitle: "Is fungiphilia a thing?"
@@ -3712,7 +3716,6 @@
 	task.28D62F7E33FDE4A3.title: "Mailbox Intricacies"
 	task.29D966A14304361A.title: "Any #waystones:sharestones"
 	task.2A957A338BE899C4.title: "Welcome to Ye Olde Shoppe"
-	task.2B2D647BF242880B.title: "Break Wild Cucumber"
 	task.2B35ABEE2A58DF6F.title: "Carrying Everything"
 	task.2B80E038B84E5D13.title: "Aesthetic"
 	task.2CB1D0CB71B4A43E.title: "Turn-In Quests"
@@ -3724,11 +3727,11 @@
 	task.325F15EF0F21DBA0.title: "Any Stone Manipulator"
 	task.32C55E94D3799AF0.title: "Costs 1 Cog"
 	task.32CBA3C1C1A87CC4.title: "Any Guardian Ward"
+	task.3323F4D57AAABABD.title: "Bottled Message"
 	task.35C29BB52572EFB3.title: "Costs 1 Crown"
 	task.3672747755D86551.title: "Starting Point Quests"
 	task.36E7B5B333FBD7EA.title: "Costs 3 Spurs"
 	task.37177297B282FBC7.title: "Check Your Enrichment"
-	task.374F0E4575F009B8.title: "Break Wild Green Bean Bush"
 	task.3790E77B2BB0C3EE.title: "Unknown type: use_item"
 	task.38AE1B4A97072062.title: "Any Seeds"
 	task.38F77CD6D98D0A0A.title: "Hunt Quests"
@@ -3762,10 +3765,9 @@
 	task.4DE3FFC7902D0918.title: "Costs 3 Spurs"
 	task.4E2FF7B49BA9BA6D.title: "Any #starcatcher:fishable"
 	task.4F0987E03DD1E00D.title: "Costs 1 Cog"
-	task.4F2FBE539DFDE88D.title: "Break Wild Corn"
+	task.4F2FBE539DFDE88D.title: "Break a Corn Stalk"
 	task.4F6501A59C2D3B0F.title: "Costs 1 Cog"
 	task.4FA4B92C6339251C.title: "Claim and Load Chunks"
-	task.51120175C7043D83.title: "Break Wild Beetroots"
 	task.51A60C30C8FAB640.title: "Costs 1 Crown"
 	task.5203B0AB0D0A3733.title: "Costs 1 Sun"
 	task.53254B767AE641D6.title: "Arts Accomplished"
@@ -3793,6 +3795,7 @@
 	task.6786877EA87F929C.title: "Break Wild Emmer"
 	task.6826FCCF1888C20C.title: "Any Runic Console"
 	task.68E66B63ECD84769.title: "Garden Nourished"
+	task.6AF5ACEBEBD9888F.title: "Any Bait"
 	task.6BBAADAD59610B56.title: "Twilight Traversed"
 	task.6C5BC7D99F986162.title: "Catalogue 10 Plants"
 	task.6C5EEE6B30B2E00F.title: "Become an Artist"

@@ -1,0 +1,27 @@
+{
+  "type": "starcatcher:rod_crafting",
+  "category": "equipment",
+  "key": {
+    "B": {
+      "tag": "starcatcher:bobbers"
+    },
+    "H": {
+      "tag": "starcatcher:hooks"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "T": {
+      "tag": "c:strings"
+    }
+  },
+  "pattern": [
+    "  S",
+    " ST",
+    "SHB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "starcatcher:starcatcher_rod"
+  }
+}

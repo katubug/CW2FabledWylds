@@ -7,6 +7,30 @@
   },
   {
     "when": "onjoin",
+    "mob": "regions_unexplored:ashen",
+    "baby": true,
+    "result": "deny"
+  },
+  {
+    "when": "onjoin",
+    "mob": "minecraft:husk",
+    "baby": true,
+    "result": "deny"
+  },
+  {
+    "when": "onjoin",
+    "mob": "minecraft:drowned",
+    "baby": true,
+    "result": "deny"
+  },
+  {
+    "when": "onjoin",
+    "mob": "minecraft:zombie_villager",
+    "baby": true,
+    "result": "deny"
+  },
+  {
+    "when": "onjoin",
     "mob": "roots:owl",
     "result": "deny"
   },
@@ -28,6 +52,15 @@
   {
     "when": "onjoin",
     "mob": "hearthandharvest:crow",
+    "result": "deny"
+  },
+  {
+    "when": "position",
+    "mod": "fintastic",
+    "mincount": {
+      "amount": 60,
+      "mod": "fintastic"
+    },
     "result": "deny"
   },
   {

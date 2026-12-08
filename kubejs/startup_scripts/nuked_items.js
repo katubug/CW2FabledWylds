@@ -3,8 +3,6 @@
 // Add items here and they'll be handled everywhere automatically.
 
 global.NUKED_ITEMS = [
-    // adorablehamsterpets
-    'adorablehamsterpets:cheese',
     // architects_palette
     'architects_palette:hazard_block',
     'architects_palette:hazard_sign',
@@ -363,7 +361,6 @@ global.NUKED_ITEMS = [
     'quark:calcite_bricks_stairs',
     'quark:calcite_bricks_wall',
     'quark:calcite_wall',
-    'quark:chiseled_limestone_bricks',
     'quark:chiseled_soul_sandstone',
     'quark:cocoa_beans_sack',
     'quark:cut_soul_sandstone',
@@ -374,21 +371,6 @@ global.NUKED_ITEMS = [
     'quark:golden_carrot_crate',
     'quark:gunpowder_sack',
     'quark:iron_ladder',
-    'quark:limestone',
-    'quark:limestone_bricks',
-    'quark:limestone_bricks_slab',
-    'quark:limestone_bricks_stairs',
-    'quark:limestone_bricks_vertical_slab',
-    'quark:limestone_bricks_wall',
-    'quark:limestone_pillar',
-    'quark:limestone_slab',
-    'quark:limestone_stairs',
-    'quark:limestone_vertical_slab',
-    'quark:limestone_wall',
-    'quark:polished_limestone',
-    'quark:polished_limestone_slab',
-    'quark:polished_limestone_stairs',
-    'quark:polished_limestone_vertical_slab',
     'quark:smooth_soul_sandstone',
     'quark:smooth_soul_sandstone_slab',
     'quark:smooth_soul_sandstone_stairs',

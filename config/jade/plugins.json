@@ -52,6 +52,7 @@
     "mob_breeding": true,
     "entity_health.icons_per_line": 10,
     "total_enchantment_power": true,
+    "fluid_storage.potion_effects": "OFF",
     "potion_effects": true,
     "painting": true,
     "chiseled_bookshelf": true
@@ -118,6 +119,10 @@
   },
   "pipez": {
     "pipe": true
+  },
+  "livestock": {
+    "farm_storage": true,
+    "animal_care": true
   },
   "betterend": {
     "plant_growth": true

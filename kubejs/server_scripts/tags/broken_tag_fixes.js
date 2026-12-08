@@ -1,5 +1,8 @@
 // one missing entry and the whole tag gets thrown out, so pull the dead ones
 ServerEvents.tags('item', event => {
+	// colorfulazaleas dye recipes need this but the tag skips the vanilla one (FB-018)
+	event.add('c:flowering_azaleas', 'minecraft:flowering_azalea')
+
 	// backpackrs jar, ars compat isnt installed
 	event.remove('sophisticatedbackpacks:upgrade', '@arssophisticatedcompat')
 

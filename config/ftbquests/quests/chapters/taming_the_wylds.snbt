@@ -39,6 +39,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -71,6 +72,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -119,6 +121,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -166,6 +169,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -213,6 +217,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -260,6 +265,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -307,6 +313,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -354,6 +361,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
@@ -401,6 +409,7 @@
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
+				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"

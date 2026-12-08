@@ -112,6 +112,7 @@ ServerEvents.tags('item', event => {
 	event.add('forge:string',
 		'crittersandcompanions:silk'
 	)
+	event.add('c:strings', 'crittersandcompanions:silk') // fishing rods use this one (FB-037)
 
 	//Candles!
 	event.add('minecraft:candles',

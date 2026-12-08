@@ -142,7 +142,7 @@ ServerEvents.tags('item', event => {
 
 	//Needles for spinning
 	event.add('c:needles',
-		'seamsandstitches:needle',
+		'weaversparadise:needle',
 		'enchanted:bone_needle'
 	)
 

@@ -90,23 +90,23 @@ configVersion = 2
 	#Where the mount's level is.
 	[hud.level]
 		#Whether this piece was moved in the HUD editor. false: in its usual place, beside the hotbar.
-		moved = false
+		moved = true
 		#Once moved, the point of the screen it keeps to as the window changes size: a corner (TOP_LEFT, TOP_RIGHT, BOTTOM_LEFT, BOTTOM_RIGHT), the middle of a side (TOP_CENTER, MIDDLE_LEFT, MIDDLE_RIGHT, BOTTOM_CENTER) or CENTER.
 		#Allowed Values: TOP_LEFT, TOP_CENTER, TOP_RIGHT, MIDDLE_LEFT, CENTER, MIDDLE_RIGHT, BOTTOM_LEFT, BOTTOM_CENTER, BOTTOM_RIGHT
 		anchor = "BOTTOM_CENTER"
 		#Once moved, pixels from the side of the screen it keeps to (from the centre line, negative to the left, when it keeps to the middle).
 		# Default: 0
 		# Range: -4000 ~ 4000
-		x = 0
+		x = 228
 		#Once moved, pixels from the top or bottom of the screen it keeps to (from the centre line, negative upwards, when it keeps to the middle).
 		# Default: 0
 		# Range: -4000 ~ 4000
-		y = 0
+		y = 2
 
 	#Where the stamina bar is.
 	[hud.stamina]
 		#Whether this piece was moved in the HUD editor. false: in its usual place, over the hotbar, in the experience bar's place.
-		moved = false
+		moved = true
 		#Once moved, the point of the screen it keeps to as the window changes size: a corner (TOP_LEFT, TOP_RIGHT, BOTTOM_LEFT, BOTTOM_RIGHT), the middle of a side (TOP_CENTER, MIDDLE_LEFT, MIDDLE_RIGHT, BOTTOM_CENTER) or CENTER.
 		#Allowed Values: TOP_LEFT, TOP_CENTER, TOP_RIGHT, MIDDLE_LEFT, CENTER, MIDDLE_RIGHT, BOTTOM_LEFT, BOTTOM_CENTER, BOTTOM_RIGHT
 		anchor = "BOTTOM_CENTER"
@@ -117,23 +117,23 @@ configVersion = 2
 		#Once moved, pixels from the top or bottom of the screen it keeps to (from the centre line, negative upwards, when it keeps to the middle).
 		# Default: 0
 		# Range: -4000 ~ 4000
-		y = 0
+		y = 61
 
 	#Where the Spirit marker is: it points the way to one of your mounts that is down, or to its spirit.
 	[hud.spirit]
 		#Whether this piece was moved in the HUD editor. false: in its usual place, at the top left, under the quest tracker.
-		moved = false
+		moved = true
 		#Once moved, the point of the screen it keeps to as the window changes size: a corner (TOP_LEFT, TOP_RIGHT, BOTTOM_LEFT, BOTTOM_RIGHT), the middle of a side (TOP_CENTER, MIDDLE_LEFT, MIDDLE_RIGHT, BOTTOM_CENTER) or CENTER.
 		#Allowed Values: TOP_LEFT, TOP_CENTER, TOP_RIGHT, MIDDLE_LEFT, CENTER, MIDDLE_RIGHT, BOTTOM_LEFT, BOTTOM_CENTER, BOTTOM_RIGHT
-		anchor = "BOTTOM_CENTER"
+		anchor = "BOTTOM_LEFT"
 		#Once moved, pixels from the side of the screen it keeps to (from the centre line, negative to the left, when it keeps to the middle).
 		# Default: 0
 		# Range: -4000 ~ 4000
-		x = 0
+		x = 4
 		#Once moved, pixels from the top or bottom of the screen it keeps to (from the centre line, negative upwards, when it keeps to the middle).
 		# Default: 0
 		# Range: -4000 ~ 4000
-		y = 0
+		y = 5
 
 #How the Mount Whistle shows where its mount is.
 [whistle]

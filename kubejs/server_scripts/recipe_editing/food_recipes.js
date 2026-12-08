@@ -82,6 +82,8 @@ ServerEvents.recipes(event => {
 		dryingTime: 600
 	})
 
+	// off: rack auto-chains stages and eats the next item (hexerei bug, FB-011). smoker still does these
+	/*
 	event.custom({
 		type: 'hexerei:drying_rack',
 		input: [{
@@ -103,5 +105,6 @@ ServerEvents.recipes(event => {
 		},
 		dryingTime: 600
 	})
+	*/
 
 })

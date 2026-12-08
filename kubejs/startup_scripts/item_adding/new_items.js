@@ -39,6 +39,27 @@ event.create('ultimate_cheeseburger').food(food => {
 		['blue_ribbon', 'Blue Ribbon', 'Keepsake for completing the Culinary Arts chapter.']
 	]
 
+	// cut pieces, sewn at the clothcrafting station (server_scripts/recipe_editing/sewing_armor.js)
+	// [id, display name]
+	const cutPieces = [
+		['witch_hat_cut_pieces', 'Witch Hat Cut Pieces'],
+		['witch_robe_cut_pieces', 'Witch Robe Cut Pieces'],
+		['witch_boots_cut_pieces', 'Witch Boots Cut Pieces'],
+		['silkweave_hood_cut_pieces', 'Silkweave Hood Cut Pieces'],
+		['silkweave_mantle_cut_pieces', 'Silkweave Mantle Cut Pieces'],
+		['silkweave_bindings_cut_pieces', 'Silkweave Bindings Cut Pieces'],
+		['silkweave_footwraps_cut_pieces', 'Silkweave Footwraps Cut Pieces'],
+		['ghostveil_cut_pieces', 'Ghostveil Cut Pieces'],
+		['bogshade_boots_cut_pieces', 'Bogshade Boots Cut Pieces']
+	]
+
+	cutPieces.forEach(piece => {
+		event.create(piece[0])
+			.displayName(piece[1])
+			.tooltip('Sew it together at a Clothcrafting Station!')
+			.tag('kubejs:cut_pieces')
+	})
+
 	keepsakes.forEach(keepsake => {
 		event.create(keepsake[0])
 			.displayName(keepsake[1])

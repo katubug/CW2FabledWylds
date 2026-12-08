@@ -1,8 +1,13 @@
 {
   "locked": false,
   "name": "Potato PC",
+  "description": "",
+  "inactive": false,
   "overrides": {},
   "packIds": [
+    "file/Icon-Xaero-s-1.23.zip",
+    "file/Journalistic FTB Quests+ [1.21.X].zip",
+    "file/Enchantment Descriptions Compat 1.4.zip",
     "file/Overgrown Flowery Hotbar.zip",
     "file/Cottagecore GUI v1.0.zip",
     "file/The-RCP.zip",
@@ -15,13 +20,11 @@
     "file/elysiapresents_lootr.zip",
     "file/Serified Font v1.2.zip",
     "file/LowOnFire 1.21.3.zip",
-    "file/BetterEndCities-BetterEnd-1.21.zip",
     "mod/atmosfera:resourcepacks/dungeons",
     "quest_enhance",
     "moonlight:merged_pack",
     "mod_resources",
     "generated/fragmentum_layer",
-    "file/Icon Xaero\u0027s 1.22.zip",
     "vanilla",
     "mod/punchy:resourcepacks/punchy"
   ]

@@ -14,7 +14,6 @@
     "advancement.misc.extra_well_done_steak.title": "Now That's a Well-Done Steak",
     "advancement.wyldkeeper.description": "You have conquered the wylds and made them your own.",
     "advancement.wyldkeeper.title": "Wyldkeeper",
-    "advancement.fieldguide.cucumber_crop.title": "Research Cucumber",
 
     "tips.titles.witchy": "Witchy Tip",
 
@@ -23,10 +22,6 @@
     "tips.text.letsdo.chickencoop": "The Chicken Coop works like a bee nest: up to 3 chickens pop in on their own and leave an egg behind. Right-click to collect the eggs, or use a Pitchfork to boot the chickens out.",
     "tips.text.letsdo.garbage": "Bins fill up like Composters! Toss in one more item when full for a 25% chance at a Trash Bag. Most bags hold junk, but some hold a random item from anywhere in the game.",
     "tips.text.letsdo.cheese": "To make cheese, brew Rennet in a Crock Pot, then fill a Cheese Form with a wooden bucket of milk and the Rennet. Set the unripe wheel down to ripen, or tuck it into a Cask to speed things up!",
-
-    "tips.titles.hamsters": "Adorable Hamster Pets Tip",
-    "tips.text.hamsters.variants": "Adorable Hamster Pets has over 3,500 wild hamster variants and nearly 2.9 million possible bred combinations.",
-    "tips.text.hamsters.shoulders": "Give your tamed hamster a slice of cheese to hoist it onto your shoulder, where it'll sniff out diamonds and warn you about sneaky Creepers.",
 
     "tips.titles.artifacts": "Artifacts Tip",
     "tips.text.artifacts.mimic": "Artifacts hides its loot in structure chests, archaeology sites, and an underground campsite guarded by a totally unsuspicious chest.",
@@ -62,6 +57,7 @@
 
     "tips.text.advancements": "Feeling lost? Don't forget that many mods have guided progression through their Advancements! Press L to access the Advancements menu.",
     "tips.text.anvil": "You can restore Anvil durability by right clicking it with a block of iron.",
+    "tips.text.pullit": "Open a Crafting Table, pick a recipe in JEI or the recipe book, and hit the Pull button! Ingredients will be filled from your pockets first, then from chests within 16 blocks.",
     "tips.text.carryon": "Shift + right click to pick up most entities and tile entities such as chests! You can also stack animals this way.",
     "tips.text.composter": "Rotten Flesh can now be placed in the Composter.",
     "tips.text.curios": "Totems of Undying can be equipped as Curios (worn accessories, separate from armor). Your curios inventory is accessed via the button to the upper left of your character portrait in inventory.",
@@ -72,7 +68,6 @@
     "tips.text.infinity": "You no longer have to be holding an arrow for an Infinity Bow to work.",
     "tips.text.inventorymove": "Hold shift and drag click to deposit multiple things quickly, or hold space and click to transfer an entire inventory back and forth.",
     "tips.text.inventorysort": "Press the middle mouse button in an inventory to sort it.",
-    "tips.text.lassos": "You can use Mob Lassos to transport animals and mobs between locations!",
     "tips.text.lootbeams": "Dropped items will be highlighted with a colored beam of light, to help you find them.",
     "tips.text.lootr": "In multiplayer: Chest and Barrel loot is PER PERSON, meaning that if you leave a looted chest intact, another user can get their own stuff from it. Looted chests and barrels will change their textures from gold to silver.",
     "tips.text.market": "Can't find that one seed or sapling? Try the Farming for Blockheads Market!",

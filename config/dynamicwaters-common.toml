@@ -483,7 +483,7 @@
 #The welcome message, and compatibility with other mods.
 [General]
 	#Show the welcome message when joining the world.
-	showWelcomeMessage = true
+	showWelcomeMessage = false
 	#With a terrain mod installed that has a preset of its own (Tectonic, Lithosphere, Still Life): ask
 	#once, on the main menu, whether to use it. The presets are in the config screen at any time.
 	presetQuestion = true
