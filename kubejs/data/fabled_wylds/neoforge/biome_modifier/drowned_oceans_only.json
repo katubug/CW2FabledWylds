@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:remove_spawns",
+  "biomes": {
+    "type": "neoforge:not",
+    "value": "#minecraft:is_ocean"
+  },
+  "entity_types": "minecraft:drowned"
+}

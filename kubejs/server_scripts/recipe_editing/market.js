@@ -200,6 +200,7 @@ const MARKET_STOCK = [
 			'mysticsbiomes:tropical_sapling',
 			'mysticsbiomes:vanilla_sapling',
 			'mysticsbiomes:white_cherry_blossom_sapling',
+			'mysticsbiomes:yellow_maple_sapling',
 			'quark:blue_blossom_sapling',
 			'quark:lavender_blossom_sapling',
 			'quark:orange_blossom_sapling',

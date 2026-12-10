@@ -217,6 +217,13 @@
 		"(&8@$#%# means vegetables. get them together into a crate&r)"
 	]
 	quest.057C8372ED1CBDC0.title: "Compact Your Crops: Veggies"
+	quest.05B05E9C8D34565F.quest_desc: [
+		"&bWild Cotton&r grows all over the world, and breaking it drops &bCotton Seeds&r. Plant them on farmland, harvest the &bCotton Bolls&r, then &6craft each Boll into 3 &bRaw Cotton&r."
+		""
+		"Cotton is prickly, though! &dBreaking it with bare hands hurts&r. &6Wear &bLeather Gloves&6 in your Gloves slot&r to pick it safely. They're made from &bWool&r and &bLeather&r."
+	]
+	quest.05B05E9C8D34565F.quest_subtitle: "wait just a cotton-picking minute"
+	quest.05B05E9C8D34565F.title: "Prickly Business"
 	quest.05B5DD9990917317.quest_desc: [
 		"The &bWaymaker&r is a spell focus which allows you to &ateleport to specific locations&r."
 		""
@@ -521,6 +528,18 @@
 	quest.10F079B6E31FCF17.title: "Scavenger Hunt: Clay Ball"
 	quest.1109A266D4045ABD.quest_desc: ["Whether you're visiting to &apay respects&r or to &ado a little graverobbing&r, seek out a &cVillager's Grave&r."]
 	quest.1109A266D4045ABD.title: "Visit a Villager's Grave"
+	quest.111D991241DCCA5C.quest_desc: [
+		"&6Right click the &bSpinning Jenny&r to open it. Your fiber goes in the &asingle slot on the right&r, and up to six &bEmpty Spools&r go in the row on the left. Each &bEmpty Spool&r &afills up&r, one at a time."
+		""
+		"- &bWool Spindle&r: 1 &bWool&r (any color)"
+		"- &bSilk Spool&r: 5 &bString&r"
+		"- &bCotton Spool&r: 4 &bRaw Cotton&r"
+		"- &bJeans Spool&r: 4 &bCotton Spools&r"
+		""
+		"&bEmpty Spools&r are a &bStick&r between two &bButtons&r. Wool is the quickest to get going, so spin up a set of six!"
+	]
+	quest.111D991241DCCA5C.quest_subtitle: "like a record, baby"
+	quest.111D991241DCCA5C.title: "Spin Me Round"
 	quest.112917940415A7B1.quest_desc: [
 		"An important part of &aDeath&r is to share it with others.* Now that you've dealt an obscene amount of damage, probably at least some of those things have died."
 		""
@@ -1613,6 +1632,15 @@
 	quest.369DEAD83BD150DA.quest_subtitle: "witches abroad"
 	quest.369DEAD83BD150DA.title: "Visit all Vanilla Biomes"
 	quest.36AC202292F23D2D.title: "Scavenger Hunt: Shroomlight"
+	quest.36AECC1DB196BCB0.quest_desc: [
+		"Plain clothes are fine for the average person - but you're not average. You're a little weird. So let's add some color!"
+		""
+		"At the &bDyemaking Table&r, combine a &bWater Bottle&r, an empty &bGlass Bottle&r and some &bDyes&r to make &bBottled Dye&r. Add a &bDye Core&r to give it a &aspecial Dye Type&r, like rainbow. Your &bWeaver's Manual&r lists them all."
+		""
+		"Then &6put your clothing and Bottled Dye in a &bDyeing Barrel&r. Want even &lmore&r color? &bStencils&r let you use two colors on one side."
+	]
+	quest.36AECC1DB196BCB0.quest_subtitle: "to dye for"
+	quest.36AECC1DB196BCB0.title: "Dye Another Day"
 	quest.3705ABBD8EE1A369.quest_desc: ["The first time you trade with a villager, their &aprofession and possible trades will become locked&r. This is a good way to ensure that the &aLibrarian&r doesn't suddenly run away to join the circus."]
 	quest.3705ABBD8EE1A369.title: "Trade with a Villager"
 	quest.374F93068ED863F7.quest_desc: [
@@ -2753,17 +2781,16 @@
 	quest.605D30BFA0C1C6A7.quest_desc: ["The &bEvil Eye&r is a symbol of protection, staring down the foes of its owner. It can be purchase from a &dMaster Cleric&r."]
 	quest.60E911F7FF96F190.quest_desc: ["This &bItem Display&r will allow you to, well, display any &bitems&r, &das long as they don't have a &aBlock form&r. For example, you can display a &bCupcake&r or a &bPickaxe&r, but not a &bCake&r or a &bDiamond Block&r."]
 	quest.61101043D3A5BB43.quest_desc: [
-		"Every witch - for that matter, every &operson&r - should know how to &asew&r. It is an endlessly useful skill for mending and altering, and here, it will allow you to &acraft many fashionable and powerful &bArmors&r."
+		"Every witch - for that matter, every &operson&r - should know how to &asew&r. It is an endlessly useful skill for mending and altering, and here, it will allow you to &acraft fashionable and powerful &bArmors&r."
 		""
-		"You'll need to begin with the &bTailoring Bench&r, and you'll also need a &bSewing Needle&r (to be clear, not a magical one!) and a pair of &bScissors&r. The &bTailoring Station&r has an inventory which can hold your tools and also &byour ingredients&r. "
+		"You'll need to begin with the &bSpinning Jenny&r, and you'll also need a &bSewing Needle&r (to be clear, not a magical one!)."
 		""
-		"&6Select your recipe from the top dropdown&r and click &aStart Sewing&r if you have never made this item before. After you successfully complete the item for the first time, you unlock the ability to &aQuick-Craft&r it, which will produce the item &awithout any bonuses or penalties&r."
+		"Now, the &bSpinning Jenny&r &aspins fibers into Spools&r, the &bClothcrafting Station&r &aweaves Spools into Cloth&r, and a regular &bCrafting Table&r &asews Cloth into clothing&r. If you get lost, don't be afraid to reference your &bWeaver's Manual&r!"
 		""
-		"Once you have selected the seam you wish to begin sewing, you'll &aenter a minigame&r where you must &6hit spacebar in time with each stitch&r. The more green stitches you get, the better quality the garment will be. &aExpert or Master quality&r garments will grant additional bonuses."
-		""
-		"{image:quest_enhance:textures/ftb/clipboard_1785795465609.png width:345 height:432 align:center click_action:none:}"
+		"&6Craft your &bSewing Needle&6 with &bString&r to get a &bNeedle with Thread&r. Capes, shirts and other fancier pieces need one."
 	]
 	quest.61101043D3A5BB43.quest_subtitle: "a \"sewist,\" not a \"sewer\""
+	quest.61101043D3A5BB43.title: "Learning to Sew"
 	quest.612B4F05F1E3636D.quest_desc: [
 		"Once you have pigments on your &bPalette&r, you can &6mix them together&r on the &aright side of your Palette&r."
 		""
@@ -2959,6 +2986,15 @@
 	]
 	quest.6863A909FC7B35EB.quest_subtitle: "portal to the storage dimension"
 	quest.6863A909FC7B35EB.title: "Runic Console"
+	quest.687B89A2582CA029.quest_desc: [
+		"Remember those powerful &bArmors&r I mentioned? The &bWitch's Robe&r and other magical garments are sewn at the &bClothcrafting Station&r too."
+		""
+		"First, &6craft the materials with &bWeavers Shears&r to get &bCut Pieces&r. Then put the &bCut Pieces&r in the &bClothcrafting Station&r and play the minigame. You only get &a30 seconds&r this time!"
+		""
+		"The more rows you finish, the &abetter the stitching&r. &bExpertly Stitched&r (6 rows) and &bMasterfully Stitched&r (10 rows) pieces get &abonus armor&r."
+	]
+	quest.687B89A2582CA029.quest_subtitle: "measure twice, cut once"
+	quest.687B89A2582CA029.title: "Cut and Sew"
 	quest.68F4901B115FF9E0.quest_desc: ["The &bFishing Eye&r is said to have once belonged to an &eAncient Mariner&r, who lost his eye in a fight with a fearsome sea serpent. He replaced his eye with this item, but upon his death, he was buried with it at sea. Perhaps you could be so lucky as to &afish it up&r."]
 	quest.692725454B955B4C.quest_desc: ["Collect one each of every flower in the game to earn rewards!"]
 	quest.692725454B955B4C.title: "Flower Picking: Pink"
@@ -3155,6 +3191,17 @@
 	]
 	quest.6ED2FB5E33D8ED42.quest_subtitle: "every witch must have a hat"
 	quest.6ED2FB5E33D8ED42.title: "A Special Hat"
+	quest.6EDC8C63B5A26E46.quest_desc: [
+		"Put &asix Spools of the same kind&r in the &bClothcrafting Station&r and &6click Start Minigame&r. The Spools are used up right away, so &dmake sure you're ready&r!"
+		""
+		"Rows of &afive arrows&r appear at the bottom. &6Press W, A, S and D&r to match them from left to right (you can rebind these in Controls). A wrong key just clears the row so you can try again, with no penalty."
+		""
+		"You have &a45 seconds&r. Every two rows you finish adds one point of &aquality&r, up to &aquality 10&r at 20 rows. Higher quality Cloth makes &amore durable clothing&r."
+		""
+		"&dDon't close the screen mid-game!&r The timer keeps running, but you can't score while it's closed. When time is up, &6click Claim Items&r to collect your &bCloth&r and your six &bEmpty Spools&r."
+	]
+	quest.6EDC8C63B5A26E46.quest_subtitle: "weave got this"
+	quest.6EDC8C63B5A26E46.title: "Warp and Weft"
 	quest.6EEBE18A146001AC.quest_desc: ["The &bBank Card&r can be used to &afacilitate transactions without you carrying coinage&r! Once linked to your &bBank Terminal&r, you can use your &bCard&r to &abuy items at Shops&r and also to &aaccept money at a &bSelling Bin&r."]
 	quest.6EEBE18A146001AC.title: "Obtain a Bank Card"
 	quest.6EFFB8ED37DC8A47.quest_desc: [
@@ -3188,11 +3235,6 @@
 		"{image:fabled_wylds:textures/questimages/villagers.png width:200 height:200 align:1}"
 	]
 	quest.70C4F17973F6492E.title: "The Basis of an Economy"
-	quest.7126D9210A7E072C.quest_desc: [
-		"You can use a &bTanning Rack&r to make &bLeather&r. Simply place an &bAnimal Hide&r on the rack, optionally &6right click it with &bLye&r - then wait!"
-		""
-		"Hmm, you got &bRotten Flesh&r by mistake? Perhaps you should &ascrape the &bHide&r with something..."
-	]
 	quest.717B733896BBB2AA.quest_desc: [
 		"Step one on your journey to the ultimate burger is this: the humble &bHamburger&r."
 		""

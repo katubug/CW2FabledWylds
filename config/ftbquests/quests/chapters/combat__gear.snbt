@@ -123,7 +123,7 @@
 				id: "5862E16DD2298F30"
 				type: "advancement"
 			}]
-			x: 15.5d
+			x: 15.0d
 			y: -5.0d
 		}
 		{
@@ -697,7 +697,7 @@
 					type: "item"
 				}
 			]
-			x: 17.5d
+			x: 16.5d
 			y: -5.0d
 		}
 		{
@@ -933,8 +933,8 @@
 					type: "item"
 				}
 			]
-			x: 19.5d
-			y: -5.0d
+			x: 16.0d
+			y: -4.0d
 		}
 		{
 			extraquests_calendar: {
@@ -1028,7 +1028,7 @@
 				}
 			]
 			x: 14.5d
-			y: -6.5d
+			y: -4.0d
 		}
 		{
 			extraquests_calendar: {
@@ -1126,8 +1126,8 @@
 					type: "item"
 				}
 			]
-			x: 18.5d
-			y: -6.5d
+			x: 15.5d
+			y: -6.0d
 		}
 		{
 			extraquests_calendar: {
@@ -1224,8 +1224,8 @@
 					type: "item"
 				}
 			]
-			x: 16.5d
-			y: -6.5d
+			x: 14.5d
+			y: -6.0d
 		}
 		{
 			extraquests_calendar: {
@@ -1381,12 +1381,32 @@
 			id: "61101043D3A5BB43"
 			preset: "start"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "23C09DA6C028AC3D"
-				table_id: 7328857662613080212L
-				type: "random"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "23C09DA6C028AC3D"
+					table_id: 7328857662613080212L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "7AC50FBE69D96ED4"
+					item: {
+						count: 1
+						id: "weaversparadise:cotton_spool"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "4E87FA2741DD1C9C"
+					item: {
+						count: 1
+						id: "weaversparadise:silk_spool"
+					}
+					type: "item"
+				}
+			]
 			tasks: [
 				{
 					extraquests_options: {
@@ -1400,8 +1420,8 @@
 						timer_enabled: 0b
 						timer_start: "FIRST_PROGRESS"
 					}
-					id: "79F236A7AF3D64C0"
-					item: { components: { "ftbquests:missing_item": "seamsandstitches:tailoring_bench" }, count: 1, id: "ftbquests:missing_item" }
+					id: "00F7D9B5D3EE0A46"
+					item: { count: 1, id: "weaversparadise:spinning_jenny" }
 					type: "item"
 				}
 				{
@@ -1416,8 +1436,8 @@
 						timer_enabled: 0b
 						timer_start: "FIRST_PROGRESS"
 					}
-					id: "729F57FB1D5444AF"
-					item: { components: { "ftbquests:missing_item": "seamsandstitches:needle" }, count: 1, id: "ftbquests:missing_item" }
+					id: "4639AEFD1F926C5B"
+					item: { count: 1, id: "weaversparadise:needle" }
 					type: "item"
 				}
 				{
@@ -1432,67 +1452,12 @@
 						timer_enabled: 0b
 						timer_start: "FIRST_PROGRESS"
 					}
-					id: "5836AB63D15DE107"
-					item: { components: { "ftbquests:missing_item": "seamsandstitches:scissors" }, count: 1, id: "ftbquests:missing_item" }
+					id: "21880CBF97312062"
+					item: { count: 1, id: "weaversparadise:clothcrafting_station" }
 					type: "item"
 				}
 			]
 			x: 14.0d
-			y: -8.0d
-		}
-		{
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				hide_inactive: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			id: "7126D9210A7E072C"
-			preset: "item"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					count: 4
-					id: "00EF388330CF5AD8"
-					item: {
-						components: {
-							"ftbquests:missing_item": "seamsandstitches:lye"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
-					type: "item"
-				}
-				{
-					id: "3079D7107EB40A8A"
-					item: {
-						count: 1
-						id: "minecraft:flint"
-					}
-					type: "item"
-				}
-			]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "553F6C46982EB602"
-				item: { components: { "ftbquests:missing_item": "seamsandstitches:tanning_rack" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
-			}]
-			x: 16.5d
 			y: -8.0d
 		}
 		{
@@ -1533,8 +1498,271 @@
 				item: { count: 1, id: "mgn_witch_hat:witch_hat" }
 				type: "item"
 			}]
-			x: 18.5d
-			y: -8.0d
+			x: 13.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["61101043D3A5BB43"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "05B05E9C8D34565F"
+			preset: "item"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4AB143566B6C42A7"
+				table_id: 5770973074849872376L
+				type: "random"
+			}]
+			tasks: [
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "01454E9C9D11321F"
+					item: { count: 1, id: "weaversparadise:leather_gloves" }
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "620EFAAD9BA075EC"
+					item: { count: 1, id: "weaversparadise:cotton_seeds" }
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["61101043D3A5BB43"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "111D991241DCCA5C"
+			preset: "progression"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6A991B3F80BD7E66"
+				table_id: 5770973074849872376L
+				type: "random"
+			}]
+			tasks: [{
+				count: 6L
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "495ABDE37F9606F8"
+				item: { count: 1, id: "weaversparadise:wool_spool" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["111D991241DCCA5C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "6EDC8C63B5A26E46"
+			preset: "progression"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "38EB9508F9793990"
+				table_id: 7328857662613080212L
+				type: "random"
+			}]
+			tasks: [{
+				count: 4L
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "4095A71736E96F3F"
+				item: { components: { "ftbfiltersystem:filter": "or(item(weaversparadise:cotton_spool)item(weaversparadise:silk_spool)item(weaversparadise:jeans_spool)item(weaversparadise:wool_spool))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["61101043D3A5BB43"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "36AECC1DB196BCB0"
+			preset: "progression"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "24B59495983B8994"
+					table_id: 5770973074849872376L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "421FEF9ACD5253EF"
+					table_id: 987967038148964353L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "4EB53911E523DC7C"
+					item: { count: 1, id: "weaversparadise:bottled_dye" }
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "46E2A932D069F93D"
+					item: { count: 1, id: "weaversparadise:dyeing_barrel" }
+					type: "item"
+				}
+			]
+			x: 19.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["6EDC8C63B5A26E46"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "687B89A2582CA029"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "111C19D0E16C960F"
+				table_id: 7328857662613080212L
+				type: "random"
+			}]
+			tasks: [
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "296F1160966AC1C0"
+					item: { count: 1, id: "weaversparadise:weavers_shears" }
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "2B68E73F3351382D"
+					item: { components: { "ftbfiltersystem:filter": "or(item_tag(kubejs:cut_pieces))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 17.5d
+			y: -7.5d
 		}
 	]
 }

@@ -125,6 +125,13 @@
 						components: {
 							"eccentrictome:tome_data": {
 								books: {
+									betternether: [{
+										components: {
+											"patchouli:book": "betternether:betternether_book"
+										}
+										count: 1
+										id: "patchouli:guide_book"
+									}]
 									buildinggadgets2: [{
 										components: {
 											"patchouli:book": "buildinggadgets2:buildinggadgets2book"
@@ -143,6 +150,10 @@
 										count: 1
 										id: "modopedia:book"
 									}]
+									fantasy: [{
+										count: 1
+										id: "fantasy:riders_codex"
+									}]
 									fieldguide: [{
 										count: 1
 										id: "fieldguide:field_guide"
@@ -155,125 +166,139 @@
 										count: 1
 										id: "hexalia:verdant_grimoire"
 									}]
-									hexerei: [{
-										components: {
-											"hexerei:book": {
-												book: "hexerei:book_of_shadows"
-												bookmarks: [
-													{
-														color: "white"
-														id: ""
-														index: 0
-													}
-													{
-														color: "white"
-														id: ""
-														index: 1
-													}
-													{
-														color: "white"
-														id: ""
-														index: 2
-													}
-													{
-														color: "white"
-														id: ""
-														index: 3
-													}
-													{
-														color: "white"
-														id: ""
-														index: 4
-													}
-													{
-														color: "white"
-														id: ""
-														index: 5
-													}
-													{
-														color: "white"
-														id: ""
-														index: 6
-													}
-													{
-														color: "white"
-														id: ""
-														index: 7
-													}
-													{
-														color: "white"
-														id: ""
-														index: 8
-													}
-													{
-														color: "white"
-														id: ""
-														index: 9
-													}
-													{
-														color: "white"
-														id: ""
-														index: 10
-													}
-													{
-														color: "white"
-														id: ""
-														index: 11
-													}
-													{
-														color: "white"
-														id: ""
-														index: 12
-													}
-													{
-														color: "white"
-														id: ""
-														index: 13
-													}
-													{
-														color: "white"
-														id: ""
-														index: 14
-													}
-													{
-														color: "white"
-														id: ""
-														index: 15
-													}
-													{
-														color: "white"
-														id: ""
-														index: 16
-													}
-													{
-														color: "white"
-														id: ""
-														index: 17
-													}
-													{
-														color: "white"
-														id: ""
-														index: 18
-													}
-													{
-														color: "white"
-														id: ""
-														index: 19
-													}
-												]
-												chapter: 0
-												opened: 0b
-												page: 0
-												uuid: [I;
-													215013029
-													1945849428
-													-1770281934
-													-1408088263
-												]
+									hexerei: [
+										{
+											components: {
+												"hexerei:book": {
+													book: "hexerei:book_of_shadows"
+													bookmarks: [
+														{
+															color: "white"
+															id: ""
+															index: 0
+														}
+														{
+															color: "white"
+															id: ""
+															index: 1
+														}
+														{
+															color: "white"
+															id: ""
+															index: 2
+														}
+														{
+															color: "white"
+															id: ""
+															index: 3
+														}
+														{
+															color: "white"
+															id: ""
+															index: 4
+														}
+														{
+															color: "white"
+															id: ""
+															index: 5
+														}
+														{
+															color: "white"
+															id: ""
+															index: 6
+														}
+														{
+															color: "white"
+															id: ""
+															index: 7
+														}
+														{
+															color: "white"
+															id: ""
+															index: 8
+														}
+														{
+															color: "white"
+															id: ""
+															index: 9
+														}
+														{
+															color: "white"
+															id: ""
+															index: 10
+														}
+														{
+															color: "white"
+															id: ""
+															index: 11
+														}
+														{
+															color: "white"
+															id: ""
+															index: 12
+														}
+														{
+															color: "white"
+															id: ""
+															index: 13
+														}
+														{
+															color: "white"
+															id: ""
+															index: 14
+														}
+														{
+															color: "white"
+															id: ""
+															index: 15
+														}
+														{
+															color: "white"
+															id: ""
+															index: 16
+														}
+														{
+															color: "white"
+															id: ""
+															index: 17
+														}
+														{
+															color: "white"
+															id: ""
+															index: 18
+														}
+														{
+															color: "white"
+															id: ""
+															index: 19
+														}
+													]
+													chapter: 0
+													opened: 0b
+													page: 0
+													uuid: [I;
+														215013029
+														1945849428
+														-1770281934
+														-1408088263
+													]
+												}
 											}
+											count: 1
+											id: "hexerei:book_of_shadows"
 										}
+										{
+											count: 1
+											id: "hexerei:notebook"
+										}
+										{
+											count: 1
+											id: "hexerei:book_of_colors"
+										}
+									]
+									livestock: [{
 										count: 1
-										id: "hexerei:book_of_shadows"
+										id: "livestock:farm_guide_book"
 									}]
 									longwings: [{
 										count: 1
@@ -285,6 +310,10 @@
 										}
 										count: 1
 										id: "modonomicon:modonomicon"
+									}]
+									moresnifferflowers: [{
+										count: 1
+										id: "moresnifferflowers:beroot_cook_book"
 									}]
 									numismatics: [{
 										count: 1
@@ -312,6 +341,13 @@
 									twilightdelight: [{
 										components: {
 											"patchouli:book": "twilightdelight:twilight_guide"
+										}
+										count: 1
+										id: "patchouli:guide_book"
+									}]
+									weaversparadise: [{
+										components: {
+											"patchouli:book": "weaversparadise:weavers_manual"
 										}
 										count: 1
 										id: "patchouli:guide_book"
