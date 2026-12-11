@@ -1,8 +1,7 @@
-// #fabled_wylds:altar_power_sources and #fabled_wylds:altar_upgrades so #altar works in JEI (FB-012)
 // numbers + block ids come from startup_scripts/altar_power_data.js
 
 ServerEvents.tags('item', event => {
-    // block tags cant be read here, so these are copied from witch_integration_tags.js. keep in sync
+    // these are copied from witch_integration_tags.js. keep in sync
     const WITCHY_ALTAR_BLOCKS = [
         'hexerei:book_of_shadows_altar', 'hexerei:willow_altar', 'hexerei:witch_hazel_altar',
         'hexerei:sage_crop', 'hexerei:mandrake_plant', 'hexalia:mandrake_crop', 'hexalia:wild_mandrake',

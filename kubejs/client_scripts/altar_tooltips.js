@@ -1,5 +1,3 @@
-// altar power numbers on anything that feeds or upgrades an enchanted altar (FB-012)
-// data lives in startup_scripts/altar_power_data.js
 
 const ALTAR_SLOT_NAMES = { torch: 'candle', chalice: 'chalice', skull: 'skull', infinity_egg: 'egg' }
 
@@ -25,7 +23,7 @@ ItemEvents.dynamicTooltips('altar_power', event => {
 
     let src = global.ALTAR_BLOCKS[id]
     if (src) {
-        event.add([Text.of('Altar power: +' + src[0] + ' each, up to ' + src[1]).lightPurple()])
+        event.add([Text.of('Witchery power: +' + src[0] + ' each, up to ' + src[1]).lightPurple()])
         return
     }
 
@@ -36,7 +34,7 @@ ItemEvents.dynamicTooltips('altar_power', event => {
         let t = global.ALTAR_TAGS[tag]
         if (t) {
             event.add([
-                Text.of('Altar power: +' + t[0] + ' each, up to ' + t[1]).lightPurple(),
+                Text.of('Witchery power: +' + t[0] + ' each, up to ' + t[1]).lightPurple(),
                 Text.of('Limit shared with all #' + tag).darkGray()
             ])
             return

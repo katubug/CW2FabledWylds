@@ -1,0 +1,1063 @@
+{
+  "format": 1,
+  "active": "Default",
+  "profiles": [
+    {
+      "name": "Default",
+      "keys": {},
+      "behaviours": {},
+      "hidden": [],
+      "hiddenCategories": [],
+      "pinned": [],
+      "hotkey": "none"
+    }
+  ],
+  "base": {},
+  "fine": [
+    "key.playerlist|key.refinedstorage.focus_search_bar",
+    "key.craftingtweaks.refill_last_stack|key.ftbquests.gui.next_chapter",
+    "ftbultimine.change_shape.next|key.ftbquests.gui.move_up",
+    "ftbultimine.change_shape.next|key.jei.previousSearch",
+    "ftbultimine.change_shape.prev|key.jei.nextSearch",
+    "ftbultimine.change_shape.prev|key.ftbquests.gui.move_down",
+    "ftbultimine.change_shape.next|key.shouldersurfing.adjust_camera_in",
+    "key.craftingtweaks.refill_last_stack|key.refinedstorage.focus_search_bar",
+    "key.ftbquests.gui.next_chapter|key.refinedstorage.focus_search_bar",
+    "key.ftbquests.gui.search|key.jei.focusSearch",
+    "ftbultimine.change_shape.prev|key.shouldersurfing.adjust_camera_out",
+    "key.buildinggadgets2.undo|key.hexerei.book_hovering_uses",
+    "key.hexerei.book_hovering_uses|key.shouldersurfing.swap_shoulder",
+    "key.hexerei.glasses_zoom|key.spyglass-improvements.use",
+    "key.refinedstorage.focus_search_bar|key.roots.cancel_effect",
+    "key.roots.cycle_staff_spell|key.shouldersurfing.adjust_camera_down",
+    "key.playerlist|key.roots.cancel_effect",
+    "key.jei.showUses|key.shouldersurfing.swap_shoulder",
+    "key.buildinggadgets2.undo|key.shouldersurfing.swap_shoulder",
+    "key.back|weaversparadise.keybind.down_minigame",
+    "key.jei.bookmark|weaversparadise.keybind.left_minigame",
+    "key.left|weaversparadise.keybind.left_minigame",
+    "key.right|weaversparadise.keybind.right_minigame",
+    "key.forward|weaversparadise.keybind.up_minigame",
+    "key.ponder.ponder|weaversparadise.keybind.up_minigame",
+    "key.jump|key.starcatcher.minigame_hit",
+    "key.hexerei.broomUp|key.starcatcher.minigame_hit",
+    "key.starcatcher.minigame_hit|key.the_bumblezone.beehemoth_up",
+    "key.ftbquests.gui.recenter|key.starcatcher.minigame_hit",
+    "key.hexerei.book_hovering_recipe|key.travelertoolbelt.open_toolbelt",
+    "key.jei.showRecipe|key.travelertoolbelt.open_toolbelt",
+    "key.pickItem|key.sophisticatedcore.sort",
+    "create.keyinfo.alt_modifier|key.relics.active_abilities_list",
+    "key.forward|key.ponder.ponder",
+    "key.jade.show_details|key.sneak",
+    "key.hexerei.broomDismount|key.jade.show_details",
+    "key.jade.show_details|key.relics.research_relic",
+    "key.hexerei.broomUp|key.jump",
+    "create.keyinfo.alt_modifier|key.fantasy.descend",
+    "create.keyinfo.alt_modifier|key.shouldersurfing.free_look",
+    "create.keyinfo.ctrl_modifier|key.sprint",
+    "create.keyinfo.ctrl_modifier|modopedia.study",
+    "create.keyinfo.ctrl_modifier|key.hexerei.broomDown",
+    "equipmentcompare.key.showTooltips|key.relics.research_relic",
+    "key.jei.cheatOneItem2|key.use",
+    "key.jei.showUses2|key.use",
+    "key.jei.clearSearchBar|key.use",
+    "key.inventoryessentials.sort_inventory|key.pickItem",
+    "key.inventorysorter.sort|key.pickItem",
+    "key.jei.cheatItemStack2|key.pickItem",
+    "key.hexerei.broomDismount|key.sneak",
+    "key.relics.research_relic|key.sneak",
+    "key.hexerei.broomDown|key.sprint"
+  ],
+  "real": [],
+  "userSet": [
+    "key.hexerei.glasses_zoom",
+    "key.yukamibackpacktab.toggle_offset_editor",
+    "key.control_freak.wheel.3",
+    "key.control_freak.wheel.4",
+    "key.observable.profile",
+    "key.control_freak.wheel.5",
+    "key.control_freak.wheel.2",
+    "key.travelertoolbelt.open_toolbelt",
+    "key.control_freak.wheel.1",
+    "key.control_freak.wheel.6",
+    "key.playerinteraction.open_menu",
+    "key.control_freak.wheel.7"
+  ],
+  "known": [
+    "key.personality.crawl",
+    "key.jump",
+    "key.personality.sit",
+    "key.sneak",
+    "key.sprint",
+    "key.left",
+    "key.right",
+    "key.back",
+    "key.forward",
+    "key.attack",
+    "key.pickItem",
+    "key.use",
+    "key.drop",
+    "key.hotbar.1",
+    "key.hotbar.2",
+    "key.hotbar.3",
+    "key.hotbar.4",
+    "key.hotbar.5",
+    "key.hotbar.6",
+    "key.hotbar.7",
+    "key.hotbar.8",
+    "key.hotbar.9",
+    "key.inventory",
+    "cos.key.opencosarmorinventory",
+    "equipmentcompare.key.showTooltips",
+    "modopedia.study",
+    "key.swapOffhand",
+    "key.loadToolbarActivator",
+    "key.saveToolbarActivator",
+    "key.playerlist",
+    "key.chat",
+    "key.command",
+    "key.socialInteractions",
+    "key.advancements",
+    "keybind.luggage.call",
+    "key.fancytoasts.config_menu",
+    "key.spectatorOutlines",
+    "keybind.luggage.wait",
+    "key.open_muffler_gui",
+    "key.screenshot",
+    "key.smoothCamera",
+    "key.togglecleanview",
+    "lambdynlights.key.toggle_fps_dynamic_lighting",
+    "key.fullscreen",
+    "key.togglePerspective",
+    "artifacts.key.helium_flamingo.activate",
+    "artifacts.key.charm_of_shrinking.toggle",
+    "artifacts.key.charm_of_sinking.toggle",
+    "artifacts.key.night_vision_goggles.toggle",
+    "artifacts.key.scarf_of_invisibility.toggle",
+    "artifacts.key.universal_attractor.toggle",
+    "key.astikorcartsredux.action",
+    "key.astikorcartsredux.slow",
+    "key.blockfinder.cycle_hologram_mode",
+    "key.blockfinder.open_architect",
+    "key.blockfinder.open_gui",
+    "key.blockfinder.eyedropper",
+    "key.blockfinder.toggle_hologram_hud",
+    "key.blockfinder.toggle_hologram",
+    "key.blockfinder.toggle_hud",
+    "key.blockfinder.transform_hologram",
+    "key.broom_closet.toggle_wishlist",
+    "key.buildinggadgets2.anchor",
+    "key.buildinggadgets2.range",
+    "key.buildinggadgets2.settings_menu",
+    "key.buildinggadgets2.undo",
+    "key.configured.open_mod_list",
+    "key.control_freak.cycle",
+    "key.control_freak.open",
+    "key.control_freak.taphold.1",
+    "key.control_freak.taphold.10",
+    "key.control_freak.taphold.11",
+    "key.control_freak.taphold.12",
+    "key.control_freak.taphold.13",
+    "key.control_freak.taphold.14",
+    "key.control_freak.taphold.15",
+    "key.control_freak.taphold.16",
+    "key.control_freak.taphold.2",
+    "key.control_freak.taphold.3",
+    "key.control_freak.taphold.4",
+    "key.control_freak.taphold.5",
+    "key.control_freak.taphold.6",
+    "key.control_freak.taphold.7",
+    "key.control_freak.taphold.8",
+    "key.control_freak.taphold.9",
+    "key.control_freak.wheel.1.fire",
+    "key.control_freak.wheel.1",
+    "key.control_freak.wheel.2.fire",
+    "key.control_freak.wheel.2",
+    "key.control_freak.wheel.3.fire",
+    "key.control_freak.wheel.3",
+    "key.control_freak.wheel.4.fire",
+    "key.control_freak.wheel.4",
+    "key.control_freak.wheel.5.fire",
+    "key.control_freak.wheel.5",
+    "key.control_freak.wheel.6.fire",
+    "key.control_freak.wheel.6",
+    "key.control_freak.wheel.7.fire",
+    "key.control_freak.wheel.7",
+    "key.control_freak.wheel.8.fire",
+    "key.control_freak.wheel.8",
+    "keyinfo.copycats.fill_copycat",
+    "tombstone.message.compendium",
+    "tombstone.message.config",
+    "tombstone.message.knowledge_of_death",
+    "key.craftingtweaks.balance",
+    "key.craftingtweaks.clear",
+    "key.craftingtweaks.compress_all",
+    "key.craftingtweaks.compress_one",
+    "key.craftingtweaks.compress_stack",
+    "key.craftingtweaks.decompress_all",
+    "key.craftingtweaks.decompress_one",
+    "key.craftingtweaks.decompress_stack",
+    "key.craftingtweaks.force_clear",
+    "key.craftingtweaks.refill_last",
+    "key.craftingtweaks.refill_last_stack",
+    "key.craftingtweaks.rotate",
+    "key.craftingtweaks.rotate_counter_clockwise",
+    "key.craftingtweaks.spread",
+    "key.craftingtweaks.transfer_stack",
+    "create.keyinfo.toolbelt",
+    "create.keyinfo.alt_modifier",
+    "create.keyinfo.ctrl_modifier",
+    "create.keyinfo.toolmenu",
+    "create.keyinfo.rotate_menu",
+    "create.keyinfo.shift_modifier",
+    "key.curios.open.desc",
+    "key.easy_villagers.cycle_trades",
+    "key.easy_villagers.pick_up",
+    "key.entityculling.toggle",
+    "key.exposure.camera_controls",
+    "key.ftbchunks.claim_manager",
+    "key.ftbchunks.map",
+    "key.ftbchunks.add_waypoint",
+    "key.ftbchunks.toggle_minimap",
+    "key.ftbchunks.waypoint_manager",
+    "key.ftbchunks.minimap.zoomIn",
+    "key.ftbchunks.minimap.zoomOut",
+    "key.ftbfiltersystem.get_or_filter_hotbar",
+    "key.ftbfiltersystem.get_or_filter_inv",
+    "key.ftbquests.quests",
+    "key.ftbquests.cycle_pinned_tracker",
+    "key.ftbquests.gui_editor.copy",
+    "key.ftbquests.gui_editor.delete",
+    "key.ftbquests.gui_editor.complete_object",
+    "key.ftbquests.gui_editor.force_delete",
+    "key.ftbquests.gui_editor.reset_object",
+    "key.ftbquests.gui_editor.reward_tables",
+    "key.ftbquests.gui_editor.paste",
+    "key.ftbquests.gui_editor.redo",
+    "key.ftbquests.gui_editor.reload_theme",
+    "key.ftbquests.gui_editor.save",
+    "key.ftbquests.gui_editor.select_all",
+    "key.ftbquests.gui_editor.select_none",
+    "key.ftbquests.gui_editor.toggle_crosshairs",
+    "key.ftbquests.gui_editor.undo",
+    "key.ftbquests.gui.move_down",
+    "key.ftbquests.gui.move_left",
+    "key.ftbquests.gui.move_right",
+    "key.ftbquests.gui.move_up",
+    "key.ftbquests.gui.next_chapter",
+    "key.ftbquests.gui.player_prefs",
+    "key.ftbquests.gui.prev_chapter",
+    "key.ftbquests.gui.recenter",
+    "key.ftbquests.gui.zoom_reset",
+    "key.ftbquests.gui.search",
+    "key.ftbquests.gui.extended_info",
+    "key.ftbquests.gui.zoom_in",
+    "key.ftbquests.gui.zoom_out",
+    "key.ftbquests.gui_quest_panel.edit_desc",
+    "key.ftbquests.gui_quest_panel.edit_quest_props",
+    "key.ftbquests.gui_quest_panel.edit_subtitle",
+    "key.ftbquests.gui_quest_panel.edit_title",
+    "key.ftbquests.gui_quest_panel.add_image",
+    "key.ftbquests.gui_quest_panel.add_line",
+    "key.ftbquests.gui_quest_panel.add_page_break",
+    "key.ftbteams.open_gui",
+    "ftbultimine.change_shape.next",
+    "ftbultimine.change_shape.prev",
+    "key.ftbultimine",
+    "key.fantasy.seat_scroll",
+    "key.fantasy.edit_hud",
+    "key.fantasy.quest_journal",
+    "key.fantasy.ability_1",
+    "key.fantasy.ability_2",
+    "key.fantasy.ability_3",
+    "key.fantasy.mount_attack",
+    "key.fantasy.descend",
+    "key.fantasy.mount_profile",
+    "key.fantasy.quest_tracker",
+    "key.fantasy.encyclopedia",
+    "key.fantasy.switch_seat",
+    "key.fantasy.gunner",
+    "key.fantasy.world_settings",
+    "key.fieldguide.open",
+    "key.fieldguide.scan",
+    "key.findme.pull_one",
+    "key.findme.pull_stack",
+    "key.findme.search",
+    "framedblocks.key.wipe_cache",
+    "framedblocks.key.update_cull",
+    "key.hearthandharvest.poop",
+    "key.hexerei.book_hovering_recipe",
+    "key.hexerei.book_hovering_uses",
+    "key.hexerei.broomDismount",
+    "key.hexerei.broomDown",
+    "key.hexerei.broomUp",
+    "key.hexerei.broomActivate",
+    "key.hexerei.glasses_zoom",
+    "key.hollowmarch.activate_lucky_clover",
+    "key.icys-better-horses.free_look",
+    "key.icys-better-horses.radial",
+    "key.icys-better-horses.gear_down",
+    "key.icys-better-horses.gear",
+    "key.icys-better-horses.call",
+    "key.icys-better-horses.manage",
+    "key.icys-better-horses.cart_menu",
+    "key.icys-better-horses.rear",
+    "key.icys-better-horses.rider_panel",
+    "key.icys-better-horses.charge",
+    "key.immersiveoverlays.settings",
+    "key.immersiveoverlays.toggle",
+    "key.inventoryessentials.screen_bulk_drop",
+    "key.inventoryessentials.dump_to_container",
+    "key.inventoryessentials.restock_container",
+    "key.inventoryessentials.restock_inventory",
+    "key.inventoryessentials.sort_inventory",
+    "key.inventoryessentials.single_transfer",
+    "key.inventorysorter.sort",
+    "key.inventorysorter.itemout",
+    "key.inventorysorter.itemin",
+    "iris.keybind.reload",
+    "iris.keybind.shaderPackSelection",
+    "iris.keybind.toggleShaders",
+    "iris.keybind.wireframe",
+    "key.toggleCarriedItemTooltips",
+    "key.toggleSelectedItemTooltips",
+    "key.toggleVisualItemContents",
+    "key.itemzoom.hold",
+    "key.itemzoom.toggle",
+    "key.itemzoom.zoom.in",
+    "key.itemzoom.zoom.out",
+    "key.jei.cheatOneItem",
+    "key.jei.cheatOneItem2",
+    "key.jei.cheatOneItemToInventory",
+    "key.jei.cheatItemStack",
+    "key.jei.cheatItemStack2",
+    "key.jei.cheatItemStackToInventory",
+    "key.jei.toggleCheatMode",
+    "key.jei.copy.recipe.id",
+    "key.jei.toggleHideIngredient",
+    "key.jei.toggleWildcardHideIngredient",
+    "key.jei.toggleEditMode",
+    "key.jei.toggleCheatModeConfigButton",
+    "key.jei.toggleHideIngredientsWhenNotSearching",
+    "key.jei.bookmark",
+    "key.jei.maxTransferRecipeBookmark",
+    "key.jei.transferRecipeBookmark",
+    "key.jei.quickMove",
+    "key.jei.shareToChat",
+    "key.jei.showRecipe",
+    "key.jei.showRecipe2",
+    "key.jei.showUses",
+    "key.jei.showUses2",
+    "key.jei.nextPage",
+    "key.jei.previousPage",
+    "key.jei.focusSearch",
+    "key.jei.toggleBookmarkOverlay",
+    "key.jei.toggleOverlay",
+    "key.jei.closeRecipeGui",
+    "key.jei.maxTransferRecipeGui",
+    "key.jei.transferRecipeGui",
+    "key.jei.recipeForward",
+    "key.jei.nextCategory",
+    "key.jei.nextRecipePage",
+    "key.jei.pauseRecipeCycling",
+    "key.jei.recipeBack",
+    "key.jei.previousCategory",
+    "key.jei.previousRecipePage",
+    "key.jei.clearSearchBar",
+    "key.jei.nextSearch",
+    "key.jei.previousSearch",
+    "key.jade.narrate",
+    "key.jade.config",
+    "key.jade.show_details",
+    "key.jade.show_overlay",
+    "key.jade.show_recipes",
+    "key.jade.show_uses",
+    "key.jade.toggle_liquid",
+    "key.kubejs.kubedex",
+    "key.kubejsstudio.create",
+    "key.kubejsstudio.files",
+    "key.kubejsstudio.open",
+    "key.kubejsstudio.loot",
+    "key.kubejsstudio.properties",
+    "key.kubejsstudio.recipes",
+    "key.kubejsstudio.tags",
+    "key.libtooltips.expand",
+    "key.modernfix.config",
+    "key.moreoverlays.chunkbounds.desc",
+    "key.moreoverlays.lightoverlay.desc",
+    "key.morequesttypes.search_quest_by_item",
+    "key.openNotes",
+    "key.observable.profile",
+    "key.playerinteraction.open_menu",
+    "key.ponder.ponder",
+    "key.punchy.inspect",
+    "key.punchy.open_main_menu",
+    "key.punchy.triggerable.punchy_sword_inspect_old",
+    "key.punchy.triggerable.punchy_sword_inspect_rework",
+    "quark.emote.no",
+    "quark.emote.yes",
+    "quark.emote.wave",
+    "quark.emote.salute",
+    "quark.emote.cheer",
+    "quark.emote.clap",
+    "quark.emote.think",
+    "quark.emote.point",
+    "quark.emote.shrug",
+    "quark.emote.headbang",
+    "quark.emote.weep",
+    "quark.emote.facepalm",
+    "quark.keybind.patreon_emote.dance",
+    "quark.keybind.patreon_emote.tpose",
+    "quark.keybind.patreon_emote.dab",
+    "quark.keybind.patreon_emote.jet",
+    "quark.keybind.patreon_emote.exorcist",
+    "quark.keybind.patreon_emote.zombie",
+    "quark.keybind.transfer_extract",
+    "quark.keybind.transfer_insert",
+    "quark.keybind.shift_lock",
+    "quark.keybind.sort_player",
+    "quark.keybind.sort_container",
+    "quark.keybind.back",
+    "quark.keybind.camera_mode",
+    "quark.keybind.change_hotbar",
+    "quark.keybind.narrator_full_readout",
+    "quark.keybind.narrator_readout",
+    "quark.keybind.lock_rotation",
+    "quark.keybind.variant_selector",
+    "quark.keybind.autorun",
+    "rainbows.key.reload_rainbow_configs",
+    "key.refinedstorage.clear_crafting_grid_matrix_to_inventory",
+    "key.refinedstorage.clear_crafting_grid_matrix_to_network",
+    "key.refinedstorage.focus_search_bar",
+    "key.refinedstorage.open_portable_grid",
+    "key.refinedstorage.open_wireless_autocrafting_monitor",
+    "key.refinedstorage.open_wireless_grid",
+    "key.refinedstorage_quartz_arsenal.open_wireless_crafting_grid",
+    "key.relics.active_abilities_list",
+    "key.relics.research_relic",
+    "keybind.reliquary.fortune_coin",
+    "key.roots.clear_container",
+    "key.roots.cycle_spell_mode",
+    "key.roots.cycle_staff_spell",
+    "key.roots.delete_spell",
+    "key.roots.modify_spell",
+    "key.roots.open_fake_menu",
+    "key.roots.open_pouch",
+    "key.roots.open_reputation",
+    "key.roots.open_spell_library",
+    "key.roots.cancel_effect",
+    "key.scholar.export_book",
+    "key.scholar.import_book",
+    "key.scholar.insert_empty_page_left",
+    "key.scholar.insert_empty_page_right",
+    "key.scholar.remove_page_left",
+    "key.scholar.remove_page_right",
+    "key.scholar.toggle_book_tools",
+    "key.shouldersurfing.adjust_camera_down",
+    "key.shouldersurfing.adjust_camera_in",
+    "key.shouldersurfing.adjust_camera_left",
+    "key.shouldersurfing.adjust_camera_out",
+    "key.shouldersurfing.adjust_camera_right",
+    "key.shouldersurfing.adjust_camera_up",
+    "key.shouldersurfing.enter_first_person",
+    "key.shouldersurfing.enter_shoulder_surfing",
+    "key.shouldersurfing.enter_third_person_back",
+    "key.shouldersurfing.enter_third_person_front",
+    "key.shouldersurfing.free_look",
+    "key.shouldersurfing.swap_shoulder",
+    "key.shouldersurfing.toggle_camera_coupling",
+    "key.shouldersurfing.toggle_first_person",
+    "key.shouldersurfing.toggle_third_person_back",
+    "key.shouldersurfing.toggle_third_person_front",
+    "key.shouldersurfing.toggle_x_offset_presets",
+    "key.shouldersurfing.toggle_y_offset_presets",
+    "key.shouldersurfing.toggle_z_offset_presets",
+    "key.sophisticatedbackpacks.inventory_interaction",
+    "key.sophisticatedbackpacks.open_backpack",
+    "key.sophisticatedbackpacks.tool_swap",
+    "key.sophisticatedbackpacks.toggle_upgrade_1",
+    "key.sophisticatedbackpacks.toggle_upgrade_2",
+    "key.sophisticatedbackpacks.toggle_upgrade_3",
+    "key.sophisticatedbackpacks.toggle_upgrade_4",
+    "key.sophisticatedbackpacks.toggle_upgrade_5",
+    "key.sophisticatedcore.sort",
+    "key.sophisticatedcore.transfer_to_inventory",
+    "key.sophisticatedcore.transfer_to_storage",
+    "key.solonion.open_food_book",
+    "key.spyglass-improvements.use",
+    "key.starcatcher.minigame_hit",
+    "key.starcatcher.open_guide",
+    "key.starcatcher.expand_tournament",
+    "key.structurecredits.deactivate_key",
+    "key.structurecredits.dont_show_key",
+    "key.structurecredits.show_again_key",
+    "supplementaries.keybind.quiver",
+    "key.tarotcards.open_deck",
+    "key.the_bumblezone.beehemoth_down",
+    "key.the_bumblezone.beehemoth_up",
+    "key.usetiab",
+    "key.trashslot.delete_all",
+    "key.trashslot.delete",
+    "key.trashslot.toggle_lock",
+    "key.trashslot.toggle",
+    "key.travelertoolbelt.open_toolbelt",
+    "key.twilightforest.item_display_map_cycle",
+    "key.twilightforest.red_thread_vision",
+    "key.twilightforest.swap_hotbar",
+    "key.twilightforest.zoom",
+    "key.universalgrid.open_wireless_universal_grid",
+    "key.universalgrid.switch_wireless_universal_grid_type",
+    "weaversparadise.keybind.down_minigame",
+    "weaversparadise.keybind.left_minigame",
+    "weaversparadise.keybind.right_minigame",
+    "weaversparadise.keybind.up_minigame",
+    "weaversparadise.keybind.open_upper_wear",
+    "weaversparadise.keybind.trinket_sound",
+    "gui.xaero_alternative_list_players",
+    "gui.xaero_enlarge_map",
+    "gui.xaero_minimap_server_profiles",
+    "gui.xaero_minimap_settings",
+    "gui.xaero_new_waypoint",
+    "gui.xaero_waypoints_key",
+    "gui.xaero_instant_waypoint",
+    "gui.xaero_reverse_entity_radar",
+    "gui.xaero_switch_waypoint_set",
+    "gui.xaero_display_all_sets",
+    "gui.xaero_toggle_pac_chunk_claims",
+    "gui.xaero_toggle_grid",
+    "gui.xaero_toggle_entity_radar",
+    "gui.xaero_toggle_waypoints",
+    "gui.xaero_toggle_light_overlay",
+    "gui.xaero_toggle_manual_cave_mode",
+    "gui.xaero_toggle_map",
+    "gui.xaero_toggle_map_waypoints",
+    "gui.xaero_toggle_slime",
+    "gui.xaero_toggle_tracked_players_in_world",
+    "gui.xaero_toggle_tracked_players_on_map",
+    "gui.xaero_zoom_in",
+    "gui.xaero_zoom_out",
+    "gui.xaero_world_map_server_settings",
+    "gui.xaero_open_settings",
+    "gui.xaero_open_map",
+    "gui.xaero_quick_confirm",
+    "gui.xaero_toggle_dimension",
+    "gui.xaero_map_zoom_in",
+    "gui.xaero_map_zoom_out",
+    "key.yukamibackpacktab.toggle_offset_editor"
+  ],
+  "new": [],
+  "open": [
+    "pinned",
+    "c:key.categories.movement",
+    "c:key.categories.multiplayer"
+  ],
+  "appliedPack": {},
+  "appliedPersonal": {
+    "key.control_freak.wheel.1": "1:82",
+    "key.control_freak.wheel.2": "1:46",
+    "key.control_freak.wheel.3": "1:80",
+    "key.control_freak.wheel.4": "1:59",
+    "key.control_freak.wheel.5": "1:72",
+    "key.control_freak.wheel.6": "1:73",
+    "key.control_freak.wheel.7": "1:66",
+    "key.hexerei.glasses_zoom": "none",
+    "key.observable.profile": "none",
+    "key.playerinteraction.open_menu": "none",
+    "key.punchy.triggerable.punchy_sword_inspect_old": "none",
+    "key.punchy.triggerable.punchy_sword_inspect_rework": "none",
+    "key.travelertoolbelt.open_toolbelt": "none",
+    "key.yukamibackpacktab.toggle_offset_editor": "none"
+  },
+  "personalLinked": true,
+  "groupBy": "CATEGORY",
+  "layout": "auto",
+  "numpad": true,
+  "handBack": false,
+  "wheels": [
+    {
+      "slot": 1,
+      "name": "Reference",
+      "pick": "HOLD",
+      "fire": "NOW",
+      "pages": [
+        [
+          {
+            "name": "",
+            "icon": "starcatcher:starcatcher_guide",
+            "binds": [
+              "key.starcatcher.open_guide"
+            ]
+          },
+          {
+            "name": "",
+            "icon": "tombstone:ankh_of_prayer",
+            "binds": [
+              "tombstone.message.compendium"
+            ]
+          },
+          {
+            "name": "",
+            "icon": "cluttered:yellow_notepad",
+            "binds": [
+              "key.fantasy.quest_journal"
+            ]
+          },
+          {
+            "name": "",
+            "icon": "farm_and_charm:horse_fodder",
+            "binds": [
+              "key.fantasy.encyclopedia"
+            ]
+          },
+          {
+            "name": "",
+            "icon": "minecraft:writable_book",
+            "binds": [
+              "key.openNotes"
+            ]
+          },
+          {
+            "name": "",
+            "icon": "ftbquests:book",
+            "binds": [
+              "key.ftbquests.quests"
+            ]
+          },
+          {
+            "name": "",
+            "icon": "fieldguide:field_guide",
+            "binds": [
+              "key.fieldguide.open"
+            ]
+          },
+          {
+            "name": "",
+            "icon": "solonion:food_book",
+            "binds": [
+              "key.solonion.open_food_book"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "slot": 2,
+      "name": "Config",
+      "pick": "HOLD",
+      "fire": "NOW",
+      "pages": [
+        [
+          {
+            "name": "",
+            "icon": "utilitarian:sound_muffler",
+            "binds": [
+              "key.open_muffler_gui"
+            ]
+          },
+          {
+            "name": "",
+            "icon": "buildinggadgets2:gadget_building",
+            "binds": [
+              "key.buildinggadgets2.settings_menu"
+            ]
+          },
+          {
+            "name": "",
+            "icon": "tombstone:ankh_of_prayer",
+            "binds": [
+              "tombstone.message.config"
+            ]
+          },
+          {
+            "name": "",
+            "icon": "farm_and_charm:horse_fodder",
+            "binds": [
+              "key.fantasy.edit_hud"
+            ]
+          },
+          {
+            "name": "",
+            "icon": "ftbquests:barrier",
+            "binds": [
+              "key.immersiveoverlays.settings"
+            ]
+          },
+          {
+            "name": "",
+            "icon": "sophisticatedbackpacks:advanced_mob_catcher_upgrade",
+            "binds": [
+              "key.yukamibackpacktab.toggle_offset_editor"
+            ]
+          },
+          {
+            "name": "",
+            "icon": "minecraft:filled_map",
+            "binds": [
+              "gui.xaero_minimap_settings"
+            ]
+          },
+          {
+            "name": "",
+            "icon": "esquissemod:magnifying_glass",
+            "binds": [
+              "key.jade.config"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.modernfix.config"
+            ]
+          },
+          {
+            "name": "",
+            "icon": "heads:fox_head",
+            "binds": [
+              "key.configured.open_mod_list"
+            ]
+          },
+          {
+            "name": "",
+            "icon": "twilightforest:filled_magic_map",
+            "binds": [
+              "gui.xaero_open_settings"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.punchy.open_main_menu"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "slot": 3,
+      "name": "Social",
+      "pick": "HOLD",
+      "fire": "NOW",
+      "pages": [
+        [
+          {
+            "name": "",
+            "icon": "contactquests:team_binding_card",
+            "binds": [
+              "key.ftbteams.open_gui"
+            ]
+          },
+          {
+            "name": "",
+            "icon": "artifacts:villager_hat",
+            "binds": [
+              "key.socialInteractions"
+            ]
+          },
+          {
+            "name": "",
+            "icon": "heartstone:heartstone",
+            "binds": [
+              "key.playerinteraction.open_menu"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "quark.emote.wave"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.personality.crawl"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.personality.sit"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "quark.emote.weep"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "quark.emote.facepalm"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "quark.emote.salute"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "quark.emote.cheer"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "quark.emote.shrug"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "quark.emote.think"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "slot": 4,
+      "name": "Admin",
+      "pick": "HOLD",
+      "fire": "NOW",
+      "pages": [
+        [
+          {
+            "name": "",
+            "binds": [
+              "key.kubejsstudio.open"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.observable.profile"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.kubejsstudio.loot"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.kubejsstudio.properties"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.control_freak.open"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "slot": 5,
+      "name": "Magic",
+      "pick": "HOLD",
+      "fire": "NOW",
+      "pages": [
+        [
+          {
+            "name": "",
+            "binds": [
+              "tombstone.message.knowledge_of_death"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.roots.open_spell_library"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.roots.modify_spell"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.roots.cancel_effect"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.relics.active_abilities_list"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "keybind.reliquary.fortune_coin"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.roots.open_reputation"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.hexerei.broomActivate"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "slot": 6,
+      "name": "Inventory",
+      "pick": "HOLD",
+      "fire": "NOW",
+      "pages": [
+        [
+          {
+            "name": "",
+            "binds": [
+              "key.inventoryessentials.dump_to_container"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.sophisticatedbackpacks.open_backpack"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.travelertoolbelt.open_toolbelt"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "create.keyinfo.toolbelt"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "cos.key.opencosarmorinventory"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.curios.open.desc"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "keybind.luggage.call"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "keybind.luggage.wait"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.inventoryessentials.restock_inventory"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.inventoryessentials.restock_container"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "slot": 7,
+      "name": "Building",
+      "pick": "HOLD",
+      "fire": "NOW",
+      "pages": [
+        [
+          {
+            "name": "BG2: Settings",
+            "binds": [
+              "key.buildinggadgets2.settings_menu"
+            ]
+          },
+          {
+            "name": "BG2: Undo",
+            "binds": [
+              "key.buildinggadgets2.undo"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.buildinggadgets2.anchor"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.blockfinder.open_architect"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.blockfinder.open_gui"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.blockfinder.toggle_hologram_hud"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.blockfinder.toggle_hologram"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.blockfinder.transform_hologram"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.blockfinder.toggle_hud"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.blockfinder.eyedropper"
+            ]
+          }
+        ]
+      ]
+    }
+  ],
+  "tapHolds": [],
+  "holdMs": 250,
+  "holdRing": true,
+  "bindModesMigrated": true
+}

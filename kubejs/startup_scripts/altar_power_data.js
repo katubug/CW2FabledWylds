@@ -148,3 +148,9 @@ global.ALTAR_UPGRADES = {
     'twilightforest:zombie_skull_candle': ['skull', 2.0, 2.0]
 }
 
+// delicate dyes candles + their supplementaries holders, same as vanilla candles
+;['blurple', 'canary', 'coral', 'lavender', 'rose', 'sacramento', 'sangria', 'sky', 'umber', 'wasabi'].forEach(c => {
+    global.ALTAR_UPGRADES['delicate_dyes:' + c + '_candle'] = ['torch', 0.0, 1.0]
+    global.ALTAR_UPGRADES['supplementaries:candle_holder_' + c] = ['torch', 0.0, 1.0]
+})
+

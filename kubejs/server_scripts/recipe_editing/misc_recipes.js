@@ -151,9 +151,6 @@ ServerEvents.recipes(event => {
 			B: 'enchanted:mutandis'
 		}
 	)
-
-	event.smelting('hearthandharvest:syrup_bottle', 'autumnity:sap_bottle')
-
 	//tea
 	event.shapeless(
 		Item.of('herbalbrews:tea_leaf_crate'),
