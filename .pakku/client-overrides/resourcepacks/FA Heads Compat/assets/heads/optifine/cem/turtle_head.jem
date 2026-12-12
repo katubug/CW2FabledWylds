@@ -1,0 +1,207 @@
+{
+  "models": [
+    {
+      "part": "head",
+      "id": "head",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        0.0,
+        -24.0,
+        0.0
+      ],
+      "textureSize": [
+        128,
+        64
+      ],
+      "boxes": [],
+      "submodels": [
+        {
+          "id": "fa_head",
+          "invertAxis": "xy",
+          "translate": [
+            0.0,
+            27.0,
+            4.0
+          ],
+          "boxes": [
+            {
+              "coordinates": [
+                -3,
+                -3,
+                -6,
+                6,
+                5,
+                6
+              ],
+              "textureOffset": [
+                3,
+                0
+              ]
+            }
+          ],
+          "submodels": [
+            {
+              "id": "right_eye",
+              "invertAxis": "xy",
+              "translate": [
+                3,
+                0,
+                -4
+              ],
+              "rotate": [
+                0,
+                -90,
+                0
+              ],
+              "submodels": [
+                {
+                  "id": "r_pupil",
+                  "invertAxis": "xy",
+                  "translate": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "boxes": [
+                    {
+                      "coordinates": [
+                        0,
+                        0,
+                        0,
+                        1,
+                        1,
+                        0
+                      ],
+                      "uvNorth": [
+                        4,
+                        3,
+                        5,
+                        4
+                      ],
+                      "sizeAdd": 0.005
+                    }
+                  ]
+                },
+                {
+                  "id": "r_eye_white",
+                  "invertAxis": "xy",
+                  "translate": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "boxes": [
+                    {
+                      "coordinates": [
+                        0,
+                        0,
+                        -0.002,
+                        2,
+                        1,
+                        0
+                      ],
+                      "uvNorth": [
+                        3,
+                        4,
+                        5,
+                        5
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "left_eye",
+              "invertAxis": "xy",
+              "translate": [
+                -3,
+                0,
+                -4
+              ],
+              "rotate": [
+                0,
+                90,
+                0
+              ],
+              "submodels": [
+                {
+                  "id": "l_pupil",
+                  "invertAxis": "xy",
+                  "translate": [
+                    1,
+                    -1,
+                    0
+                  ],
+                  "boxes": [
+                    {
+                      "coordinates": [
+                        -1,
+                        0,
+                        0,
+                        1,
+                        1,
+                        0
+                      ],
+                      "uvNorth": [
+                        6,
+                        3,
+                        7,
+                        4
+                      ],
+                      "sizeAdd": 0.005
+                    }
+                  ]
+                },
+                {
+                  "id": "l_eye_white",
+                  "invertAxis": "xy",
+                  "translate": [
+                    1,
+                    -1,
+                    0
+                  ],
+                  "boxes": [
+                    {
+                      "coordinates": [
+                        -2,
+                        0,
+                        -0.002,
+                        2,
+                        1,
+                        0
+                      ],
+                      "uvNorth": [
+                        6,
+                        4,
+                        8,
+                        5
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "root",
+      "id": "root",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        0.0,
+        -24.0,
+        0.0
+      ]
+    }
+  ],
+  "textureSize": [
+    128,
+    64
+  ],
+  "credit": "fa head for heads mod, from FreshAnimations_v1.11.2_1.20-KatuEditNoSpiders.zip"
+}

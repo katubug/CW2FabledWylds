@@ -1,0 +1,69 @@
+{
+  "models": [
+    {
+      "part": "head",
+      "id": "head",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        0.0,
+        -24.0,
+        0.0
+      ],
+      "textureSize": [
+        64,
+        32
+      ],
+      "boxes": [],
+      "submodels": [
+        {
+          "id": "fa_wool",
+          "invertAxis": "xy",
+          "translate": [
+            0.0,
+            26.0,
+            4.0
+          ],
+          "texture": "textures/entity/sheep/sheep_wool.png",
+          "textureSize": [
+            64,
+            32
+          ],
+          "boxes": [
+            {
+              "coordinates": [
+                -3.5,
+                -2.5,
+                -6.9,
+                7,
+                7,
+                7
+              ],
+              "textureOffset": [
+                0,
+                0
+              ],
+              "sizeAdd": 0.1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "root",
+      "id": "root",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        0.0,
+        -24.0,
+        0.0
+      ]
+    }
+  ],
+  "textureSize": [
+    64,
+    32
+  ],
+  "credit": "fa wool for heads mod, from FA-Details-v2.4.zip"
+}

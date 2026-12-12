@@ -1,0 +1,10 @@
+{
+    "name": "Cottage Witch 2: Fabled Wylds",
+    "version": "0.8beta",
+    "author": "HeyKatu",
+    "overrides": [
+        "config",
+        "defaultconfigs",
+        "kubejs"
+    ]
+}

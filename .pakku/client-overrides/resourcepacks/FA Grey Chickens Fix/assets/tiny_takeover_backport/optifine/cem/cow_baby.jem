@@ -1,0 +1,251 @@
+{
+	"credit": "Created by FreshLX for Fresh Animations",
+	"textureSize": [64, 64],
+	"models": [
+		{
+			"part": "head",
+			"id": "head",
+			"invertAxis": "xy",
+			"translate": [0, 0, 0],
+			"submodels": [
+				{
+					"id": "Created_by_FreshLX_for_Fresh_Animations",
+					"invertAxis": "xy",
+					"translate": [0, 0, 0]
+				}
+			],
+			"animations": [
+				{
+					"varb.21_2_plus": "false",
+					"varb.baby_model": "true",
+					"varb.index_eat": "rule_index==2",
+					"varb.is_mooshroom": "false"
+				}
+			]
+		},
+		{
+			"part": "root",
+			"id": "root",
+			"invertAxis": "xy",
+			"translate": [0, 0, 0],
+			"model": "cow_animations.jpm"
+		},
+		{
+			"part": "body",
+			"id": "body",
+			"invertAxis": "xy",
+			"translate": [0, -8, -1],
+			"boxes": [
+				{"coordinates": [-3.5, 6, -5, 7, 6, 11], "textureOffset": [2, 1]}
+			],
+			"submodels": [
+				{
+					"id": "head2",
+					"invertAxis": "xy",
+					"translate": [0, 12, -4],
+					"boxes": [
+						{"coordinates": [-3, -3, -5, 6, 6, 5], "textureOffset": [0, 18]}
+					],
+					"submodels": [
+						{
+							"id": "snout",
+							"invertAxis": "xy",
+							"translate": [0, -1, -5],
+							"boxes": [
+								{"coordinates": [-2, -2, -1, 4, 3, 1], "textureOffset": [12, 29]}
+							]
+						},
+						{
+							"id": "horns",
+							"invertAxis": "xy",
+							"translate": [0, 0, 0],
+							"boxes": [
+								{"coordinates": [-3, 3, -4, 1, 1, 1], "textureOffset": [8, 29]},
+								{"coordinates": [2, 3, -4, 1, 1, 1], "textureOffset": [4, 29]}
+							]
+						},
+						{
+							"id": "right_eye",
+							"invertAxis": "xy",
+							"translate": [2, 1, -5],
+							"submodels": [
+								{
+									"id": "r_pupil",
+									"invertAxis": "xy",
+									"translate": [1, -1, 0],
+									"boxes": [
+										{
+											"coordinates": [-1, 0, 0, 1, 1, 0],
+											"uvNorth": [1, 21, 2, 22],
+											"sizeAdd": 0.005
+										}
+									]
+								},
+								{
+									"id": "r_eye_white",
+									"invertAxis": "xy",
+									"translate": [-1, -1, 0]
+								},
+								{
+									"id": "r_eyelid",
+									"invertAxis": "xy",
+									"translate": [0, 0, 0],
+									"boxes": [
+										{
+											"coordinates": [0, 0, -0.002, 1, 1, 1],
+											"uvNorth": [1, 20, 2, 21],
+											"uvEast": [0, 20, 1, 21],
+											"sizeAdd": 0.01
+										}
+									]
+								}
+							]
+						},
+						{
+							"id": "left_eye",
+							"invertAxis": "xy",
+							"translate": [-2, 1, -5],
+							"submodels": [
+								{
+									"id": "l_pupil",
+									"invertAxis": "xy",
+									"translate": [-1, -1, 0],
+									"boxes": [
+										{
+											"coordinates": [0, 0, 0, 1, 1, 0],
+											"uvNorth": [3, 21, 4, 22],
+											"sizeAdd": 0.005
+										}
+									]
+								},
+								{
+									"id": "l_eye_white",
+									"invertAxis": "xy",
+									"translate": [1, -1, 0]
+								},
+								{
+									"id": "l_eyelid",
+									"invertAxis": "xy",
+									"translate": [0, 0, 0],
+									"boxes": [
+										{
+											"coordinates": [-1, 0, -0.002, 1, 1, 1],
+											"uvNorth": [3, 20, 4, 21],
+											"uvWest": [4, 20, 5, 21],
+											"sizeAdd": 0.01
+										}
+									]
+								}
+							]
+						},
+						{
+							"id": "right_ear",
+							"invertAxis": "xy",
+							"translate": [3, 1.5, -1.5],
+							"boxes": [
+								{"coordinates": [-0.5, -1, -1, 3, 2, 1], "textureOffset": [0, 35]}
+							]
+						},
+						{
+							"id": "left_ear",
+							"invertAxis": "xy",
+							"translate": [-3, 1.5, -1.5],
+							"boxes": [
+								{"coordinates": [-2.5, -1, -1, 3, 2, 1], "textureOffset": [0, 32]}
+							]
+						},
+						{
+							"id": "mushroom1",
+							"invertAxis": "xy",
+							"translate": [0, 3, -2]
+						}
+					]
+				},
+				{
+					"id": "udder",
+					"invertAxis": "xy",
+					"translate": [0, 12, 7],
+					"rotate": [-90, 0, 0]
+				},
+				{
+					"id": "rotation",
+					"invertAxis": "xy",
+					"translate": [0, 8, 1],
+					"rotate": [-90, 0, 0],
+					"submodels": [
+						{
+							"id": "mushroom2",
+							"invertAxis": "xy",
+							"translate": [1, 2, 4]
+						},
+						{
+							"id": "mushroom3",
+							"invertAxis": "xy",
+							"translate": [-2, -3, 4]
+						}
+					]
+				},
+				{
+					"id": "tail",
+					"invertAxis": "xy",
+					"translate": [0, 11, 6],
+					"rotate": [80, 0, 0],
+					"boxes": [
+						{"coordinates": [-1.5, 0, 0, 3, 0, 7], "textureOffset": [21, 4]}
+					]
+				}
+			],
+			"animations": [
+				{
+					"var.Ntail": "if( varb.pfc, var.Ntail, between( cos( var.id+age/170 +cos( (var.id+age/200)*1.7 )*6 /( sin( (var.id+age/200)*1.3 )+5 ) ), 0, 0.01 ), 1, max( 0, var.Ntail -frame_time   ) )",
+					"var.NearR": "if( varb.pfc, var.NearR, between( cos( var.id+age/210 +cos( (var.id+age/210)*1.3 )*6 /( sin( (var.id+age/210)*1.7 )+5 ) ), 0, 0.01 ), 1, max( 0, var.NearR -frame_time*3 ) )",
+					"var.NearL": "if( varb.pfc, var.NearL, between( sin( var.id+age/180 +sin( (var.id+age/180)*1.3 )*6 /( cos( (var.id+age/180)*1.7 )+5 ) ), 0, 0.01 ), 1, max( 0, var.NearL -frame_time*3 ) )",
+					"right_ear.rx": "pi/8",
+					"left_ear.rx": " pi/8",
+					"right_ear.ry": "torad( clamp(-5 +20*limb_speed  -var.hy/3  -10*cos(var.ls*2)*limb_speed*var.walk  +( -60*sin(-pi/9+var.It)*(1+cos(clamp(1.5-cos(-pi/9+var.It*2),0,1)*pi))*var.Nlook ) -70*sin(pi/6+age*1.5)*sin(pow(var.NearR,2)*pi) +30*var.Neat, -22, 60 )  )",
+					"left_ear.ry": " torad( clamp( 5 -20*limb_speed  -var.hy/3  +10*cos(var.ls*2)*limb_speed*var.walk  +( -60*sin(-pi/9+var.It)*(1+cos(clamp(1.5-cos(-pi/9+var.It*2),0,1)*pi))*var.Nlook ) +70*cos(pi/6+age*1.5)*sin(pow(var.NearL,2)*pi) -30*var.Neat, -60, 22 )  )",
+					"right_ear.rz": "torad( -10  -2*cos(pi/4+var.Bt)*var.walk  +20*sin(var.ls)*limb_speed*var.run  +4*cos(var.St*2)*var.swim  +(-40*cos(var.t_jump*pi)*var.jump +(40 +5*sin(var.St*4  )*var.t_fall)*var.fall +90*cos(var.t_land*3)*var.land )  -40*sin(age*1.5)*sin(pow(var.NearR,2)*pi) +30*sin(-pi/9+var.It)*(1+cos(clamp(1.5-cos(-pi/6+var.It*2),0,1)*pi))*var.Nidle +( 15 -40*cos(pi/11+var.id+age/1.3) )*var.Nshake  )",
+					"left_ear.rz": " torad(  10  +2*cos(pi/4+var.Bt)*var.walk  -20*sin(var.ls)*limb_speed*var.run  -4*cos(var.St*2)*var.swim  -(-40*cos(var.t_jump*pi)*var.jump +(40 +5*sin(var.St*3.8)*var.t_fall)*var.fall +90*cos(var.t_land*3)*var.land )  -40*cos(age*1.5)*sin(pow(var.NearL,2)*pi) +30*sin(-pi/9+var.It)*(1+cos(clamp(1.5-cos(-pi/6+var.It*2),0,1)*pi))*var.Nidle +(-15 -40*cos(pi/11+var.id+age/1.3) )*var.Nshake  )",
+					"tail.rx": "   -pi/2 +torad(max(1, 7 +40*pow(limb_speed,2)  +( cos(var.Bt) -10*cos( pi/4+var.ls*2)*limb_speed )*var.walk  +15*cos(pi/3+var.ls    )*limb_speed*var.run  +( 10 -5*cos(var.St*2) )*var.swim  +( 30*sin(var.t_jump*pi*1.5)*var.jump +(15 +5*sin(var.St*5)*var.t_fall)*var.fall+55*abs(var.fall) +50*sin(var.t_land*5)*var.land ) +2*(var.Nlfleg+var.Nrbleg)  +( 20 +30*cos(age/1.3) )*sin(pow(var.Ntail,2)*pi)  ) )",
+					"tail.rz": "-body.rz +torad(    var.hy/12*var.idl2                         -15*sin(-pi/4+var.ls  )*limb_speed  *var.walk  -8 *cos(     var.ls/1.5)*limb_speed*var.run        +7*sin(var.St  )  *var.swim                                                                                 +3*sin(var.id+age/1.3)*var.Nshake +3*sin(var.id+age/3)*(var.Nlfleg+var.Nrbleg)        -50*cos(age/2  )  *sin(pow(var.Ntail,2)*pi)    )"
+				}
+			]
+		},
+		{
+			"part": "right_hind_leg",
+			"id": "leg1",
+			"invertAxis": "xy",
+			"translate": [-2.5, 0, -4.5],
+			"boxes": [
+				{"coordinates": [1.25, 0, 3, 2, 6, 3], "textureOffset": [22, 27]}
+			]
+		},
+		{
+			"part": "left_hind_leg",
+			"id": "leg2",
+			"invertAxis": "xy",
+			"translate": [2.5, 0, -4.5],
+			"boxes": [
+				{"coordinates": [-3.25, 0, 3, 2, 6, 3], "textureOffset": [34, 27]}
+			]
+		},
+		{
+			"part": "right_front_leg",
+			"id": "leg3",
+			"invertAxis": "xy",
+			"translate": [-2.5, 0, 2.5],
+			"boxes": [
+				{"coordinates": [1.25, 0, -4, 2, 6, 3], "textureOffset": [22, 18]}
+			]
+		},
+		{
+			"part": "left_front_leg",
+			"id": "leg4",
+			"invertAxis": "xy",
+			"translate": [2.5, 0, 2.5],
+			"boxes": [
+				{"coordinates": [-3.25, 0, -4, 2, 6, 3], "textureOffset": [34, 18]}
+			]
+		}
+	]
+}

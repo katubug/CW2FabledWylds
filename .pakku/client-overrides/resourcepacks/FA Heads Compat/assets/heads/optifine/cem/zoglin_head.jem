@@ -1,0 +1,282 @@
+{
+  "models": [
+    {
+      "part": "head",
+      "id": "head",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        0.0,
+        -24.0,
+        0.0
+      ],
+      "textureSize": [
+        128,
+        64
+      ],
+      "boxes": [],
+      "submodels": [
+        {
+          "id": "fa_head",
+          "invertAxis": "xy",
+          "translate": [
+            0.0,
+            27.0,
+            6.5
+          ],
+          "boxes": [
+            {
+              "coordinates": [
+                -7,
+                -3,
+                -19,
+                14,
+                6,
+                19
+              ],
+              "textureOffset": [
+                61,
+                1
+              ]
+            }
+          ],
+          "submodels": [
+            {
+              "id": "tusks",
+              "invertAxis": "xy",
+              "translate": [
+                0,
+                0,
+                -5
+              ],
+              "boxes": [
+                {
+                  "coordinates": [
+                    -8,
+                    -2,
+                    -8,
+                    2,
+                    11,
+                    2
+                  ],
+                  "textureOffset": [
+                    1,
+                    13
+                  ]
+                },
+                {
+                  "coordinates": [
+                    6,
+                    -2,
+                    -8,
+                    2,
+                    11,
+                    2
+                  ],
+                  "textureOffset": [
+                    10,
+                    13
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "right_ear2",
+              "invertAxis": "xy",
+              "translate": [
+                6.75,
+                1.75,
+                -2.5
+              ],
+              "rotate": [
+                0,
+                0,
+                -45
+              ],
+              "boxes": [
+                {
+                  "coordinates": [
+                    0,
+                    -1,
+                    -2,
+                    6,
+                    1,
+                    4
+                  ],
+                  "textureOffset": [
+                    1,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "left_ear2",
+              "invertAxis": "xy",
+              "translate": [
+                -6.75,
+                1.75,
+                -2.5
+              ],
+              "rotate": [
+                0,
+                0,
+                45
+              ],
+              "boxes": [
+                {
+                  "coordinates": [
+                    -6,
+                    -1,
+                    -2,
+                    6,
+                    1,
+                    4
+                  ],
+                  "textureOffset": [
+                    1,
+                    6
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "eyes",
+              "invertAxis": "xy",
+              "translate": [
+                0,
+                3,
+                -7
+              ],
+              "rotate": [
+                90,
+                0,
+                0
+              ],
+              "submodels": [
+                {
+                  "id": "r_eye_white",
+                  "invertAxis": "xy",
+                  "translate": [
+                    5,
+                    -1,
+                    0
+                  ],
+                  "boxes": [
+                    {
+                      "coordinates": [
+                        0,
+                        -1,
+                        -0.002,
+                        2,
+                        2,
+                        0
+                      ],
+                      "uvNorth": [
+                        18,
+                        2,
+                        20,
+                        4
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "l_eye_white",
+                  "invertAxis": "xy",
+                  "translate": [
+                    -5,
+                    -1,
+                    0
+                  ],
+                  "boxes": [
+                    {
+                      "coordinates": [
+                        -2,
+                        -1,
+                        -0.002,
+                        2,
+                        2,
+                        0
+                      ],
+                      "uvNorth": [
+                        21,
+                        2,
+                        23,
+                        4
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "right_horn",
+      "id": "right_horn",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        -7.0,
+        -25.0,
+        5.5
+      ],
+      "boxes": []
+    },
+    {
+      "part": "left_horn",
+      "id": "left_horn",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        7.0,
+        -25.0,
+        5.5
+      ],
+      "boxes": []
+    },
+    {
+      "part": "root",
+      "id": "root",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        0.0,
+        -24.0,
+        0.0
+      ]
+    },
+    {
+      "part": "right_ear",
+      "id": "right_ear",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        -6.0,
+        -29.0,
+        -1.0
+      ],
+      "boxes": []
+    },
+    {
+      "part": "left_ear",
+      "id": "left_ear",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        6.0,
+        -29.0,
+        -1.0
+      ],
+      "boxes": []
+    }
+  ],
+  "textureSize": [
+    128,
+    64
+  ],
+  "credit": "fa head for heads mod, from FreshAnimations_v1.11.2_1.20-KatuEditNoSpiders.zip"
+}

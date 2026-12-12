@@ -1,0 +1,400 @@
+{
+  "models": [
+    {
+      "part": "head",
+      "id": "head",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        0.0,
+        -24.0,
+        0.0
+      ],
+      "textureSize": [
+        64,
+        64
+      ],
+      "boxes": [],
+      "submodels": [
+        {
+          "id": "fa_head",
+          "invertAxis": "xy",
+          "translate": [
+            0.0,
+            34.0,
+            3.0
+          ],
+          "boxes": [
+            {
+              "coordinates": [
+                -3,
+                0,
+                -4,
+                6,
+                5,
+                7
+              ],
+              "textureOffset": [
+                0,
+                13
+              ]
+            }
+          ],
+          "submodels": [
+            {
+              "id": "snout2",
+              "invertAxis": "xy",
+              "translate": [
+                0,
+                3,
+                -4
+              ],
+              "boxes": [
+                {
+                  "coordinates": [
+                    -2,
+                    -3,
+                    -5,
+                    4,
+                    5,
+                    5
+                  ],
+                  "textureOffset": [
+                    0,
+                    25
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "left_ear2",
+              "invertAxis": "xy",
+              "mirrorTexture": "u",
+              "translate": [
+                -1.35,
+                5,
+                2.85
+              ],
+              "boxes": [
+                {
+                  "coordinates": [
+                    -1.5,
+                    0,
+                    -1,
+                    2,
+                    6,
+                    1
+                  ],
+                  "textureOffset": [
+                    0,
+                    12
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "right_ear2",
+              "invertAxis": "xy",
+              "translate": [
+                1.35,
+                4.75,
+                2.85
+              ],
+              "boxes": [
+                {
+                  "coordinates": [
+                    -0.5,
+                    0.25,
+                    -1,
+                    2,
+                    6,
+                    1
+                  ],
+                  "textureOffset": [
+                    0,
+                    12
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mane3",
+              "invertAxis": "xy",
+              "translate": [
+                0,
+                4,
+                3
+              ],
+              "boxes": [
+                {
+                  "coordinates": [
+                    -1,
+                    -4.025,
+                    0,
+                    2,
+                    5,
+                    2
+                  ],
+                  "uvNorth": [
+                    58,
+                    38,
+                    60,
+                    43
+                  ],
+                  "uvEast": [
+                    56,
+                    38,
+                    58,
+                    43
+                  ],
+                  "uvSouth": [
+                    62,
+                    38,
+                    64,
+                    43
+                  ],
+                  "uvWest": [
+                    60,
+                    38,
+                    62,
+                    43
+                  ],
+                  "uvUp": [
+                    60,
+                    38,
+                    58,
+                    36
+                  ],
+                  "uvDown": [
+                    62,
+                    36,
+                    60,
+                    38
+                  ],
+                  "sizeAdd": 0.01
+                }
+              ]
+            },
+            {
+              "id": "right_eye",
+              "invertAxis": "xy",
+              "translate": [
+                3,
+                4,
+                -1
+              ],
+              "rotate": [
+                0,
+                -90,
+                0
+              ],
+              "submodels": [
+                {
+                  "id": "r_pupil",
+                  "invertAxis": "xy",
+                  "translate": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "boxes": [
+                    {
+                      "coordinates": [
+                        0,
+                        0,
+                        0,
+                        1,
+                        1,
+                        0
+                      ],
+                      "uvNorth": [
+                        1,
+                        25,
+                        2,
+                        26
+                      ],
+                      "sizeAdd": 0.005
+                    }
+                  ]
+                },
+                {
+                  "id": "r_eye_white",
+                  "invertAxis": "xy",
+                  "translate": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "boxes": [
+                    {
+                      "coordinates": [
+                        0,
+                        0,
+                        -0.002,
+                        2,
+                        1,
+                        0
+                      ],
+                      "uvNorth": [
+                        0,
+                        26,
+                        2,
+                        27
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "left_eye",
+              "invertAxis": "xy",
+              "translate": [
+                -3,
+                4,
+                -1
+              ],
+              "rotate": [
+                0,
+                90,
+                0
+              ],
+              "submodels": [
+                {
+                  "id": "l_pupil",
+                  "invertAxis": "xy",
+                  "translate": [
+                    1,
+                    -1,
+                    0
+                  ],
+                  "boxes": [
+                    {
+                      "coordinates": [
+                        -1,
+                        0,
+                        0,
+                        1,
+                        1,
+                        0
+                      ],
+                      "uvNorth": [
+                        3,
+                        25,
+                        4,
+                        26
+                      ],
+                      "sizeAdd": 0.005
+                    }
+                  ]
+                },
+                {
+                  "id": "l_eye_white",
+                  "invertAxis": "xy",
+                  "translate": [
+                    1,
+                    -1,
+                    0
+                  ],
+                  "boxes": [
+                    {
+                      "coordinates": [
+                        -2,
+                        0,
+                        -0.002,
+                        2,
+                        1,
+                        0
+                      ],
+                      "uvNorth": [
+                        3,
+                        26,
+                        5,
+                        27
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "root",
+      "id": "root",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        0.0,
+        -24.0,
+        0.0
+      ]
+    },
+    {
+      "part": "mane",
+      "id": "mane",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        0.0,
+        -24.0,
+        0.0
+      ],
+      "boxes": []
+    },
+    {
+      "part": "head_parts",
+      "id": "head_parts",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        0.0,
+        -24.0,
+        0.0
+      ]
+    },
+    {
+      "part": "right_ear",
+      "id": "right_ear",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        -1.25,
+        -40.0,
+        -3.0
+      ],
+      "boxes": []
+    },
+    {
+      "part": "left_ear",
+      "id": "left_ear",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        1.25,
+        -40.0,
+        -3.0
+      ],
+      "boxes": []
+    },
+    {
+      "part": "upper_mouth",
+      "id": "upper_mouth",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        0.0,
+        -24.0,
+        0.0
+      ],
+      "boxes": []
+    }
+  ],
+  "textureSize": [
+    64,
+    64
+  ],
+  "credit": "fa head for heads mod, from FA-Details-v2.4.zip"
+}

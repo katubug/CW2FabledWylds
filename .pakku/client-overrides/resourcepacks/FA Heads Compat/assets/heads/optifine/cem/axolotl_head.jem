@@ -1,0 +1,271 @@
+{
+  "models": [
+    {
+      "part": "top_gills",
+      "id": "top_gills",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        0.0,
+        -27.0,
+        1.0
+      ],
+      "textureSize": [
+        64,
+        64
+      ],
+      "boxes": []
+    },
+    {
+      "part": "head",
+      "id": "head",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        0.0,
+        -24.0,
+        0.0
+      ],
+      "boxes": [],
+      "submodels": [
+        {
+          "id": "fa_head",
+          "invertAxis": "xy",
+          "translate": [
+            0.0,
+            26.0,
+            4.0
+          ],
+          "boxes": [
+            {
+              "coordinates": [
+                -4,
+                -2,
+                -5,
+                8,
+                5,
+                5
+              ],
+              "textureOffset": [
+                0,
+                1
+              ]
+            }
+          ],
+          "submodels": [
+            {
+              "id": "top_fern",
+              "invertAxis": "xy",
+              "translate": [
+                0,
+                3,
+                -1
+              ],
+              "boxes": [
+                {
+                  "coordinates": [
+                    -4,
+                    0,
+                    0,
+                    8,
+                    3,
+                    0
+                  ],
+                  "textureOffset": [
+                    3,
+                    37
+                  ],
+                  "sizeAdd": 0.005
+                }
+              ]
+            },
+            {
+              "id": "left_fern",
+              "invertAxis": "xy",
+              "translate": [
+                4,
+                0,
+                -1
+              ],
+              "submodels": [
+                {
+                  "id": "left_fern2",
+                  "invertAxis": "xy",
+                  "translate": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "boxes": [
+                    {
+                      "coordinates": [
+                        0,
+                        -2,
+                        0,
+                        3,
+                        7,
+                        0
+                      ],
+                      "textureOffset": [
+                        0,
+                        40
+                      ],
+                      "sizeAdd": 0.005
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "right_fern",
+              "invertAxis": "xy",
+              "translate": [
+                -4,
+                0,
+                -1
+              ],
+              "submodels": [
+                {
+                  "id": "right_fern2",
+                  "invertAxis": "xy",
+                  "translate": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "boxes": [
+                    {
+                      "coordinates": [
+                        -3,
+                        -2,
+                        0,
+                        3,
+                        7,
+                        0
+                      ],
+                      "textureOffset": [
+                        11,
+                        40
+                      ],
+                      "sizeAdd": 0.005
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "right_eye",
+              "invertAxis": "xy",
+              "translate": [
+                -3.5,
+                0,
+                -4.5
+              ],
+              "boxes": [
+                {
+                  "coordinates": [
+                    -0.502,
+                    0,
+                    -0.502,
+                    1,
+                    1,
+                    1
+                  ],
+                  "uvNorth": [
+                    3,
+                    4,
+                    4,
+                    5
+                  ],
+                  "uvWest": [
+                    4,
+                    4,
+                    5,
+                    5
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "left_eye",
+              "invertAxis": "xy",
+              "translate": [
+                3.5,
+                0,
+                -4.5
+              ],
+              "boxes": [
+                {
+                  "coordinates": [
+                    -0.498,
+                    0,
+                    -0.502,
+                    1,
+                    1,
+                    1
+                  ],
+                  "uvNorth": [
+                    1,
+                    4,
+                    2,
+                    5
+                  ],
+                  "uvEast": [
+                    0,
+                    4,
+                    1,
+                    5
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "textureSize": [
+        64,
+        64
+      ]
+    },
+    {
+      "part": "left_gills",
+      "id": "left_gills",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        -4.0,
+        -24.0,
+        1.0
+      ],
+      "boxes": []
+    },
+    {
+      "part": "root",
+      "id": "root",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        0.0,
+        -24.0,
+        0.0
+      ]
+    },
+    {
+      "part": "right_gills",
+      "id": "right_gills",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        4.0,
+        -24.0,
+        1.0
+      ],
+      "boxes": []
+    }
+  ],
+  "textureSize": [
+    64,
+    64
+  ],
+  "credit": "fa head for heads mod, from FreshAnimations_v1.11.2_1.20-KatuEditNoSpiders.zip"
+}

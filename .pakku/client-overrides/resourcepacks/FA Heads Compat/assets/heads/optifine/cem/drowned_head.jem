@@ -1,0 +1,81 @@
+{
+  "models": [
+    {
+      "part": "head",
+      "id": "head",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        0.0,
+        -24.0,
+        0.0
+      ],
+      "textureSize": [
+        64,
+        64
+      ],
+      "boxes": [],
+      "submodels": [
+        {
+          "id": "fa_head",
+          "invertAxis": "xy",
+          "translate": [
+            0.0,
+            23.0,
+            0.0
+          ],
+          "boxes": [
+            {
+              "coordinates": [
+                -4,
+                0,
+                -4,
+                8,
+                8,
+                8
+              ],
+              "textureOffset": [
+                0,
+                0
+              ],
+              "sizeAdd": 0.5
+            }
+          ],
+          "texture": "heads:textures/entity/fa_drowned.png",
+          "textureSize": [
+            64,
+            64
+          ]
+        }
+      ]
+    },
+    {
+      "part": "root",
+      "id": "root",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        0.0,
+        -24.0,
+        0.0
+      ]
+    },
+    {
+      "part": "hat",
+      "id": "hat",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        0.0,
+        -24.0,
+        0.0
+      ],
+      "boxes": []
+    }
+  ],
+  "textureSize": [
+    64,
+    64
+  ],
+  "credit": "fa head for heads mod, from FreshAnimations_v1.11.2_1.20-KatuEditNoSpiders.zip"
+}

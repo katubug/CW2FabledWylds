@@ -1,0 +1,104 @@
+{
+  "models": [
+    {
+      "part": "head",
+      "id": "head",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        0.0,
+        -24.0,
+        0.0
+      ],
+      "textureSize": [
+        64,
+        64
+      ],
+      "boxes": [],
+      "submodels": [
+        {
+          "id": "fa_head",
+          "invertAxis": "xy",
+          "translate": [
+            0.0,
+            4.0,
+            0.0
+          ],
+          "boxes": [
+            {
+              "coordinates": [
+                -4,
+                20,
+                -4,
+                8,
+                8,
+                8
+              ],
+              "textureOffset": [
+                0,
+                0
+              ],
+              "sizeAdd": -0.5
+            }
+          ],
+          "submodels": [
+            {
+              "id": "faces",
+              "invertAxis": "xy",
+              "translate": [
+                0,
+                24,
+                -3.5
+              ],
+              "submodels": [
+                {
+                  "id": "face_neutral",
+                  "invertAxis": "xy",
+                  "translate": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "boxes": [
+                    {
+                      "coordinates": [
+                        -3.5,
+                        -3.5,
+                        -0.004,
+                        7,
+                        7,
+                        0
+                      ],
+                      "uvNorth": [
+                        0,
+                        0,
+                        8,
+                        8
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "root",
+      "id": "root",
+      "attach": false,
+      "invertAxis": "xy",
+      "translate": [
+        0.0,
+        -24.0,
+        0.0
+      ]
+    }
+  ],
+  "textureSize": [
+    64,
+    64
+  ],
+  "credit": "fa head for heads mod, from FreshAnimations_v1.11.2_1.20-KatuEditNoSpiders.zip"
+}
