@@ -39,7 +39,7 @@ event.create('ultimate_cheeseburger').food(food => {
 		['blue_ribbon', 'Blue Ribbon', 'Keepsake for completing the Culinary Arts chapter.']
 	]
 
-	// cut pieces, sewn at the clothcrafting station (server_scripts/recipe_editing/sewing_armor.js)
+	// cut pieces, sewn at the clothcrafting station (server_scripts/recipes/by_mod/sewing_armor.js)
 	// [id, display name]
 	const cutPieces = [
 		['witch_hat_cut_pieces', 'Witch Hat Cut Pieces'],
@@ -76,7 +76,7 @@ event.create('ultimate_cheeseburger').food(food => {
 StartupEvents.registry('block', event => {
 
 
-	// 2 wide, side half handled in server_scripts/new_mechanics/hestias_hearth.js
+	// 2 wide, side half handled in server_scripts/mechanics/hearth/hestias_hearth.js
 		event.create('hestias_hearth', 'cardinal')
 		.displayName("Hestia's Hearth")
 		.soundType('stone')

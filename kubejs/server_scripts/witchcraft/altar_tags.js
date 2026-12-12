@@ -1,4 +1,4 @@
-// numbers + block ids come from startup_scripts/altar_power_data.js
+// numbers + block ids come from startup_scripts/witchcraft/altar_power_data.js
 
 ServerEvents.tags('item', event => {
     // these are copied from witch_integration_tags.js. keep in sync

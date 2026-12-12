@@ -1,5 +1,5 @@
 // Pulls nuked items out of every creative tab + search.
-// Item list is defined in startup_scripts/nuked_items.js
+// Item list is defined in startup_scripts/nuking/nuked_items.js
 // raw neoforge event so we don't need a list of every tab
 
 const $BuildCreativeModeTabContentsEvent = Java.loadClass('net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent')

@@ -1,5 +1,5 @@
 // Hides nuked items from JEI/EMI completely (item + all recipe displays).
-// Item list is defined in startup_scripts/nuked_items.js
+// Item list is defined in startup_scripts/nuking/nuked_items.js
 
 RecipeViewerEvents.removeEntriesCompletely('item', event => {
     for (const item of global.NUKED_ITEMS) {

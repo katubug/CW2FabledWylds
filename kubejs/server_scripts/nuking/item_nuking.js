@@ -1,6 +1,6 @@
 // priority: -100
 // loads last so tag scripts cant re-add nuked stuff
-// Item list is defined in startup_scripts/nuked_items.js
+// Item list is defined in startup_scripts/nuking/nuked_items.js
 
 // Remove all recipes that OUTPUT a nuked item
 ServerEvents.recipes(event => {

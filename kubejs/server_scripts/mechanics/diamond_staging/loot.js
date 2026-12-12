@@ -1,7 +1,7 @@
 /**
  * Diamond Loot Staging — Chest Loot Modifiers
  *
- * Reads the negative stages set by new_mechanics/diamond_staging.js
+ * Reads the negative stages set by mechanics/diamond_staging/stages.js
  * and strips the relevant items from all chest-type loot tables.
  *
  *   no_iron     → remove raw minecraft:diamond

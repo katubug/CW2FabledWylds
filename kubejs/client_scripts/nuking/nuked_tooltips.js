@@ -1,5 +1,5 @@
 // Flags nuked items that leak into the world so beta testers report them.
-// Item list is defined in startup_scripts/nuked_items.js
+// Item list is defined in startup_scripts/nuking/nuked_items.js
 
 ItemEvents.modifyTooltips(event => {
     // skip ids from mods that aren't installed or the ingredient chokes

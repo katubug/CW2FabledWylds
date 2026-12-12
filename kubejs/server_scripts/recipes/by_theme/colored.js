@@ -1,5 +1,5 @@
 ServerEvents.recipes(event => {
-	// Plushie Duplication
+	// Sharestones from dye + base sharestone
 	let usedColors = [
         "red",
         "orange",
