@@ -6,5 +6,1376 @@
         "config",
         "defaultconfigs",
         "kubejs"
-    ]
+    ],
+    "projects": {
+        "sodium": {
+            "side": "CLIENT"
+        },
+        "better-end-city-for-better-end": {
+            "side": "CLIENT"
+        },
+        "fluffy-carpets": {
+            "side": "CLIENT"
+        },
+        "serified-font": {
+            "side": "CLIENT"
+        },
+        "acedium-sodiumized": {
+            "side": "CLIENT"
+        },
+        "alternative-rain-sounds": {
+            "side": "CLIENT"
+        },
+        "areas": {
+            "side": "CLIENT"
+        },
+        "atmosfera-neo": {
+            "side": "CLIENT"
+        },
+        "bad-wither-no-cookie-reloaded": {
+            "side": "CLIENT"
+        },
+        "beautiful-enchanted-books": {
+            "side": "CLIENT"
+        },
+        "better-betterx": {
+            "side": "CLIENT"
+        },
+        "betterf3": {
+            "side": "CLIENT"
+        },
+        "blinking-ender-eyes": {
+            "side": "CLIENT"
+        },
+        "blues-better-witches": {
+            "side": "CLIENT"
+        },
+        "cleanview": {
+            "side": "CLIENT"
+        },
+        "clickable-advancements": {
+            "side": "CLIENT"
+        },
+        "client-crafting": {
+            "side": "CLIENT"
+        },
+        "crash-assistant": {
+            "side": "CLIENT"
+        },
+        "create-style-for-refined-storage": {
+            "side": "CLIENT"
+        },
+        "crops-3d-reforged": {
+            "side": "CLIENT"
+        },
+        "default-options": {
+            "side": "CLIENT"
+        },
+        "fresh-armor": {
+            "side": "CLIENT"
+        },
+        "drippy-loading-screen": {
+            "side": "CLIENT"
+        },
+        "elysia-presents-lootr": {
+            "side": "CLIENT"
+        },
+        "enchantment-descriptions-compat": {
+            "side": "CLIENT"
+        },
+        "entityculling": {
+            "side": "CLIENT"
+        },
+        "equipment-compare": {
+            "side": "CLIENT"
+        },
+        "euphoria-patches": {
+            "side": "CLIENT"
+        },
+        "fancy-tab-sections": {
+            "side": "CLIENT"
+        },
+        "fancy-toasts": {
+            "side": "CLIENT"
+        },
+        "fwa": {
+            "side": "CLIENT"
+        },
+        "fantasy-ores-by-cesarzorak": {
+            "side": "CLIENT"
+        },
+        "field-guide-enhanced-2d-textures": {
+            "side": "CLIENT"
+        },
+        "forge-cit": {
+            "side": "CLIENT"
+        },
+        "forgotten-tides": {
+            "side": "CLIENT"
+        },
+        "fresh-animations": {
+            "side": "CLIENT"
+        },
+        "fresh-animations-details": {
+            "side": "CLIENT"
+        },
+        "fresh-animations-emissive": {
+            "side": "CLIENT"
+        },
+        "fresh-animations-extensions": {
+            "side": "CLIENT"
+        },
+        "fresh-animations-spiders": {
+            "side": "CLIENT"
+        },
+        "fresh-food": {
+            "side": "CLIENT"
+        },
+        "fresh-moves": {
+            "side": "CLIENT"
+        },
+        "fresh-waystones-texture": {
+            "side": "CLIENT"
+        },
+        "fusion-connected-textures": {
+            "side": "CLIENT"
+        },
+        "icon-fresh": {
+            "side": "CLIENT"
+        },
+        "icon-xaeros": {
+            "side": "CLIENT"
+        },
+        "immediatelyfast": {
+            "side": "CLIENT"
+        },
+        "immersive-overlays": {
+            "side": "CLIENT"
+        },
+        "immersive-ui": {
+            "side": "CLIENT"
+        },
+        "immersivethunder": {
+            "side": "CLIENT"
+        },
+        "irisshaders": {
+            "side": "CLIENT"
+        },
+        "item-borders": {
+            "side": "CLIENT"
+        },
+        "item-descriptions": {
+            "side": "CLIENT"
+        },
+        "item-highlighter": {
+            "side": "CLIENT"
+        },
+        "itemzoom": {
+            "side": "CLIENT"
+        },
+        "ixeris": {
+            "side": "CLIENT"
+        },
+        "journalistic-ftb-quests": {
+            "side": "CLIENT"
+        },
+        "journalistic-ftb-quests-classic-shapes": {
+            "side": "CLIENT"
+        },
+        "jump-over-fences-forge": {
+            "side": "CLIENT"
+        },
+        "kubejs-studio": {
+            "side": "CLIENT"
+        },
+        "lambdynamiclights": {
+            "side": "CLIENT"
+        },
+        "libtooltips": {
+            "side": "CLIENT"
+        },
+        "loot-journal-neoforge": {
+            "side": "CLIENT"
+        },
+        "low-on-fire": {
+            "side": "CLIENT"
+        },
+        "lucid-advancements": {
+            "side": "CLIENT"
+        },
+        "mod-descriptions": {
+            "side": "CLIENT"
+        },
+        "more-overlays-updated": {
+            "side": "CLIENT"
+        },
+        "moreculling": {
+            "side": "CLIENT"
+        },
+        "motschens-better-leaves": {
+            "side": "CLIENT"
+        },
+        "mouse-tweaks": {
+            "side": "CLIENT"
+        },
+        "nether-depths-re-fleshed": {
+            "side": "CLIENT"
+        },
+        "not-enough-animations": {
+            "side": "CLIENT"
+        },
+        "notes": {
+            "side": "CLIENT"
+        },
+        "olives-garden": {
+            "side": "CLIENT"
+        },
+        "overgrown-flowery-hotbar": {
+            "side": "CLIENT"
+        },
+        "overgrown-moss-carpet": {
+            "side": "CLIENT"
+        },
+        "packed-packs": {
+            "side": "CLIENT"
+        },
+        "particle-rain": {
+            "side": "CLIENT"
+        },
+        "polytone": {
+            "side": "CLIENT"
+        },
+        "prism-lib": {
+            "side": "CLIENT"
+        },
+        "punchy": {
+            "side": "CLIENT"
+        },
+        "quark-midori-refresh": {
+            "side": "CLIENT"
+        },
+        "quark-fresh-animations-compat": {
+            "side": "CLIENT"
+        },
+        "rainboows": {
+            "side": "CLIENT"
+        },
+        "seramicxs-smooth-f5": {
+            "side": "CLIENT"
+        },
+        "shoulder-surfing-reloaded": {
+            "side": "CLIENT"
+        },
+        "silver-rat-pack": {
+            "side": "CLIENT"
+        },
+        "simple-discord-rpc": {
+            "side": "CLIENT"
+        },
+        "slightly-improved-font": {
+            "side": "CLIENT"
+        },
+        "smooth-drawers": {
+            "side": "CLIENT"
+        },
+        "smooth-signs-borders": {
+            "side": "CLIENT"
+        },
+        "stellarview": {
+            "side": "CLIENT"
+        },
+        "suren-ss": {
+            "side": "CLIENT"
+        },
+        "sweetberries-effects": {
+            "side": "CLIENT"
+        },
+        "the-rcp": {
+            "side": "CLIENT"
+        },
+        "the-sound-of-rain": {
+            "side": "CLIENT"
+        },
+        "torches-reimagined": {
+            "side": "CLIENT"
+        },
+        "twilight-forest-jappa-pack": {
+            "side": "CLIENT"
+        },
+        "vanilla-sophisticated-backpacks": {
+            "side": "CLIENT"
+        },
+        "watermedia": {
+            "side": "CLIENT"
+        },
+        "entity-model-features": {
+            "side": "CLIENT"
+        },
+        "entity-texture-features-fabric": {
+            "side": "CLIENT"
+        },
+        "fix-gpu-memory-leak": {
+            "side": "CLIENT"
+        },
+        "advanced-core-info": {
+            "side": "BOTH"
+        },
+        "advanced-loot-info": {
+            "side": "BOTH"
+        },
+        "alltuttasneeds": {
+            "side": "BOTH"
+        },
+        "alltheleaks": {
+            "side": "BOTH"
+        },
+        "amendments": {
+            "side": "BOTH"
+        },
+        "appleskin": {
+            "side": "BOTH"
+        },
+        "architects-palette": {
+            "side": "BOTH"
+        },
+        "architectury-api": {
+            "side": "BOTH"
+        },
+        "artifacts": {
+            "side": "BOTH"
+        },
+        "artsandcrafts": {
+            "side": "BOTH"
+        },
+        "astikor-carts-redux": {
+            "side": "BOTH"
+        },
+        "attributefix": {
+            "side": "BOTH"
+        },
+        "autochefs-delight": {
+            "side": "BOTH"
+        },
+        "autumnity": {
+            "side": "BOTH"
+        },
+        "bclib-neoforge": {
+            "side": "BOTH"
+        },
+        "balm": {
+            "side": "BOTH"
+        },
+        "beautify-decorate": {
+            "side": "BOTH"
+        },
+        "better-advanced-tooltips": {
+            "side": "BOTH"
+        },
+        "better-archeology": {
+            "side": "BOTH"
+        },
+        "better-compatibility-checker": {
+            "side": "BOTH"
+        },
+        "better-village-neoforge": {
+            "side": "BOTH"
+        },
+        "betterend-neoforge": {
+            "side": "BOTH"
+        },
+        "betternether-neoforge": {
+            "side": "BOTH"
+        },
+        "bigger-better-end-cities": {
+            "side": "BOTH"
+        },
+        "biolith": {
+            "side": "BOTH"
+        },
+        "blockpalette-studio": {
+            "side": "BOTH"
+        },
+        "blueprint": {
+            "side": "BOTH"
+        },
+        "bookshelf": {
+            "side": "BOTH"
+        },
+        "botany-pots": {
+            "side": "BOTH"
+        },
+        "botany-trees": {
+            "side": "BOTH"
+        },
+        "bow-infinity-fix": {
+            "side": "BOTH"
+        },
+        "broom-closet": {
+            "side": "BOTH"
+        },
+        "building-gadgets": {
+            "side": "BOTH"
+        },
+        "caelus": {
+            "side": "BOTH"
+        },
+        "carrasconlib": {
+            "side": "BOTH"
+        },
+        "certain-questing-additions": {
+            "side": "BOTH"
+        },
+        "charging-gadgets": {
+            "side": "BOTH"
+        },
+        "chunk-sending-forge-fabric": {
+            "side": "BOTH"
+        },
+        "cloth-config": {
+            "side": "BOTH"
+        },
+        "clumps": {
+            "side": "BOTH"
+        },
+        "cluttered": {
+            "side": "BOTH"
+        },
+        "collective": {
+            "side": "BOTH"
+        },
+        "colorfulazaleas": {
+            "side": "BOTH"
+        },
+        "comforts": {
+            "side": "BOTH"
+        },
+        "compass-to-map-xaeros": {
+            "side": "BOTH"
+        },
+        "configured": {
+            "side": "BOTH"
+        },
+        "connectivity": {
+            "side": "BOTH"
+        },
+        "contact-love-rekindled": {
+            "side": "BOTH"
+        },
+        "contactquests": {
+            "side": "BOTH"
+        },
+        "control-freak": {
+            "side": "BOTH"
+        },
+        "corail-tombstone": {
+            "side": "BOTH"
+        },
+        "coroutil": {
+            "side": "BOTH"
+        },
+        "cosmetic-armor-reworked": {
+            "side": "BOTH"
+        },
+        "crafting-tweaks": {
+            "side": "BOTH"
+        },
+        "craterlib": {
+            "side": "BOTH"
+        },
+        "create": {
+            "side": "BOTH"
+        },
+        "copycats": {
+            "side": "BOTH"
+        },
+        "create-numismatics-create-6-0-integration": {
+            "side": "BOTH"
+        },
+        "creativecore": {
+            "side": "BOTH"
+        },
+        "creatures-and-beasts-continued": {
+            "side": "BOTH"
+        },
+        "creeper-overhaul": {
+            "side": "BOTH"
+        },
+        "critters-and-companions": {
+            "side": "BOTH"
+        },
+        "cupboard": {
+            "side": "BOTH"
+        },
+        "curios": {
+            "side": "BOTH"
+        },
+        "data-anchor": {
+            "side": "BOTH"
+        },
+        "dawn-of-time": {
+            "side": "BOTH"
+        },
+        "deck-the-fir": {
+            "side": "BOTH"
+        },
+        "decorative-blocks-reborn": {
+            "side": "BOTH"
+        },
+        "decorative-railings": {
+            "side": "BOTH"
+        },
+        "delicate-dyes": {
+            "side": "BOTH"
+        },
+        "delighto-flight": {
+            "side": "BOTH"
+        },
+        "diagonal-fences": {
+            "side": "BOTH"
+        },
+        "diagonal-walls": {
+            "side": "BOTH"
+        },
+        "diagonal-windows": {
+            "side": "BOTH"
+        },
+        "diegesis": {
+            "side": "BOTH"
+        },
+        "dis-enchanting-table": {
+            "side": "BOTH"
+        },
+        "dismount-entity": {
+            "side": "BOTH"
+        },
+        "dnt-stronghold-overhaul": {
+            "side": "BOTH"
+        },
+        "dramatic-doors": {
+            "side": "BOTH"
+        },
+        "dreamwoods": {
+            "side": "BOTH"
+        },
+        "dynamic-waters": {
+            "side": "BOTH"
+        },
+        "dynamiclantern": {
+            "side": "BOTH"
+        },
+        "easel-does-it": {
+            "side": "BOTH"
+        },
+        "easy-anvils": {
+            "side": "BOTH"
+        },
+        "easy-shulker-boxes": {
+            "side": "BOTH"
+        },
+        "easy-villagers": {
+            "side": "BOTH"
+        },
+        "eccentric-tome": {
+            "side": "BOTH"
+        },
+        "elytra-slot": {
+            "side": "BOTH"
+        },
+        "enchanted-witchcraft": {
+            "side": "BOTH"
+        },
+        "enchantment-descriptions": {
+            "side": "BOTH"
+        },
+        "end-remastered-additions": {
+            "side": "BOTH"
+        },
+        "endremastered": {
+            "side": "BOTH"
+        },
+        "enderman-overhaul": {
+            "side": "BOTH"
+        },
+        "environmental": {
+            "side": "BOTH"
+        },
+        "epic-structures-jungle-temples": {
+            "side": "BOTH"
+        },
+        "epic-structures-witch-huts": {
+            "side": "BOTH"
+        },
+        "esquisse-mod": {
+            "side": "BOTH"
+        },
+        "explorers-compass": {
+            "side": "BOTH"
+        },
+        "exposure": {
+            "side": "BOTH"
+        },
+        "exposure-polaroid": {
+            "side": "BOTH"
+        },
+        "extralib": {
+            "side": "BOTH"
+        },
+        "extraquests": {
+            "side": "BOTH"
+        },
+        "extreme-sound-muffler": {
+            "side": "BOTH"
+        },
+        "ftb-backups-2": {
+            "side": "BOTH"
+        },
+        "ftb-chunks-forge": {
+            "side": "BOTH"
+        },
+        "ftbxaerocompat": {
+            "side": "BOTH"
+        },
+        "ftb-essentials": {
+            "side": "BOTH"
+        },
+        "ftb-filter-system": {
+            "side": "BOTH"
+        },
+        "ftb-library-forge": {
+            "side": "BOTH"
+        },
+        "ftb-obsidian": {
+            "side": "BOTH"
+        },
+        "quest-enhance": {
+            "side": "BOTH"
+        },
+        "ftb-quests-forge": {
+            "side": "BOTH"
+        },
+        "ftb-ranks-forge": {
+            "side": "BOTH"
+        },
+        "ftb-teams-forge": {
+            "side": "BOTH"
+        },
+        "ftb-ultimine-forge": {
+            "side": "BOTH"
+        },
+        "ftb-xmod-compat": {
+            "side": "BOTH"
+        },
+        "fairylights": {
+            "side": "BOTH"
+        },
+        "falling-tree": {
+            "side": "BOTH"
+        },
+        "fancymenu": {
+            "side": "BOTH"
+        },
+        "fantasy-armor": {
+            "side": "BOTH"
+        },
+        "fantasy-mounts": {
+            "side": "BOTH"
+        },
+        "farmers-delight": {
+            "side": "BOTH"
+        },
+        "farming-for-blockheads": {
+            "side": "BOTH"
+        },
+        "fast-item-frames": {
+            "side": "BOTH"
+        },
+        "fast-leaf-decay": {
+            "side": "BOTH"
+        },
+        "zfastnoise": {
+            "side": "BOTH"
+        },
+        "ferritecore": {
+            "side": "BOTH"
+        },
+        "field-guide": {
+            "side": "BOTH"
+        },
+        "findme": {
+            "side": "BOTH"
+        },
+        "fintastic": {
+            "side": "BOTH"
+        },
+        "flight-affinity": {
+            "side": "BOTH"
+        },
+        "fragmentum-neoforge": {
+            "side": "BOTH"
+        },
+        "framedblocks": {
+            "side": "BOTH"
+        },
+        "framework": {
+            "side": "BOTH"
+        },
+        "functional-storage": {
+            "side": "BOTH"
+        },
+        "fzzy-config": {
+            "side": "BOTH"
+        },
+        "geckolib": {
+            "side": "BOTH"
+        },
+        "ghost": {
+            "side": "BOTH"
+        },
+        "gilded-sherds": {
+            "side": "BOTH"
+        },
+        "glassential-renewed": {
+            "side": "BOTH"
+        },
+        "goblin-traders": {
+            "side": "BOTH"
+        },
+        "hpslib": {
+            "side": "BOTH"
+        },
+        "handcrafted": {
+            "side": "BOTH"
+        },
+        "heads": {
+            "side": "BOTH"
+        },
+        "hearth-and-harvest": {
+            "side": "BOTH"
+        },
+        "heartstone": {
+            "side": "BOTH"
+        },
+        "hexalia": {
+            "side": "BOTH"
+        },
+        "hexerei": {
+            "side": "BOTH"
+        },
+        "hollowmarch": {
+            "side": "BOTH"
+        },
+        "iceberg": {
+            "side": "BOTH"
+        },
+        "icys-better-horses": {
+            "side": "BOTH"
+        },
+        "illager-structures": {
+            "side": "BOTH"
+        },
+        "immersive-furniture": {
+            "side": "BOTH"
+        },
+        "in-control": {
+            "side": "BOTH"
+        },
+        "inventory-essentials": {
+            "side": "BOTH"
+        },
+        "inventory-sorter": {
+            "side": "BOTH"
+        },
+        "jei-worldgen": {
+            "side": "BOTH"
+        },
+        "jade": {
+            "side": "BOTH"
+        },
+        "jinxedlib": {
+            "side": "BOTH"
+        },
+        "joy-of-painting-neo": {
+            "side": "BOTH"
+        },
+        "just-enough-archaeology": {
+            "side": "BOTH"
+        },
+        "just-enough-effect-descriptions-jeed": {
+            "side": "BOTH"
+        },
+        "jei": {
+            "side": "BOTH"
+        },
+        "konkrete": {
+            "side": "BOTH"
+        },
+        "kotlin-for-forge": {
+            "side": "BOTH"
+        },
+        "krypton-fnp": {
+            "side": "BOTH"
+        },
+        "kubejs": {
+            "side": "BOTH"
+        },
+        "kubejs-create": {
+            "side": "BOTH"
+        },
+        "kubejs-delight": {
+            "side": "BOTH"
+        },
+        "large-meals": {
+            "side": "BOTH"
+        },
+        "library-ferret-neoforge": {
+            "side": "BOTH"
+        },
+        "spiral-tower-villages": {
+            "side": "BOTH"
+        },
+        "lithium": {
+            "side": "BOTH"
+        },
+        "lithostitched": {
+            "side": "BOTH"
+        },
+        "little-joys": {
+            "side": "BOTH"
+        },
+        "vanilla-livestock": {
+            "side": "BOTH",
+            "redistributable": true
+        },
+        "lmft": {
+            "side": "BOTH"
+        },
+        "log-begone": {
+            "side": "BOTH"
+        },
+        "longwings": {
+            "side": "BOTH"
+        },
+        "loot-integrations": {
+            "side": "BOTH"
+        },
+        "lootjs": {
+            "side": "BOTH"
+        },
+        "lootr": {
+            "side": "BOTH"
+        },
+        "lost-ocean-colosseum-runes": {
+            "side": "BOTH"
+        },
+        "lost-ocean-whale": {
+            "side": "BOTH"
+        },
+        "luckys-wardrobe": {
+            "side": "BOTH"
+        },
+        "luggage": {
+            "side": "BOTH"
+        },
+        "moogs-end-structures": {
+            "side": "BOTH"
+        },
+        "mgns-witch-hat": {
+            "side": "BOTH"
+        },
+        "mns-moogs-nether-structures": {
+            "side": "BOTH"
+        },
+        "mss-moogs-soaring-structures": {
+            "side": "BOTH"
+        },
+        "mtr-moogs-temples-reimagined": {
+            "side": "BOTH"
+        },
+        "moogs-voyager-structures": {
+            "side": "BOTH"
+        },
+        "mvsi-moogs-voyager-structures-integrated": {
+            "side": "BOTH"
+        },
+        "macaws-fences-and-walls": {
+            "side": "BOTH"
+        },
+        "macaws-windows": {
+            "side": "BOTH"
+        },
+        "max-health-fix": {
+            "side": "BOTH"
+        },
+        "melody": {
+            "side": "BOTH"
+        },
+        "mermod-neoforge": {
+            "side": "BOTH"
+        },
+        "mezzconfig": {
+            "side": "BOTH"
+        },
+        "midnight-thoughts": {
+            "side": "BOTH"
+        },
+        "midnightlib": {
+            "side": "BOTH"
+        },
+        "moderately-enough-effect-descriptions-meed": {
+            "side": "BOTH"
+        },
+        "modern-apple-cows": {
+            "side": "BOTH"
+        },
+        "modernfix": {
+            "side": "BOTH"
+        },
+        "modonomicon": {
+            "side": "BOTH"
+        },
+        "modopedia": {
+            "side": "BOTH"
+        },
+        "monolib": {
+            "side": "BOTH"
+        },
+        "moogs-structure-lib": {
+            "side": "BOTH"
+        },
+        "selene": {
+            "side": "BOTH"
+        },
+        "more-quest-types": {
+            "side": "BOTH"
+        },
+        "more-sniffer-flowers": {
+            "side": "BOTH"
+        },
+        "more-villagers": {
+            "side": "BOTH"
+        },
+        "mowzies-mobs": {
+            "side": "BOTH"
+        },
+        "music-maker-mod": {
+            "side": "BOTH"
+        },
+        "my-nethers-delight": {
+            "side": "BOTH"
+        },
+        "mystics-biomes": {
+            "side": "BOTH"
+        },
+        "natures-compass": {
+            "side": "BOTH"
+        },
+        "neo-bee-fix": {
+            "side": "BOTH"
+        },
+        "nether-depths-upgrade": {
+            "side": "BOTH"
+        },
+        "nightlights": {
+            "side": "BOTH"
+        },
+        "notenoughrecipebook": {
+            "side": "BOTH"
+        },
+        "observable": {
+            "side": "BOTH"
+        },
+        "oh-my-sherd": {
+            "side": "BOTH"
+        },
+        "oelib": {
+            "side": "BOTH"
+        },
+        "packet-fixer": {
+            "side": "BOTH"
+        },
+        "patchouli": {
+            "side": "BOTH"
+        },
+        "personality": {
+            "side": "BOTH"
+        },
+        "pipez": {
+            "side": "BOTH"
+        },
+        "pipez-lag-fix": {
+            "side": "BOTH"
+        },
+        "platform": {
+            "side": "BOTH"
+        },
+        "player-interaction": {
+            "side": "BOTH"
+        },
+        "player-statues": {
+            "side": "BOTH"
+        },
+        "plushie-buddies": {
+            "side": "BOTH"
+        },
+        "polylib": {
+            "side": "BOTH"
+        },
+        "polymorph": {
+            "side": "BOTH"
+        },
+        "rs-polymorph": {
+            "side": "BOTH"
+        },
+        "portfolio": {
+            "side": "BOTH"
+        },
+        "prickle": {
+            "side": "BOTH"
+        },
+        "probejs": {
+            "side": "BOTH"
+        },
+        "pull-it": {
+            "side": "BOTH"
+        },
+        "puzzles-lib": {
+            "side": "BOTH"
+        },
+        "quark": {
+            "side": "BOTH"
+        },
+        "questsvisual": {
+            "side": "BOTH"
+        },
+        "rsinfinitybooster": {
+            "side": "BOTH"
+        },
+        "random-mob-sizes": {
+            "side": "BOTH"
+        },
+        "re-animal": {
+            "side": "BOTH"
+        },
+        "recipe-essentials-forge-fabric": {
+            "side": "BOTH"
+        },
+        "redomesticate": {
+            "side": "BOTH"
+        },
+        "refined-delight": {
+            "side": "BOTH"
+        },
+        "refined-schematics": {
+            "side": "BOTH"
+        },
+        "refined-storage": {
+            "side": "BOTH"
+        },
+        "refined-storage-curios-integration": {
+            "side": "BOTH"
+        },
+        "refined-storage-jei-integration": {
+            "side": "BOTH"
+        },
+        "refined-storage-quartz-arsenal": {
+            "side": "BOTH"
+        },
+        "regions-unexplored": {
+            "side": "BOTH"
+        },
+        "reliable-replacer": {
+            "side": "BOTH"
+        },
+        "relics-mod": {
+            "side": "BOTH"
+        },
+        "reliquary-reincarnations": {
+            "side": "BOTH"
+        },
+        "resourceful-config": {
+            "side": "BOTH"
+        },
+        "resourceful-lib": {
+            "side": "BOTH"
+        },
+        "respawning-structures-forge-fabric": {
+            "side": "BOTH"
+        },
+        "rhino": {
+            "side": "BOTH"
+        },
+        "ribbits": {
+            "side": "BOTH"
+        },
+        "ring-of-teleport": {
+            "side": "BOTH"
+        },
+        "roots": {
+            "side": "BOTH"
+        },
+        "runiclib": {
+            "side": "BOTH"
+        },
+        "scaffolding-drops-nearby": {
+            "side": "BOTH"
+        },
+        "scholar": {
+            "side": "BOTH"
+        },
+        "serene-shrubbery": {
+            "side": "BOTH"
+        },
+        "servercore": {
+            "side": "BOTH"
+        },
+        "serverpress": {
+            "side": "BOTH"
+        },
+        "shatterbyte-lib": {
+            "side": "BOTH"
+        },
+        "snuffles": {
+            "side": "BOTH"
+        },
+        "sooty-chimneys": {
+            "side": "BOTH"
+        },
+        "sophisticated-backpacks": {
+            "side": "BOTH"
+        },
+        "sophisticated-backpacks-rs-bridge-quick-deposit": {
+            "side": "BOTH"
+        },
+        "sophisticated-core": {
+            "side": "BOTH"
+        },
+        "sophisticated-storage": {
+            "side": "BOTH"
+        },
+        "soulhome": {
+            "side": "BOTH"
+        },
+        "sound-physics-remastered": {
+            "side": "BOTH"
+        },
+        "spice-of-life-onion": {
+            "side": "BOTH"
+        },
+        "spyglass-improvements": {
+            "side": "BOTH"
+        },
+        "starcatcher": {
+            "side": "BOTH"
+        },
+        "starcatchers-delight": {
+            "side": "BOTH"
+        },
+        "stateobserver": {
+            "side": "BOTH"
+        },
+        "structure-credits": {
+            "side": "BOTH"
+        },
+        "structurify": {
+            "side": "BOTH"
+        },
+        "supermartijn642s-config-lib": {
+            "side": "BOTH"
+        },
+        "supermartijn642s-core-lib": {
+            "side": "BOTH"
+        },
+        "supplementaries": {
+            "side": "BOTH"
+        },
+        "suspicious-structures": {
+            "side": "BOTH"
+        },
+        "sussy-sniffers": {
+            "side": "BOTH"
+        },
+        "tarotcards-remastered": {
+            "side": "BOTH"
+        },
+        "terrablender-neoforge": {
+            "side": "BOTH"
+        },
+        "thaumon": {
+            "side": "BOTH"
+        },
+        "the-bumblezone-forge": {
+            "side": "BOTH"
+        },
+        "the-twilight-forest": {
+            "side": "BOTH"
+        },
+        "theobsidianboat": {
+            "side": "BOTH"
+        },
+        "time-in-a-bottle": {
+            "side": "BOTH"
+        },
+        "time-in-a-bottle-curio-support": {
+            "side": "BOTH"
+        },
+        "tiny-takeover-backport": {
+            "side": "BOTH"
+        },
+        "tips": {
+            "side": "BOTH"
+        },
+        "titanium": {
+            "side": "BOTH"
+        },
+        "torchmaster": {
+            "side": "BOTH"
+        },
+        "trail-tales-delight": {
+            "side": "BOTH"
+        },
+        "trails-and-tales": {
+            "side": "BOTH"
+        },
+        "trash-cans": {
+            "side": "BOTH"
+        },
+        "trashslot": {
+            "side": "BOTH"
+        },
+        "traveler-tool-belt": {
+            "side": "BOTH"
+        },
+        "trek-mod": {
+            "side": "BOTH"
+        },
+        "trenzalore": {
+            "side": "BOTH"
+        },
+        "twi-light-exposed": {
+            "side": "BOTH"
+        },
+        "tw-resurrection": {
+            "side": "BOTH"
+        },
+        "twilight-forest-final-boss-remake": {
+            "side": "BOTH"
+        },
+        "twilight-forest-the-lost-blocks": {
+            "side": "BOTH"
+        },
+        "twilight-treehouses": {
+            "side": "BOTH"
+        },
+        "twilights-flavors-delight": {
+            "side": "BOTH"
+        },
+        "underground-rivers": {
+            "side": "BOTH"
+        },
+        "universal-grid": {
+            "side": "BOTH"
+        },
+        "useful-slime": {
+            "side": "BOTH"
+        },
+        "utilitarian": {
+            "side": "BOTH"
+        },
+        "vanillabackport": {
+            "side": "BOTH"
+        },
+        "vanillaplus-enchants": {
+            "side": "BOTH"
+        },
+        "via-romana": {
+            "side": "BOTH"
+        },
+        "villager-names": {
+            "side": "BOTH"
+        },
+        "visual-workbench": {
+            "side": "BOTH"
+        },
+        "vortylib": {
+            "side": "BOTH"
+        },
+        "wits": {
+            "side": "BOTH"
+        },
+        "waystones": {
+            "side": "BOTH"
+        },
+        "weavers-paradise": {
+            "side": "BOTH"
+        },
+        "wetland-whimsy": {
+            "side": "BOTH"
+        },
+        "what-are-they-up-to": {
+            "side": "BOTH"
+        },
+        "whimsy-deco": {
+            "side": "BOTH"
+        },
+        "worldweaver-neoforge": {
+            "side": "BOTH"
+        },
+        "wunderlib-neoforge": {
+            "side": "BOTH"
+        },
+        "xaeros-minimap": {
+            "side": "BOTH"
+        },
+        "xaeros-world-map": {
+            "side": "BOTH"
+        },
+        "yungs-api-neoforge": {
+            "side": "BOTH"
+        },
+        "yungs-better-dungeons-neoforge": {
+            "side": "BOTH"
+        },
+        "yungs-better-mineshafts-neoforge": {
+            "side": "BOTH"
+        },
+        "yacl": {
+            "side": "BOTH"
+        },
+        "yukamis-sophisticated-backpack-tab": {
+            "side": "BOTH"
+        },
+        "yung-structures-addon-for-loot-integrations": {
+            "side": "BOTH"
+        },
+        "zeta": {
+            "side": "BOTH"
+        },
+        "lets-do-bakery-farm-charm-compat": {
+            "side": "BOTH"
+        },
+        "lets-do-farm-charm": {
+            "side": "BOTH"
+        },
+        "lets-do-foundation": {
+            "side": "BOTH"
+        },
+        "lets-do-furniture": {
+            "side": "BOTH"
+        },
+        "lets-do-herbal-brews": {
+            "side": "BOTH"
+        },
+        "lets-do-meadow": {
+            "side": "BOTH"
+        },
+        "qraftyfied": {
+            "side": "BOTH"
+        },
+        "spark": {
+            "side": "BOTH"
+        },
+        "wds-selling-bin": {
+            "side": "BOTH"
+        }
+    }
 }
