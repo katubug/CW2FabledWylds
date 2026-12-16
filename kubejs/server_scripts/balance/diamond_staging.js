@@ -20,8 +20,10 @@
  * Fails open if the advancement is not found on the server.
  * Used only in loggedIn sync — not in the hot loot path.
  */
+const $DiamondStageResLoc = Java.loadClass('net.minecraft.resources.ResourceLocation')
+
 const hasAdvancement = (player, advId) => {
-    const holder = player.server.getAdvancements().get(ResourceLocation.parse(advId))
+    const holder = player.server.getAdvancements().get($DiamondStageResLoc.parse(advId))
     if (!holder) return true
     return player.getAdvancements().getOrStartProgress(holder).isDone()
 }
