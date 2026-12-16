@@ -2,10 +2,11 @@
 // Item list is defined in startup_scripts/nuked_items.js
 
 RecipeViewerEvents.removeEntriesCompletely('item', event => {
-    for (const item of global.NUKED_ITEMS) {
-        event.remove(item)
+    // one missing id kills the whole loop, so skip + log
+    const hide = id => {
+        if (Item.exists(id)) event.remove(id)
+        else console.warn(`jei_nuke: ${id} doesn't exist, skipping`)
     }
-    for (const item of global.HIDDEN_VARIANTS) {
-        event.remove(item)
-    }
+    global.NUKED_ITEMS.forEach(hide)
+    global.HIDDEN_VARIANTS.forEach(hide)
 })
