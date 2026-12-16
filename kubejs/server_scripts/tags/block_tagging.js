@@ -1,4 +1,8 @@
 ServerEvents.tags('block', event => {
+
+	//pancakes
+	    event.add('fabled_wylds:pancakes', 'autumnity:pancake', 'delighto_flight:cloud_berry_pancake_tower', 'farm_and_charm:oat_pancake_block', 'supplementaries:pancake')
+
 	//Hot Blocks
 	let hotBlocks = [
 		'glassential:glass_lava_lamp_tinted',
@@ -69,4 +73,11 @@ ServerEvents.tags('block', event => {
 	event.add('fieldguide:multiblock_scan',
 		'wetland_whimsy:aria_mushroom_block'
 	)
+
+	// hen nests were snapping diagonal fences
+	event.add('diagonalblocks:never_blocks_diagonal_connections', [
+		'livestock:twig_nest',
+		'livestock:farm_nest',
+		'livestock:parrot_nest'
+	])
 })

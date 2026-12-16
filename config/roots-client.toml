@@ -37,3 +37,7 @@
 	show_delete_in_game_message = true
 	#if true, the most recent 'eligible block' for interaction (view recipes or clear container) will be visually highlighted
 	highlight_last_block = true
+
+[toasts]
+	#if true, the first time a specific item which has an associated keybind is crafted or acquired, a toast will inform the player of the key binding
+	show_acquired_item_key_binds = true

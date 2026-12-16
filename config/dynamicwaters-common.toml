@@ -73,7 +73,7 @@
 	#rivers, in rapids and at the foot of the falls. 0 = none.
 	# Default: 100
 	# Range: 0 ~ 300
-	riverFoamAmount = 100
+	riverFoamAmount = 50
 	#Spray on the rivers: a mist at the foot of every waterfall, faint spray off a bank the
 	#current runs into, and where foam is dashed against a bank or goes over the lip of a fall.
 	enableRiverMist = true
@@ -81,7 +81,7 @@
 	#off the banks. 0 = none.
 	# Default: 100
 	# Range: 0 ~ 300
-	riverMistAmount = 100
+	riverMistAmount = 50
 	#The faint spray off a bank where the current runs into it, and where foam is dashed against
 	#it. Off = the mist only at the falls.
 	riverBankSpray = true

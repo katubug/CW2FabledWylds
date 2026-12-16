@@ -1,4 +1,4 @@
-// nuked items that still sneak in (structure jars etc) get swapped for the real one (FB-036)
+// nuked items that still sneak in (structure jars etc) get swapped for the real one
 // add more pairs here. unmapped nuked items are left alone
 const NUKED_SWAPS = {
 	'hexerei:mandrake_root': 'hexalia:mandrake',

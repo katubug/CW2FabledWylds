@@ -34,11 +34,11 @@
 		#Horizontal feeding trough search radius in loaded chunks.
 		# Default: 32
 		# Range: 1 ~ 128
-		foodSearchRadius = 32
+		foodSearchRadius = 16
 		#Horizontal water trough search radius in loaded chunks.
 		# Default: 32
 		# Range: 1 ~ 128
-		waterSearchRadius = 32
+		waterSearchRadius = 16
 		#Maximum vertical distance. Zero searches only at the animal's block height.
 		# Default: 3
 		# Range: 0 ~ 16
@@ -58,24 +58,24 @@
 		useVanillaBreeding = false
 		#Require both parents to have eaten by hand for manual Livestock breeding.
 		#Automatic breeding and species-specific horse and polar bear food rules are separate.
-		requireHandFeedToBreed = false
+		requireHandFeedToBreed = true
 		#Double natural growth time for farm offspring, including sheltered chicks.
 		#About 40 loaded minutes by default. False restores vanilla speed. Feeding boosts and adult cooldowns are unchanged.
-		doubleJuvenileGrowthTime = true
+		doubleJuvenileGrowthTime = false
 		#Require both parents to have eaten from a player or trough for automatic breeding.
 		onlyFarmFedAnimalsBreed = true
 		#Chance per automatic mating check. Set to 0 to disable automatic breeding.
 		# Default: 25
 		# Range: 0 ~ 100
-		naturalBreedChancePercent = 25
+		naturalBreedChancePercent = 0
 		#Base pregnancy duration in loaded ticks.
 		# Default: 6000
 		# Range: 200 ~ 240000
-		gestationTime = 6000
+		gestationTime = 2400
 		#Recovery after delivery in loaded ticks.
 		# Default: 6000
 		# Range: 200 ~ 240000
-		recoveryTime = 6000
+		recoveryTime = 2400
 		#Pregnancy speed as a percentage while fed, hydrated and comfortable.
 		# Default: 125
 		# Range: 100 ~ 200
@@ -101,7 +101,7 @@
 		enableSleep = true
 
 	[mechanics.quality]
-		enableAnimalQuality = true
+		enableAnimalQuality = false
 		#Ticks of excellent care to reach maximum animal quality.
 		# Default: 36000
 		# Range: 1200 ~ 240000
@@ -117,7 +117,7 @@
 		enableRabbits = true
 		enableGoats = true
 		#Enable Livestock care for horses, donkeys and mules.
-		enableHorses = true
+		enableHorses = false
 		#Enable Livestock care for llamas, including trader llamas.
 		enableLlamas = true
 
@@ -255,13 +255,13 @@
 	[animals.milk]
 		# Default: 6000
 		# Range: 200 ~ 240000
-		milkInterval = 6000
+		milkInterval = 1200
 		# Default: 3600
 		# Range: 200 ~ 240000
-		milkCaredInterval = 3600
+		milkCaredInterval = 600
 		# Default: 2400
 		# Range: 200 ~ 240000
-		milkPostpartumInterval = 2400
+		milkPostpartumInterval = 200
 		# Default: 3
 		# Range: 1 ~ 30
 		milkPostpartumDays = 3
@@ -282,7 +282,7 @@
 
 [support]
 	#Give each player the Patchouli handbook once when they join.
-	giveStarterGuideBook = true
+	giveStarterGuideBook = false
 	#Hide Jade's vanilla egg timer on chickens managed by Livestock breeding.
 	hideJadeChickenEgg = true
 	#Default profiles for external animals. World profiles override these settings.
@@ -290,7 +290,7 @@
 
 	[support.compatibility]
 		#Bridge animal progress and product tiers to Quality Food when installed.
-		qualityFood = true
+		qualityFood = false
 		#Show Livestock tooltips in Jade.
 		jade = true
 		#Enable the Patchouli handbook. Existing book items remain registered.

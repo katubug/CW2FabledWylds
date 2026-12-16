@@ -2671,6 +2671,53 @@
 			y: 3.75d
 		}
 		{
+			dependencies: ["6BE389D26249D046"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "647586613ED6570E"
+			preset: "progression"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				hide_contents: false
+				id: "48B0AFB3F59901A1"
+				is_ender: false
+				is_team_reward: false
+				item: {
+					count: 1
+					id: "enchanted:tear_of_the_goddess"
+				}
+				target_addressee: "Katu Starshine"
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel"
+			}]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "2D18BC25A794F5D0"
+				type: "checkmark"
+			}]
+			x: 14.0d
+			y: 3.75d
+		}
+		{
 			dependencies: ["4655801A35B3BAB2"]
 			extraquests_calendar: {
 				active_quests: 3
@@ -3082,7 +3129,7 @@
 					timer_start: "FIRST_PROGRESS"
 				}
 				id: "46AFA71E46B58AA3"
-				item: { count: 1, id: "roots:golden_knife" }
+				item: { count: 1, id: "farmersdelight:golden_knife" }
 				type: "item"
 			}]
 			x: -3.0d
@@ -3722,7 +3769,7 @@
 						timer_start: "FIRST_PROGRESS"
 					}
 					id: "7635AEBE3DA4B908"
-					item: { count: 1, id: "roots:primal_grove_stone" }
+					item: { count: 1, id: "roots:animate_grove_stone" }
 					type: "item"
 				}
 				{
@@ -3738,7 +3785,7 @@
 						timer_start: "FIRST_PROGRESS"
 					}
 					id: "060C5DA2AE9AC5AE"
-					item: { count: 1, id: "roots:fairy_grove_stone" }
+					item: { count: 1, id: "roots:unity_grove_stone" }
 					type: "item"
 				}
 				{

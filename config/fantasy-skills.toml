@@ -1,7 +1,7 @@
 #The format of this file. The mod keeps it up to date, carrying your settings over when an update renames or moves one. Leave it as it is.
-# Default: 3
+# Default: 4
 # Range: > 1
-configVersion = 3
+configVersion = 4
 
 #Every skill of every mount. Each dial in this file multiplies what a skill adds (its stat raises and ability bonuses): 1.0 = as shipped, 0.5 = half as strong, 2.0 = twice, 0 = nothing. A skill's strength is this dial times its mount's allSkills times its own dial. Skill costs, ranks and unlock levels are set in data packs (fantasy_skill_tree); skill points per level and the level cap are in fantasy-balance.toml.
 [global]
@@ -56,6 +56,16 @@ configVersion = 3
 	# Default: 1.0
 	# Range: 0.0 ~ 10.0
 	radiant_horn = 1.0
+	#Radiant Burst: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 5). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 5.0
+	# Range: 0.05 ~ 60.0
+	moonDustHoldSeconds = 5.0
+	#Radiant Burst: how long its crowd control lasts on a creature, in seconds, with every skill that lengthens it (as shipped: 10). A mount part-way through those skills holds part-way between.
+	# Default: 10.0
+	# Range: 0.05 ~ 60.0
+	moonDustMaxHoldSeconds = 10.0
+	#Radiant Burst: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	moonDustHoldsPlayers = true
 
 #The Polar Bear's skills (skill tree fantasy:polar_bear). These only grant or reshape an ability, so they have no dial: Crushing Weight, Floe Leaper, Glacier Stride, Rime Breath.
 [polar_bear]
@@ -103,6 +113,18 @@ configVersion = 3
 	# Default: 1.0
 	# Range: 0.0 ~ 10.0
 	arctic_roar = 1.0
+	#Rime Breath: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 4). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 4.0
+	# Range: 0.05 ~ 60.0
+	frostBreathHoldSeconds = 4.0
+	#Rime Breath: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	frostBreathHoldsPlayers = true
+	#Arctic Roar: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 6). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 6.0
+	# Range: 0.05 ~ 60.0
+	roarHoldSeconds = 6.0
+	#Arctic Roar: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	roarHoldsPlayers = true
 
 #The Doom Horse's skills (skill tree fantasy:doom_horse). These only grant or reshape an ability, so they have no dial: Wildfire, Cinder Stride, Doomsday Gallop, Soul Wail.
 [doom_horse]
@@ -150,6 +172,16 @@ configVersion = 3
 	# Default: 1.0
 	# Range: 0.0 ~ 10.0
 	soul_harvest = 1.0
+	#Dread Neigh: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 4). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 4.0
+	# Range: 0.05 ~ 60.0
+	fearHoldSeconds = 4.0
+	#Dread Neigh: how long its crowd control lasts on a creature, in seconds, with every skill that lengthens it (as shipped: 7). A mount part-way through those skills holds part-way between.
+	# Default: 7.0
+	# Range: 0.05 ~ 60.0
+	fearMaxHoldSeconds = 7.0
+	#Dread Neigh: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	fearHoldsPlayers = true
 
 #The Pegasus's skills (skill tree fantasy:pegasus). These only grant or reshape an ability, so they have no dial: Thunderhead, Cyclone.
 [pegasus]
@@ -209,6 +241,24 @@ configVersion = 3
 	# Default: 1.0
 	# Range: 0.0 ~ 10.0
 	tailwind_bond = 1.0
+	#Wind Gust: how long its crowd control lasts on a creature, in seconds, with every skill that lengthens it (as shipped: 3). A mount part-way through those skills holds part-way between.
+	# Default: 3.0
+	# Range: 0.05 ~ 60.0
+	windGustMaxHoldSeconds = 3.0
+	#Wind Gust: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	windGustHoldsPlayers = true
+	#Starfall Dive: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 2). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 2.0
+	# Range: 0.05 ~ 60.0
+	diveStrikeHoldSeconds = 2.0
+	#Starfall Dive: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	diveStrikeHoldsPlayers = true
+	#Cyclone: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 4). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 4.0
+	# Range: 0.05 ~ 60.0
+	maelstromHoldSeconds = 4.0
+	#Cyclone: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	maelstromHoldsPlayers = true
 
 #The Pack Llama's skills (skill tree fantasy:pack_llama). These only grant or reshape an ability, so they have no dial: Double Barrel, Spit Storm, Crag Hopper.
 [pack_llama]
@@ -275,11 +325,11 @@ configVersion = 3
 	# Default: 1.0
 	# Range: 0.0 ~ 10.0
 	eight_eyes = 1.0
-	#Thick Silk: Web Shot root ticks +20% per rank (2 ranks, 1 point each)
+	#Thick Silk: Web Shot root ticks +30% per rank (2 ranks, 1 point each)
 	# Default: 1.0
 	# Range: 0.0 ~ 10.0
 	thick_silk = 1.0
-	#Wide Web: Web Shot half angle +10%, range +12% per rank (2 ranks, 1 point each)
+	#Wide Web: Web Shot half angle +10%, range +10% per rank (2 ranks, 1 point each)
 	# Default: 1.0
 	# Range: 0.0 ~ 10.0
 	wide_web = 1.0
@@ -327,6 +377,16 @@ configVersion = 3
 	# Default: 1.0
 	# Range: 0.0 ~ 10.0
 	lurker = 1.0
+	#Web Shot: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 3). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 3.0
+	# Range: 0.05 ~ 60.0
+	webShotHoldSeconds = 3.0
+	#Web Shot: how long its crowd control lasts on a creature, in seconds, with every skill that lengthens it (as shipped: 8). A mount part-way through those skills holds part-way between.
+	# Default: 8.0
+	# Range: 0.05 ~ 60.0
+	webShotMaxHoldSeconds = 8.0
+	#Web Shot: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	webShotHoldsPlayers = true
 
 #The Reindeer's skills (skill tree fantasy:reindeer). These only grant or reshape an ability, so they have no dial: Early Frost, Midnight Run, Hoarfrost, Antler Charge, King of the Herd, Lead Reindeer.
 [reindeer]
@@ -437,6 +497,22 @@ configVersion = 3
 	# Default: 1.0
 	# Range: 0.0 ~ 10.0
 	living_fortress = 1.0
+	#Stomp: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 3). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 3.0
+	# Range: 0.05 ~ 60.0
+	stompHoldSeconds = 3.0
+	#Stomp: how long its crowd control lasts on a creature, in seconds, with every skill that lengthens it (as shipped: 6.5). A mount part-way through those skills holds part-way between.
+	# Default: 6.5
+	# Range: 0.05 ~ 60.0
+	stompMaxHoldSeconds = 6.5
+	#Stomp: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	stompHoldsPlayers = true
+	#War Trumpet: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 4). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 4.0
+	# Range: 0.05 ~ 60.0
+	roarHoldSeconds = 4.0
+	#War Trumpet: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	roarHoldsPlayers = true
 
 #The Dragon Turtle's skills (skill tree fantasy:dragon_turtle). These only grant or reshape an ability, so they have no dial: Abyssal Sight, Wave Rider, Tsunami, Living Island.
 [dragon_turtle]
@@ -488,6 +564,16 @@ configVersion = 3
 	# Default: 1.0
 	# Range: 0.0 ~ 10.0
 	world_turtle = 1.0
+	#Tidal Whirlpool: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 4). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 4.0
+	# Range: 0.05 ~ 60.0
+	maelstromHoldSeconds = 4.0
+	#Tidal Whirlpool: how long its crowd control lasts on a creature, in seconds, with every skill that lengthens it (as shipped: 6). A mount part-way through those skills holds part-way between.
+	# Default: 6.0
+	# Range: 0.05 ~ 60.0
+	maelstromMaxHoldSeconds = 6.0
+	#Tidal Whirlpool: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	maelstromHoldsPlayers = true
 
 #The Frost Sabrecat's skills (skill tree fantasy:frost_sabrecat). These only grant or reshape an ability, so they have no dial: Bounding Stride, Glacier Paws.
 [frost_sabrecat]
@@ -551,6 +637,18 @@ configVersion = 3
 	# Default: 1.0
 	# Range: 0.0 ~ 10.0
 	frozen_fury = 1.0
+	#Frost Pounce: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 3). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 3.0
+	# Range: 0.05 ~ 60.0
+	pounceHoldSeconds = 3.0
+	#Frost Pounce: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	pounceHoldsPlayers = true
+	#Rime Breath: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 4). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 4.0
+	# Range: 0.05 ~ 60.0
+	frostBreathHoldSeconds = 4.0
+	#Rime Breath: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	frostBreathHoldsPlayers = true
 
 #The Phoenix's skills (skill tree fantasy:phoenix). These only grant or reshape an ability, so they have no dial: Beacon Plumage, Ash Shield, Warm Updraft.
 [phoenix]
@@ -602,6 +700,12 @@ configVersion = 3
 	# Default: 1.0
 	# Range: 0.0 ~ 10.0
 	eternal_wings = 1.0
+	#Sunfire Breath: how long its crowd control lasts on a creature, in seconds, with every skill that lengthens it (as shipped: 5). A mount part-way through those skills holds part-way between.
+	# Default: 5.0
+	# Range: 0.05 ~ 60.0
+	fireBreathMaxHoldSeconds = 5.0
+	#Sunfire Breath: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	fireBreathHoldsPlayers = true
 
 #The Crystal Stag's skills (skill tree fantasy:crystal_stag). These only grant or reshape an ability, so they have no dial: Deep Crystal, Prism Step, Stair of Stars, Prism Nova.
 [crystal_stag]
@@ -657,6 +761,26 @@ configVersion = 3
 	# Default: 1.0
 	# Range: 0.0 ~ 10.0
 	living_geode = 1.0
+	#Crystallize: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 4). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 4.0
+	# Range: 0.05 ~ 60.0
+	stoneGazeHoldSeconds = 4.0
+	#Crystallize: how long its crowd control lasts on a creature, in seconds, with every skill that lengthens it (as shipped: 5). A mount part-way through those skills holds part-way between.
+	# Default: 5.0
+	# Range: 0.05 ~ 60.0
+	stoneGazeMaxHoldSeconds = 5.0
+	#Crystallize: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	stoneGazeHoldsPlayers = true
+	#Prismatic Burst: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 4). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 4.0
+	# Range: 0.05 ~ 60.0
+	moonDustHoldSeconds = 4.0
+	#Prismatic Burst: how long its crowd control lasts on a creature, in seconds, with every skill that lengthens it (as shipped: 6). A mount part-way through those skills holds part-way between.
+	# Default: 6.0
+	# Range: 0.05 ~ 60.0
+	moonDustMaxHoldSeconds = 6.0
+	#Prismatic Burst: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	moonDustHoldsPlayers = true
 
 #The Griffin's skills (skill tree fantasy:griffin). These only grant or reshape an ability, so they have no dial: Stoop, Skyward Tempest.
 [griffin]
@@ -712,6 +836,30 @@ configVersion = 3
 	# Default: 1.0
 	# Range: 0.0 ~ 10.0
 	lord_of_beasts = 1.0
+	#Talon Snatch: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 3). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 3.0
+	# Range: 0.05 ~ 60.0
+	snatchHoldSeconds = 3.0
+	#Talon Snatch: how long its crowd control lasts on a creature, in seconds, with every skill that lengthens it (as shipped: 3.9). A mount part-way through those skills holds part-way between.
+	# Default: 3.9
+	# Range: 0.05 ~ 60.0
+	snatchMaxHoldSeconds = 3.9
+	#Skyward Gale: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 1.5). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 1.5
+	# Range: 0.05 ~ 60.0
+	upliftHoldSeconds = 1.5
+	#Skyward Gale: how long its crowd control lasts on a creature, in seconds, with every skill that lengthens it (as shipped: 2.5). A mount part-way through those skills holds part-way between.
+	# Default: 2.5
+	# Range: 0.05 ~ 60.0
+	upliftMaxHoldSeconds = 2.5
+	#Skyward Gale: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	upliftHoldsPlayers = true
+	#Lion's Roar: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 8). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 8.0
+	# Range: 0.05 ~ 60.0
+	roarHoldSeconds = 8.0
+	#Lion's Roar: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	roarHoldsPlayers = true
 
 #The Qilin's skills (skill tree fantasy:qilin). These only grant or reshape an ability, so they have no dial: Higher Clouds, Bright Omen.
 [qilin]
@@ -767,6 +915,12 @@ configVersion = 3
 	# Default: 1.0
 	# Range: 0.0 ~ 10.0
 	lightfoot = 1.0
+	#Lantern Circle: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 2). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 2.0
+	# Range: 0.05 ~ 60.0
+	zoneHoldSeconds = 2.0
+	#Lantern Circle: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	zoneHoldsPlayers = true
 
 #The Luna Moth's skills (skill tree fantasy:luna_moth). These only grant or reshape an ability, so they have no dial: Lunar Haze, Mesmerising Eyes.
 [luna_moth]
@@ -822,6 +976,36 @@ configVersion = 3
 	# Default: 1.0
 	# Range: 0.0 ~ 10.0
 	harvest_moon = 1.0
+	#Moon Dust: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 5). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 5.0
+	# Range: 0.05 ~ 60.0
+	moonDustHoldSeconds = 5.0
+	#Moon Dust: how long its crowd control lasts on a creature, in seconds, with every skill that lengthens it (as shipped: 8). A mount part-way through those skills holds part-way between.
+	# Default: 8.0
+	# Range: 0.05 ~ 60.0
+	moonDustMaxHoldSeconds = 8.0
+	#Moon Dust: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	moonDustHoldsPlayers = true
+	#Eyespot Flash: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 3). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 3.0
+	# Range: 0.05 ~ 60.0
+	fearHoldSeconds = 3.0
+	#Eyespot Flash: how long its crowd control lasts on a creature, in seconds, with every skill that lengthens it (as shipped: 4.5). A mount part-way through those skills holds part-way between.
+	# Default: 4.5
+	# Range: 0.05 ~ 60.0
+	fearMaxHoldSeconds = 4.5
+	#Eyespot Flash: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	fearHoldsPlayers = true
+	#Moonrise: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 2.5). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 2.5
+	# Range: 0.05 ~ 60.0
+	upliftHoldSeconds = 2.5
+	#Moonrise: how long its crowd control lasts on a creature, in seconds, with every skill that lengthens it (as shipped: 3.5). A mount part-way through those skills holds part-way between.
+	# Default: 3.5
+	# Range: 0.05 ~ 60.0
+	upliftMaxHoldSeconds = 3.5
+	#Moonrise: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	upliftHoldsPlayers = true
 
 #The Hearthshell Snail's skills (skill tree fantasy:hearthshell_snail). These only grant or reshape an ability, so they have no dial: Lived-in Home, Bastion, Hearth Song.
 [hearthshell_snail]
@@ -983,6 +1167,16 @@ configVersion = 3
 	# Default: 1.0
 	# Range: 0.0 ~ 10.0
 	great_gulp = 1.0
+	#Marsh Gas: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 3). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 3.0
+	# Range: 0.05 ~ 60.0
+	zoneHoldSeconds = 3.0
+	#Marsh Gas: how long its crowd control lasts on a creature, in seconds, with every skill that lengthens it (as shipped: 5). A mount part-way through those skills holds part-way between.
+	# Default: 5.0
+	# Range: 0.05 ~ 60.0
+	zoneMaxHoldSeconds = 5.0
+	#Marsh Gas: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	zoneHoldsPlayers = true
 
 #The Frost Drake's skills (skill tree fantasy:frost_drake). These only grant or reshape an ability, so they have no dial: Whiteout.
 [frost_drake]
@@ -1046,6 +1240,16 @@ configVersion = 3
 	# Default: 1.0
 	# Range: 0.0 ~ 10.0
 	heart_of_winter = 1.0
+	#Frost Breath: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 4). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 4.0
+	# Range: 0.05 ~ 60.0
+	frostBreathHoldSeconds = 4.0
+	#Frost Breath: how long its crowd control lasts on a creature, in seconds, with every skill that lengthens it (as shipped: 6). A mount part-way through those skills holds part-way between.
+	# Default: 6.0
+	# Range: 0.05 ~ 60.0
+	frostBreathMaxHoldSeconds = 6.0
+	#Frost Breath: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	frostBreathHoldsPlayers = true
 
 #The Moonwolf's skills (skill tree fantasy:moonwolf). These only grant or reshape an ability, so they have no dial: Pack Bond, Moonstalker, Lunar Mark.
 [moonwolf]
@@ -1164,6 +1368,16 @@ configVersion = 3
 	# Default: 1.0
 	# Range: 0.0 ~ 10.0
 	falling_giant = 1.0
+	#Root Snare: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 3). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 3.0
+	# Range: 0.05 ~ 60.0
+	rootSnareHoldSeconds = 3.0
+	#Root Snare: how long its crowd control lasts on a creature, in seconds, with every skill that lengthens it (as shipped: 6). A mount part-way through those skills holds part-way between.
+	# Default: 6.0
+	# Range: 0.05 ~ 60.0
+	rootSnareMaxHoldSeconds = 6.0
+	#Root Snare: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	rootSnareHoldsPlayers = true
 
 #The Tide Narwhal's skills (skill tree fantasy:tide_narwhal).
 [tide_narwhal]
@@ -1227,6 +1441,22 @@ configVersion = 3
 	# Default: 1.0
 	# Range: 0.0 ~ 10.0
 	polar_night = 1.0
+	#Tusk Lance: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 1). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 1.0
+	# Range: 0.05 ~ 60.0
+	surgeHoldSeconds = 1.0
+	#Tusk Lance: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	surgeHoldsPlayers = true
+	#Frost Spout: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 4). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 4.0
+	# Range: 0.05 ~ 60.0
+	frostBreathHoldSeconds = 4.0
+	#Frost Spout: how long its crowd control lasts on a creature, in seconds, with every skill that lengthens it (as shipped: 6). A mount part-way through those skills holds part-way between.
+	# Default: 6.0
+	# Range: 0.05 ~ 60.0
+	frostBreathMaxHoldSeconds = 6.0
+	#Frost Spout: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	frostBreathHoldsPlayers = true
 
 #The Sky Whale's skills (skill tree fantasy:sky_whale). These only grant or reshape an ability, so they have no dial: Harmony, Thermal Rider.
 [sky_whale]
@@ -1282,6 +1512,12 @@ configVersion = 3
 	# Default: 1.0
 	# Range: 0.0 ~ 10.0
 	breach = 1.0
+	#Spout: how long its crowd control lasts on a creature, in seconds, with every skill that lengthens it (as shipped: 5). A mount part-way through those skills holds part-way between.
+	# Default: 5.0
+	# Range: 0.05 ~ 60.0
+	windGustMaxHoldSeconds = 5.0
+	#Spout: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	windGustHoldsPlayers = true
 
 #The Emerald Dragonfly's skills (skill tree fantasy:emerald_dragonfly). These only grant or reshape an ability, so they have no dial: Tight Turns, Endless Summer.
 [emerald_dragonfly]
@@ -1345,6 +1581,20 @@ configVersion = 3
 	# Default: 1.0
 	# Range: 0.0 ~ 10.0
 	hawkers_strike = 1.0
+	#Snatch: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 3). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 3.0
+	# Range: 0.05 ~ 60.0
+	snatchHoldSeconds = 3.0
+	#Snatch: how long its crowd control lasts on a creature, in seconds, with every skill that lengthens it (as shipped: 4.5). A mount part-way through those skills holds part-way between.
+	# Default: 4.5
+	# Range: 0.05 ~ 60.0
+	snatchMaxHoldSeconds = 4.5
+	#Glasswing Flash: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 5). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 5.0
+	# Range: 0.05 ~ 60.0
+	dazzleHoldSeconds = 5.0
+	#Glasswing Flash: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	dazzleHoldsPlayers = true
 
 #The Warhorn Rhino's skills (skill tree fantasy:warhorn_rhino). These only grant or reshape an ability, so they have no dial: Thundering Rush.
 [warhorn_rhino]
@@ -1408,6 +1658,14 @@ configVersion = 3
 	# Default: 1.0
 	# Range: 0.0 ~ 10.0
 	iron_hide = 1.0
+	#Challenge: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 5). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 5.0
+	# Range: 0.05 ~ 60.0
+	tauntHoldSeconds = 5.0
+	#Challenge: how long its crowd control lasts on a creature, in seconds, with every skill that lengthens it (as shipped: 10.4). A mount part-way through those skills holds part-way between.
+	# Default: 10.4
+	# Range: 0.05 ~ 60.0
+	tauntMaxHoldSeconds = 10.4
 
 #The Jackalope's skills (skill tree fantasy:jackalope). These only grant or reshape an ability, so they have no dial: Bounding Leap, Springheel, Double Bound.
 [jackalope]
@@ -1573,3 +1831,100 @@ configVersion = 3
 	# Default: 1.0
 	# Range: 0.0 ~ 10.0
 	living_storm = 1.0
+	#Wind Gust: how long its crowd control lasts on a creature, in seconds, with every skill that lengthens it (as shipped: 3). A mount part-way through those skills holds part-way between.
+	# Default: 3.0
+	# Range: 0.05 ~ 60.0
+	windGustMaxHoldSeconds = 3.0
+	#Wind Gust: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	windGustHoldsPlayers = true
+	#Thunderclap: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 4). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 4.0
+	# Range: 0.05 ~ 60.0
+	roarHoldSeconds = 4.0
+	#Thunderclap: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	roarHoldsPlayers = true
+
+#The Reef Kraken's skills (skill tree fantasy:reef_kraken). These only grant or reshape an ability, so they have no dial: Choking Murk, Wave Skimmer.
+[reef_kraken]
+	#Every Reef Kraken skill.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	allSkills = 1.0
+	#Ink Sac: +5% Health per rank (3 ranks, 1 point each)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	ink_sac = 1.0
+	#Thick Mantle: +1 Armour per rank (2 ranks, 1 point each)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	thick_mantle = 1.0
+	#Thick Ink: Ink Cloud radius +15% per rank (3 ranks, 1 point each)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	thick_ink = 1.0
+	#Inkwell: Ink Cloud cooldown -12% per rank (2 ranks, 1 point each, from level 10)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	inkwell = 1.0
+	#Abyssal Ink: Ink Cloud reshaped (not scaled), +10% Ability haste (4 points, from level 22)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	abyssal_ink = 1.0
+	#Spiral Arms: Maelstrom radius +12%, strength +12% per rank (2 ranks, 1 point each, from level 8)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	spiral_arms = 1.0
+	#Undertow: Maelstrom cooldown -12% per rank (2 ranks, 1 point each, from level 12)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	undertow = 1.0
+	#Jet Siphon: Surge speed +12%, duration ticks +15% per rank (2 ranks, 1 point each, from level 8)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	jet_siphon = 1.0
+	#Hard Beak: Surge damage +20%, knockback +15% per rank (2 ranks, 1 point each, from level 12)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	hard_beak = 1.0
+	#Streamlined: +6% Swim speed per rank (2 ranks, 1 point each)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	streamlined = 1.0
+	#Riptide: +5% Swim speed, +3% Health per rank (2 ranks, 1 point each, from level 14)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	riptide = 1.0
+	#Leviathan: Surge reshaped (not scaled), +10% Health (4 points, from level 22)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	leviathan = 1.0
+	#Kraken's Embrace: Maelstrom reshaped (not scaled), +10% Ability power (5 points, from level 24)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	krakens_embrace = 1.0
+	#Ink Cloud: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 5). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 5.0
+	# Range: 0.05 ~ 60.0
+	inkCloudHoldSeconds = 5.0
+	#Ink Cloud: how long its crowd control lasts on a creature, in seconds, with every skill that lengthens it (as shipped: 8). A mount part-way through those skills holds part-way between.
+	# Default: 8.0
+	# Range: 0.05 ~ 60.0
+	inkCloudMaxHoldSeconds = 8.0
+	#Ink Cloud: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	inkCloudHoldsPlayers = true
+	#Jet Rush: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 3). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 3.0
+	# Range: 0.05 ~ 60.0
+	surgeHoldSeconds = 3.0
+	#Jet Rush: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	surgeHoldsPlayers = true
+	#Whirlpool: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 3). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 3.0
+	# Range: 0.05 ~ 60.0
+	maelstromHoldSeconds = 3.0
+	#Whirlpool: how long its crowd control lasts on a creature, in seconds, with every skill that lengthens it (as shipped: 5). A mount part-way through those skills holds part-way between.
+	# Default: 5.0
+	# Range: 0.05 ~ 60.0
+	maelstromMaxHoldSeconds = 5.0
+	#Whirlpool: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	maelstromHoldsPlayers = true

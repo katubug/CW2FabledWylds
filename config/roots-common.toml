@@ -159,16 +159,6 @@
 	# Range: 0.0 ~ 1.0
 	elemental_crop_extra_drops_chance = 0.1
 
-[fungal_transmuter]
-	#the amount of power the Fungal Transmuter will consume per tick
-	# Default: 1
-	# Range: > 1
-	fungal_transmuter_power_per_tick = 1
-	#the maximum amount of power the Fungal Transmuter can store
-	# Default: 5000
-	# Range: > 1
-	fungal_transmuter_max_stored_power = 5000
-
 #Configuration options relating to the mortar & pestle
 [mortar]
 	#the cooldown in ticks after using a pestle on a mortar, -1 for no cooldown
@@ -182,3 +172,8 @@
 	# Default: 0.02
 	# Range: -1.0 ~ 1.0
 	underwater_bone_meal_wild_roots_chance = 0.02
+
+#Options for the Foraging feature
+[foraging]
+	#If true, only the player will be checked for the foraging attribute, allowing for foraging without a knife equipped [default: false]
+	foraging_without_item = false

@@ -1,0 +1,18 @@
+{
+    "items": [
+        { "id": "enchanted:breath_of_the_goddess", "count": 1 },
+        { "id": "enchanted:exhale_of_the_horned_one", "count": 1 },
+        { "id": "minecraft:feather", "count": 1 },
+        { "id": "minecraft:tuff", "count": 1 },
+        { "id": "minecraft:copper_ingot", "count": 1 }
+    ],
+    "shapes": {
+        "enchanted:small_circle": "enchanted:ritual_chalk"
+    },
+    "power": 3000,
+    "weather": "raining",
+    "factory": {
+        "type": "enchanted:create_item",
+        "items": [ { "id": "minecraft:breeze_rod", "count": 2 } ]
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "items": [
+        { "id": "minecraft:feather", "count": 1 },
+        { "id": "minecraft:white_wool", "count": 1 },
+        { "id": "enchanted:breath_of_the_goddess", "count": 1 },
+        { "id": "minecraft:glowstone_dust", "count": 1 }
+    ],
+    "shapes": {
+        "enchanted:small_circle": "enchanted:ritual_chalk"
+    },
+    "power": 2000,
+    "time": [13000, 23000],
+    "factory": {
+        "type": "enchanted:create_item",
+        "items": [ { "id": "minecraft:phantom_membrane", "count": 2 } ]
+    }
+}

@@ -64,10 +64,18 @@ configVersion = 2
 	# Default: 1.0
 	# Range: 0.1 ~ 10.0
 	cooldowns = 1.0
-	#How long the effects abilities put on what they hit last: stuns, slowness, poison, a healing pulse's regeneration (auras a mount keeps up on itself and its riders are left alone).
+	#How long the effects abilities put on what they hit last: webs, stuns, slowness, poison, a healing pulse's regeneration (auras a mount keeps up on itself and its riders are left alone).
 	# Default: 1.0
 	# Range: 0.25 ~ 10.0
 	effectDuration = 1.0
+	#How much shorter, in percent, crowd control that holds lasts on a player than on a creature: webs, roots and grips, stuns, levitation, fear, dazzle and near-freezing slowness (0: as long, 100: never on a player). Each mount's holds are set in fantasy-skills.toml.
+	# Default: 40
+	# Range: 0 ~ 100
+	pvpHoldReductionPercent = 40
+	#How much shorter, in percent, crowd control that only hinders lasts on a player than on a creature: slowness, blindness, darkness and weakness (0: as long, 100: never on a player).
+	# Default: 20
+	# Range: 0 ~ 100
+	pvpSlowReductionPercent = 20
 
 #How mounts level up. The switches (on/off, the overall XP rate, skill resets) are in fantasy-server.toml. XP from one level to the next is xpBase + xpGrowth * level^xpExponent; as shipped that is 140 XP for level 2, about 4,600 in all for level 10 and 59,000 for level 30. A mount's level is worked out from its XP, so a new curve re-levels existing mounts. Learned skills a lower level, level cap or skill points no longer cover rest, kept, until they are covered again.
 [progression]
@@ -1135,3 +1143,41 @@ configVersion = 2
 		# Default: 1.0
 		# Range: 1.0 ~ 5.0
 		spawnRate = 1.0
+
+	#The reef kraken.
+	[mounts.reef_kraken]
+		#Health.
+		# Default: 1.0
+		# Range: 0.1 ~ 10.0
+		health = 1.0
+		#Ground, flight and swimming speed.
+		# Default: 1.0
+		# Range: 0.1 ~ 5.0
+		speed = 1.0
+		#Ability damage.
+		# Default: 1.0
+		# Range: 0.0 ~ 10.0
+		abilityDamage = 1.0
+		#Ability cooldowns (the phoenix's rebirth keeps its own wait).
+		# Default: 1.0
+		# Range: 0.1 ~ 10.0
+		abilityCooldowns = 1.0
+		#How likely it is to spawn in the wild, multiplied, on top of spawning.chance (0.5 = about half as often, 2.0 = about twice as often, 0: never, 1000: always, in every new chunk of its biomes where it can stand).
+		# Default: 1.0
+		# Range: 0.0 ~ 1000.0
+		spawnChance = 1.0
+		#How many come each time it spawns in the wild, multiplied, on top of spawning.rate (2.0 = about twice as many).
+		# Default: 1.0
+		# Range: 1.0 ~ 5.0
+		spawnRate = 1.0
+
+#What being shiny gives a mount besides its look: better stat rolls and one minor trait. How often mounts are shiny is in fantasy-server.toml.
+[shiny]
+	#How far a shiny's rolled stats are lifted towards the best its kind can roll, in percent of the way from each roll to the top of its range: 50 puts every stat in the top half, 100 makes every shiny the best roll, 0 rolls shinies as any other. Never past the top of a range. Foals inherit their parents' own rolls, not the lift.
+	# Default: 50
+	# Range: 0 ~ 100
+	statLiftPercent = 50
+	#Every shiny has one minor trait: a small raise to one stat that suits its kind (faster, hardier, sturdier, stronger or quicker abilities, a higher jump, faster or longer flight, faster swimming). Its raise is multiplied by this (0 turns traits off).
+	# Default: 1.0
+	# Range: 0.0 ~ 5.0
+	traitStrength = 1.0

@@ -1,3 +1,5 @@
+//stops mobs from spawning in claimed chunks
+
 const ClaimedChunkManagerImpl =
 	Java.loadClass("dev.ftb.mods.ftbchunks.data.ClaimedChunkManagerImpl")
 

@@ -168,6 +168,19 @@ StartupEvents.registry('block', event => {
 		.hardness(1.5)
 		.displayName('Witch Cat Plushie')
 
+	// pale oak bookshelf, vanillabackport doesnt have one
+	// drops 3 books w/o silk touch, see kubejs/data/kubejs/loot_table/blocks
+	event.create('pale_oak_bookshelf')
+		.displayName('Pale Oak Bookshelf')
+		.copyPropertiesFrom('minecraft:bookshelf')
+		.soundType('wood')
+		.hardness(1.5)
+		.parentModel('minecraft:block/cube_column')
+		.textures({ end: 'minecraft:block/pale_oak_planks', side: 'kubejs:block/pale_oak_bookshelf' })
+		.tagBlock('minecraft:mineable/axe')
+		.tagBlock('minecraft:enchantment_power_provider')
+		.tagBoth('c:bookshelves')
+
 	//all custom woodses
 		let customWoods = [
 			'acacia',
@@ -567,3 +580,11 @@ StartupEvents.registry('block', event => {
 
 		
 	})
+
+// burns like a vanilla bookshelf
+StartupEvents.postInit(event => {
+	const $FireBlocks = Java.loadClass('net.minecraft.world.level.block.Blocks')
+	const $FireRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
+	const $FireRL = Java.loadClass('net.minecraft.resources.ResourceLocation')
+	$FireBlocks.FIRE.setFlammable($FireRegistries.BLOCK.get($FireRL.parse('kubejs:pale_oak_bookshelf')), 30, 20)
+})

@@ -208,5 +208,6 @@
     "error": "red"
   },
   "showUnboundedGlobalLootModifiers": false,
-  "showEntitiesWithoutLoot": false
+  "showEntitiesWithoutLoot": false,
+  "disableTooltipScrolling": false
 }

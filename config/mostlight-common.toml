@@ -1,0 +1,15 @@
+[leds]
+	#Nombre maximal de bandes LED reliées dans une même chaîne redstone / Max LED strips in one redstone chain
+	# Default: 256
+	# Range: 1 ~ 4096
+	maxChainLength = 256
+
+[switches]
+	#Nombre maximal de lampes liées à un interrupteur ou une télécommande / Max lamps linked to a switch or remote
+	# Default: 64
+	# Range: 1 ~ 1024
+	maxLinks = 64
+	#Portée maximale (en blocs) entre un interrupteur et ses lampes / Max distance in blocks between a switch and its lamps
+	# Default: 64
+	# Range: 8 ~ 1024
+	range = 64

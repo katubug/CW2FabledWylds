@@ -8,6 +8,7 @@
 	chapter.23CEC5718927D582.title: "Twilight Forest"
 	chapter.23E8B59B6CD79A23.title: "Fishing"
 	chapter.305A3D4D3A205E4A.title: "Culinary Arts"
+	chapter.33C7BF2F89A8D67C.title: "WIP"
 	chapter.33D0BE0C8570F275.title: "Arts \\& Witchcrafts"
 	chapter.37F503706CE1D7D6.title: "Witchery"
 	chapter.3E1D90FE6819501F.title: "Building \\& Decorating"
@@ -581,6 +582,14 @@
 	quest.12C571F5FBC6B57C.quest_subtitle: "you too can be a sea witch"
 	quest.12C571F5FBC6B57C.title: "Obtain Broom Waterproof Tip"
 	quest.12CC2182B839D954.quest_subtitle: "wither? i barely know 'er!"
+	quest.12DD1B7077C9973F.quest_desc: [
+		"&aTame:&r Offer it &bGlow Berries&r. Each one has a 25% chance to work."
+		""
+		"&aBreed:&r &bHoneycomb&r, &bGolden Carrots&r or &bGolden Apples&r."
+		""
+		"&aSpecial:&r Flies. Abilities: Moon Dust, Eyespot Flash, Moonrise, Feather Fall, Seasonal Flight, Glow."
+	]
+	quest.12DD1B7077C9973F.title: "Luna Moth"
 	quest.12FEBAA96A443199.quest_desc: ["Once you &acomplete the &lWitchery&r chapter, this quest will be completable!"]
 	quest.130C66471B8C8E27.quest_desc: [
 		"From &lHexalia&r. A small, standalone brewing vessel for Hexalia's custom Herbal Brews."
@@ -721,6 +730,22 @@
 		""
 		"Note that currently &da bug makes it so that if a coop is broken and placed elsewhere, its chickens will never enter it - or any other coop - again&r."
 	]
+	quest.17B1B60D2637200D.quest_desc: [
+		"&aTame:&r Feed it any &bBerries&r."
+		""
+		"&aBreed:&r Any &bBerries&r."
+		""
+		"&aSpecial:&r Defends its owner. Projectiles can't hurt it."
+	]
+	quest.17B1B60D2637200D.title: "Stag Beetle"
+	quest.180550A6A05F3D22.quest_desc: [
+		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best food for this is &bGolden Apples&r, then &bHay Bales&r."
+		""
+		"&aBreed:&r &bGolden Carrots&r or &bGolden Apples&r."
+		""
+		"&aSpecial:&r Flies. Abilities: Rain Dance, Slow Falling, Feather Fall, Cloudburst Charge, Thunderhead."
+	]
+	quest.180550A6A05F3D22.title: "Nimbus Ram"
 	quest.181F5C00C8DE417B.quest_desc: ["Vegetarian? No worries, we got you covered! Why not make some delicious &avegetarian dishes?&r"]
 	quest.181F5C00C8DE417B.title: "Delicious Veggies"
 	quest.182C1C3812C31B0B.quest_desc: [
@@ -762,6 +787,14 @@
 		""
 		"What? What do you mean, I just said not to do that? Oh. So I did. Well, you can always use &bTime in a Bottle&r to help it along, little guppy..."
 	]
+	quest.18C5A10B8C25EA5A.quest_desc: [
+		"&aTame:&r Offer it &bAmethyst Shards&r. Each one has a 25% chance to work."
+		""
+		"&aBreed:&r &bGlow Berries&r, &bGolden Carrots&r or &bGolden Apples&r."
+		""
+		"&aSpecial:&r Abilities: Blink Dash, Glow, Crystallize, Prismatic Burst."
+	]
+	quest.18C5A10B8C25EA5A.title: "Crystal Stag"
 	quest.18D433FB887CE31B.quest_desc: [
 		"The &bPoppet Shelf&r is a place for you to safely store your &bPoppets&r while still having them &aprovide their effects while out in the world&r."
 		""
@@ -771,19 +804,57 @@
 	quest.18D433FB887CE31B.title: "Obtain a Poppet Shelf"
 	quest.18E1F3797BC552D0.quest_desc: ["Every time you go Starcatching, there is a 1% chance that you will catch a &bGolden variant&r of the fish you're reeling in! Equip the &bGold Hook&r and &bGold Bobber&r to increase those chances ever so slightly."]
 	quest.18E1F3797BC552D0.title: "Golden Fish"
+	quest.18FBD583057D165F.quest_desc: [
+		"&aTame:&r Offer it &bBlaze Rods&r. Each one has a 20% chance to work."
+		""
+		"&aBreed:&r &bGlistering Melon Slices&r, &bGolden Carrots&r or &bGolden Apples&r."
+		""
+		"&aSpecial:&r Flies. Abilities: Feather Fall, Rebirth, Fireproof, Glow, Flame Tornado, Phoenix Tears, Sunfire Breath."
+	]
+	quest.18FBD583057D165F.title: "Phoenix"
 	quest.18FD7541912B5772.quest_desc: ["Create some &bMixed Seeds&r in order to tame &eWild Ravens&r. Once you tame a Raven Familiar, they will help you with tasks around your hut!"]
 	quest.18FD7541912B5772.quest_subtitle: "Squawk goals"
 	quest.18FD7541912B5772.title: "Mix some Seeds in your Mortar"
 	quest.196ECF57CAC465DF.quest_desc: ["Hidden away in &cSwamps&r is the &cDark Coven&r, a city of &eWitches&r who are up to no good. If you are &6wearing their robes&r, they will ignore you. But anyone not perceived to be one of them is considered an enemy."]
 	quest.196ECF57CAC465DF.title: "Discover the Dark Coven"
+	quest.197CC145642C2367.quest_desc: [
+		"&aTame:&r Feed it &bMelon Seeds&r."
+		""
+		"&aBreed:&r &bMelon Slices&r."
+		""
+		"&aSpecial:&r Sits when told, but won't follow you."
+	]
+	quest.197CC145642C2367.title: "Beetle"
 	quest.19ED6330FD3E968C.quest_desc: [
 		"Normally, to get to &dThe End&r requires regular old &bEnder Eyes&r, for both seeking and filling the portal frames. However, magic has warped this world, making it more difficult to face the final dimension."
 		"There are, instead, 16 other eyes (of which you need 12), which can be found in various ways. &6See the following quests&r for more information on them."
 	]
 	quest.19ED6330FD3E968C.quest_subtitle: "I've got my eye on the End"
 	quest.19ED6330FD3E968C.title: "Obtain an End Eye"
+	quest.1A0276ECB2AFC94E.quest_desc: [
+		"&aTame:&r Feed it &bCorn Kernels&r by hand or throw them on the ground near it, or drop something shiny for it to steal. Sneak to win its trust, since sprinting scares it off."
+		""
+		"&aBreed:&r Can't be bred."
+		""
+		"&aSpecial:&r Rides on your shoulder and fetches things. &cCookies are poisonous to it.&r"
+	]
+	quest.1A0276ECB2AFC94E.title: "Crow"
+	quest.1A996B00C60CEF4C.quest_desc: [
+		"&aTame:&r Feed it &bSweet Berries&r."
+		""
+		"&aBreed:&r &bBamboo&r."
+	]
+	quest.1A996B00C60CEF4C.title: "Red Panda"
 	quest.1ACFAAF917E5016A.quest_desc: ["While we're gearing up like bees (bee-ring up? No, no... sorry), why not &acraft some of their weaponry&r?"]
 	quest.1ACFAAF917E5016A.title: "Bee Weaponry"
+	quest.1AEC1D8D5B347535.quest_desc: [
+		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best food for this is &bGolden Apples&r, then &bGolden Carrots&r."
+		""
+		"&aBreed:&r &bGolden Carrots&r or &bGolden Apples&r, with one male and one female."
+		""
+		"&aSpecial:&r Covers all 15 breeds. Once tamed, only you and players you trust can ride it."
+	]
+	quest.1AEC1D8D5B347535.title: "Icy's Horses"
 	quest.1AFE0FBF887D22FD.quest_desc: [
 		"The &bBuilding Gadget&r is a useful tool for building larger structures quickly. It &aplaces multiple blocks at once&a from your inventory. &6Shift right click a block in world&r to set that as your building block."
 		""
@@ -832,6 +903,14 @@
 	]
 	quest.1D27E531CF01450E.title: "Apothecary Cauldron \\& Mortar"
 	quest.1D28D1DF0BA0F0D6.quest_desc: ["The &bFramed Reinforcement&r is an item which, when &6right clicked on a &bFramed Block&r, will &agrant it &bBlast Resistance&r."]
+	quest.1D931D72566B3103.quest_desc: [
+		"&aTame:&r Feed it &bRaw Cod&r or &bRaw Salmon&r."
+		""
+		"&aBreed:&r &bRaw Rabbit&r, once tamed."
+		""
+		"&aSpecial:&r Delivers Courier Letters and Packages. Rides on brooms."
+	]
+	quest.1D931D72566B3103.title: "Owl"
 	quest.1E1E47B50314B64A.title: "Scavenger Hunt: Cookies"
 	quest.1E43FCEBA416DCFF.quest_desc: [
 		"Did you know you can &apin quests&r so they &ashow on your main screen&r? You can!"
@@ -847,6 +926,14 @@
 		"It will &aretain its image when broken&r, but can be crafted with a &bWater Bucket&r to clear it."
 	]
 	quest.1E53C205AD76513E.quest_subtitle: "Finally, your schoolhouse will be complete"
+	quest.1EB356C76B9C0AB2.quest_desc: [
+		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best food for this is &bGolden Apples&r, then &bMoss Blocks&r."
+		""
+		"&aBreed:&r &bMoss Blocks&r, &bGolden Carrots&r or &bGolden Apples&r."
+		""
+		"&aSpecial:&r Climbs walls. Carries a chest. Abilities: Shell Retreat, Hearthwarmth, Glow, Sure-Footed."
+	]
+	quest.1EB356C76B9C0AB2.title: "Hearthshell Snail"
 	quest.1F022D2B4DA9E861.quest_desc: ["Quests of this shape are asking you to &afind a location&r."]
 	quest.1F389C8E9F4CFB59.quest_desc: [
 		"Now that you've got your artifact, the next step is to &aidentify the spell&r! &6Right clicking your artifact&r on an &bArcheology Table&r will complete this quest - though to actually identify, just &6insert your new artifact&r into the &bTable&r along with a &bBrush&r, and all the hard work is done for you!"
@@ -1054,6 +1141,12 @@
 		""
 		"They'll also sometimes &agive you Regeneration&r, and once they do so, you'll know that you are &dbest friends 5ever&r."
 	]
+	quest.232ACF9335E05EFA.quest_desc: [
+		"&aTame:&r Feed it any &bLeaves&r."
+		""
+		"&aBreed:&r Any &bLeaves&r."
+	]
+	quest.232ACF9335E05EFA.title: "Stick Bug"
 	quest.2356716DE94666CF.quest_desc: ["The &bCursed Eye&r is found within the &dTreasure Bastion&r’s chests. It is a powerful, destructive artifact which the Piglins will defend with their lives."]
 	quest.236484A484723F55.quest_desc: ["Make yourself a &bRaw Stuffed Hoglin&r and &6place it in a &bCooking Pot&r with some other tasty ingredients, to create a &bStuffed Hoglin&r, which can be placed down and eaten as the centerpiece of the most indulgent feast!"]
 	quest.236484A484723F55.title: "Stuff a Hoglin"
@@ -1085,6 +1178,14 @@
 	quest.24C19E2033095FFA.title: "Obtain a Pestle and Mortar"
 	quest.252C5BD652764DB8.quest_desc: ["You've found a &aLittle Joy&r! The &lLittle Joys&r mod provides little &adig spots&r, &afishing boost spots&r, and more! Seek them out and get a little extra reward out of your day. :)"]
 	quest.257F1DCDEC619664.quest_desc: ["The &bReplacer Satchel&r is incredibly useful, as it will &areplace broken &bBroom Brushes&r with ones in its inventory, beginning with the &6top left&r."]
+	quest.25C521A4BFCBEA8E.quest_desc: [
+		"&aTame:&r Offer it &bSweet Berries or Blossom Berries&r. Each one has a 20% chance to work."
+		""
+		"&aBreed:&r &bRaw Meat&r, &bGlow Berries&r, &bGolden Carrots&r or &bGolden Apples&r."
+		""
+		"&aSpecial:&r Guards its owner. Abilities: Foxfire, Fox Double, Spirit Step, Silent Steps."
+	]
+	quest.25C521A4BFCBEA8E.title: "Kitsune"
 	quest.25CB8D0869249D24.quest_desc: ["Once you complete the &eFinal Castle&r, obtained the &bLamp of Cinders&r, and even &6Completed the &eQuest Ram&r, you will finally have earned this unique armor set. Wear it with pride!"]
 	quest.25CB8D0869249D24.title: "Complete the Twilight Forest"
 	quest.25EF8B31172278DA.quest_desc: [
@@ -1092,6 +1193,14 @@
 		""
 		"Once they have been &acarved&r, you must &aanoint them with &bSalt&r before offerings can be placed atop them. Should you do this in the wrong order, you can &aretrieve items from a &bBrazier&r by &6right clicking with an empty hand&r."
 	]
+	quest.25F6DECF8D254F30.quest_desc: [
+		"&aTame:&r Feed it &bRaw Rabbit&r."
+		""
+		"&aBreed:&r &bRaw Chicken&r."
+		""
+		"&aSpecial:&r Hunts chickens and rabbits. Feed a tamed ferret &bRaw Rabbit&r while it stands on dirt, sand or gravel and it digs something up, once every 5 minutes. Its collar can be dyed."
+	]
+	quest.25F6DECF8D254F30.title: "Ferret"
 	quest.2602582F440361DB.quest_desc: [
 		"The &cCell Maze&r is a structure which is filled with &aunique loot&r such as &bBee Armor&r, and will also give you something to help lead you to &aThe Queen&r. These mazes are normally located at &csea level&r."
 		""
@@ -1213,6 +1322,14 @@
 	quest.2A52CFAE2D88AC1D.quest_subtitle: "You did it!"
 	quest.2A52CFAE2D88AC1D.title: "Finally: The Highlands!"
 	quest.2A61057B25357F37.quest_desc: ["If you can manage to slay 500 &eCreepers&r, then you shall have earned this &bCreeper Spawn Egg&r."]
+	quest.2A92C1EA313D6FFA.quest_desc: [
+		"&aTame:&r Feed it &bGlow Berries&r."
+		""
+		"&aBreed:&r Can't be bred."
+		""
+		"&aSpecial:&r Click it to switch between sit, follow and wander. When following it places torches. Sneak-click with Glow Berries to heal it, or with a head or mushroom to give it a hat."
+	]
+	quest.2A92C1EA313D6FFA.title: "Ghost"
 	quest.2A930C9591A317A3.quest_desc: ["Although &eWraiths&r are not hostile, they sure are spooky. Put 50 of them &aout of their misery&r to earn this ingredient in crafting the &bUndead Eye&r."]
 	quest.2A97D3E6C140611E.title: "Frog on Head"
 	quest.2AABE6469023F950.quest_desc: [
@@ -1262,6 +1379,14 @@
 		"The &bUltimate Upgrade&r gives you all the previous benefits, while also transporting &aone stack at a time&r, making it the fastest option."
 		"It is also significantly more expensive."
 	]
+	quest.2B82EA8B782784B1.quest_desc: [
+		"&aTame:&r Feed it a &bSpider Eye&r or &bFermented Spider Eye&r. The first one always works."
+		""
+		"&aBreed:&r &bSpider Eyes&r or &bFermented Spider Eyes&r."
+		""
+		"&aSpecial:&r Sneak-click it with an empty hand to put it on your head. Click it with anything that isn't food and it takes the whole stack."
+	]
+	quest.2B82EA8B782784B1.title: "Hedgehog"
 	quest.2B8E1553C1487EBA.quest_desc: [
 		"In the heart of the &cThorns&r lies a castle. Eerily empty and silent, the runes carved into its walls are meaningless to any still living."
 		""
@@ -1314,6 +1439,22 @@
 		"&dThis quest is repeatable&r."
 	]
 	quest.2CAAC737A4D4FF60.title: "Deliver Fish"
+	quest.2CBAE768BB413915.quest_desc: [
+		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best food for this is &bGolden Apples&r, then &bGlow Berries&r."
+		""
+		"&aBreed:&r &bGlow Berries&r, &bGolden Carrots&r or &bGolden Apples&r."
+		""
+		"&aSpecial:&r Flies. Abilities: Frost Walk, Yuletide Flight, Feather Fall, Sleigh Bells."
+	]
+	quest.2CBAE768BB413915.title: "Reindeer"
+	quest.2CD42793021D09DF.quest_desc: [
+		"&aTame:&r Offer it &b3 Lightning Rods&r, one at a time."
+		""
+		"&aBreed:&r &bRaw Meat&r, &bGolden Carrots&r or &bGolden Apples&r."
+		""
+		"&aSpecial:&r Flies. Guards its owner. Abilities: Call Lightning, Wind Gust, Thunderclap Dive, Feather Fall."
+	]
+	quest.2CD42793021D09DF.title: "Thunderbird"
 	quest.2D0CDD91CFAA0937.quest_desc: [
 		"Summoning a &eSilk Moth&r, if you cannot find one in the wild, will require a &asmall ritual&r and a teensy bit of &ablood sacrifice&r with the &bAthame&r. Oh, don't worry, the blood can come from any &ehostile mob&r, including the &eZombie&r you'll get as a reward for this quest!"
 		""
@@ -1329,6 +1470,22 @@
 	]
 	quest.2D0CDD91CFAA0937.title: "To Summon Silk"
 	quest.2D137E6E0AD9F560.quest_desc: ["&eApple Cows&r are delightful creatures which grow &bApples&r upon their backs. You can &ashear them&r to obtain these tasty treats, but beware that &dthey do not regrow&r. Or, perhaps they might, but no one really understands how or why..."]
+	quest.2D348971CA7F2B32.quest_desc: [
+		"&aTame:&r Feed it bee food. &bRoyal Jelly&r always works, &bHoney Buckets&r and &bBee Bread&r work 25% of the time."
+		""
+		"&aBreed:&r Can't be bred."
+		""
+		"&aSpecial:&r Saddle it to fly. Keep feeding it, and at 1000 friendship it becomes a Queen."
+	]
+	quest.2D348971CA7F2B32.title: "Beehemoth"
+	quest.2D3C06943B1BEAC9.quest_desc: [
+		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best food for this is &bGolden Apples&r, then &bSea Pickles&r."
+		""
+		"&aBreed:&r &bSea Pickles&r, &bGolden Carrots&r or &bGolden Apples&r."
+		""
+		"&aSpecial:&r Swims underwater. Has saddlebags. Abilities: Water Breathing, Shell Guard, Surge, Fortress Shell, Tidal Whirlpool."
+	]
+	quest.2D3C06943B1BEAC9.title: "Dragon Turtle"
 	quest.2D8511D462DFF413.quest_desc: [
 		"&eStonelings&r are very timid creatures! They can be found &cin caves underground&r, and will often be carrying &asomething shiny they found&r."
 		""
@@ -1367,6 +1524,14 @@
 		"Simply &6hold right click with it in your hand&r in order to activate it. If you take damage or let go while it is charging, &dthe warp will cancel&r."
 	]
 	quest.2E1A6A93F48AAF58.title: "Obtain a Warp Stone"
+	quest.2E23254C37B8D0AA.quest_desc: [
+		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best foods for this are &bGolden Apples&r and &bHay Bales&r."
+		""
+		"&aBreed:&r &bPumpkin Pie&r, &bGolden Carrots&r or &bGolden Apples&r."
+		""
+		"&aSpecial:&r Has saddlebags. Abilities: Charge, Trample, Archer Volley, Stomp, War Trumpet, War Drums."
+	]
+	quest.2E23254C37B8D0AA.title: "War Mammoth"
 	quest.2E3769733A0BFF69.quest_desc: [
 		"All witches ought to have a &etrusty familiar&r - traditionally, these are spirits that take the form of cats!"
 		""
@@ -1385,6 +1550,14 @@
 	]
 	quest.2E5DB4D84367E11B.quest_subtitle: "Much better than a coffin"
 	quest.2E5DB4D84367E11B.title: "Obtain a Coffer"
+	quest.2E90FA20CBA01CFD.quest_desc: [
+		"&aTame:&r Feed it any &bSeeds&r."
+		""
+		"&aBreed:&r Any &bSeeds&r."
+		""
+		"&aSpecial:&r Flies along after you."
+	]
+	quest.2E90FA20CBA01CFD.title: "Shima Enaga"
 	quest.2EAC1A939E22DF84.quest_desc: ["For the low, low price of only 1 &bCog&r, you can add &ban additional Belt Slot&r to your &acurios screen&r!"]
 	quest.2EAC1A939E22DF84.title: "New Belt Slot"
 	quest.2EF910B028DA06B7.quest_desc: ["You can breed two tamed &eRavens&r by gifting one of them a shiny &bGolden Nugget&r. It will then bring it to its potential mate, and the two will pair up!"]
@@ -1422,6 +1595,14 @@
 		""
 		"They're also susceptible to &bBuckets&r, and if you should capture one in such a way, then you've completed this quest."
 	]
+	quest.2FDA1FA46F3681BB.quest_desc: [
+		"&aTame:&r Feed it &bApples&r."
+		""
+		"&aBreed:&r Any &bBerries&r."
+		""
+		"&aSpecial:&r Fights for its owner."
+	]
+	quest.2FDA1FA46F3681BB.title: "Fennec"
 	quest.303CFA0591015A89.title: "Antlers"
 	quest.3052EF7FA42720A9.quest_desc: [
 		"The &bIron Rod&r is not just a decoration, it is also functional. When it is placed on a &bSticky Piston&r, it will &abreak the block&r the Piston pushes it into."
@@ -1589,6 +1770,14 @@
 	]
 	quest.346AD14E27A84B57.quest_subtitle: "now you don't"
 	quest.346AD14E27A84B57.title: "Craft a Mob Charm"
+	quest.3479B38032B873F5.quest_desc: [
+		"&aTame:&r Feed it a &bHay Bale&r. Each one has a 33% chance to work."
+		""
+		"&aBreed:&r &bDandelions&r, &bCarrots&r or &bGolden Carrots&r."
+		""
+		"&aSpecial:&r Can be told to wander, stay or follow."
+	]
+	quest.3479B38032B873F5.title: "Rabbit"
 	quest.34D4613E61AF3AEF.title: "Scavenger Hunt: Pufferfish"
 	quest.3556685D896ADA7C.quest_desc: [
 		"&eGoats&r are ornery things. If you should happen across one, &abeware of their headbutts&r! "
@@ -1656,7 +1845,23 @@
 	]
 	quest.374F93068ED863F7.title: "Obtain A Sherd"
 	quest.376F0C3219E696C9.quest_desc: ["This quest is repeatable."]
+	quest.3789D6845CA7859C.quest_desc: [
+		"&aTame:&r Feed it &bChorus Fruit&r."
+		""
+		"&aBreed:&r Can't be bred."
+		""
+		"&aSpecial:&r A flying mount. Saddle it once it's tamed."
+	]
+	quest.3789D6845CA7859C.title: "End Whale"
 	quest.379BBBB45274DA68.title: "Tarot Cards 4"
+	quest.37D8B2E4B88D2A82.quest_desc: [
+		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best food for this is &bGolden Apples&r, then &bCooked Meat&r."
+		""
+		"&aBreed:&r &bRaw Meat&r, &bGolden Carrots&r or &bGolden Apples&r."
+		""
+		"&aSpecial:&r Flies. Guards its owner. Abilities: Feather Fall, Dive Strike, Talon Snatch, Skyward Gale."
+	]
+	quest.37D8B2E4B88D2A82.title: "Griffin"
 	quest.37EB25189E81986C.quest_desc: [
 		"The &bPyre&r is a place where you can &acraft and consecrate special items&r such as &bReagents&r for your spells. To use one, &6right click the crafting components onto the &bPyre&r, and then &6light it with &bFlint and Steel&r. Then, &await a few seconds for the fire to go out&r."
 		""
@@ -1678,6 +1883,14 @@
 		"This will store your circle inside the &bTalisman&r."
 	]
 	quest.38692155327FDE4B.title: "Storing your Circles"
+	quest.388AC30BCA13A7EE.quest_desc: [
+		"&aTame:&r Take off your armour, then offer it &b5 Spider Eyes&r, one at a time. Then ride it until it accepts you. Or skip the offerings and ride it until it stops bucking you off."
+		""
+		"&aBreed:&r &bFermented Spider Eyes&r, &bGolden Carrots&r or &bGolden Apples&r."
+		""
+		"&aSpecial:&r Climbs walls. Guards its owner. Abilities: Night Vision, Web Shot, Fang Venom, Ambush Leap."
+	]
+	quest.388AC30BCA13A7EE.title: "Giant Spider"
 	quest.389B11A75BD59576.quest_desc: [
 		"Nearly every part of your &lRefined Storage&r system can be colored simply by &6crafting it together with a dye&r!"
 		""
@@ -1770,11 +1983,35 @@
 		"While normally you must &6slay one&r to obtain its &bFeathers&r, this quest grants you one so that you can make your &aMagic Map Focus&r without bloodshed."
 	]
 	quest.3B33F8C27B3361AC.title: "Find a Forest Raven"
+	quest.3B50E2767FD7DF5A.quest_desc: [
+		"&aTame:&r Feed it &bSeed Mixture&r, or throw some on the ground near it."
+		""
+		"&aBreed:&r &bGold Nuggets&r, once tamed."
+		""
+		"&aSpecial:&r Can be set to follow, sit, wander or help (gather, harvest or pickpocket). Rides on brooms."
+	]
+	quest.3B50E2767FD7DF5A.title: "Raven"
 	quest.3B84722A9CD28821.quest_desc: [
 		"Those who experiment with altering their states may find themselves in quite the situation, not entirely knowing how they arrived at this conclusion."
 		""
 		"This achievement involves getting &aevery vanilla effect&r at once, as well as the modded effects."
 	]
+	quest.3B91269E4145EE88.quest_desc: [
+		"&aTame:&r Feed it &bSpider Eyes&r. Each one has a 33% chance to work."
+		""
+		"&aBreed:&r &bSlime Balls&r."
+		""
+		"&aSpecial:&r Can be told to wander, stay or follow. Eats small Slimes, and Magma Cubes, which drop Froglights."
+	]
+	quest.3B91269E4145EE88.title: "Frog"
+	quest.3C2954049C653F39.quest_desc: [
+		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best food for this is &bGolden Apples&r, then &bGolden Carrots&r."
+		""
+		"&aBreed:&r &bGolden Carrots&r or &bGolden Apples&r."
+		""
+		"&aSpecial:&r Abilities: Feather Fall, Silent Steps, Glow, Cloud Gallop, Lantern Circle, Heaven's Judgement."
+	]
+	quest.3C2954049C653F39.title: "Qilin"
 	quest.3C87581273ACB6A0.quest_desc: ["Find two animals and breed them in order to get this advancement and begin these quests!"]
 	quest.3C87581273ACB6A0.quest_subtitle: "Animal husbandry is different than the name sounds"
 	quest.3CEDCDDE9BCD7F5F.quest_desc: [
@@ -1815,6 +2052,14 @@
 	]
 	quest.3E3157BF119F4F59.quest_subtitle: "also works with vegetables!"
 	quest.3E3157BF119F4F59.title: "Compact Your Iron"
+	quest.3E3EFD5F3CC326C7.quest_desc: [
+		"&aTame:&r Feed it a &bDragonfly Wing&r."
+		""
+		"&aBreed:&r &bDragonfly Wings&r."
+		""
+		"&aSpecial:&r Attacks whatever its owner attacks."
+	]
+	quest.3E3EFD5F3CC326C7.title: "Jumping Spider"
 	quest.3E509A27A92746F4.quest_desc: ["The Globe is a decorative item which is unique per world. When interacted with, or provided with Redstone signal, it will spin."]
 	quest.3E509A27A92746F4.quest_subtitle: "Time to get a globe-up (that was bad, i'm sorry)"
 	quest.3E509A27A92746F4.title: "Obtain a Globe"
@@ -1828,6 +2073,14 @@
 	quest.3F5F93D7191952F9.quest_desc: ["For this quest, show your love of color by collecting each different type of wool."]
 	quest.3F5F93D7191952F9.quest_subtitle: "Taste the rainbow"
 	quest.3F5F93D7191952F9.title: "Obtain the Rainbow"
+	quest.3FA9AFFBB60DBC50.quest_desc: [
+		"&aTame:&r Offer it &bBlue Ice&r. Each one has a 25% chance to work."
+		""
+		"&aBreed:&r &bRaw Fish&r, &bGolden Carrots&r or &bGolden Apples&r."
+		""
+		"&aSpecial:&r Flies. Abilities: Frost Breath, Ice Wall, Rime Armour, Feather Fall, Frost Walk."
+	]
+	quest.3FA9AFFBB60DBC50.title: "Frost Drake"
 	quest.3FAE926346F1E576.quest_desc: ["50 deaths, and you're just getting started! Congrats...I guess? Anyway, here &6take this Totem&r, it seems like you need it."]
 	quest.3FAE926346F1E576.quest_subtitle: "YOU DIED"
 	quest.3FAE926346F1E576.title: "Die 50 Times"
@@ -1982,6 +2235,14 @@
 		""
 		"Make sure you are &aon your best bee-haviour."
 	]
+	quest.4588533548E43907.quest_desc: [
+		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best food for this is &bGolden Apples&r, then &bSlime Balls&r."
+		""
+		"&aBreed:&r &bSlime Balls&r, &bGolden Carrots&r or &bGolden Apples&r."
+		""
+		"&aSpecial:&r Abilities: Tongue Lash, Marsh Gas, Sure-Footed."
+	]
+	quest.4588533548E43907.title: "Bog Toad"
 	quest.45964A10A11F9924.title: "Basic Spawn Eggs"
 	quest.45ED6F2E8BA02BE1.quest_desc: ["The &bEnder Watcher&r transmits a Redstone signal when &aa player is looking at it&r. The signal intensity is determined by how far the player is."]
 	quest.45ED6F2E8BA02BE1.title: "Obtain an Ender Watcher"
@@ -2009,7 +2270,23 @@
 		"- &bGrove Moss&r can be found &agrowing on trees&r."
 	]
 	quest.4655801A35B3BAB2.title: "Happy Witch: Garden [Part 1]"
+	quest.4679A8470D12A21D.quest_desc: [
+		"&aTame:&r Feed it a &bPufferfish&r or &bBucket of Pufferfish&r. Each one has a 33% chance to work."
+		""
+		"&aBreed:&r Can't be bred."
+		""
+		"&aSpecial:&r Spawns with a Drowned riding it. Saddle it to ride it underwater. Can wear nautilus armour."
+	]
+	quest.4679A8470D12A21D.title: "Zombie Nautilus"
 	quest.468D0B739D93E018.quest_desc: ["The &bCold Eye&r once belonged to an Iceologer, and can be found hidden in &dan igloo's hidden basement&r."]
+	quest.46D9EEB0E410E93B.quest_desc: [
+		"&aTame:&r Ride it with an &cempty hand&r until it stops bucking you off. Holding anything makes it angry, so you can't feed it first."
+		""
+		"&aBreed:&r &bGolden Carrots&r or &bGolden Apples&r, once tamed."
+		""
+		"&aSpecial:&r Breed it with a horse for a Zorse, or a donkey for a Zonkey. Neither can breed, and Zonkeys can carry a chest."
+	]
+	quest.46D9EEB0E410E93B.title: "Zebra"
 	quest.470A6825C49EEFAF.title: "Defeat the Knight Phantoms"
 	quest.47639E492B01312E.quest_desc: ["You discovered an &cEnd City&r! These structures, once occupied by the &aEnder Elite&r, are now home to vicious &eShulkers&r, who want nothing more than to &aensure you never touch solid ground again&r."]
 	quest.47A3914CBE99E42D.quest_desc: [
@@ -2033,6 +2310,14 @@
 	]
 	quest.48D0F767CFD4070B.quest_subtitle: "you're the staff manager now"
 	quest.48D0F767CFD4070B.title: "A Trusty Staff"
+	quest.48F0A2CB43768AFA.quest_desc: [
+		"&aTame:&r Feed it a &bGaleberries Cookie&r."
+		""
+		"&aBreed:&r Can't be bred."
+		""
+		"&aSpecial:&r Use a &bHex Focus&r to anchor it to a container. It can follow, stay or wander, and harvests crops."
+	]
+	quest.48F0A2CB43768AFA.title: "Cacofey"
 	quest.48FB2E853260CF25.title: "Catch Special Fish"
 	quest.4918B7871C3246B4.quest_desc: [
 		"Collect a whole set of &bBee Armor&r to complete this quest."
@@ -2407,6 +2692,14 @@
 		"{image:fabled_wylds:textures/questimages/sophbarreldisplayy.png width:100 height:100 align:center}"
 	]
 	quest.52D7D562012B3B7C.quest_desc: ["To make &bCakes&r, you'll first need to &ainvent the universe&r. Wait, no, that's pies. With cakes you just need &bCake Dough&r."]
+	quest.5327880F57DE21F8.quest_desc: [
+		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best food for this is &bGolden Apples&r, then &bGlow Berries&r."
+		""
+		"&aBreed:&r &bGlow Berries&r, &bGolden Carrots&r or &bGolden Apples&r."
+		""
+		"&aSpecial:&r Has saddlebags. Abilities: Root Snare, Sun Mend, Glow, Bough Sweep, Heartwood Bloom."
+	]
+	quest.5327880F57DE21F8.title: "Mossback Treant"
 	quest.537CCA9E121868CC.quest_desc: ["The &bExotic Eye&r is associated with Atlantis - the legends say that folks used it to find the sunken city, but they never returned to confirm the tale. &6Craft it with aquatic items&r."]
 	quest.53AE00DAF3CD587F.quest_desc: [
 		"You've found your first &bArtifact Shard&r! Collect 9 of these and combine them in a crafting table to &arestore an &bUnidentified Artifact&r."
@@ -2540,6 +2833,14 @@
 	quest.57742DD8F99DBAF1.quest_desc: ["Much like Mushroom colonies, &bNether Fungus&r can be grown in &acomplete darkness&r using &bRich Soul Soil&r. If you &6harvest one with shears&r, you will get the whole colony. &6Harvest it with your hand&r and you will get up to 5 fungi. I've heard they're enjoyable to hang out with."]
 	quest.57742DD8F99DBAF1.quest_subtitle: "I bet you're a really fun Gus"
 	quest.57742DD8F99DBAF1.title: "Obtain a Nether Fungus Colony"
+	quest.578EECE5427ACA20.quest_desc: [
+		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best food for this is &bGolden Apples&r, then &bMagma Cream&r."
+		""
+		"&aBreed:&r &bMagma Cream&r, &bGolden Carrots&r or &bGolden Apples&r."
+		""
+		"&aSpecial:&r Abilities: Lava Walk, Fireproof, Charge, Dread Neigh, Hellfire Breath."
+	]
+	quest.578EECE5427ACA20.title: "Doom Horse"
 	quest.57B6789EE4B210E9.quest_desc: [
 		"Witches are no strangers to &bCauldrons&r, and they know very well that you should never brew and cook in the same place!"
 		""
@@ -2592,6 +2893,14 @@
 	]
 	quest.593B80E42F663D6A.quest_subtitle: "These boots were made for witchin'"
 	quest.59B0992CDA1B5797.quest_desc: ["A &bRogue Eye&r can be found in a &dJungle Temple&r, and is rumored to have given our ancestors Redstone."]
+	quest.59FD460B68190A8A.quest_desc: [
+		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best food for this is &bGolden Apples&r, then &bCooked Meat&r."
+		""
+		"&aBreed:&r &bRaw Meat&r, &bGolden Carrots&r or &bGolden Apples&r."
+		""
+		"&aSpecial:&r Guards its owner. Abilities: Frost Pounce, Frost Walk, Silent Steps, Rime Breath, Stalker's Mark."
+	]
+	quest.59FD460B68190A8A.title: "Frost Sabrecat"
 	quest.5A0A46815A9FE05D.quest_desc: [
 		"The &bFaucet&r is an item which will &awithdraw, and drop, items from the sides of blocks&r (inventories, beehives, or jars). This is opposed to Hoppers, which can only withdraw from the bottom."
 		""
@@ -2604,6 +2913,14 @@
 		""
 		"Plant &a50 lovely green (or pink or blue) friends&r in basic &bFlower Pots&r."
 	]
+	quest.5A2901DB01390020.quest_desc: [
+		"&aTame:&r Ride it until it stops bucking you off. Feeding it &bRed Mushrooms&r first speeds this up. Holding anything else makes it rear up."
+		""
+		"&aBreed:&r Can't be bred."
+		""
+		"&aSpecial:&r Spawns with a zombie riding it. Burns in sunlight unless it wears armour. Using a &bRotten Apple&r on your own tamed horse turns it into a tamed Zombie Horse."
+	]
+	quest.5A2901DB01390020.title: "Zombie Horse"
 	quest.5B185B1B72278050.quest_desc: ["Winning a &aRaid&r can be a satisfying challenge. Even better, win a bunch of raids, and you'll get rewarded!"]
 	quest.5B185B1B72278050.quest_subtitle: "please can someone go healer"
 	quest.5B185B1B72278050.title: "Raid Master"
@@ -2720,6 +3037,14 @@
 		""
 		"In &dMultiplayer&r, your pets will respawn at the &aclosest Lantern&r, so be careful in other people's areas."
 	]
+	quest.5DF252360B695198.quest_desc: [
+		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best foods for this are &bGolden Apples&r and &bHay Bales&r."
+		""
+		"&aBreed:&r &bGolden Carrots&r or &bGolden Apples&r."
+		""
+		"&aSpecial:&r Has saddlebags. Abilities: Horn Charge, Trample, Archer Volley, Challenge, Battle Standard."
+	]
+	quest.5DF252360B695198.title: "Warhorn Rhino"
 	quest.5E0E4D3BFE9A205F.quest_desc: ["The &bAdvanced Upgrade&r gives you access to the previous two modes, as well as &aFiltering&r. You can &awhitelist or blacklist&r selected items from being extracted by the pipes."]
 	quest.5E3D0655F0A08890.quest_desc: [
 		"The &bBasket&r can be used as a chest, but also as a hopper! It has the &astorage capacity of a chest&r, and when dropped or thrown items land on top of it, they will &aautomatically go into its inventory&r."
@@ -2750,6 +3075,14 @@
 	quest.5F2C26D1C6302016.quest_subtitle: "Stuffed Pumpkin is the new cake"
 	quest.5F2C26D1C6302016.title: "Make Placeable Meals"
 	quest.5F701DECF017C7BF.title: "New Ring Slot"
+	quest.5FBCF304BA22BBD8.quest_desc: [
+		"&aTame:&r Feed it a &bPufferfish&r or &bBucket of Pufferfish&r. Each one has a 33% chance to work."
+		""
+		"&aBreed:&r Any raw fish or fish bucket."
+		""
+		"&aSpecial:&r Saddle it to ride it underwater. Can wear nautilus armour. Sneak-click it to open its inventory."
+	]
+	quest.5FBCF304BA22BBD8.title: "Nautilus"
 	quest.5FC2335FA7C31389.quest_desc: [
 		"The &lBeautify&r &bLattices&r can hold flowers! You can use"
 		""
@@ -2819,6 +3152,14 @@
 	quest.617540753B3AA2DD.title: "Catch Cave Fish"
 	quest.61FE7F469313BD70.title: "Center Point"
 	quest.621ACA8319D6CB93.quest_desc: ["The &bDrying Rack&r allows you to &6hang your herbs to dry&r. It also makes a lovely decoration."]
+	quest.62220C57C15A7290.quest_desc: [
+		"&aTame:&r Feed it &bRaw Cod&r or &bRaw Salmon&r. Each one has a 33% chance to work."
+		""
+		"&aBreed:&r &bRaw Cod&r or &bRaw Salmon&r."
+		""
+		"&aSpecial:&r Can be told to wander, stay or follow. Creepers keep away from it."
+	]
+	quest.62220C57C15A7290.title: "Ocelot"
 	quest.6246E8289C638CCE.quest_desc: ["There are many different historical locations where &atraps&r, &bfossils&r, &bloot&r, and more can be found! Visit the &athree most prominent&r ones and see what you're able to dig up!"]
 	quest.6246E8289C638CCE.quest_subtitle: "Indiana Jones' dream"
 	quest.6246E8289C638CCE.title: "Remnants of the Past"
@@ -2890,6 +3231,14 @@
 		""
 		"Additionally, new &bHoney Compasses&r pointing towards &cSempiternal Sanctums&r will begin showing up in &cBumblezone Loot&r."
 	]
+	quest.6376415230F33A13.quest_desc: [
+		"&aTame:&r Feed it &bBones&r."
+		""
+		"&aBreed:&r Any meat, with both parents tamed."
+		""
+		"&aSpecial:&r Can wear wolf armour, hold a sword, and fetch arrows."
+	]
+	quest.6376415230F33A13.title: "Shiba"
 	quest.63984978A1AADF30.title: "Color Film"
 	quest.63A2968E78D4A9A7.quest_desc: ["This quest exists purely so that when you make a &bS'more&r...you get some more!"]
 	quest.63A2968E78D4A9A7.quest_subtitle: "please sir, i want..."
@@ -2911,6 +3260,23 @@
 	]
 	quest.644439D23D454629.quest_subtitle: "Don't let it call your Cooking Pot black."
 	quest.644439D23D454629.title: "Obtain a Kettle"
+	quest.647586613ED6570E.quest_desc: [
+		"Playing on &aPeaceful mode&r? Most monster drops can be obtained &awithout a fight&r, although sometimes it's more efficient to just smack something in the face."
+		""
+		"- &bSpider Eyes&r: Found in chests or in &bSilk Cocoons&r."
+		"- &bString&r: craft it from &bWool&r."
+		"- &bSlime Balls&r: &bLime Dye&r + &bWheat Dough&r."
+		"- &bEnder Pearls&r, &bBlaze Rods&r, &bMagma Cream&r and &bShulker Shells&r: dig up &aLittle Joys dig spots&r."
+		"- &bWither Skeleton Skulls&r: go &alava fishing&r."
+		"- &bGunpowder&r: &bSulfur&r + &bBone Meal&r + &bCoal&r."
+		"- &bGhast Tears&r: &bRite of Ghastly Sorrows&r."
+		"- &bPhantom Membranes&r: &bRite of Restless Dreams&r (&anight only&r)."
+		"- &bBreeze Rods&r: &bRite of the Whistling Gale&r (&awhile it rains&r)."
+		""
+		"Check &bJEI&r for each rite's ingredients."
+	]
+	quest.647586613ED6570E.quest_subtitle: "no ghasts were harmed"
+	quest.647586613ED6570E.title: "Monster Drops, Minus the Monsters"
 	quest.649CD989B90CED8A.quest_desc: [
 		"The &cSempiternal Sanctums&r are endgame structures which should not be visited until one has consumed the &bEssence of Bees&r. Visiting without bee pheremones will result in &aMining Fatigue&r, &aincreased damage from &eSentries&r, and &athe inability to trigger &bSanctum Events&r."
 		""
@@ -2958,6 +3324,14 @@
 		"[Repeatable Quest]"
 	]
 	quest.6630D27FC9E3F285.title: "Ship Your Crops"
+	quest.668B8F0172A30797.quest_desc: [
+		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best food for this is &bRotten Flesh&r."
+		""
+		"&aBreed:&r &bRaw Meat&r, &bRaw Fish&r, &bRotten Flesh&r, &bGolden Carrots&r or &bGolden Apples&r."
+		""
+		"&aSpecial:&r Guards its owner. Abilities: Bear Maul, Floe Stride."
+	]
+	quest.668B8F0172A30797.title: "Polar Bear"
 	quest.66B094500E40DA3D.quest_desc: ["So, you died. It happens to us all, eventually! Don't worry, all your items are safe in a &bgrave&r marking your last resting place."]
 	quest.66B094500E40DA3D.quest_subtitle: "handbook for the recently deceased"
 	quest.66BFC51EB4E7FDFB.quest_desc: [
@@ -2972,6 +3346,14 @@
 		""
 		"&dJust don't lose it somewhere.&r"
 	]
+	quest.6819C7C95702C406.quest_desc: [
+		"&aTame:&r Feed it &bSpider Eyes&r. 10% chance each, and the eye is used up every try."
+		""
+		"&aBreed:&r Can't be bred."
+		""
+		"&aSpecial:&r Defends its owner."
+	]
+	quest.6819C7C95702C406.title: "Dragonfly"
 	quest.68360A5DB4102013.quest_desc: ["The &bWhiff of Magic&r is a very key item, as it is the pathway that leads to &bAttuned Stones&r."]
 	quest.68360A5DB4102013.quest_subtitle: "a wheEEf of magic"
 	quest.684AF61973DB643F.quest_desc: ["&bSalt&r is an important ingredient in &bCheesemaking&r. It can be found in &cMeadow biomes&r, embedded in &bLimestone&r, as well as in &aOases&r and &aunderground&r."]
@@ -3024,6 +3406,14 @@
 		"{image:fabled_wylds:textures/questimages/easel_interface.png width:250 height:180 align:center}"
 	]
 	quest.69E3182321452B88.title: "Choose Your Paintings"
+	quest.6A48EF34D163C78E.quest_desc: [
+		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best food for this is &bGolden Apples&r, then &bDiamond Carrots&r and &bGolden Carrots&r."
+		""
+		"&aBreed:&r &bDiamond Carrots&r, &bGolden Carrots&r or &bGolden Apples&r."
+		""
+		"&aSpecial:&r Abilities: Frost Walk, Glow, Shimmer Step, Healing Horn, Radiant Burst."
+	]
+	quest.6A48EF34D163C78E.title: "Unicorn"
 	quest.6A5281FA52C785C6.quest_desc: [
 		"&bSteeleaf&r is a material which can be used to create pre-enchanted armor that is slightly better than Iron."
 		""
@@ -3081,6 +3471,14 @@
 	]
 	quest.6BADAB3BD0E50555.quest_subtitle: "the color of sunshine"
 	quest.6BADAB3BD0E50555.title: "Sempiternal Sanctum: Yellow"
+	quest.6BBCB6AE4F431230.quest_desc: [
+		"&aTame:&r Feed it &bBone Meal&r. Only the red and brown Overworld ones can be tamed."
+		""
+		"&aBreed:&r Can't be bred."
+		""
+		"&aSpecial:&r Rides on your back if you wear a &bSporeling Backpack&r."
+	]
+	quest.6BBCB6AE4F431230.title: "Sporeling"
 	quest.6BE389D26249D046.quest_desc: [
 		"In order to perform &bCircle Magic&r, you'll need different &bChalks&r, in addition to the ritual &bFoci&r, and of course, a nearby &bAltar&r with &aenough Power&r."
 		""
@@ -3128,11 +3526,35 @@
 		"When placed sideways, it can turn an &bHourglass&r to reset it."
 	]
 	quest.6C7EB11A659D7914.quest_subtitle: "How the turn tables!"
+	quest.6C85D9719B121F4B.quest_desc: [
+		"&aTame:&r Feed it any &bMushroom&r."
+		""
+		"&aBreed:&r Any &bMushroom&r."
+		""
+		"&aSpecial:&r Gives Regeneration to nearby hurt tamed animals."
+	]
+	quest.6C85D9719B121F4B.title: "Ladybug"
+	quest.6CB6BC4FBF983C92.quest_desc: [
+		"&aTame:&r Feed it &bTropical Fish&r."
+		""
+		"&aBreed:&r Any raw fish except Tropical Fish."
+		""
+		"&aSpecial:&r Click it with a wooden &bChest&r to give it a backpack. Can wear sweaters. Looks different depending on the biome it spawned in."
+	]
+	quest.6CB6BC4FBF983C92.title: "Slabfish"
 	quest.6CD4F0A4650CBA2F.quest_desc: ["He's just a good boi. Don't let him stay out in the sun too long."]
 	quest.6CD4F0A4650CBA2F.quest_subtitle: "that's no golem!"
 	quest.6CD4F0A4650CBA2F.title: "Meet the Snow Golem"
 	quest.6CD94FF2310068FE.quest_desc: ["The &bDragon Scale&r is an incredibly valuable item which is obtained after defeating the Ender Dragon &6a second time&r. It can be used to &aduplicate Elytra&r."]
 	quest.6CD94FF2310068FE.quest_subtitle: "the scale of the universe"
+	quest.6CE6482DA888803E.quest_desc: [
+		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best food for this is &bGolden Apples&r, then &bHay Bales&r."
+		""
+		"&aBreed:&r &bHay Bales&r, &bGolden Carrots&r or &bGolden Apples&r."
+		""
+		"&aSpecial:&r Carries a chest. Abilities: Sure-Footed, Spit, Hind Kick."
+	]
+	quest.6CE6482DA888803E.title: "Pack Llama"
 	quest.6D3D3329A2772A3F.quest_desc: ["The &bCharging Station&r will &aburn fuel in order to charge your Building Gadgets&r."]
 	quest.6DBD018A4FB32DD8.quest_desc: [
 		"Depending on weather, this decorative block will output a redstone signal."
@@ -3140,9 +3562,25 @@
 		"When it is &araining&r, it will output a signal of 1. When it is &athundering&r, it will output a signal of 2."
 	]
 	quest.6DBD018A4FB32DD8.quest_subtitle: "Make it rain"
+	quest.6DE980DA51F5BA55.quest_desc: [
+		"&aTame:&r Feed it &bCoal&r while you have &6Fire Resistance&r. Without it the coal does nothing (and is still used up)."
+		""
+		"&aBreed:&r Any meat."
+		""
+		"&aSpecial:&r Hostile until tamed. Sleeps on furnaces to make them smelt faster."
+	]
+	quest.6DE980DA51F5BA55.title: "Foxhound"
 	quest.6E1B07BEB8F423BC.quest_desc: ["Every witch should be familiar with &aBrewing&r! The creation of &bPotions&r is a key aspect in magical livelihood, as it can significantly improve how one interacts with the world around them!"]
 	quest.6E1B07BEB8F423BC.quest_subtitle: "bubble bubble"
 	quest.6E1B07BEB8F423BC.title: "Beginner Brewing"
+	quest.6E1C43D3C0967F55.quest_desc: [
+		"&aTame:&r Feed a &ebaby&r Yeti &bMelon Slices&r, and it's tamed when it grows up. Melon only calms adults down."
+		""
+		"&aBreed:&r &bSweet Berries&r."
+		""
+		"&aSpecial:&r Fights for its owner."
+	]
+	quest.6E1C43D3C0967F55.title: "Yeti"
 	quest.6E447D4984BAA0EB.quest_desc: [
 		"The &bStorage Controller&r is a block which &amagically communes with the surrounding drawers&r. This will allow you to &atransfer items into or out of your network&r through a single block, instead of needing to hook up every single inventory."
 		""
@@ -3217,6 +3655,29 @@
 	]
 	quest.6EFFB8ED37DC8A47.quest_subtitle: "(psst, it's variety)"
 	quest.6EFFB8ED37DC8A47.title: "The Spice of Life"
+	quest.6F1F88D01FC87B0F.quest_desc: [
+		"&aTame:&r Offer it &bBones&r. Each one has a 25% chance to work."
+		""
+		"&aBreed:&r &bRaw Meat&r, &bGolden Carrots&r or &bGolden Apples&r."
+		""
+		"&aSpecial:&r Guards its owner. Abilities: Howl, Pounce, Night Vision, Hunter's Moon."
+	]
+	quest.6F1F88D01FC87B0F.title: "Moonwolf"
+	quest.6F2E3B02F48B8E54.quest_desc: [
+		"&aTame:&r Offer it &bRaw Cod&r. Each one has a 25% chance to work."
+		""
+		"&aBreed:&r &bRaw Fish&r, &bGolden Carrots&r or &bGolden Apples&r."
+		""
+		"&aSpecial:&r Swims underwater. Abilities: Tusk Lance, Tide's Gift, Sonar Clicks, Frost Spout."
+	]
+	quest.6F2E3B02F48B8E54.title: "Tide Narwhal"
+	quest.702D55B888354F5C.quest_desc: [
+		"The beasts of the wylds are untamed and oftentimes unpredictable...unless you know a thing or two about them. For one thing, they don't trust witches without good reason. If you see one, &6sneak, don't sprint&r, and you'll probably want to lure them in with some &btasty treats&r. Then, &6hop astride&r and hold tight - the same way you'd tame a horse. This doesn't work for all of them, mind..."
+		""
+		"You can find all the information you'll need about them in the &bRider's Codex&r, but you can also reference these quests as you go."
+	]
+	quest.702D55B888354F5C.quest_subtitle: "okay, i'll show you wyld"
+	quest.702D55B888354F5C.title: "Fantasy Mounts"
 	quest.706D91D3C11487E5.quest_desc: ["Prove to the world that you can handle the heat in the kitchen by &6cooking one of every dish&r from the base &lFarmer's Delight&r mod. Earn your cap and have lesser cooks telling you, \"Yes Chef!\""]
 	quest.706D91D3C11487E5.quest_subtitle: "you know, like the guy from halo"
 	quest.70804E3448872FDE.quest_desc: [
@@ -3304,6 +3765,14 @@
 	]
 	quest.732D5D711B04EA36.quest_subtitle: "we can do this the hard way, or..."
 	quest.732D5D711B04EA36.title: "Obtain an Ice Crystal"
+	quest.73707759026D21C8.quest_desc: [
+		"&aTame:&r Offer it &bGlow Ink Sacs&r. Each one has a 20% chance to work."
+		""
+		"&aBreed:&r &bRaw Fish&r, &bGlow Berries&r, &bGolden Carrots&r or &bGolden Apples&r."
+		""
+		"&aSpecial:&r Flies. Swims underwater. Has saddlebags. Abilities: Whale Song, Slow Falling, Water Breathing, Feather Fall, Glow, Fluke Slam, Spout."
+	]
+	quest.73707759026D21C8.title: "Sky Whale"
 	quest.737B48AA3FE651BD.quest_desc: ["You can &adisplay your delicious &bpastries&r using a &bCake Stand&r, &bCupcake Display&r, or &bCake Display&r."]
 	quest.737B48AA3FE651BD.title: "Displaying Your Pastries"
 	quest.73B26E8BA35A9C25.quest_desc: [
@@ -3321,6 +3790,14 @@
 	quest.73DC7CDFA4B7E09A.quest_desc: ["The &bWall Bread Display&r can be used to show off your &bBreads&r from the &lBakery&r mod!"]
 	quest.73EAABCF703B9DC9.quest_desc: ["You killed the Dragon twice? Well, my goodness."]
 	quest.73EAABCF703B9DC9.quest_subtitle: "Well that's just excessive"
+	quest.73FD6B2B206EF756.quest_desc: [
+		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best foods for this are &bDiamond Carrots&r and &bGolden Apples&r, then &bGolden Carrots&r."
+		""
+		"&aBreed:&r &bDiamond Carrots&r, &bGolden Carrots&r or &bGolden Apples&r."
+		""
+		"&aSpecial:&r Flies. Abilities: Feather Fall, Wind Gust, Starfall Dive, Blessing of the Winds."
+	]
+	quest.73FD6B2B206EF756.title: "Pegasus"
 	quest.740C9D783E4018EC.quest_desc: ["&bSweet Dough&r is the basis for many delicious pastries. The aspiring Kitchen Witch would do well to familiarize themself with its recipe!"]
 	quest.740C9D783E4018EC.quest_subtitle: "sweet, dough!"
 	quest.74403CDD36E19E5B.title: "Scavenger Hunt: Honey"
@@ -3368,6 +3845,14 @@
 	quest.75A98C846E56A570.title: "Scavenger Hunt: Ink Sacs"
 	quest.75AD4BD901CEA061.quest_desc: ["Can you tame one of each type of cat in the game? There are eleven. Good luck!"]
 	quest.75C0BD3B2F2402E7.quest_desc: ["This shape indicates that the quest is asking you to &ahunt enemies&r."]
+	quest.75D0E9C0B1E771E0.quest_desc: [
+		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best food for this is &bGolden Apples&r, then &bGolden Carrots&r."
+		""
+		"&aBreed:&r &bGolden Carrots&r or &bGolden Apples&r."
+		""
+		"&aSpecial:&r Abilities: Spring Heels, Silent Steps, Feather Fall, Antler Bound, Vanishing Trick."
+	]
+	quest.75D0E9C0B1E771E0.title: "Jackalope"
 	quest.760D1A66A80E8F51.quest_desc: [
 		"Maybe cables are too limited for what you want. You've got a farm or a second base... whether it's 1000 blocks away or &cin another dimension&r, an attuned messaging system will &aunite your storages&r and allow them to be accessed from the &bConsole&r."
 		""
@@ -3402,6 +3887,14 @@
 		"The &bAdvanced Void Upgrade&r is capable of sorting by NBT and Damage levels."
 	]
 	quest.775A1B6549572BEB.quest_subtitle: "a very important upgrade"
+	quest.7772726C85289C61.quest_desc: [
+		"&aTame:&r Offer it &bTropical Fish&r. Each one has a 25% chance to work."
+		""
+		"&aBreed:&r &bRaw Fish&r, &bGolden Carrots&r or &bGolden Apples&r."
+		""
+		"&aSpecial:&r Swims underwater. Abilities: Ink Cloud, Water Breathing, Jet Rush, Whirlpool."
+	]
+	quest.7772726C85289C61.title: "Reef Kraken"
 	quest.7793743B2F9DE215.quest_desc: ["As you use your Broom, the Brush will eventually lose durability and need replacing. Begin by making the standard &bWet Broom Brush&r, which can be either immediately upgraded to an &bEnhanced Broom Brush&r, or dried out for use on a &bDrying Rack&r."]
 	quest.7793743B2F9DE215.quest_subtitle: "Re-up your flight subscription"
 	quest.7793743B2F9DE215.title: "Obtain a Replacement Broom Brush"
@@ -3429,11 +3922,27 @@
 		""
 		"It can also be used to harvest certain items from plants, such as &bTongue of Dog&r from &bWolfsbane Flowers&r."
 		""
-		"To craft it, you'll want to take a &bGold Knife&r and &aanoint it with herbs&r inside a &asmall&r ritual circle."
+		"To craft it, you'll want to take a &bFarmer's Delight Golden Knife&r and &aanoint it with herbs&r inside a &asmall&r ritual circle."
 	]
 	quest.794CACBA42AE1AB2.quest_subtitle: "knife to meet you"
 	quest.794CACBA42AE1AB2.title: "The Athame: Ritual Dagger"
 	quest.795033CC78FE8CCE.title: "Scavenger Hunt: Poisonous Potato"
+	quest.7971647B2D4E85D3.quest_desc: [
+		"&aTame:&r Feed it any &bMushroom&r."
+		""
+		"&aBreed:&r &bDead Bushes&r, even when untamed."
+		""
+		"&aSpecial:&r Click it with a wooden &bChest&r to give it 10 slots of storage. Sneak-click to open it."
+	]
+	quest.7971647B2D4E85D3.title: "Roly-Poly"
+	quest.79774A290B27A51C.quest_desc: [
+		"&aTame:&r Offer it &bLily Pads&r. Each one has a 30% chance to work."
+		""
+		"&aBreed:&r &bGlow Berries&r, &bGolden Carrots&r or &bGolden Apples&r."
+		""
+		"&aSpecial:&r Flies. Abilities: Feather Fall, Dart, Snatch, Glasswing Flash."
+	]
+	quest.79774A290B27A51C.title: "Emerald Dragonfly"
 	quest.79B6B78157E7D32C.quest_desc: [
 		"&bThe Moonworm Queen&r is an...item...that is filled with Moonworms. When you &6right click her&r, they will be dispensed - either directly onto a surface, or shot like an arrow."
 		""
@@ -3449,6 +3958,14 @@
 	]
 	quest.79E6711262027491.quest_subtitle: "now you see me"
 	quest.79E6711262027491.title: "Fragments of Hostility"
+	quest.7A035EB37D919F07.quest_desc: [
+		"&aTame:&r Feed it &bAcorns&r."
+		""
+		"&aBreed:&r &bAcorns&r."
+		""
+		"&aSpecial:&r Once tamed, it shoots mud balls at enemies and defends its owner."
+	]
+	quest.7A035EB37D919F07.title: "Acorn Weevil"
 	quest.7A21FD3210AE7792.quest_desc: [
 		"The &bGacha Machine&r is a truly wondrous object, utilizing a force called RNG (which stands for Ritual Necromancy Gifting) to grant the player &brandom items&r that could be used to &adecorate your living space&r!"
 		""
@@ -3620,6 +4137,14 @@
 	quest.7E9C70F7B0CFD820.quest_desc: ["Collect one each of every flower in the game to earn rewards!"]
 	quest.7E9C70F7B0CFD820.quest_subtitle: "Orange for health, warmth, fortune"
 	quest.7E9C70F7B0CFD820.title: "Flower Picking: Orange"
+	quest.7EBA4E74EB3C839A.quest_desc: [
+		"&aTame:&r Feed it a &bBucket of Tropical Fish&r. Each one has a 33% chance to work."
+		""
+		"&aBreed:&r &bBuckets of Tropical Fish&r."
+		""
+		"&aSpecial:&r Can be told to wander, stay or follow. Fights underwater mobs with you, and plays dead to heal when hurt."
+	]
+	quest.7EBA4E74EB3C839A.title: "Axolotl"
 	quest.7EE0905786616EA8.quest_desc: [
 		"&bPoppets&r are small dolls &asewn from &bStraw&r and &bThread&r, and are used to &arepresent a spell's target&r - either yourself, or another player. In order to function, they must be in &athe target's inventory&r or &aon a poppet shelf&r. The exception is &bVoodoo Poppets&r, but we'll cover that later."
 		""
@@ -3721,6 +4246,7 @@
 	task.0BDE86AF2F99E598.title: "Costs 2 Cogs"
 	task.0D0D7785460593EB.title: "Costs 1 Crown"
 	task.0DE017CE06F6B0D2.title: "Break Wild Peanuts"
+	task.0E18611E95E4E078.title: "Learn about Fantasy Mounts"
 	task.0ECD10CC0F8EC456.title: "Break Wild Carrots"
 	task.0F31736F2F3B8C7C.title: "Costs 1 Cog"
 	task.11A03582B84195D4.title: "Pin the Quest Categories"

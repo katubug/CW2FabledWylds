@@ -9,12 +9,12 @@ enableDingDongStartupSound = true
 #Name of sound to play. Default is entity.experience_orb.pickup
 dingDongSound = "entity.experience_orb.pickup"
 #Enable log supressor
-logSuppressorEnabled = false
+logSuppressorEnabled = true
 #A list of word sequences that if a log message starts with will be stopped.
 logSuppressorStartsWithMessages = []
 #A list of word sequences that if a log message ends with will be stopped.
 logSuppressorEndsWithMessages = []
 #A list of word sequences that if contained in a log message will be stopped.
-logSuppressorContainsMessages = []
+logSuppressorContainsMessages = ["Disconnecting VANILLA connection attempt", "Channels ", "Couldn't parse element ResourceKey", "Error parsing recipe", "Parsing error loading recipe", "Couldn't parse spawner mob list", "Mobs should be added to biomes", "Found an item that was in parent tab", "Found an empty itemStack", "Exception loading blockstate definition", "Could not find Sign for wood", "TagLoader directory", "Missing trade item listings", "Unable to load model", "@ Post render", "65539: Invalid key", "Skipping recipe", "@ Pre render", "# GL ERROR #", "Invalid path in datapack", "Depth formats do not match", "@ Render", "Missing function tooltips", "Missing condition tooltips", "Failed to parse either", "Found library file", "Found mod file", "Reference map", "from mod copycats because", "CompostManager", "Could not apply pet overlays layer", "Skipping invalid icon form", "resolved to unknown item"]
 #A list of regex that if a log message matches it will be stopped. Don't use this if you don't know what you're doing.
 logSuppressorRegexMessages = []

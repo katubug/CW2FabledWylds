@@ -34,7 +34,7 @@ ClientEvents.lang("en_us", event => {
 	event.renameItem('dawnoftimebuilder:limestone_fireplace', 'Pale Limestone Fireplace')
 	event.renameItem('dawnoftimebuilder:limestone_gargoyle', 'Pale Limestone Gargoyle')
 	event.renameItem('dawnoftimebuilder:limestone_sided_column', 'Pale Limestone Sided Column')
-	// quark limestone is back as calcified (FB-015)
+	// quark limestone is back as calcified
 	event.renameItem('quark:chiseled_limestone_bricks', 'Chiseled Calcified Limestone Bricks')
 	event.renameItem('quark:limestone', 'Calcified Limestone')
 	event.renameItem('quark:limestone_bricks', 'Calcified Limestone Bricks')

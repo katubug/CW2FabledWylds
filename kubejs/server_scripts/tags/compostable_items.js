@@ -73,7 +73,8 @@ ServerEvents.compostableRecipes(event=>{
     'serene_shrubbery:purple_lupine',
     'serene_shrubbery:lupine_pink',
     'serene_shrubbery:lupine_white',
-    'serene_shrubbery:butterfly_bush'
+    'serene_shrubbery:butterfly_bush',
+    'ribbits:giant_lilypad'
     ];
     
     for (const compost of toCompost) {

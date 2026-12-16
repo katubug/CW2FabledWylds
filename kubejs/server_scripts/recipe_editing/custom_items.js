@@ -42,6 +42,16 @@ ServerEvents.recipes(event => {
 		event.stonecutting(`kubejs:${wood}_carved_parquet`, `minecraft:${wood}_planks`)
 	}
 
+	// pale oak bookshelf, same shape as vanilla
+	event.shaped('kubejs:pale_oak_bookshelf', [
+		'###',
+		'XXX',
+		'###'
+	], {
+		'#': 'minecraft:pale_oak_planks',
+		X: 'minecraft:book'
+	}).id('kubejs:pale_oak_bookshelf')
+
 	// === Bamboo Carved Mosaic (stonecutter from bamboo mosaic) ===
 	event.stonecutting('kubejs:bamboo_carved_mosaic', 'minecraft:bamboo_mosaic')
 

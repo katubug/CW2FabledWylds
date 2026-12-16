@@ -10,7 +10,7 @@ const MUTAVIS_SWAPS = {
 	'minecraft:dirt': 'minecraft:rooted_dirt',
 	'minecraft:rooted_dirt': 'minecraft:podzol',
 	'minecraft:dripstone_block': 'minecraft:tuff',
-	// limestone loop (FB-015)
+	// limestone loop
 	'meadow:limestone': 'create:limestone',
 	'create:limestone': 'dawnoftimebuilder:puuc_limestone',
 	'dawnoftimebuilder:puuc_limestone': 'quark:limestone',
