@@ -111,4 +111,11 @@ ClientEvents.lang("en_us", event => {
 	event.renameItem('trailandtales_delight:cheese_slice', 'Sweet Cheese Slice')
 	event.renameItem('mgn_witch_hat:witch_hat', "Grand Witch's Hat")
 
+	// fantasy mounts bear, so it doesnt clash with vanilla's
+	event.add('fantasy', 'entity.fantasy.polar_bear', 'Dire Polar Bear')
+	event.add('fantasy', 'item.fantasy.polar_bear_spawn_egg', 'Dire Polar Bear Spawn Egg')
+	event.add('fantasy', 'advancements.fantasy.tame_polar_bear.description', 'Tame a Dire Polar Bear')
+	event.add('fantasy', 'advancements.fantasy.encyclopedia.polar_bear.title', 'Discovered: Dire Polar Bear')
+	event.add('fantasy', 'advancements.fantasy.encyclopedia.polar_bear.description', 'Fill in the Dire Polar Bear page of the Riders Encyclopedia')
+
 })

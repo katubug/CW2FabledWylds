@@ -1,6 +1,96 @@
 {
   "structures": [
     {
+      "id": "minecraft:abandoned_camp_bamboo_jungle",
+      "displayName": "Abandoned Camp Bamboo Jungle",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_birch_forest",
+      "displayName": "Abandoned Camp Birch Forest",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_cherry_grove",
+      "displayName": "Abandoned Camp Cherry Grove",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_dappled_forest",
+      "displayName": "Abandoned Camp Dappled Forest",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_flower_forest",
+      "displayName": "Abandoned Camp Flower Forest",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_forest",
+      "displayName": "Abandoned Camp Forest",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_meadow",
+      "displayName": "Abandoned Camp Meadow",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_old_growth_birch_forest",
+      "displayName": "Abandoned Camp Old Growth Birch Forest",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_old_growth_pine_taiga",
+      "displayName": "Abandoned Camp Old Growth Pine Taiga",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_old_growth_spruce_taiga",
+      "displayName": "Abandoned Camp Old Growth Spruce Taiga",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_pale_garden",
+      "displayName": "Abandoned Camp Pale Garden",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_savanna",
+      "displayName": "Abandoned Camp Savanna",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_snowy_taiga",
+      "displayName": "Abandoned Camp Snowy Taiga",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_sparse_jungle",
+      "displayName": "Abandoned Camp Sparse Jungle",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_swamp",
+      "displayName": "Abandoned Camp Swamp",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_taiga",
+      "displayName": "Abandoned Camp Taiga",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_windswept_forest",
+      "displayName": "Abandoned Camp Windswept Forest",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_wooded_badlands",
+      "displayName": "Abandoned Camp Wooded Badlands",
+      "isVanilla": true
+    },
+    {
       "id": "minecraft:ancient_city",
       "displayName": "Ancient City",
       "isVanilla": true
@@ -781,11 +871,6 @@
       "isVanilla": false
     },
     {
-      "id": "moresnifferflowers:swamp_sniffer_temple",
-      "displayName": "Swamp Sniffer Temple",
-      "isVanilla": false
-    },
-    {
       "id": "mowziesmobs:frostmaw_spawn",
       "displayName": "Frostmaw Spawn",
       "isVanilla": false
@@ -993,11 +1078,6 @@
     {
       "id": "mtr:jungle_temple",
       "displayName": "Jungle Temple",
-      "isVanilla": false
-    },
-    {
-      "id": "mtr:ocean_temple",
-      "displayName": "Ocean Temple",
       "isVanilla": false
     },
     {
@@ -1641,6 +1721,281 @@
       "isVanilla": false
     },
     {
+      "id": "qrafty:akropolis",
+      "displayName": "Akropolis",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:archeology",
+      "displayName": "Archeology",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:archeology_desert",
+      "displayName": "Archeology Desert",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:archeology_taiga",
+      "displayName": "Archeology Taiga",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:azalea_ruins",
+      "displayName": "Azalea Ruins",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:bamboo",
+      "displayName": "Bamboo",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:birk_fort",
+      "displayName": "Birk Fort",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:blacksmith",
+      "displayName": "Blacksmith",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:bunker",
+      "displayName": "Bunker",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:buried_villager",
+      "displayName": "Buried Villager",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:camel_house",
+      "displayName": "Camel House",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:camp",
+      "displayName": "Camp",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:castle_tower",
+      "displayName": "Castle Tower",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:crane",
+      "displayName": "Crane",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:dirt_hut",
+      "displayName": "Dirt Hut",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:enchanter",
+      "displayName": "Enchanter",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:farm",
+      "displayName": "Farm",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:farmer_fort",
+      "displayName": "Farmer Fort",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:forgotten_mine",
+      "displayName": "Forgotten Mine",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:fort",
+      "displayName": "Fort",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:graveyard",
+      "displayName": "Graveyard",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:hobbit_hole",
+      "displayName": "Hobbit Hole",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:ice_fort",
+      "displayName": "Ice Fort",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:igloo_village",
+      "displayName": "Igloo Village",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:jungle_treehouse",
+      "displayName": "Jungle Treehouse",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:jungle_treevillage",
+      "displayName": "Jungle Treevillage",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:lotussea",
+      "displayName": "Lotussea",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:lush_ice",
+      "displayName": "Lush Ice",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:lush_waterfall",
+      "displayName": "Lush Waterfall",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:magenta_shroom_clearing",
+      "displayName": "Magenta Shroom Clearing",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:mangrove_village",
+      "displayName": "Mangrove Village",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:mangrove_watchtower",
+      "displayName": "Mangrove Watchtower",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:maya",
+      "displayName": "Maya",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:mesa_settlement",
+      "displayName": "Mesa Settlement",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:mushroom_village",
+      "displayName": "Mushroom Village",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:oasis",
+      "displayName": "Oasis",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:orbital",
+      "displayName": "Orbital",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:plains",
+      "displayName": "Plains",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:railroad",
+      "displayName": "Railroad",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:relict",
+      "displayName": "Relict",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:roman_ruins_1",
+      "displayName": "Roman Ruins 1",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:savanna_watchtower",
+      "displayName": "Savanna Watchtower",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:sphinx",
+      "displayName": "Sphinx",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:spruce_cabin",
+      "displayName": "Spruce Cabin",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:stelzen",
+      "displayName": "Stelzen",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:stonehedge",
+      "displayName": "Stonehedge",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:sunken_city",
+      "displayName": "Sunken City",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:table_mountain",
+      "displayName": "Table Mountain",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:taiga",
+      "displayName": "Taiga",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:termite_hill",
+      "displayName": "Termite Hill",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:tower",
+      "displayName": "Tower",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:transilvania",
+      "displayName": "Transilvania",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:tsumago",
+      "displayName": "Tsumago",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:well",
+      "displayName": "Well",
+      "isVanilla": false
+    },
+    {
+      "id": "qrafty:windmill",
+      "displayName": "Windmill",
+      "isVanilla": false
+    },
+    {
       "id": "ribbits:ribbit_village",
       "displayName": "Ribbit Village",
       "isVanilla": false
@@ -1728,6 +2083,16 @@
     {
       "id": "roadweaver:stone_bridge_shiqiao",
       "displayName": "Stone Bridge Shiqiao",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:wood_bridge_hongshu",
+      "displayName": "Wood Bridge Hongshu",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:wood_bridge_huamu",
+      "displayName": "Wood Bridge Huamu",
       "isVanilla": false
     },
     {
@@ -2476,6 +2841,26 @@
       "isVanilla": false
     },
     {
+      "id": "villages_unbound:village_cold_ocean",
+      "displayName": "Village Cold Ocean",
+      "isVanilla": false
+    },
+    {
+      "id": "villages_unbound:village_cold_taiga",
+      "displayName": "Village Cold Taiga",
+      "isVanilla": false
+    },
+    {
+      "id": "villages_unbound:village_jungle",
+      "displayName": "Village Jungle",
+      "isVanilla": false
+    },
+    {
+      "id": "villages_unbound:village_mushroom_fields",
+      "displayName": "Village Mushroom Fields",
+      "isVanilla": false
+    },
+    {
       "id": "wetland_whimsy:arch",
       "displayName": "Arch",
       "isVanilla": false
@@ -2507,6 +2892,30 @@
     }
   ],
   "tags": [
+    {
+      "tagId": "minecraft:abandoned_camp",
+      "displayName": "#Abandoned Camp",
+      "structureIds": [
+        "minecraft:abandoned_camp_bamboo_jungle",
+        "minecraft:abandoned_camp_birch_forest",
+        "minecraft:abandoned_camp_cherry_grove",
+        "minecraft:abandoned_camp_dappled_forest",
+        "minecraft:abandoned_camp_flower_forest",
+        "minecraft:abandoned_camp_forest",
+        "minecraft:abandoned_camp_meadow",
+        "minecraft:abandoned_camp_old_growth_birch_forest",
+        "minecraft:abandoned_camp_old_growth_pine_taiga",
+        "minecraft:abandoned_camp_old_growth_spruce_taiga",
+        "minecraft:abandoned_camp_pale_garden",
+        "minecraft:abandoned_camp_savanna",
+        "minecraft:abandoned_camp_snowy_taiga",
+        "minecraft:abandoned_camp_sparse_jungle",
+        "minecraft:abandoned_camp_swamp",
+        "minecraft:abandoned_camp_taiga",
+        "minecraft:abandoned_camp_windswept_forest",
+        "minecraft:abandoned_camp_wooded_badlands"
+      ]
+    },
     {
       "tagId": "minecraft:ancient_city",
       "displayName": "#Ancient City",
@@ -2601,9 +3010,73 @@
       ]
     },
     {
+      "tagId": "minecraft:on_abandoned_camp_bamboo_jungle",
+      "displayName": "#On Abandoned Camp Bamboo Jungle",
+      "structureIds": [
+        "minecraft:abandoned_camp_bamboo_jungle"
+      ]
+    },
+    {
+      "tagId": "minecraft:on_abandoned_camp_birch_forest",
+      "displayName": "#On Abandoned Camp Birch Forest",
+      "structureIds": [
+        "minecraft:abandoned_camp_birch_forest"
+      ]
+    },
+    {
+      "tagId": "minecraft:on_abandoned_camp_cherry_grove",
+      "displayName": "#On Abandoned Camp Cherry Grove",
+      "structureIds": [
+        "minecraft:abandoned_camp_cherry_grove"
+      ]
+    },
+    {
+      "tagId": "minecraft:on_abandoned_camp_dappled_forest",
+      "displayName": "#On Abandoned Camp Dappled Forest",
+      "structureIds": [
+        "minecraft:abandoned_camp_dappled_forest"
+      ]
+    },
+    {
+      "tagId": "minecraft:on_abandoned_camp_flower_forest",
+      "displayName": "#On Abandoned Camp Flower Forest",
+      "structureIds": [
+        "minecraft:abandoned_camp_flower_forest"
+      ]
+    },
+    {
+      "tagId": "minecraft:on_abandoned_camp_pale_garden",
+      "displayName": "#On Abandoned Camp Pale Garden",
+      "structureIds": [
+        "minecraft:abandoned_camp_pale_garden"
+      ]
+    },
+    {
+      "tagId": "minecraft:on_abandoned_camp_swamp",
+      "displayName": "#On Abandoned Camp Swamp",
+      "structureIds": [
+        "minecraft:abandoned_camp_swamp"
+      ]
+    },
+    {
+      "tagId": "minecraft:on_abandoned_camp_windswept_forest",
+      "displayName": "#On Abandoned Camp Windswept Forest",
+      "structureIds": [
+        "minecraft:abandoned_camp_windswept_forest"
+      ]
+    },
+    {
+      "tagId": "minecraft:on_ancient_city_maps",
+      "displayName": "#On Ancient City Maps",
+      "structureIds": [
+        "minecraft:ancient_city"
+      ]
+    },
+    {
       "tagId": "minecraft:on_desert_pyramid_maps",
       "displayName": "#On Desert Pyramid Maps",
       "structureIds": [
+        "minecraft:desert_pyramid",
         "mtr:desert_temple"
       ]
     },
@@ -2615,11 +3088,31 @@
       ]
     },
     {
+      "tagId": "minecraft:on_jungle_pyramid_maps",
+      "displayName": "#On Jungle Pyramid Maps",
+      "structureIds": [
+        "mtr:jungle_temple"
+      ]
+    },
+    {
+      "tagId": "minecraft:on_mineshaft_maps",
+      "displayName": "#On Mineshaft Maps",
+      "structureIds": [
+        "minecraft:mineshaft"
+      ]
+    },
+    {
       "tagId": "minecraft:on_ocean_explorer_maps",
       "displayName": "#On Ocean Explorer Maps",
       "structureIds": [
-        "minecraft:monument",
-        "mtr:ocean_temple"
+        "minecraft:monument"
+      ]
+    },
+    {
+      "tagId": "minecraft:on_ocean_ruin_warm_maps",
+      "displayName": "#On Ocean Ruin Warm Maps",
+      "structureIds": [
+        "minecraft:ocean_ruin_warm"
       ]
     },
     {
@@ -2767,6 +3260,28 @@
       ]
     },
     {
+      "tagId": "streamsreflowing:always_generates",
+      "displayName": "#Always Generates",
+      "structureIds": [
+        "minecraft:village_desert",
+        "minecraft:village_plains",
+        "minecraft:village_savanna",
+        "minecraft:village_snowy",
+        "minecraft:village_taiga",
+        "lios_outlandish_villages:spiral_tower_village",
+        "lios_outlandish_villages:spiral_tower_village_sea",
+        "ribbits:ribbit_village",
+        "trek:overworld/medium/igloo_village",
+        "trek:village/cherry",
+        "trek:village/desert",
+        "trek:village/plains",
+        "trek:village/savanna",
+        "trek:village/snowy",
+        "trek:village/swamp_vanilla",
+        "trek:village/taiga"
+      ]
+    },
+    {
       "tagId": "quark:ancient_chest_structures",
       "displayName": "#Ancient Chest Structures",
       "structureIds": [
@@ -2894,6 +3409,14 @@
       ]
     },
     {
+      "tagId": "c:hidden_from_locator_selection",
+      "displayName": "#Hidden From Locator Selection",
+      "structureIds": [
+        "minecraft:stronghold_big",
+        "mtr:stronghold"
+      ]
+    },
+    {
       "tagId": "quark:jungle_chest_structures",
       "displayName": "#Jungle Chest Structures",
       "structureIds": [
@@ -2916,6 +3439,41 @@
       ]
     },
     {
+      "tagId": "mss:on_arena_maps",
+      "displayName": "#On Arena Maps",
+      "structureIds": [
+        "mss:arena"
+      ]
+    },
+    {
+      "tagId": "mtr:on_badlands_temple_maps",
+      "displayName": "#On Badlands Temple Maps",
+      "structureIds": [
+        "mtr:badlands_temple"
+      ]
+    },
+    {
+      "tagId": "mvs:on_cartographer_tower_maps",
+      "displayName": "#On Cartographer Tower Maps",
+      "structureIds": [
+        "mvs:cartographer_tower"
+      ]
+    },
+    {
+      "tagId": "mss:on_castle_ruin_maps",
+      "displayName": "#On Castle Ruin Maps",
+      "structureIds": [
+        "mss:castle_ruin"
+      ]
+    },
+    {
+      "tagId": "mss:on_castle_tower_maps",
+      "displayName": "#On Castle Tower Maps",
+      "structureIds": [
+        "mss:castle_tower"
+      ]
+    },
+    {
       "tagId": "betterarcheology:on_catacombs_explorer_map",
       "displayName": "#On Catacombs Explorer Map",
       "structureIds": [
@@ -2923,10 +3481,87 @@
       ]
     },
     {
+      "tagId": "mvs:on_cathedral_maps",
+      "displayName": "#On Cathedral Maps",
+      "structureIds": [
+        "mvs:cathedral"
+      ]
+    },
+    {
+      "tagId": "mvs:on_crystal_maps",
+      "displayName": "#On Crystal Maps",
+      "structureIds": [
+        "mvs:crystal"
+      ]
+    },
+    {
+      "tagId": "mss:on_desert_pyramid_maps",
+      "displayName": "#On Desert Pyramid Maps",
+      "structureIds": [
+        "mss:desert_pyramid"
+      ]
+    },
+    {
+      "tagId": "mtr:on_desert_temple_maps",
+      "displayName": "#On Desert Temple Maps",
+      "structureIds": [
+        "mtr:desert_temple"
+      ]
+    },
+    {
+      "tagId": "mss:on_diorite_house_maps",
+      "displayName": "#On Diorite House Maps",
+      "structureIds": [
+        "mss:diorite_house"
+      ]
+    },
+    {
+      "tagId": "mvs:on_floating_islands_maps",
+      "displayName": "#On Floating Islands Maps",
+      "structureIds": [
+        "mvs:floating_islands"
+      ]
+    },
+    {
       "tagId": "morevillagers:on_jungle_temple_explorer_maps",
       "displayName": "#On Jungle Temple Explorer Maps",
       "structureIds": [
         "minecraft:jungle_pyramid"
+      ]
+    },
+    {
+      "tagId": "mtr:on_jungle_temple_maps",
+      "displayName": "#On Jungle Temple Maps",
+      "structureIds": [
+        "mtr:jungle_temple"
+      ]
+    },
+    {
+      "tagId": "mvs:on_jungle_tower_maps",
+      "displayName": "#On Jungle Tower Maps",
+      "structureIds": [
+        "mvs:jungle_tower"
+      ]
+    },
+    {
+      "tagId": "mvs:on_large_floating_island_maps",
+      "displayName": "#On Large Floating Island Maps",
+      "structureIds": [
+        "mvs:large_floating_island"
+      ]
+    },
+    {
+      "tagId": "mss:on_large_tower_maps",
+      "displayName": "#On Large Tower Maps",
+      "structureIds": [
+        "mss:large_tower"
+      ]
+    },
+    {
+      "tagId": "mss:on_leaf_hollow_maps",
+      "displayName": "#On Leaf Hollow Maps",
+      "structureIds": [
+        "mss:leaf_hollow"
       ]
     },
     {
@@ -2957,6 +3592,13 @@
       ]
     },
     {
+      "tagId": "mss:on_muddy_water_hole_maps",
+      "displayName": "#On Muddy Water Hole Maps",
+      "structureIds": [
+        "mss:muddy_water_hole"
+      ]
+    },
+    {
       "tagId": "goblintraders:on_mystery_maps",
       "displayName": "#On Mystery Maps",
       "structureIds": [
@@ -2971,6 +3613,20 @@
       ]
     },
     {
+      "tagId": "mss:on_nether_portal_maps",
+      "displayName": "#On Nether Portal Maps",
+      "structureIds": [
+        "mss:nether_portal"
+      ]
+    },
+    {
+      "tagId": "mvs:on_ocean_tower_maps",
+      "displayName": "#On Ocean Tower Maps",
+      "structureIds": [
+        "mvs:ocean_tower"
+      ]
+    },
+    {
       "tagId": "morevillagers:on_pillager_outpost_explorer_maps",
       "displayName": "#On Pillager Outpost Explorer Maps",
       "structureIds": [
@@ -2978,10 +3634,45 @@
       ]
     },
     {
+      "tagId": "mss:on_red_sand_maps",
+      "displayName": "#On Red Sand Maps",
+      "structureIds": [
+        "mss:red_sand"
+      ]
+    },
+    {
+      "tagId": "mvs:on_red_tower_maps",
+      "displayName": "#On Red Tower Maps",
+      "structureIds": [
+        "mvs:red_tower"
+      ]
+    },
+    {
       "tagId": "morevillagers:on_swamp_hut_explorer_maps",
       "displayName": "#On Swamp Hut Explorer Maps",
       "structureIds": [
         "minecraft:swamp_hut"
+      ]
+    },
+    {
+      "tagId": "mss:on_taiga_maps",
+      "displayName": "#On Taiga Maps",
+      "structureIds": [
+        "mss:taiga"
+      ]
+    },
+    {
+      "tagId": "mss:on_volcano_maps",
+      "displayName": "#On Volcano Maps",
+      "structureIds": [
+        "mss:volcano"
+      ]
+    },
+    {
+      "tagId": "mss:on_white_house_maps",
+      "displayName": "#On White House Maps",
+      "structureIds": [
+        "mss:white_house"
       ]
     },
     {

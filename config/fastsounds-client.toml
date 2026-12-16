@@ -1,0 +1,42 @@
+[general]
+	#Master switch for sound culling, cooldowns and same-tick dedup.
+	enableDynamicMixing = true
+	#When this many sounds are playing, the farthest (or lowest priority) one is replaced, or the new one is dropped.
+	# Default: 230
+	# Range: 8 ~ 245
+	maxConcurrentSounds = 230
+	#Skip positional sounds farther than maxSoundDistance from the camera.
+	enableDistanceCull = true
+	#Distance in blocks used by enableDistanceCull.
+	# Default: 64
+	# Range: 16 ~ 256
+	maxSoundDistance = 64
+	#Skip positional sounds with a base volume below 0.05.
+	enableVolumeCull = true
+	#Limit how many copies of the same sound can start in one game tick.
+	enableSameTickDedup = true
+	#Copies of the same sound allowed per game tick.
+	# Default: 3
+	# Range: 1 ~ 20
+	maxSameTickSounds = 3
+
+[optimizations]
+	#Throttles audio listener and camera calculations when the player is standing still.
+	enableCameraThrottle = true
+	#Start sounds without making the game wait for the sound thread. Vanilla stops the frame until the sound thread hands back a channel for every sound that starts, which adds up when many mobs walk or fight around you.
+	nonBlockingPlay = true
+	#Deprecated: has no effect on 1.21.1 (channel stop checks are a plain field read there,
+	#so staggering them only delayed freeing channels). Kept for config compatibility.
+	enableStaggeredStopped = false
+	#Deprecated: has no effect. Kept for config compatibility.
+	# Default: 5
+	# Range: 1 ~ 20
+	staggeredTickInterval = 5
+
+[whitelists]
+	#Entries are matched as substrings of the full sound id, e.g. "minecraft:entity.zombie.ambient".
+	distanceCullWhitelist = []
+	volumeCullWhitelist = ["ambientsounds"]
+	sameTickWhitelist = ["ambientsounds"]
+	cooldownWhitelist = ["ambientsounds"]
+	evictionWhitelist = ["ambientsounds"]

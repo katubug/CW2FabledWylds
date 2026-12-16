@@ -52,6 +52,14 @@
 		"//": "The suffix of the message whenever a player leaves an area.",
 		"value": "."
 	},
+	"overrideLeaveMessage": {
+		"//": "When enabled, leaving any area shows the custom leave message below instead.",
+		"value": false
+	},
+	"customLeaveMessage": {
+		"//": "The message shown when leaving an area while overrideLeaveMessage is enabled.",
+		"value": "Wilderness"
+	},
 	"showHUDTextShadow": {
 		"//": "Whether the text shown should be drawn with a shadow.",
 		"value": true

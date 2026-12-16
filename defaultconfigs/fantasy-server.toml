@@ -485,7 +485,7 @@ configVersion = 1
 		#If false, this mount can't be spawned, tamed or ridden and doesn't spawn naturally.
 		enabled = true
 		#Allow natural spawns in the wild.
-		wildSpawns = true
+		wildSpawns = false
 		#Cap on riders (0 = as many seats as the mount has).
 		# Default: 0
 		# Range: 0 ~ 8

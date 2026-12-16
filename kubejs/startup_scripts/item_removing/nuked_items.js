@@ -286,9 +286,6 @@ global.NUKED_ITEMS = [
     'meadow:cheese_slice',
     'meadow:goat_cheese_slice',
     'meadow:watering_can',
-    // moblassos
-    'moblassos:contract',
-    'moblassos:emerald_lasso',
     // mysticsbiomes
     'mysticsbiomes:strawberry',
     // numismatics

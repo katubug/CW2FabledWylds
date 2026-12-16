@@ -66,7 +66,10 @@
     "key.jei.cheatItemStack2|key.pickItem",
     "key.hexerei.broomDismount|key.sneak",
     "key.relics.research_relic|key.sneak",
-    "key.hexerei.broomDown|key.sprint"
+    "key.hexerei.broomDown|key.sprint",
+    "key.roadweaver.open_map|key.starcatcher.open_star_in_guide",
+    "key.jei.showUses|key.justenoughstructures.open",
+    "key.hexerei.book_hovering_uses|key.justenoughstructures.open"
   ],
   "real": [],
   "userSet": [
@@ -81,7 +84,24 @@
     "key.control_freak.wheel.1",
     "key.control_freak.wheel.6",
     "key.playerinteraction.open_menu",
-    "key.control_freak.wheel.7"
+    "key.control_freak.wheel.7",
+    "key.incontrol.debug_mob",
+    "key.roadweaver.debug_raw_paths",
+    "key.roadweaver.open_map",
+    "key.justenoughstructures.open",
+    "key.pikafishing.pulse",
+    "key.punchy_moves.emote_menu",
+    "key.punchy_moves.camera_toggle_v",
+    "key.punchy_moves.free_camera",
+    "key.punchy_moves.camera_editor",
+    "key.disable_voice_chat",
+    "key.voice_chat_group",
+    "key.hide_icons",
+    "key.mute_microphone",
+    "key.voice_chat",
+    "key.control_freak.wheel.8",
+    "talking_huds.keybinding.settings",
+    "key.personality.sit"
   ],
   "known": [
     "key.personality.crawl",
@@ -554,21 +574,26 @@
     "key.justenoughstructures.open",
     "key.pikafishing.pulse",
     "key.roadweaver.open_map",
-    "key.roadweaver.debug_raw_paths"
+    "key.roadweaver.debug_raw_paths",
+    "placebo.toggleTrails",
+    "placebo.toggleWings",
+    "key.punchy_moves.camera_editor",
+    "key.punchy_moves.emote_menu",
+    "key.punchy_moves.camera_toggle_v",
+    "key.punchy_moves.free_camera",
+    "talking_huds.keybinding.settings",
+    "key.voice_chat_adjust_volumes",
+    "key.disable_voice_chat",
+    "key.voice_chat_group",
+    "key.hide_icons",
+    "key.mute_microphone",
+    "key.push_to_talk",
+    "key.voice_chat_toggle_recording",
+    "key.voice_chat",
+    "key.voice_chat_settings",
+    "key.whisper"
   ],
-  "new": [
-    "key.starcatcher.open_star_in_guide",
-    "key.dynamic_fps.toggle_disabled",
-    "key.dynamic_fps.toggle_forced",
-    "key.incontrol.debug_mob",
-    "key.alchemia.lookup",
-    "key.alchemia.belt",
-    "key.alchemia.belt_use",
-    "key.justenoughstructures.open",
-    "key.pikafishing.pulse",
-    "key.roadweaver.open_map",
-    "key.roadweaver.debug_raw_paths"
-  ],
+  "new": [],
   "open": [
     "pinned",
     "c:key.categories.movement",
@@ -589,7 +614,12 @@
     "key.punchy.triggerable.punchy_sword_inspect_old": "none",
     "key.punchy.triggerable.punchy_sword_inspect_rework": "none",
     "key.travelertoolbelt.open_toolbelt": "none",
-    "key.yukamibackpacktab.toggle_offset_editor": "none"
+    "key.yukamibackpacktab.toggle_offset_editor": "none",
+    "key.incontrol.debug_mob": "none",
+    "key.justenoughstructures.open": "none",
+    "key.pikafishing.pulse": "none",
+    "key.roadweaver.open_map": "1:71",
+    "key.roadweaver.debug_raw_paths": "none"
   },
   "personalLinked": true,
   "groupBy": "CATEGORY",
@@ -659,6 +689,19 @@
             "binds": [
               "key.solonion.open_food_book"
             ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.justenoughstructures.open"
+            ]
+          },
+          {
+            "name": "Road Map",
+            "icon": "via_romana:charting_map",
+            "binds": [
+              "key.roadweaver.open_map"
+            ]
           }
         ]
       ]
@@ -672,84 +715,36 @@
         [
           {
             "name": "",
-            "icon": "utilitarian:sound_muffler",
-            "binds": [
-              "key.open_muffler_gui"
-            ]
+            "binds": []
           },
           {
             "name": "",
-            "icon": "buildinggadgets2:gadget_building",
-            "binds": [
-              "key.buildinggadgets2.settings_menu"
-            ]
+            "binds": []
           },
           {
             "name": "",
-            "icon": "tombstone:ankh_of_prayer",
-            "binds": [
-              "tombstone.message.config"
-            ]
+            "binds": []
           },
           {
             "name": "",
-            "icon": "farm_and_charm:horse_fodder",
-            "binds": [
-              "key.fantasy.edit_hud"
-            ]
+            "binds": []
           },
           {
             "name": "",
-            "icon": "ftbquests:barrier",
-            "binds": [
-              "key.immersiveoverlays.settings"
-            ]
+            "binds": []
           },
           {
             "name": "",
-            "icon": "sophisticatedbackpacks:advanced_mob_catcher_upgrade",
-            "binds": [
-              "key.yukamibackpacktab.toggle_offset_editor"
-            ]
+            "binds": []
           },
           {
             "name": "",
-            "icon": "minecraft:filled_map",
-            "binds": [
-              "gui.xaero_minimap_settings"
-            ]
-          },
-          {
-            "name": "",
-            "icon": "esquissemod:magnifying_glass",
-            "binds": [
-              "key.jade.config"
-            ]
+            "binds": []
           },
           {
             "name": "",
             "binds": [
-              "key.modernfix.config"
-            ]
-          },
-          {
-            "name": "",
-            "icon": "heads:fox_head",
-            "binds": [
-              "key.configured.open_mod_list"
-            ]
-          },
-          {
-            "name": "",
-            "icon": "twilightforest:filled_magic_map",
-            "binds": [
-              "gui.xaero_open_settings"
-            ]
-          },
-          {
-            "name": "",
-            "binds": [
-              "key.punchy.open_main_menu"
+              "key.punchy_moves.camera_editor"
             ]
           }
         ]
@@ -762,13 +757,6 @@
       "fire": "NOW",
       "pages": [
         [
-          {
-            "name": "",
-            "icon": "contactquests:team_binding_card",
-            "binds": [
-              "key.ftbteams.open_gui"
-            ]
-          },
           {
             "name": "",
             "icon": "artifacts:villager_hat",
@@ -792,6 +780,12 @@
           {
             "name": "",
             "binds": [
+              "key.punchy_moves.emote_menu"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
               "key.personality.crawl"
             ]
           },
@@ -799,12 +793,6 @@
             "name": "",
             "binds": [
               "key.personality.sit"
-            ]
-          },
-          {
-            "name": "",
-            "binds": [
-              "quark.emote.weep"
             ]
           },
           {
@@ -835,6 +823,13 @@
             "name": "",
             "binds": [
               "quark.emote.think"
+            ]
+          },
+          {
+            "name": "",
+            "icon": "contactquests:team_binding_card",
+            "binds": [
+              "key.ftbteams.open_gui"
             ]
           }
         ]
@@ -1073,6 +1068,82 @@
             "name": "",
             "binds": [
               "key.blockfinder.eyedropper"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "slot": 8,
+      "name": "Simple Voice Chat",
+      "pick": "HOLD",
+      "fire": "NOW",
+      "pages": [
+        [
+          {
+            "name": "",
+            "binds": [
+              "key.voice_chat"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.voice_chat_settings"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.whisper"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.voice_chat_toggle_recording"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.push_to_talk"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.mute_microphone"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.hide_icons"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.voice_chat_group"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.disable_voice_chat"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.voice_chat_adjust_volumes"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "talking_huds.keybinding.settings"
             ]
           }
         ]
