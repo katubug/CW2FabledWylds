@@ -1,4 +1,4 @@
-// sneak + right click a resin log with a good knife = resin, same as the athame
+
 // sneak so roots knives still do their bark thing on a normal click
 
 const RESIN_KNIVES = [
@@ -12,7 +12,7 @@ const RESIN_KNIVES = [
 	'trailandtales_delight:cherry_iron_knife', 'trailandtales_delight:crimson_crystal_knife', 'trailandtales_delight:cyan_crystal_knife'
 ]
 
-// same strips the athame does, anything else stays put
+// same strips the athame does
 const RESIN_STRIPS = {
 	'minecraft:dark_oak_log': 'minecraft:stripped_dark_oak_log',
 	'hexalia:cottonwood_log': 'hexalia:stripped_cottonwood_log',
@@ -30,7 +30,7 @@ BlockEvents.rightClicked(event => {
 
 	const strip = RESIN_STRIPS[String(block.id)]
 	if (strip) block.set(strip, { axis: String(block.properties.get('axis') || 'y') })
-	level.playSound(null, block.pos, 'minecraft:item.axe.strip', 'blocks', 1, 1)
+	level['playSound(net.minecraft.world.entity.player.Player,net.minecraft.core.BlockPos,net.minecraft.sounds.SoundEvent,net.minecraft.sounds.SoundSource,float,float)'](null, block.pos, 'minecraft:item.axe.strip', 'blocks', 1, 1)
 	block.popItem('hexalia:tree_resin')
 	if (!player.creative) knife.hurtAndBreak(1, player, 'mainhand')
 	player.swing()
