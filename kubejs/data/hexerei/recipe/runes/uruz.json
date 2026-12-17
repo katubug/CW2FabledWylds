@@ -1,0 +1,31 @@
+{
+  "type": "hexerei:rune_carving",
+  "rune": "URUZ",
+  "firstStage": [
+    {
+      "id": "minecraft:leather",
+      "count": 1
+    }
+  ],
+  "secondStage": [
+    {
+      "id": "hexalia:mandrake",
+      "count": 1
+    }
+  ],
+  "thirdStage": [
+    {
+      "id": "hexerei:charred_bone",
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "hexerei:rune",
+    "count": 1,
+    "components": {
+      "hexerei:rune": {
+        "type": "URUZ"
+      }
+    }
+  }
+}

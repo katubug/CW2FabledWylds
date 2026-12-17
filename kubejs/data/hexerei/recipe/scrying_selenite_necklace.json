@@ -1,0 +1,26 @@
+{
+  "type": "hexerei:gebo_transmutation",
+  "ingredients": [
+    {
+      "item": "naturescompass:naturescompass",
+      "count": 1
+    },
+    {
+      "item": "minecraft:diamond",
+      "count": 1
+    },
+    {
+      "item": "minecraft:string",
+      "count": 2
+    },
+    {
+      "item": "minecraft:glowstone_dust",
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "hexerei:selenite_scrying_necklace",
+    "count": 1
+  },
+  "duration": 160
+}
