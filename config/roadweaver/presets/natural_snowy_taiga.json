@@ -5,7 +5,8 @@
   "materials": [
     "minecraft:snow_block",
     "minecraft:coarse_dirt",
-    "minecraft:gravel"
+    "environmental:podzol_path",
+    "hollowmarch:snow_bricks"
   ],
   "slabMaterials": [
     "minecraft:spruce_slab"

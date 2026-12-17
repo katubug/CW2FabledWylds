@@ -309,6 +309,29 @@
 			x: 0.5d
 			y: -8.0d
 		}
+		{
+			click_action: "none:"
+			height: 4.0d
+			id: "73387047FDEBF223"
+			image: "fabled_wylds:textures/questui/shop/shopbgframe.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 7.0d
+			x: 11.5d
+			y: 4.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.5:17:minecraft:defaultMounts Etc"
+			color: 0
+			height: 0.4583333333333333d
+			id: "16B80AB3E4D92F24"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 2.375d
+			x: 11.5d
+			y: 3.5d
+		}
 	]
 	order_index: 2
 	quest_enhance_decorative_lines: [ ]
@@ -1372,7 +1395,7 @@
 				tags: ["price_64"]
 				type: "custom"
 			}]
-			x: -3.0d
+			x: -2.0d
 			y: 4.0d
 		}
 		{
@@ -1422,7 +1445,7 @@
 				tags: ["price_256"]
 				type: "custom"
 			}]
-			x: -1.5d
+			x: -1.0d
 			y: 4.0d
 		}
 		{
@@ -2110,6 +2133,164 @@
 			}]
 			x: -1.5d
 			y: -2.5d
+		}
+		{
+			can_repeat: true
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "fantasy:giant_spider_spawn_egg"
+			}
+			id: "71C35959B472E599"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				hide_contents: false
+				id: "5D78CCBA998C5F90"
+				is_ender: false
+				is_team_reward: false
+				item: {
+					count: 1
+					id: "fantasy:giant_spider_spawn_egg"
+				}
+				target_addressee: "Katu Starshine"
+				team_reward: false
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel"
+			}]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "fantasy:giant_spider_spawn_egg"
+				}
+				id: "7BBBB183AE9F9D40"
+				tags: ["price_64"]
+				type: "custom"
+			}]
+			x: 9.5d
+			y: 4.5d
+		}
+		{
+			can_repeat: true
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:saddle"
+			}
+			id: "6FEC0D8FFB893FF5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				hide_contents: false
+				id: "3C09C4A727A98DCD"
+				is_ender: false
+				is_team_reward: false
+				item: {
+					count: 1
+					id: "minecraft:saddle"
+				}
+				target_addressee: "Katu Starshine"
+				team_reward: false
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel"
+			}]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "minecraft:saddle"
+				}
+				id: "24797DD5D4620977"
+				tags: ["price_5"]
+				type: "custom"
+			}]
+			x: 13.0d
+			y: 4.5d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "quark:forgotten_hat"
+			}
+			id: "1C3F35731F899DB3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				command: "/curios add head @p 1"
+				console: true
+				feedback_message: "You have received 1 additional Belt Slot!"
+				icon: {
+					id: "luckyswardrobe:hat"
+				}
+				id: "0E1E281C6828920F"
+				permission_level: 4
+				team_reward: false
+				type: "command"
+			}]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "quark:forgotten_hat"
+				}
+				id: "5D7EA7B67F1F9F73"
+				tags: ["price_64"]
+				type: "custom"
+			}]
+			x: -3.0d
+			y: 4.0d
 		}
 	]
 }

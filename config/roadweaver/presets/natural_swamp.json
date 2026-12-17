@@ -4,8 +4,9 @@
   "type": "NATURAL",
   "materials": [
     "minecraft:mud",
-    "minecraft:muddy_mangrove_roots",
-    "minecraft:dirt_path"
+    "minecraft:dirt_path",
+    "minecraft:packed_mud",
+    "minecraft:rooted_dirt"
   ],
   "slabMaterials": [
     "minecraft:mud_brick_slab",

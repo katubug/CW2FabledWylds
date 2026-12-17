@@ -8,6 +8,15 @@ ItemEvents.modification(event => {
 	event.modify('minecraft:splash_potion', item => {
 		item.maxStackSize = 16
 	})
+	event.modify('farmersdelight:milk_bottle', item => {
+		item.maxStackSize = 64
+	})
+	event.modify('hearthandharvest:goat_milk_bottle', item => {
+		item.maxStackSize = 64
+	})
+	event.modify('hearthandharvest:chocolate_milk_bottle', item => {
+		item.maxStackSize = 64
+	})
 	event.modify('minecraft:egg', item => {
 		item.maxStackSize = 64
 	})

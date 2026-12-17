@@ -5,7 +5,8 @@
   "materials": [
     "minecraft:coarse_dirt",
     "minecraft:podzol",
-    "minecraft:gravel"
+    "minecraft:rooted_dirt",
+    "environmental:podzol_path"
   ],
   "slabMaterials": [
     "minecraft:spruce_slab"

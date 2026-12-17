@@ -101,7 +101,11 @@
     "key.voice_chat",
     "key.control_freak.wheel.8",
     "talking_huds.keybinding.settings",
-    "key.personality.sit"
+    "key.personality.sit",
+    "key.punchy_moves.emote.hello",
+    "key.punchy_moves.emote.hello_b",
+    "key.punchy_moves.emote.cool_emote",
+    "key.punchy_moves.emote.shuuba_dance"
   ],
   "known": [
     "key.personality.crawl",
@@ -591,7 +595,11 @@
     "key.voice_chat_toggle_recording",
     "key.voice_chat",
     "key.voice_chat_settings",
-    "key.whisper"
+    "key.whisper",
+    "key.punchy_moves.emote.hello",
+    "key.punchy_moves.emote.hello_b",
+    "key.punchy_moves.emote.cool_emote",
+    "key.punchy_moves.emote.shuuba_dance"
   ],
   "new": [],
   "open": [
@@ -599,7 +607,18 @@
     "c:key.categories.movement",
     "c:key.categories.multiplayer"
   ],
-  "appliedPack": {},
+  "appliedPack": {
+    "key.punchy_moves.emote.hello": "none",
+    "key.punchy_moves.emote.hello_b": "none",
+    "key.punchy_moves.camera_editor": "none",
+    "key.punchy_moves.emote_menu": "none",
+    "key.punchy_moves.camera_toggle_v": "none",
+    "key.punchy_moves.free_camera": "none",
+    "key.punchy_moves.emote.cool_emote": "none",
+    "key.punchy_moves.emote.shuuba_dance": "none",
+    "key.punchy.triggerable.punchy_sword_inspect_old": "none",
+    "key.punchy.triggerable.punchy_sword_inspect_rework": "none"
+  },
   "appliedPersonal": {
     "key.control_freak.wheel.1": "1:82",
     "key.control_freak.wheel.2": "1:46",
@@ -831,6 +850,48 @@
             "binds": [
               "key.ftbteams.open_gui"
             ]
+          }
+        ],
+        [
+          {
+            "name": "",
+            "binds": [
+              "key.punchy_moves.emote.hello"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.punchy_moves.emote.hello_b"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.punchy_moves.emote.cool_emote"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.punchy_moves.emote.shuuba_dance"
+            ]
+          },
+          {
+            "name": "",
+            "binds": []
+          },
+          {
+            "name": "",
+            "binds": []
+          },
+          {
+            "name": "",
+            "binds": []
+          },
+          {
+            "name": "",
+            "binds": []
           }
         ]
       ]

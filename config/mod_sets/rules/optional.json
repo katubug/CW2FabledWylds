@@ -1,0 +1,11 @@
+{
+  "text": "Optional Mods",
+  "entries": [
+    {
+      "type": "toggle",
+      "text": "Particle Rain",
+      "description": "Restart to apply.",
+      "target": "particlerain"
+    }
+  ]
+}

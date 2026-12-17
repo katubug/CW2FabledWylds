@@ -232,7 +232,12 @@ ServerEvents.tags('item', event => {
 		'bakery:baguette',
 		'bakery:bread',
 		'autumnity:pumpkin_bread',
-		'farmersrespite:nether_wart_sourdough'
+		'farm_and_charm:farmers_bread',
+		'hearthandharvest:corn_bread',
+		'roots:wildewheet_bread',
+		'delighto_flight:cloud_bread',
+		'mynethersdelight:slices_of_bread',
+		'reliquary:glowing_bread'
 	)
 
 	event.add('c:bread_or_bun',

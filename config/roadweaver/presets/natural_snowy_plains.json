@@ -4,8 +4,9 @@
   "type": "NATURAL",
   "materials": [
     "minecraft:snow_block",
-    "minecraft:packed_ice",
-    "minecraft:gravel"
+    "minecraft:coarse_dirt",
+    "minecraft:dirt_path",
+    "hollowmarch:snow_bricks"
   ],
   "slabMaterials": [
     "minecraft:spruce_slab"

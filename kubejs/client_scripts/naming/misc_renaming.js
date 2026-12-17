@@ -84,6 +84,8 @@ ClientEvents.lang("en_us", event => {
 	//event.renameItem('tanukidecor:cash_register', 'Deluxe Cash Register')
 	//event.renameItem('tanukidecor:cuckoo_clock', 'Cute Cuckoo Clock')
 	//event.renameItem('tanukidecor:hourglass', 'Decorative Hourglass')
+	event.renameItem('create:wrench', "Engineer's Wrench")
+	event.renameItem('supplementaries:wrench', 'Rotating Wrench')
 	event.renameItem('thaumon:amber', 'Amber Lamp')
 	event.renameItem('twilightforest:wrought_iron_fence', 'Simple Wrought Iron Fence')
 	event.renameItem('create:dripstone_pillar', 'Dripstone Roman Pillar')

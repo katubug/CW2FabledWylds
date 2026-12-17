@@ -8,6 +8,56 @@ ServerEvents.tags('item', event => {
 	//pigeons eat any seeds
 	event.add('reanimal:pigeon_food', '#c:seeds')
 
+	//animals that would eat these seeds is silly
+	event.remove('c:seeds', [
+		'mowziesmobs:foliaath_seed',
+		'moresnifferflowers:dawnberry_vine_seeds',
+		'moresnifferflowers:ambush_seeds',
+		'moresnifferflowers:bonmeelia_seeds',
+		'moresnifferflowers:dyespria_seeds'
+	])
+
+	//modded crops for animals
+	event.add('minecraft:chicken_food', '#c:seeds')
+	event.add('minecraft:parrot_food', '#c:seeds')
+	event.add('livestock:parrot_food', '#c:seeds')
+
+	event.add('minecraft:cat_food', ['#c:foods/raw_fish', 'fintastic:raw_fish'])
+	event.add('minecraft:ocelot_food', ['#c:foods/raw_fish', 'fintastic:raw_fish'])
+	// livestock's own lists are cod/salmon only
+	event.add('livestock:cat_food', '#minecraft:cat_food')
+	event.add('livestock:ocelot_food', '#minecraft:ocelot_food')
+
+	event.add('minecraft:rabbit_food', ['delighto_flight:moon_rabbish', 'hexalia:rabbage', 'farm_and_charm:lettuce', 'farmersdelight:cabbage_leaf'])
+	event.add('minecraft:pig_food', ['hexalia:rabbage', 'hexalia:sunfire_tomato', 'delighto_flight:moon_rabbish', 'farm_and_charm:lettuce'])
+
+	let grains = ['farm_and_charm:oat', 'farm_and_charm:barley']
+	event.add('minecraft:cow_food', grains)
+	event.add('minecraft:sheep_food', grains)
+	event.add('minecraft:goat_food', grains)
+	event.add('minecraft:llama_food', grains)
+	event.add('minecraft:horse_food', grains)
+	event.add('environmental:yak_food', grains)
+
+	event.add('minecraft:fox_food', '#c:foods/berry')
+	event.add('livestock:fox_food', '#minecraft:fox_food')
+
+	event.add('reanimal:kiwi_food', '#c:seeds')
+	event.add('reanimal:ostrich_food', '#c:seeds')
+	event.add('reanimal:toucan_food', ['#c:seeds', '#c:foods/berry', '#c:foods/fruit'])
+	event.add('reanimal:red_panda_food', '#c:foods/berry')
+	event.add('crittersandcompanions:red_panda_tempt_items', '#c:foods/berry')
+	event.add('environmental:deer_food', '#c:foods/berry')
+	event.add('cnb:little_grebe_food', '#c:foods/raw_fish')
+	event.add('wetland_whimsy:crane_food', ['#c:seeds', 'wetland_whimsy:crawfish'])
+	event.add('icys-better-horses:horse_snacks', ['#c:foods/berry', 'farm_and_charm:oat', 'farm_and_charm:barley'])
+	event.add('minecraft:panda_food', 'mysticsbiomes:spring_bamboo')
+	event.add('livestock:panda_food', 'mysticsbiomes:spring_bamboo')
+	event.add('crittersandcompanions:red_panda_food', 'mysticsbiomes:spring_bamboo')
+	event.add('reanimal:red_panda_food', 'mysticsbiomes:spring_bamboo')
+	event.add('autumnity:turkey_food', '#c:seeds')
+	event.add('crittersandcompanions:ferret_food', '#c:foods/raw_chicken')
+
 	//witch hat tagging
 	event.add('minecraft:small_flowers',
 		'betterend:small_amaranita_mushroom',
