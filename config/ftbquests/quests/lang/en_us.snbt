@@ -299,7 +299,7 @@
 		""
 		"It can &aconnect to an individual chest, barrel, or a whole network&r via a &bInventory Connector&r."
 		""
-		"You can use a &bWrench&r (either from &lPipez&r or &lCreate&r - the one from &lSupplementaries&r doesn't work) to &achange its mode&r."
+		"You can use the &bEngineer's Wrench&r to &achange its mode&r (the &bRotating Wrench&r doesn't work here)."
 		""
 		"&6Shift right click the wrench&r onto one side of the &bPipe&r to connect/disconnect it, and also to &aset to Extract mode&r."
 		"{image:fabled_wylds:textures/questimages/depositextract.png width:300 height:150 align:1}"
@@ -647,7 +647,7 @@
 	]
 	quest.153DBE782905BF62.title: "Photography is Witchcraft"
 	quest.1547891EBE53934F.quest_desc: [
-		"The &bWrench&r is an item which can &arotate blocks&r. Just &6right click the block&r with the &bWrench&r, and it will adjust the position based on where you click it."
+		"The &bRotating Wrench&r is an item which can &arotate blocks&r. Just &6right click the block&r with the &bRotating Wrench&r, and it will adjust the position based on where you click it."
 		""
 		"Does not work on objects which have the same texture on all sides (such as planks)."
 	]
@@ -877,6 +877,8 @@
 	quest.1BCBFB8A5AAE9E37.quest_desc: ["A &bStrawberry Cupcake&r is one of many things you can make with &bSweet Dough&r, and also uses the delicious &bStrawberry Jam&r you made in the last quest!"]
 	quest.1BF856325EA17BDA.quest_desc: ["This quest shape indicates the &aend of a questline&r, if there is one."]
 	quest.1C37EDEA99A890EF.quest_desc: ["The &bDeed of Ownership&r is an item used in &amultiplayer&r. You can &6right click it on an animal&r and then give the &bDeed&r to a friend. When they use it, the pet will now be linked to them, &aas if they had tamed it themself&r."]
+	quest.1C3F35731F899DB3.quest_desc: ["Why not purchase yourself a shiny new &bHead Curio Slot&r so your head can be extra large?"]
+	quest.1C3F35731F899DB3.title: "New Head Slot"
 	quest.1D27E531CF01450E.quest_desc: [
 		"The &bApothecary Cauldron&r is a unique and delightful alternative to traditional &apotion brewing&r. The modern witch is handy with a potion or two, but why not challenge yourself with some &afreeform potion making&r? Not only does the &bApothecary Cauldron&r allow you to brew more powerful effects (such as &abroomless flight&r!), but it also comes with a complimentary &bApothecary Mortar&r."
 		""
@@ -3618,6 +3620,7 @@
 		""
 		"&aSpecial:&r Swims underwater. Abilities: Tusk Lance, Tide's Gift, Sonar Clicks, Frost Spout."
 	]
+	quest.6FEC0D8FFB893FF5.title: "Saddles"
 	quest.702D55B888354F5C.quest_desc: [
 		"The beasts of the wylds are untamed and oftentimes unpredictable...unless you know a thing or two about them. For one thing, they don't trust witches without good reason. If you see one, &6sneak, don't sprint&r, and you'll probably want to lure them in with some &btasty treats&r. Then, &6hop astride&r and hold tight - the same way you'd tame a horse. This doesn't work for all of them, mind..."
 		""
@@ -3660,6 +3663,8 @@
 	]
 	quest.717CF92CE4A34A5F.quest_subtitle: "you remind me of the babe"
 	quest.717CF92CE4A34A5F.title: "Obtain a Voodoo Poppet"
+	quest.71C35959B472E599.quest_desc: ["&eGiant Spider&r mounts do not naturally spawn, to protect users with arachnophobia. But if you'd like one as a mount, you can purchase one!"]
+	quest.71C35959B472E599.title: "Giant Spider"
 	quest.7232C9D413054886.quest_desc: ["Need to get somewhere in a hurry? Why not try &aslinging&r? The &bSlime Sling&r, when &6pointed at the ground and drawn&r, will shoot the player in the opposite direction upon release. You can achieve &aquite a bit of air time&r this way! And the &bSlime Boots&r make it so you...you know...&adon't die from fall damage&r. A winning combination!"]
 	quest.7232C9D413054886.quest_subtitle: "slimy transport"
 	quest.72337CD5CE36F9EF.quest_desc: [
@@ -3928,7 +3933,7 @@
 	]
 	quest.7A5B3B02E109BCCA.quest_subtitle: "a refined palette"
 	quest.7A5B3B02E109BCCA.title: "Load up Your Palette"
-	quest.7A91474C948416AC.quest_desc: ["The &bFramed Wrench&r (and &aall other &bWrenches&r) can be used to rotate the Framed Block. On most blocks, the &arotation behaviour is dependent on the face&r that was clicked."]
+	quest.7A91474C948416AC.quest_desc: ["The &bEngineer's Wrench&r can be used to rotate the Framed Block. On most blocks, the &arotation behaviour is dependent on the face&r that was clicked."]
 	quest.7AD175287E3F0B68.quest_desc: [
 		"&bWaystones&r allow you to quickly traverse your world along a network of invisible &aleylines&r. &dThey are not craftable&r, but you can &afind them in &cVillages&r or occasionally &ain the wild&r. The bulk of your fast travel will happen &aVia Romana&r - which is to say, &aby placing signs along charted paths&r."
 		""
@@ -4213,6 +4218,7 @@
 	task.2244A5E60C4D60CC.title: "Break Wild Cabbage"
 	task.22838BDA7DB3EA23.title: "Catalogue all Monsters"
 	task.23C5964D9AF61295.title: "Let Them Eat Cake"
+	task.24797DD5D4620977.title: "Costs 5 Spurs"
 	task.24ADA1FE7305C9C6.title: "Find the Sempiternal Sanctum White"
 	task.25D7315ECE7566BF.title: "Costs 8 Spurs"
 	task.25D871E28365C84F.title: "Item Quests"
@@ -4287,6 +4293,7 @@
 	task.5BB17C6CE788EEB2.title: "Any Storage Drawer"
 	task.5C38CC3AC00671E9.title: "Completion Quests"
 	task.5D2FC3F7E82A27A3.title: "Adding Allies"
+	task.5D7EA7B67F1F9F73.title: "Costs 1 Cog"
 	task.5E7E3CBE596D78D9.title: "Any #redomesticate:pet_beds"
 	task.5F248220494492C8.title: "Any #numismatics:cards"
 	task.5FF8A041ABE1A591.title: "Break Wild Rice"
@@ -4324,6 +4331,7 @@
 	task.79FA55CD653C94B5.title: "Catalog 100 Plants"
 	task.7A5F74FCC0FF28AD.title: "Skull or Head"
 	task.7A9C8009F26BDB16.title: "Costs 1 Crown"
+	task.7BBBB183AE9F9D40.title: "Costs 1 Cog"
 	task.7C613D3D7DD3EF30.title: "Begin the Hunt"
 	task.7D62DCC45EBECA2C.title: "Find a Lich Tower"
 	task.7DA66657A797325B.title: "Break Wild Lettuce"

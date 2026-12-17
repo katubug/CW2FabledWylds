@@ -1092,14 +1092,6 @@
     "curseForgeHash": 1309945567,
     "modrinthHash": "28c2356b5b95e3e1829234efc12f2b6b31581d4e"
   },
-  "fastasyncworldsave-1.21.1-2.7.jar": {
-    "jarName": "fastasyncworldsave-1.21.1-2.7.jar",
-    "modId": "fastasyncworldsave",
-    "name": "fastasyncworldsave mod",
-    "version": "2.7",
-    "curseForgeHash": 2352825852,
-    "modrinthHash": "efa81a09577139e181ce5ae8f645edd9dfeddf15"
-  },
   "FastItemFrames-v21.1.6-1.21.1-NeoForge.jar": {
     "jarName": "FastItemFrames-v21.1.6-1.21.1-NeoForge.jar",
     "modId": "fastitemframes",
@@ -1459,6 +1451,14 @@
     "version": "0.1.3",
     "curseForgeHash": 3109168961,
     "modrinthHash": "8d87c17c82b326925cc21e42bea5d2eeadbedaa0"
+  },
+  "imfast-NEOFORGE-1.21.1-1.0.3.jar": {
+    "jarName": "imfast-NEOFORGE-1.21.1-1.0.3.jar",
+    "modId": "imfast",
+    "name": "I\u0027m Fast",
+    "version": "1.0.3",
+    "curseForgeHash": 2485261353,
+    "modrinthHash": "f8e92ef61de3751f619238eed5ae9952b5a049d0"
   },
   "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar": {
     "jarName": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
@@ -2198,14 +2198,6 @@
     "curseForgeHash": 2006252799,
     "modrinthHash": "02937a826683eac93993dea270a48e6cc7976392"
   },
-  "notenoughanimations-neoforge-1.12.8-mc1.21.1.jar": {
-    "jarName": "notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
-    "modId": "notenoughanimations",
-    "name": "NotEnoughAnimations",
-    "version": "1.12.8",
-    "curseForgeHash": 122074608,
-    "modrinthHash": "b361827eaa73bb3224f7e468204366cc89cc6428"
-  },
   "Notes-1.21.1-3.0.1-neoforge.jar": {
     "jarName": "Notes-1.21.1-3.0.1-neoforge.jar",
     "modId": "notes",
@@ -2317,14 +2309,6 @@
     "version": "1.1.0",
     "curseForgeHash": 4247240121,
     "modrinthHash": "8e7cbec6bb5c4f31e6586a9c82b77f1ca6c4bf9d"
-  },
-  "Placebo-1.21.1-9.9.4.jar": {
-    "jarName": "Placebo-1.21.1-9.9.4.jar",
-    "modId": "placebo",
-    "name": "Placebo",
-    "version": "9.9.4",
-    "curseForgeHash": 3528719163,
-    "modrinthHash": "007d52a42020a331d5272495f6d676e0ad1a2c13"
   },
   "Platform-neoforge-1.21.1-1.4.2.jar": {
     "jarName": "Platform-neoforge-1.21.1-1.4.2.jar",
@@ -2742,14 +2726,6 @@
     "curseForgeHash": 2542354577,
     "modrinthHash": "a704479c4cf8eed112bb8f6967da284300ef54f7"
   },
-  "seramicx_smooth_f5-neoforge-1.21.1-1.0.2.jar": {
-    "jarName": "seramicx_smooth_f5-neoforge-1.21.1-1.0.2.jar",
-    "modId": "seramicx_smooth_f5",
-    "name": "Seramicx\u0027s Smooth F5",
-    "version": "1.0.2",
-    "curseForgeHash": 313719983,
-    "modrinthHash": "d86c44fab794968688bbcea9c32ff6548ba04c08"
-  },
   "SereneShrubbery-NeoForge-1.21.1-v2.4.0.jar": {
     "jarName": "SereneShrubbery-NeoForge-1.21.1-v2.4.0.jar",
     "modId": "serene_shrubbery",
@@ -2773,14 +2749,6 @@
     "version": "0.8.0",
     "curseForgeHash": 651075000,
     "modrinthHash": "c348579feb02949021c7c7d331a97abc3188873c"
-  },
-  "ShoulderSurfing-NeoForge-1.21.1-5.4.0.jar": {
-    "jarName": "ShoulderSurfing-NeoForge-1.21.1-5.4.0.jar",
-    "modId": "shouldersurfing",
-    "name": "Shoulder Surfing Reloaded",
-    "version": "1.21.1-5.4.0",
-    "curseForgeHash": 261030036,
-    "modrinthHash": "e0ab35551e64abdabc610d3e4c0cce4d24b7ea5a"
   },
   "SimpleRPC-4.1.4.jar": {
     "jarName": "SimpleRPC-4.1.4.jar",
@@ -3109,14 +3077,6 @@
     "version": "9.5.6",
     "curseForgeHash": 3487116858,
     "modrinthHash": "d830d16caa20b0d23a44ed6b1d339bc22afc2460"
-  },
-  "toofast-1.21.0-0.4.3.6.jar": {
-    "jarName": "toofast-1.21.0-0.4.3.6.jar",
-    "modId": "toofast",
-    "name": "Too Fast",
-    "version": "0.4.3.6",
-    "curseForgeHash": 1338619755,
-    "modrinthHash": "4a1f4307fc8dea95667fe88c8d39f87e2b370643"
   },
   "torchmaster-neoforge-1.21.1-21.1.13.jar": {
     "jarName": "torchmaster-neoforge-1.21.1-21.1.13.jar",
@@ -3501,9 +3461,6 @@
     "version": "1.0.13+1.21.1+neoforge",
     "curseForgeHash": 3978328758,
     "modrinthHash": "7b9f0b4d62a6e30505f8e64ebb58dfd2dc46c81e"
-  },
-  "-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip (resourcepack)": {
-    "jarName": "-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip (resourcepack)"
   },
   "26.3-BetterEndCities-BetterEndNeoForge-from-Raijin2312.zip (resourcepack)": {
     "jarName": "26.3-BetterEndCities-BetterEndNeoForge-from-Raijin2312.zip (resourcepack)"

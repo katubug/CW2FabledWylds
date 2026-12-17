@@ -3,9 +3,10 @@
   "name": "Stony Peaks Trail",
   "type": "NATURAL",
   "materials": [
-    "minecraft:stone",
     "minecraft:calcite",
-    "minecraft:andesite"
+    "architects_palette:calcite_bricks",
+    "minecraft:polished_andesite",
+    "minecraft:cobblestone"
   ],
   "slabMaterials": [
     "minecraft:stone_slab",

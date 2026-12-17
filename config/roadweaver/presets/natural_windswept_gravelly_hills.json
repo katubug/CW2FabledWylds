@@ -4,8 +4,9 @@
   "type": "NATURAL",
   "materials": [
     "minecraft:gravel",
-    "minecraft:stone",
-    "minecraft:cobblestone"
+    "minecraft:cobblestone",
+    "minecraft:mossy_cobblestone",
+    "minecraft:coarse_dirt"
   ],
   "slabMaterials": [
     "minecraft:stone_slab"

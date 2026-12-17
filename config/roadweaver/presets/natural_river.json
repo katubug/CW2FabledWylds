@@ -5,7 +5,8 @@
   "materials": [
     "minecraft:dirt_path",
     "minecraft:gravel",
-    "minecraft:sand"
+    "minecraft:coarse_dirt",
+    "environmental:dirt_path"
   ],
   "slabMaterials": [
     "minecraft:oak_slab"

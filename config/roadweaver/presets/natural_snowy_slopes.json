@@ -4,8 +4,9 @@
   "type": "NATURAL",
   "materials": [
     "minecraft:snow_block",
-    "minecraft:powder_snow",
-    "minecraft:stone"
+    "hollowmarch:snow_bricks",
+    "minecraft:cobblestone",
+    "minecraft:stone_bricks"
   ],
   "slabMaterials": [
     "minecraft:stone_slab"

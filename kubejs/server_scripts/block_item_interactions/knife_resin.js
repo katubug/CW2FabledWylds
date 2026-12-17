@@ -1,4 +1,4 @@
-// sneak + right click a resin log with a good knife = resin, same as the athame (FB-035.3)
+// sneak + right click a resin log with a good knife = resin, same as the athame
 // sneak so roots knives still do their bark thing on a normal click
 
 const RESIN_KNIVES = [

@@ -241,6 +241,7 @@ global.NUKED_ITEMS = [
     'farmingforblockheads:red_fertilizer',
     'farmingforblockheads:yellow_fertilizer',
     // framedblocks
+    'framedblocks:framed_wrench',
     'framedblocks:powered_framing_saw',
     // functionalstorage
     'functionalstorage:armory_cabinet',
@@ -746,6 +747,7 @@ global.NUKED_ITEMS = [
     'refinedstorage:yellow_creative_controller',
     // leftover autocrafting
     'refinedstorage:creative_wireless_autocrafting_monitor',
+    'refinedstorage:wrench',
     // refinedstorage_quartz_arsenal
     'refinedstorage_quartz_arsenal:wireless_crafting_grid',
     // regions_unexplored
@@ -878,6 +880,7 @@ global.NUKED_ITEMS = [
     // pipez
     'pipez:energy_pipe', 
     'pipez:gas_pipe',
+    'pipez:wrench',
     //butterflies
     'mysticsbiomes:glass_jar_monarch_butterfly',
     'mysticsbiomes:glass_jar_morpho_butterfly',

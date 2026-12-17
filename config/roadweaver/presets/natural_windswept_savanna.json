@@ -4,8 +4,9 @@
   "type": "NATURAL",
   "materials": [
     "minecraft:coarse_dirt",
-    "minecraft:stone",
-    "minecraft:gravel"
+    "minecraft:gravel",
+    "minecraft:cobblestone",
+    "minecraft:dirt_path"
   ],
   "slabMaterials": [
     "minecraft:acacia_slab",

@@ -28,4 +28,22 @@ RecipeViewerEvents.addInformation('item', event => {
                 "You have to hold it to set it up: right click while it's empty to choose an item, sneak + right click to turn it on or off, and sneak + scroll to change modes.",
                 "As a curio, it won't grab drops off the ground when your inventory is full."
         ])
+
+        event.add('create:wrench', [
+                "Rotates, configures and picks up blocks from Create, Pipez, Refined Storage and Framed Blocks.",
+                "It also does Create's special jobs, like fiddling with belts, deployers and girders."
+        ])
+
+        event.add('supplementaries:wrench', [
+                "Rotates almost any block, even plain old stairs and logs. Works on armor stands too!",
+                "It won't configure pipes or machines while it's in your main hand. Use the Engineer's Wrench for those."
+        ])
+
+        event.add('framedblocks:framed_hammer', [
+                "Knocks the camo back out of a Framed Block. No other tool can do this one!"
+        ])
+
+        event.add('framedblocks:framed_screwdriver', [
+                "Cycles through a Framed Block's extra looks. No other tool can do this one!"
+        ])
 })
