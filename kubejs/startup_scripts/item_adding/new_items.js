@@ -14,6 +14,13 @@ event.create('solar_coin').displayName('Solar Coin').tooltip('A coin infused wit
 		.glow(true)
 		.rarity('rare')
 
+	// used in server_scripts/block_item_interactions/instant_archive.js
+	event.create('instant_archive')
+		.displayName('Instant Archive')
+		.tooltip('Right click the ground to set up a working storage system. Comes with a Primal Glyphstone!')
+		.unstackable()
+		.rarity('rare')
+
 event.create('cheeseburger').food(food => {
     food
       .nutrition(6)

@@ -1,7 +1,7 @@
 #The format of this file. The mod keeps it up to date, carrying your settings over when an update renames or moves one. Leave it as it is.
-# Default: 1
+# Default: 2
 # Range: > 1
-configVersion = 1
+configVersion = 2
 
 #Who may ride and drive mounts.
 [riding]
@@ -12,6 +12,8 @@ configVersion = 1
 	trustedRiders = true
 	#Allow tamed pets and villagers on passenger seats that permit them.
 	nonPlayerPassengers = true
+	#Hide players while they ride a mount: no one sees them, their name tag or their shadow (the rider neither, in third person), so the mount stands in for them. For modpacks where you play as the creature. They can still be hit.
+	hideRiders = false
 
 #Rules for flying mounts. These only restrict what a mount's definition allows.
 [flight]
@@ -26,7 +28,7 @@ configVersion = 1
 	#Upper bound on any mount's flight speed, in blocks per tick (keep below chunk loading).
 	# Default: 1.8
 	# Range: 0.1 ~ 4.0
-	maxSpeed = 1.3
+	maxSpeed = 1.8
 	#Seconds a rider can't take off after taking damage from another player.
 	# Default: 10
 	# Range: 0 ~ 600
@@ -42,10 +44,8 @@ configVersion = 1
 [abilities]
 	#Allow abilities to change blocks beyond temporary crusts: fire breath sets fire to what it hits. Needs mobGriefing too; claim mods can still deny it.
 	allowBlockDamage = false
-	#Allow mount abilities to damage other players (web shots have their own switch: webShotPvP).
+	#Allow mount abilities to harm other players: damage, fire, the knockback a blow brings, poison and the like. Crowd control (holds, slows, and shoves that come without a blow) has its own switch: disableCrowdControlPvP.
 	allowPvP = false
-	#Let web shots (the Giant Spider's) hold other players in place and hurt them. Separate from allowPvP, so a server can allow one without the other. How long the web holds and how much it hurts are set in data packs (root_ticks and damage on fantasy:web_shot).
-	webShotPvP = false
 	#Range in blocks of the Golden Carrot Stew's glowing vision.
 	# Default: 500
 	# Range: 0 ~ 10000
@@ -55,6 +55,8 @@ configVersion = 1
 	temporaryBlocks = "WITH_MOB_GRIEFING"
 	#Glowing mounts (and wild ones whose behaviour glows) light up what is around them: an invisible light block follows each one as it moves. Off: they still glow, but light nothing, which spares a busy server those block and lighting updates.
 	glowingMountsLightTheWorld = true
+	#Keep every mount ability's crowd control off other players: webs, roots, grips, stuns, levitation, fear, dazzle, slowness, blindness, weakness, and shoves and pulls that come without a blow (a roar, a gust). Off (as shipped): it lands on players as the server's PvP rule and teams allow, for less than on a creature (fantasy-balance.toml pvpHoldReductionPercent and pvpSlowReductionPercent), even where allowPvP keeps abilities from hurting them. Each ability can be kept off players on its own in fantasy-skills.toml (<ability>HoldsPlayers).
+	disableCrowdControlPvP = false
 
 #Mount levels, ability unlocks, stat growth and skill trees. To fine-tune the level curve, the level cap, skill points or XP per activity, see fantasy-balance.toml; to make single skills stronger or weaker, see fantasy-skills.toml.
 [progression]
@@ -278,6 +280,8 @@ configVersion = 1
 	discoveryHint = true
 	#Players who don't host the world may open the World Settings panel (from the encyclopedia, the mount screen, its key or /fantasysettings) to read these rules, such as spawn chances and shiny odds, without changing anything. Off: only the host opens it. Every player's game still gets the values it needs to play, so this hides the panel, not the numbers.
 	showWorldSettings = true
+	#Players may read the Rider's Codex as the world book: held open before them in the world, at its own view (each player still chooses with their own ui.worldBook). Off: the codex opens the Riders Encyclopedia screen for everyone, and a book open now shuts. For a modpack whose camera or field-of-view mods clash with the book's view.
+	worldBook = true
 
 #Quests: the narrator (in the shipped quests Professor Thornquill, the wandering bestiarist) writes to players in their Field Journal when they meet or tame a mount, with tasks about it. Rewards and hints are scaled in fantasy-balance.toml; the quests and the people in them are data (data/<namespace>/fantasy_quest and fantasy_quest_speaker).
 [quests]
@@ -295,11 +299,11 @@ configVersion = 1
 		#Make players finish one of a kind of mount's quests before they may do what is switched on below with mounts of that kind. Off: riding, breeding and bond items are never held back, whatever the switches below say.
 		enabled = false
 		#Only while enabled is true: hold back riding. The player can't take the reins of a tamed mount of the kind (its driver's seat; a passenger seat on someone else's mount stays open). Checked as they get on. Taming one by riding it still works.
-		riding = false
+		riding = true
 		#Only while enabled is true: hold back breeding. The player can't feed mounts of the kind into love mode.
-		breeding = false
+		breeding = true
 		#Only while enabled is true: hold back bond items. The player can't give bond items (Bond Shards and Crystals) to mounts of the kind; they still level up as they follow and fight.
-		bondItems = false
+		bondItems = true
 
 #Whether a dedicated server says in its log when a new Fantasy Mounts is out.
 [updates]
@@ -812,6 +816,36 @@ configVersion = 1
 
 	#Settings for the thunderbird.
 	[mounts.thunderbird]
+		#If false, this mount can't be spawned, tamed or ridden and doesn't spawn naturally.
+		enabled = true
+		#Allow natural spawns in the wild.
+		wildSpawns = true
+		#Cap on riders (0 = as many seats as the mount has).
+		# Default: 0
+		# Range: 0 ~ 8
+		maxRiders = 0
+		#Allow breeding.
+		allowBreeding = true
+		#Ability ids to switch off for this mount, e.g. ["fantasy:frost_walk"].
+		disabledAbilities = []
+
+	#Settings for the reef kraken.
+	[mounts.reef_kraken]
+		#If false, this mount can't be spawned, tamed or ridden and doesn't spawn naturally.
+		enabled = true
+		#Allow natural spawns in the wild.
+		wildSpawns = true
+		#Cap on riders (0 = as many seats as the mount has).
+		# Default: 0
+		# Range: 0 ~ 8
+		maxRiders = 0
+		#Allow breeding.
+		allowBreeding = true
+		#Ability ids to switch off for this mount, e.g. ["fantasy:frost_walk"].
+		disabledAbilities = []
+
+	#Settings for the leafcutter ant.
+	[mounts.leafcutter_ant]
 		#If false, this mount can't be spawned, tamed or ridden and doesn't spawn naturally.
 		enabled = true
 		#Allow natural spawns in the wild.

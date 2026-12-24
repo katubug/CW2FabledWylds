@@ -7,7 +7,7 @@ configVersion = 2
 [riding]
 	#Who may take a mount's driver seat: OWNER, TRUSTED (owner + trusted list) or ANYONE.
 	#Allowed Values: OWNER, TRUSTED, ANYONE
-	riderPermission = "OWNER"
+	riderPermission = "TRUSTED"
 	#Let owners trust other players from the mount screen. Trusted players may open the saddlebags and, with riderPermission TRUSTED, drive. Off: the list is hidden and ignored.
 	trustedRiders = true
 	#Allow tamed pets and villagers on passenger seats that permit them.
@@ -831,6 +831,21 @@ configVersion = 2
 
 	#Settings for the reef kraken.
 	[mounts.reef_kraken]
+		#If false, this mount can't be spawned, tamed or ridden and doesn't spawn naturally.
+		enabled = true
+		#Allow natural spawns in the wild.
+		wildSpawns = true
+		#Cap on riders (0 = as many seats as the mount has).
+		# Default: 0
+		# Range: 0 ~ 8
+		maxRiders = 0
+		#Allow breeding.
+		allowBreeding = true
+		#Ability ids to switch off for this mount, e.g. ["fantasy:frost_walk"].
+		disabledAbilities = []
+
+	#Settings for the leafcutter ant.
+	[mounts.leafcutter_ant]
 		#If false, this mount can't be spawned, tamed or ridden and doesn't spawn naturally.
 		enabled = true
 		#Allow natural spawns in the wild.

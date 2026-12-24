@@ -10,7 +10,7 @@ enableSingleTransfer = true
 #Use the client implementation even on servers that have the mod installed - only useful for development purposes.
 forceClientImplementation = false
 #Should broken tools automatically be replaced from the inventory?
-enableToolRefill = true
+enableToolRefill = false
 #Should space-clicking move all items even if an empty slot was clicked?
 allowBulkTransferAllOnEmptySlot = false
 #Should space-clicking armor in the inventory swap to all matching armor?

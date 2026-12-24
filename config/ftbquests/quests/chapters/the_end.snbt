@@ -96,6 +96,8 @@
 			shape: "rsquare"
 			size: 2.0d
 			tasks: [{
+				advancement: "endrem:main/root"
+				criterion: ""
 				extraquests_options: {
 					aggregation: "AUTO"
 					duration: 600L
@@ -108,8 +110,7 @@
 					timer_start: "FIRST_PROGRESS"
 				}
 				id: "74CC99CDD7A85AA2"
-				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:eyes)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
+				type: "advancement"
 			}]
 			x: -3.0d
 			y: -10.0d

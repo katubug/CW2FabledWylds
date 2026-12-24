@@ -19,7 +19,7 @@
 		damageOnlyFarmFedOrTamed = true
 		disableGrassHungerRestoration = false
 		#Only replenish hunger by grazing after a player or trough meal.
-		onlyFarmFedAnimalsGraze = true
+		onlyFarmFedAnimalsGraze = false
 		# Default: 2400
 		# Range: 20 ~ 240000
 		wellCareTime = 2400
@@ -101,7 +101,7 @@
 		enableSleep = true
 
 	[mechanics.quality]
-		enableAnimalQuality = false
+		enableAnimalQuality = true
 		#Ticks of excellent care to reach maximum animal quality.
 		# Default: 36000
 		# Range: 1200 ~ 240000

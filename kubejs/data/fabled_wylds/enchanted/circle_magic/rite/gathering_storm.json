@@ -1,0 +1,18 @@
+{
+    "items": [
+        { "id": "minecraft:gunpowder", "count": 1 },
+        { "id": "minecraft:gold_ingot", "count": 1 }
+    ],
+    "shapes": {
+        "enchanted:small_circle": "enchanted:ritual_chalk"
+    },
+    "power": 3000,
+    "weather": "raining",
+    "factory": {
+        "type": "enchanted:create_item",
+        "items": [
+            { "id": "reliquary:catalyzing_gland", "count": 1 },
+            { "id": "reliquary:eye_of_the_storm", "count": 1 }
+        ]
+    }
+}

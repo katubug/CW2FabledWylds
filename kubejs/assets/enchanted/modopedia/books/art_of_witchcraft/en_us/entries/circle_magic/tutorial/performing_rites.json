@@ -1,0 +1,143 @@
+{
+  "assigned_items": [],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:circle_talisman"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Performing Rites",
+          "template": "modopedia:page/headered_text",
+          "text": "To perform circle magic, there are three basic steps a witch must follow; drawing glyphs of the correct colour, adding foci and lastly, activating the rite."
+        },
+        {
+          "images": [
+            "enchanted:textures/gui/modopedia/circle_magic.png"
+          ],
+          "template": "enchanted:framed_image",
+          "x": 10,
+          "y": 80
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "header": "Heart Glyphs",
+          "template": "modopedia:page/headered_text",
+          "text": "Every rite starts with a heart glyph, a symbol drawn with $(b)$(el:items/golden_chalk)golden chalk$(/el)$(/b).\n\nThis is the center of the rite, acting as a conduit for power and being used to activate or deactivate the magic."
+        },
+        {
+          "type": "modopedia:multiblock",
+          "height": 50,
+          "multiblock": {
+            "type": "modopedia:dense",
+            "key": {
+              "G": {
+                "type": "modopedia:simple",
+                "states": [
+                  "enchanted:golden_chalk"
+                ]
+              }
+            },
+            "pattern": [
+              [
+                "G"
+              ]
+            ]
+          },
+          "y": 80
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "header": "Glyphs and Foci",
+          "template": "modopedia:page/headered_text",
+          "text": "After a heart glyph, rites need chalk circles, drawn using $(b)$(el:items/ritual_chalk)ritual$(/el)$(/b), $(b)$(el:items/nether_chalk)infernal$(/el)$(/b) or $(b)$(el:items/otherwhere_chalk)otherwhere$(/el)$(/b) chalk. \n\nFoci, such as items or living sacrifices, should be placed within the circles.\n\nWhen all requirements are met, the heart glyph can be activated."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "header": "Circle Previews",
+          "template": "modopedia:page/headered_text",
+          "text": "Can't remember where the glyphs go? Press the $(b)round arrow$(/b) under a circle on the next pages and a ghost of it appears at your feet.\n\n$(b)Blue$(/b) outlines still need chalk. $(b)Red$(/b) ones have something in the way."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "header": "Lining It Up",
+          "template": "modopedia:page/headered_text",
+          "text": "The ghost's corner lands where you stand, so stand north-west of your heart glyph before pressing.\n\nCrouch and use this book while looking at the ghost to nudge it or put it away.\n\nAny coloured chalk fits the ghost, so check each rite for its colours."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "header": "Small Circle",
+          "template": "modopedia:page/headered_text",
+          "text": "Stand 3 blocks north and 3 blocks west of your heart glyph."
+        },
+        {
+          "type": "modopedia:multiblock",
+          "height": 85,
+          "multiblock_id": "enchanted:circle_small",
+          "previewable": true,
+          "view_angle": 45,
+          "y": 50
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "header": "Small and Medium",
+          "template": "modopedia:page/headered_text",
+          "text": "Stand 5 blocks north and 5 blocks west of your heart glyph."
+        },
+        {
+          "type": "modopedia:multiblock",
+          "height": 85,
+          "multiblock_id": "enchanted:circle_small_medium",
+          "previewable": true,
+          "view_angle": 45,
+          "y": 50
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "header": "All Three Circles",
+          "template": "modopedia:page/headered_text",
+          "text": "Stand 7 blocks north and 7 blocks west of your heart glyph."
+        },
+        {
+          "type": "modopedia:multiblock",
+          "height": 85,
+          "multiblock_id": "enchanted:circle_small_medium_large",
+          "previewable": true,
+          "view_angle": 45,
+          "y": 50
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "rite": "enchanted:charging_stone",
+          "template": "enchanted:page/rite"
+        }
+      ]
+    }
+  ],
+  "title": "Performing Rites"
+}

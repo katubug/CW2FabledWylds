@@ -1171,6 +1171,33 @@ configVersion = 2
 		# Range: 1.0 ~ 5.0
 		spawnRate = 1.0
 
+	#The leafcutter ant.
+	[mounts.leafcutter_ant]
+		#Health.
+		# Default: 1.0
+		# Range: 0.1 ~ 10.0
+		health = 1.0
+		#Ground, flight and swimming speed.
+		# Default: 1.0
+		# Range: 0.1 ~ 5.0
+		speed = 1.0
+		#Ability damage.
+		# Default: 1.0
+		# Range: 0.0 ~ 10.0
+		abilityDamage = 1.0
+		#Ability cooldowns (the phoenix's rebirth keeps its own wait).
+		# Default: 1.0
+		# Range: 0.1 ~ 10.0
+		abilityCooldowns = 1.0
+		#How likely it is to spawn in the wild, multiplied, on top of spawning.chance (0.5 = about half as often, 2.0 = about twice as often, 0: never, 1000: always, in every new chunk of its biomes where it can stand).
+		# Default: 1.0
+		# Range: 0.0 ~ 1000.0
+		spawnChance = 1.0
+		#How many come each time it spawns in the wild, multiplied, on top of spawning.rate (2.0 = about twice as many).
+		# Default: 1.0
+		# Range: 1.0 ~ 5.0
+		spawnRate = 1.0
+
 #What being shiny gives a mount besides its look: better stat rolls and one minor trait. How often mounts are shiny is in fantasy-server.toml.
 [shiny]
 	#How far a shiny's rolled stats are lifted towards the best its kind can roll, in percent of the way from each roll to the top of its range: 50 puts every stat in the top half, 100 makes every shiny the best roll, 0 rolls shinies as any other. Never past the top of a range. Foals inherit their parents' own rolls, not the lift.

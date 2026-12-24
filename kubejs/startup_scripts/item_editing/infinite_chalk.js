@@ -5,4 +5,8 @@ ItemEvents.modification(event => {
 			item.setUnbreakable() // hidden tooltip
 		})
 	})
+	// golden wears out, but not after 3
+	event.modify('enchanted:golden_chalk', item => {
+		item.maxDamage = 6
+	})
 })

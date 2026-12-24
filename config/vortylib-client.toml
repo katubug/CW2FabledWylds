@@ -10,3 +10,5 @@ panoramaTheme = 0
 menuConfigButton = false
 #Whether config button is rendered in pause menu
 pauseConfigButton = false
+#Whether VortyLib post-processing effects are rendered
+enablePostProcessingEffects = true

@@ -209,7 +209,7 @@
 			click_action: "none:"
 			height: 5.0d
 			id: "78EB3B274E36BCB2"
-			image: "gabrielequests-mannequin:head=broom_closet:frog_top_hat,chest=,legs=,feet=,main=,off=,rot=340x-12"
+			image: "gabrielequests-mannequin:head=broom_closet:frog_top_hat,chest=,legs=,feet=,main=,off=,rot=356x-16"
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
 			width: 1.0d
@@ -2261,7 +2261,7 @@
 			rewards: [{
 				command: "/curios add head @p 1"
 				console: true
-				feedback_message: "You have received 1 additional Belt Slot!"
+				feedback_message: "You have received 1 additional Head Slot!"
 				icon: {
 					id: "luckyswardrobe:hat"
 				}
@@ -2291,6 +2291,68 @@
 			}]
 			x: -3.0d
 			y: 4.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				components: {
+					"sophisticatedcore:number_of_inventory_slots": 27
+					"sophisticatedcore:number_of_upgrade_slots": 1
+				}
+				id: "sophisticatedbackpacks:backpack"
+			}
+			id: "6B4301F21F436BE6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				command: "/curios add back @p 1"
+				console: true
+				feedback_message: "You have received 1 additional Back Slot!"
+				icon: {
+					components: {
+						"sophisticatedcore:number_of_inventory_slots": 27
+						"sophisticatedcore:number_of_upgrade_slots": 1
+					}
+					id: "sophisticatedbackpacks:backpack"
+				}
+				id: "249FC4EF57EFFD65"
+				permission_level: 4
+				team_reward: false
+				type: "command"
+			}]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					components: {
+						"sophisticatedcore:number_of_inventory_slots": 27
+						"sophisticatedcore:number_of_upgrade_slots": 1
+					}
+					id: "sophisticatedbackpacks:backpack"
+				}
+				id: "727C056A5233BCF8"
+				tags: ["price_64"]
+				type: "custom"
+			}]
+			x: -2.5d
+			y: 5.0d
 		}
 	]
 }

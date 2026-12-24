@@ -90,7 +90,11 @@ ServerEvents.recipes(event => {
 		{ output: 'whimsy_deco:yellow_froggy_chair' },
 		{ output: 'whimsy_deco:blue_froggy_chair' },
 		{ output: 'whimsy_deco:pink_froggy_chair' },
-		{ id: 'hearthandharvest:fertilizer_bag' }
+		{ id: 'hearthandharvest:fertilizer_bag' },
+		// betternether ships tag copies of vanilla recipes, dupes in jei
+		{ mod: 'bclib' },
+		{ id: 'twilightforest:lead_maze_ver' },
+		{ id: 'vanillabackport:lead' } // 2 leads from 5 string, no slime
 
 	];
 

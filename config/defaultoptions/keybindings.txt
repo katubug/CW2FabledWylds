@@ -209,10 +209,10 @@ key_key.buildinggadgets2.settings_menu:key.keyboard.k:
 key_key.buildinggadgets2.undo:key.keyboard.u:
 key_key.buildinggadgets2.anchor:key.keyboard.unknown:
 key_key.buildinggadgets2.range:key.keyboard.unknown:
-key_weaversparadise.keybind.up_minigame:key.keyboard.w:
-key_weaversparadise.keybind.down_minigame:key.keyboard.s:
-key_weaversparadise.keybind.left_minigame:key.keyboard.a:
-key_weaversparadise.keybind.right_minigame:key.keyboard.d:
+key_weaversparadise.minigame.up:key.keyboard.w:
+key_weaversparadise.minigame.down:key.keyboard.s:
+key_weaversparadise.minigame.left:key.keyboard.a:
+key_weaversparadise.minigame.right:key.keyboard.d:
 key_weaversparadise.keybind.open_upper_wear:key.keyboard.unknown:
 key_weaversparadise.keybind.trinket_sound:key.keyboard.unknown:
 key_key.ponder.ponder:key.keyboard.w:
@@ -386,7 +386,7 @@ key_key.ftbquests.gui_quest_panel.edit_quest_props:key.keyboard.unknown:
 key_key.structurecredits.deactivate_key:key.keyboard.unknown:
 key_key.structurecredits.dont_show_key:key.keyboard.unknown:
 key_key.structurecredits.show_again_key:key.keyboard.unknown:
-key_talking_huds.keybinding.settings:key.keyboard.unknown:
+key_talking_huds.keybinding.config:key.keyboard.unknown:
 key_key.broom_closet.toggle_wishlist:key.keyboard.unknown:
 key_key.inventorysorter.itemout:key.mouse.102:
 key_key.inventorysorter.sort:key.mouse.middle:

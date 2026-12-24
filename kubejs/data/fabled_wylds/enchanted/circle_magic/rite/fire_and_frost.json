@@ -1,0 +1,19 @@
+{
+    "items": [
+        { "id": "minecraft:magma_cream", "count": 1 },
+        { "id": "minecraft:snow_block", "count": 1 },
+        { "id": "minecraft:pumpkin", "count": 1 },
+        { "id": "minecraft:gold_ingot", "count": 1 }
+    ],
+    "shapes": {
+        "enchanted:small_circle": "enchanted:nether_chalk"
+    },
+    "power": 2000,
+    "factory": {
+        "type": "enchanted:create_item",
+        "items": [
+            { "id": "reliquary:molten_core", "count": 1 },
+            { "id": "reliquary:frozen_core", "count": 1 }
+        ]
+    }
+}

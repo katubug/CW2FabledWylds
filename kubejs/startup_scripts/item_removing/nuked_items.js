@@ -124,6 +124,7 @@ global.NUKED_ITEMS = [
     'comforts:sleeping_bag_umber',
     'comforts:sleeping_bag_wasabi',
     // create
+    'create:copper_nugget', // backport's nugget is the one
     'create:dough',
     'create:blurple_postbox',
     'create:blurple_seat',
@@ -778,6 +779,17 @@ global.NUKED_ITEMS = [
     'reliquary:rending_gale',
     'reliquary:rod_of_lyssa',
     // roots
+    // copper gear cost blocks for iron stats, knife stays
+    'roots:copper_axe',
+    'roots:copper_boots',
+    'roots:copper_chestplate',
+    'roots:copper_helmet',
+    'roots:copper_hoe',
+    'roots:copper_leggings',
+    'roots:copper_nugget',
+    'roots:copper_pickaxe',
+    'roots:copper_shovel',
+    'roots:copper_sword',
     'roots:flour',
     'roots:mortar',
     'roots:pestle',
@@ -892,6 +904,8 @@ global.NUKED_ITEMS = [
     'mysticsbiomes:glass_jar_caterpillar',
     'mysticsbiomes:caterpillar_spawn_egg',
     'mysticsbiomes:butterfly_nest',
+    // twilightforest
+    'twilightforest:copper_nugget', // backport's nugget is the one
     // relics
     'relics:experience_disperser',
     //Hollowmarch bookshelves

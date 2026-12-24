@@ -1,0 +1,21 @@
+{
+    "items": [
+        { "id": "minecraft:feather", "count": 1 },
+        { "id": "minecraft:string", "count": 1 },
+        { "id": "minecraft:sugar", "count": 1 },
+        { "id": "minecraft:glowstone_dust", "count": 1 },
+        { "id": "minecraft:gold_ingot", "count": 1 }
+    ],
+    "shapes": {
+        "enchanted:small_circle": "enchanted:ritual_chalk"
+    },
+    "power": 2000,
+    "factory": {
+        "type": "enchanted:create_item",
+        "items": [
+            { "id": "reliquary:bat_wing", "count": 1 },
+            { "id": "reliquary:chelicerae", "count": 1 },
+            { "id": "reliquary:witch_hat", "count": 1 }
+        ]
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "items": [
+        { "id": "minecraft:wither_rose", "count": 1 },
+        { "id": "minecraft:bone", "count": 1 },
+        { "id": "minecraft:soul_sand", "count": 1 }
+    ],
+    "shapes": {
+        "enchanted:small_circle": "enchanted:nether_chalk"
+    },
+    "power": 3000,
+    "factory": {
+        "type": "enchanted:create_item",
+        "items": [
+            { "id": "reliquary:withered_rib", "count": 1 }
+        ]
+    }
+}

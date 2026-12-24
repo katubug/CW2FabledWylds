@@ -1,0 +1,19 @@
+{
+    "items": [
+        { "id": "minecraft:ender_pearl", "count": 1 },
+        { "id": "minecraft:slime_ball", "count": 1 },
+        { "id": "minecraft:gold_ingot", "count": 1 },
+        { "id": "minecraft:iron_ingot", "count": 1 }
+    ],
+    "shapes": {
+        "enchanted:small_circle": "enchanted:otherwhere_chalk"
+    },
+    "power": 3000,
+    "factory": {
+        "type": "enchanted:create_item",
+        "items": [
+            { "id": "reliquary:nebulous_heart", "count": 1 },
+            { "id": "reliquary:slime_pearl", "count": 1 }
+        ]
+    }
+}

@@ -10,7 +10,10 @@
     "key.punchy_moves.emote.cool_emote": "none",
     "key.punchy_moves.emote.shuuba_dance": "none",
     "key.punchy.triggerable.punchy_sword_inspect_old": "none",
-    "key.punchy.triggerable.punchy_sword_inspect_rework": "none"
+    "key.punchy.triggerable.punchy_sword_inspect_rework": "none",
+    "key.control_freak.wheel.7": "1:44",
+    "key.hexerei.book_hovering_recipe": "1:79",
+    "key.relics.active_abilities_list": "1:346"
   },
   "startOpen": [
     "key.categories.movement",
@@ -40,12 +43,12 @@
     "key.playerlist|key.roots.cancel_effect",
     "key.jei.showUses|key.shouldersurfing.swap_shoulder",
     "key.buildinggadgets2.undo|key.shouldersurfing.swap_shoulder",
-    "key.back|weaversparadise.keybind.down_minigame",
-    "key.jei.bookmark|weaversparadise.keybind.left_minigame",
-    "key.left|weaversparadise.keybind.left_minigame",
-    "key.right|weaversparadise.keybind.right_minigame",
-    "key.forward|weaversparadise.keybind.up_minigame",
-    "key.ponder.ponder|weaversparadise.keybind.up_minigame",
+    "key.back|weaversparadise.minigame.down",
+    "key.jei.bookmark|weaversparadise.minigame.left",
+    "key.left|weaversparadise.minigame.left",
+    "key.right|weaversparadise.minigame.right",
+    "key.forward|weaversparadise.minigame.up",
+    "key.ponder.ponder|weaversparadise.minigame.up",
     "key.jump|key.starcatcher.minigame_hit",
     "key.hexerei.broomUp|key.starcatcher.minigame_hit",
     "key.starcatcher.minigame_hit|key.the_bumblezone.beehemoth_up",
@@ -405,12 +408,6 @@
           {
             "name": "",
             "binds": [
-              "key.relics.active_abilities_list"
-            ]
-          },
-          {
-            "name": "",
-            "binds": [
               "keybind.reliquary.fortune_coin"
             ]
           },
@@ -452,12 +449,6 @@
             "name": "",
             "binds": [
               "key.travelertoolbelt.open_toolbelt"
-            ]
-          },
-          {
-            "name": "",
-            "binds": [
-              "create.keyinfo.toolbelt"
             ]
           },
           {
@@ -639,7 +630,7 @@
           {
             "name": "",
             "binds": [
-              "talking_huds.keybinding.settings"
+              "talking_huds.keybinding.config"
             ]
           }
         ]

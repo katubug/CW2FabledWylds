@@ -26,51 +26,6 @@
 				weekday: 1
 				weekly: 0b
 			}
-			id: "702D55B888354F5C"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				exclude_from_claim_all: true
-				hide_contents: false
-				id: "6D49121F0086CE94"
-				is_ender: false
-				is_team_reward: false
-				item: {
-					count: 1
-					id: "fantasy:mount_whistle"
-				}
-				target_addressee: "Katu Starshine"
-				team_reward_multiplier: 1.0f
-				type: "contactquests:parcel"
-			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "0E18611E95E4E078"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: 0.0d
-		}
-		{
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				hide_inactive: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
 			icon: {
 				components: {
 					"minecraft:custom_data": {

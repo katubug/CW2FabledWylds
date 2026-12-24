@@ -1,0 +1,18 @@
+{
+    "items": [
+        { "id": "minecraft:bone", "count": 1 },
+        { "id": "minecraft:rotten_flesh", "count": 1 },
+        { "id": "minecraft:iron_ingot", "count": 1 }
+    ],
+    "shapes": {
+        "enchanted:small_circle": "enchanted:nether_chalk"
+    },
+    "power": 2000,
+    "factory": {
+        "type": "enchanted:create_item",
+        "items": [
+            { "id": "reliquary:rib_bone", "count": 1 },
+            { "id": "reliquary:zombie_heart", "count": 1 }
+        ]
+    }
+}

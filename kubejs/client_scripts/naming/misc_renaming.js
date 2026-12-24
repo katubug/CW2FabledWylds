@@ -1,4 +1,14 @@
 ClientEvents.lang("en_us", event => {
+	// horse armor works on every mount now
+	event.renameItem('minecraft:leather_horse_armor', 'Leather Mount Armor')
+	event.renameItem('minecraft:copper_horse_armor', 'Copper Mount Armor')
+	event.renameItem('minecraft:iron_horse_armor', 'Iron Mount Armor')
+	event.renameItem('minecraft:golden_horse_armor', 'Golden Mount Armor')
+	event.renameItem('minecraft:diamond_horse_armor', 'Diamond Mount Armor')
+	event.renameItem('minecraft:netherite_horse_armor', 'Netherite Mount Armor')
+	// vanillabackport names these in its own namespace, which loads after minecraft's
+	event.add('vanillabackport', 'item.minecraft.copper_horse_armor', 'Copper Mount Armor')
+	event.add('vanillabackport', 'item.minecraft.netherite_horse_armor', 'Netherite Mount Armor')
 	event.renameItem('architects_palette:calcite_pillar', 'Calcite Patterned Pillar')
 	event.renameItem('architects_palette:dripstone_bricks', 'Dripstone Tiles')
 	event.renameItem('architects_palette:dripstone_brick_slab', 'Dripstone Tile Slab')

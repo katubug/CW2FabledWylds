@@ -138,9 +138,8 @@ ServerEvents.tags('item', event => {
 
 
 	// Golden Things for Tarot
-	event.add('tarotcards:golden',
-		'farmersdelight:golden_knife'
-	)
+	// the magician card actually checks piglin_loved
+	event.add('minecraft:piglin_loved', 'enchanted:golden_chalk')
 
 
 	//Creeper Drop Music Discs
@@ -192,5 +191,21 @@ ServerEvents.tags('item', event => {
 	event.add('c:salts',
 		'hearthandharvest:salt'
 	)
+
+	//copper and netherite fit fantasy mounts too
+	event.add('fantasy:mount_armor',
+		'minecraft:copper_horse_armor',
+		'minecraft:netherite_horse_armor'
+	)
+
+	// #money in jei / rs search
+	event.add('fabled_wylds:money', '#numismatics:coins', '#numismatics:cards', '#numismatics:id_cards')
+
+	// crafted from a feather, should still count as one
+	event.add('c:feathers', 'mgn_witch_hat:raven_feather')
+	// hexerei 0.6 crows and owls drop these, untagged. 0.5 doesn't have them and a missing id kills the tag
+	;['hexerei:crow_feather', 'hexerei:owl_feather'].forEach(id => {
+		if (Item.exists(id)) event.add('c:feathers', id)
+	})
 
 })

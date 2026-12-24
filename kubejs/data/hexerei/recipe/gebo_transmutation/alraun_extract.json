@@ -1,0 +1,32 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "hexerei:alraun_extract"
+    }
+  ],
+  "type": "hexerei:gebo_transmutation",
+  "ingredients": [
+    {
+      "item": "hexalia:mandrake",
+      "count": 1
+    },
+    {
+      "item": "hexerei:dried_mandrake_flowers",
+      "count": 2
+    },
+    {
+      "item": "hexerei:blood_bottle",
+      "count": 1
+    },
+    {
+      "item": "minecraft:gold_nugget",
+      "count": 4
+    }
+  ],
+  "result": {
+    "id": "hexerei:alraun_extract",
+    "count": 1
+  },
+  "duration": 260
+}

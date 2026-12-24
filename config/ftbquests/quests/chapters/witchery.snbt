@@ -558,7 +558,6 @@
 			y: -1.5d
 		}
 		{
-			dependencies: ["182C1C3812C31B0B"]
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
@@ -630,22 +629,6 @@
 						timer_enabled: 0b
 						timer_start: "FIRST_PROGRESS"
 					}
-					id: "205CB9BC51733C21"
-					item: { count: 1, id: "enchanted:water_artichoke" }
-					type: "item"
-				}
-				{
-					extraquests_options: {
-						aggregation: "AUTO"
-						duration: 600L
-						minimum_contribution: 0L
-						reset_damage: 0b
-						reset_death: 1b
-						reset_logout: 0b
-						shared: 0b
-						timer_enabled: 0b
-						timer_start: "FIRST_PROGRESS"
-					}
 					id: "272F57A18B787558"
 					item: { count: 1, id: "hexerei:yellow_dock_leaves" }
 					type: "item"
@@ -678,40 +661,8 @@
 						timer_enabled: 0b
 						timer_start: "FIRST_PROGRESS"
 					}
-					id: "666E56694F5CC3E7"
-					item: { count: 1, id: "hexerei:mandrake_flowers" }
-					type: "item"
-				}
-				{
-					extraquests_options: {
-						aggregation: "AUTO"
-						duration: 600L
-						minimum_contribution: 0L
-						reset_damage: 0b
-						reset_death: 1b
-						reset_logout: 0b
-						shared: 0b
-						timer_enabled: 0b
-						timer_start: "FIRST_PROGRESS"
-					}
 					id: "429D3C8D3CCE8971"
 					item: { count: 1, id: "hexalia:mandrake" }
-					type: "item"
-				}
-				{
-					extraquests_options: {
-						aggregation: "AUTO"
-						duration: 600L
-						minimum_contribution: 0L
-						reset_damage: 0b
-						reset_death: 1b
-						reset_logout: 0b
-						shared: 0b
-						timer_enabled: 0b
-						timer_start: "FIRST_PROGRESS"
-					}
-					id: "05A8437EBCCDDFA2"
-					item: { count: 1, id: "enchanted:wolfsbane_flower" }
 					type: "item"
 				}
 				{
@@ -2201,7 +2152,7 @@
 		{
 			dependencies: [
 				"50DC32C40279EF48"
-				"61101043D3A5BB43"
+				"01857CFB5A5785DD"
 			]
 			extraquests_calendar: {
 				active_quests: 3
@@ -2396,8 +2347,8 @@
 				item: { count: 1, id: "hexerei:witch_chestplate" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 2.5d
+			x: 3.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["427FD234857AEBE8"]
@@ -2918,8 +2869,8 @@
 					timer_enabled: 0b
 					timer_start: "FIRST_PROGRESS"
 				}
-				id: "0A7F711B6EF4D189"
-				item: { count: 1, id: "hexalia:silk_fiber" }
+				id: "4EDAADF19DCD04F2"
+				item: { components: { "ftbfiltersystem:filter": "or(item(hexalia:silk_fiber)item(crittersandcompanions:silk))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: -0.5d
@@ -5230,6 +5181,126 @@
 			}]
 			x: 34.0d
 			y: 5.5d
+		}
+		{
+			dependencies: ["5688211768F55F90"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "2BFC68C693D9FB8D"
+			preset: "item"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7F967BFED9CC3E16"
+				item: {
+					count: 1
+					id: "enchanted:golden_chalk"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "2C992E1D46CAF6E3"
+				item: { count: 1, id: "tarotcards:the_magician" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["38692155327FDE4B"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "enchanted:circle_talisman"
+			}
+			id: "2A6D93C15E7B4F08"
+			preset: "item"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5000415AFEBA8A79"
+				item: {
+					count: 1
+					id: "enchanted:golden_chalk"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "4E1B7A9C3D2F6A51"
+				type: "checkmark"
+			}]
+			x: 8.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["61101043D3A5BB43"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "01857CFB5A5785DD"
+			preset: "milestone"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "632D7B7BCA7DA75E"
+				item: { count: 1, id: "enchanted:spinning_wheel" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.0d
 		}
 	]
 }

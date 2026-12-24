@@ -502,7 +502,7 @@
 					item: {
 						components: {
 							"minecraft:custom_data": {
-								HearthRecallMode: "teleport"
+								HearthRecallMode: "set"
 							}
 						}
 						count: 1

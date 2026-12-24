@@ -209,7 +209,7 @@
 #Allows to enable some features related to others mods
 [compatibility]
 	#Allows to auto-equip the slots from Curio mod [false/true|default:true]
-	curio_auto_equip = false
+	curio_auto_equip = true
 	#Keeps the cosmetic armor when you die [false/true|default:true]
 	keep_cosmetic_armor = false
 	#Ensure the potion effects to stay on the player after returning from end conquered [false/true|default:true]

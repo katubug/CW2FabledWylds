@@ -49,7 +49,12 @@ ServerEvents.tags('item', event => {
 		'endrem:wither_eye',
 		'endrem:witch_eye',
 		'endrem:undead_eye',
-		'endrem:exotic_eye'
+		'endrem:exotic_eye',
+		'endrem:cryptic_eye',
+		'endrem:fishing_eye',
+		'endrem:potato_eye',
+		'endrem:trial_eye',
+		'endrem:sculk_eye'
 	)
 
 	//Strawberry tagging for Bakery Recipes

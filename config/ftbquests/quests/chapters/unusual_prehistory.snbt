@@ -834,10 +834,11 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
+				count: 2
 				id: "4EF74D6966EAA997"
 				item: {
 					count: 1
-					id: "minecraft:apple"
+					id: "minecraft:torchflower_seeds"
 				}
 				type: "item"
 			}]

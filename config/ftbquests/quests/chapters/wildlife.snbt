@@ -109,11 +109,29 @@
 			x: 0.5d
 			y: 17.5d
 		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.5:20:fabled_wylds:alagardNoble Mounts"
+			color: 2062755
+			height: 0.4583333333333333d
+			id: "14852376A88D5A28"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 3.6666666666666665d
+			x: 5.5d
+			y: 10.5d
+		}
 	]
 	order_index: 2
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
-	quest_links: [ ]
+	quest_links: [{
+		id: "57FF5300137ACA01"
+		linked_quest: "4C17A9D3E85B2F60"
+		shape: "katu_nocorners"
+		x: -4.5d
+		y: -0.5d
+	}]
 	quests: [
 		{
 			extraquests_calendar: {
@@ -1018,14 +1036,6 @@
 			preset: "hunt"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
-				{
-					id: "064F74E6565B4859"
-					item: {
-						count: 1
-						id: "minecraft:apple"
-					}
-					type: "item"
-				}
 				{
 					count: 20
 					id: "24D4F5F119DC1A39"
@@ -3080,6 +3090,7 @@
 				weekly: 0b
 			}
 			id: "10B1302ACCCD9267"
+			preset: "progression"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				exclude_from_claim_all: true
@@ -3123,6 +3134,7 @@
 				weekly: 0b
 			}
 			id: "48AC182727639D93"
+			preset: "progression"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				exclude_from_claim_all: true
@@ -3171,6 +3183,7 @@
 				weekly: 0b
 			}
 			id: "23434C187A604663"
+			preset: "progression"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				exclude_from_claim_all: true
@@ -3514,8 +3527,8 @@
 				target_radius_blocks: 5
 				type: "find_entity"
 			}]
-			x: -17.5d
-			y: 11.0d
+			x: -3.0d
+			y: 14.5d
 		}
 		{
 			extraquests_calendar: {
@@ -5120,6 +5133,135 @@
 			}]
 			x: -15.5d
 			y: 18.5d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "4C1AC1F6DF6EF392"
+			preset: "advancement"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "68E1C0A1B0BDA0BA"
+				item: {
+					count: 1
+					id: "minecraft:saddle"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "fabled_wylds:misc/tame_first_mount"
+				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "603A9BEEAC0A338D"
+				type: "advancement"
+			}]
+			x: -6.0d
+			y: -1.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "552C489AABEC3B81"
+			preset: "progression"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "7A900A263AFA4964"
+				item: {
+					count: 1
+					id: "minecraft:golden_carrot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "1A4C7E09B3D52F68"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: -1.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "702D55B888354F5C"
+			preset: "start"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				hide_contents: false
+				id: "6D49121F0086CE94"
+				is_ender: false
+				is_team_reward: false
+				item: {
+					count: 1
+					id: "fantasy:mount_whistle"
+				}
+				target_addressee: "Katu Starshine"
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel"
+			}]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "0E18611E95E4E078"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 12.0d
 		}
 	]
 }

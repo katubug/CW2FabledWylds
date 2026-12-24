@@ -1,0 +1,32 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "hexerei:mandrake_effigy"
+    }
+  ],
+  "type": "hexerei:gebo_transmutation",
+  "ingredients": [
+    {
+      "item": "hexalia:mandrake",
+      "count": 1
+    },
+    {
+      "item": "hexerei:alraun_extract",
+      "count": 1
+    },
+    {
+      "item": "hexerei:infused_fabric",
+      "count": 1
+    },
+    {
+      "item": "hexerei:blood_bottle",
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "hexerei:mandrake_effigy",
+    "count": 1
+  },
+  "duration": 300
+}

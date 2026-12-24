@@ -1928,3 +1928,82 @@ configVersion = 4
 	maelstromMaxHoldSeconds = 5.0
 	#Whirlpool: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
 	maelstromHoldsPlayers = true
+
+#The Leafcutter Ant's skills (skill tree fantasy:leafcutter_ant). These only grant or reshape an ability, so they have no dial: Wall Runner, Leaf Shield.
+[leafcutter_ant]
+	#Every Leafcutter Ant skill.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	allSkills = 1.0
+	#Colony-Born: +4% Health, +3% Damage per rank (2 ranks, 1 point each)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	colony_born = 1.0
+	#Long Legs: +4% Speed per rank (3 ranks, 1 point each)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	long_legs = 1.0
+	#Forage Rhythm: Howl cooldown -12% per rank (2 ranks, 1 point each, from level 16)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	forage_rhythm = 1.0
+	#March of the Colony: Howl cooldown -20%, reshaped (not scaled), +6% Speed (4 points, from level 22)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	march_of_the_colony = 1.0
+	#Tunnel Network: +5% Ability haste, +3% Speed per rank (2 ranks, 1 point each, from level 18)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	tunnel_network = 1.0
+	#Formic Glands: Acid Spray damage per second +20% per rank (2 ranks, 1 point each)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	formic_glands = 1.0
+	#Wide Spray: Acid Spray range +15%, half angle +10% per rank (2 ranks, 1 point each, from level 8)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	wide_spray = 1.0
+	#Saw Mandibles: Pincer Grip damage +20%, cooldown -10% per rank (2 ranks, 1 point each, from level 12)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	saw_mandibles = 1.0
+	#Soldier Caste: +5% Damage per rank (2 ranks, 1 point each, from level 14)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	soldier_caste = 1.0
+	#Formic Storm: Acid Spray cooldown -15%, reshaped (not scaled), +8% Ability power (5 points, from level 22)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	formic_storm = 1.0
+	#Deep Galleries: +5% Health per rank (2 ranks, 1 point each, from level 18)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	deep_galleries = 1.0
+	#Strong Back: +0.05 Steadiness, +4% Health per rank (2 ranks, 1 point each)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	strong_back = 1.0
+	#Tough Chitin: +1 Armour per rank (3 ranks, 1 point each, from level 8)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	tough_chitin = 1.0
+	#Hard Worker: +6% Ability haste per rank (2 ranks, 1 point each, from level 14)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	hard_worker = 1.0
+	#Leaf Fortress: Shell Guard reshaped (not scaled), +10% Health, +2 Armour (4 points, from level 22)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	leaf_fortress = 1.0
+	#Acid Spray: how long its crowd control lasts on a creature, in seconds, with every skill that lengthens it (as shipped: 5). A mount part-way through those skills holds part-way between.
+	# Default: 5.0
+	# Range: 0.05 ~ 60.0
+	acidSprayMaxHoldSeconds = 5.0
+	#Acid Spray: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	acidSprayHoldsPlayers = true
+	#Shearing Mandibles: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 1.5). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 1.5
+	# Range: 0.05 ~ 60.0
+	pincerGripHoldSeconds = 1.5
+	#Shearing Mandibles: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	pincerGripHoldsPlayers = true

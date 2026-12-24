@@ -599,9 +599,36 @@
     "key.punchy_moves.emote.hello",
     "key.punchy_moves.emote.hello_b",
     "key.punchy_moves.emote.cool_emote",
-    "key.punchy_moves.emote.shuuba_dance"
+    "key.punchy_moves.emote.shuuba_dance",
+    "key.blockfinder.cycle_hologram_layer_mode",
+    "talking_huds.keybinding.config",
+    "weaversparadise.minigame.down",
+    "weaversparadise.minigame.left",
+    "weaversparadise.minigame.right",
+    "weaversparadise.minigame.up",
+    "key.kubejs.wheel_overlay",
+    "ftbultimine.shape.ftbultimine.escape_tunnel",
+    "ftbultimine.shape.ftbultimine.large_tunnel",
+    "ftbultimine.shape.ftbultimine.mining_tunnel",
+    "ftbultimine.shape.ftbultimine.shapeless",
+    "ftbultimine.shape.ftbultimine.small_square",
+    "ftbultimine.shape.ftbultimine.small_tunnel"
   ],
-  "new": [],
+  "new": [
+    "key.blockfinder.cycle_hologram_layer_mode",
+    "talking_huds.keybinding.config",
+    "weaversparadise.minigame.down",
+    "weaversparadise.minigame.left",
+    "weaversparadise.minigame.right",
+    "weaversparadise.minigame.up",
+    "key.kubejs.wheel_overlay",
+    "ftbultimine.shape.ftbultimine.escape_tunnel",
+    "ftbultimine.shape.ftbultimine.large_tunnel",
+    "ftbultimine.shape.ftbultimine.mining_tunnel",
+    "ftbultimine.shape.ftbultimine.shapeless",
+    "ftbultimine.shape.ftbultimine.small_square",
+    "ftbultimine.shape.ftbultimine.small_tunnel"
+  ],
   "open": [
     "pinned",
     "c:key.categories.movement",
@@ -617,7 +644,10 @@
     "key.punchy_moves.emote.cool_emote": "none",
     "key.punchy_moves.emote.shuuba_dance": "none",
     "key.punchy.triggerable.punchy_sword_inspect_old": "none",
-    "key.punchy.triggerable.punchy_sword_inspect_rework": "none"
+    "key.punchy.triggerable.punchy_sword_inspect_rework": "none",
+    "key.control_freak.wheel.7": "1:44",
+    "key.hexerei.book_hovering_recipe": "1:79",
+    "key.relics.active_abilities_list": "1:346"
   },
   "appliedPersonal": {
     "key.control_freak.wheel.1": "1:82",

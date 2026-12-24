@@ -1650,5 +1650,39 @@
 			x: 6.0d
 			y: 2.5d
 		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "3B7E51C0A92D4F18"
+			preset: "advancement"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				advancement: "fabled_wylds:misc/stonewall_was_a_riot"
+				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "5D2A8C4E71F06B39"
+				type: "advancement"
+			}]
+			x: -2.0d
+			y: -3.0d
+		}
 	]
 }

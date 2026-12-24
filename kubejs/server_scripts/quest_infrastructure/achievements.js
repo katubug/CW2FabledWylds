@@ -27,6 +27,21 @@ const THROWN_AT_WARDEN = [{
 	},
 ]
 
+// supplementaries throwable bricks
+NativeEvents.onEvent(ProjectileImpactEvent, event => {
+	const hit = event.rayTraceResult
+	if (!(hit instanceof EntityHitResult)) return
+	if (hit.entity.type !== "minecraft:piglin_brute") return
+
+	const projectile = event.projectile
+	if (projectile.type !== "supplementaries:brick_projectile") return
+
+	const thrower = projectile.getOwner()
+	if (!thrower || !thrower.isPlayer()) return
+
+	grantAdvancement(thrower, "fabled_wylds:misc/stonewall_was_a_riot")
+})
+
 NativeEvents.onEvent(ProjectileImpactEvent, event => {
 	const hit = event.rayTraceResult
 	if (!(hit instanceof EntityHitResult)) return

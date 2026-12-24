@@ -80,4 +80,7 @@ ServerEvents.tags('block', event => {
 		'livestock:farm_nest',
 		'livestock:parrot_nest'
 	])
+
+	// little joys dig spots only dig on shovel blocks
+	event.add('minecraft:mineable/shovel', 'minecraft:moss_block')
 })

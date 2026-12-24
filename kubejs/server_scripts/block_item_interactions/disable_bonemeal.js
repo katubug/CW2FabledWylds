@@ -1,11 +1,10 @@
-//disable bonemeal
+//disable bonemeal on crops, saplings are fine
 
 const BonemealEvent = Java.loadClass('net.neoforged.neoforge.event.entity.player.BonemealEvent')
 const TagKey = Java.loadClass('net.minecraft.tags.TagKey')
 const ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
 const Registries = Java.loadClass('net.minecraft.core.registries.Registries')
 const crop = TagKey.create(Registries.BLOCK, ResourceLocation.parse('minecraft:bee_growables'))
-const sapling = TagKey.create(Registries.BLOCK, ResourceLocation.parse('minecraft:saplings'))
 
 const MOD_IDS = [
   'farm_and_charm:barley_crop',
@@ -29,7 +28,7 @@ NativeEvents.onEvent(BonemealEvent, event => {
 
 	const block = event.level.getBlockState(event.pos)
 
-	if (block['is(net.minecraft.tags.TagKey)'](crop) || block['is(net.minecraft.tags.TagKey)'](sapling) || MOD_IDS.includes(block.block.id)) {
+	if (block['is(net.minecraft.tags.TagKey)'](crop) || MOD_IDS.includes(block.block.id)) {
 		event.setCanceled(true)
 		event.player.tell("This doesn't seem to work. Try fertilizer instead!")
 	}

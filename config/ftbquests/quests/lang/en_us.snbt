@@ -49,6 +49,11 @@
 	]
 	quest.00BDE15DD24045A6.title: "Capture Time in a Bottle"
 	quest.010D5F21ACF6C3D0.title: "Obtain a Spell"
+	quest.01857CFB5A5785DD.quest_desc: [
+		"The &bSpinning Wheel&r can be used to &aspin straw into gol&r - wait, no, that's another fable entirely."
+		""
+		"Instead, this one is used to make &bPoppets&r!"
+	]
 	quest.0191F41344B7250D.quest_desc: [
 		"What's a witch without &bCandles&r? Well, still pretty great. But not as well-lit!"
 		""
@@ -701,16 +706,16 @@
 	quest.171D4EACF7B9F4D5.quest_desc: [
 		"This modpack adds a lot of new sounds. So to help you filter the ones you don't like, it also includes &aSuper Sound Muffler&r."
 		""
-		"&6Press F6 to open the menu&r. From here, you can click &aRecent&r to see what you've recently heard. You can play the sound to confirm it's the one you don't like, and then &6mute it!&r"
+		"It has no key by default, so &6set one in Controls to open the menu&r. From there, you can click &aRecent&r to see what you've recently heard. You can play the sound to confirm it's the one you don't like, and then &6mute it!&r"
 	]
 	quest.171D4EACF7B9F4D5.quest_subtitle: "Selective hearing. Literally."
 	quest.171D4EACF7B9F4D5.title: "Extreme Sound Muffler"
 	quest.17348DDF7E369519.quest_desc: [
-		"This pack has a lot of &bkeybindings&r, so to help you manage them better, we have organized a few &bKeybind Bundles&r!"
+		"This pack has a lot of &bkeybindings&r, so to keep things tidy, we tucked most of them into &bKeybind Wheels&r!"
 		""
-		"They are marked in red in the image below. To use them, &6hold down the hotkey&r and then &bLeft Click the option you want&r. You can also configure it to activate the macro upon hotkey release instead, if you wish."
+		"To use one, &6hold down its hotkey&r, point at the option you want, and &blet go&r."
 		""
-		"{image:fabled_wylds:textures/questimages/keybindatlas.png width:345 height:271 align:center fit:true click_action:none:}"
+		"Default wheels: &6R&r Reference, &6H&r Magic, &6I&r Inventory, &6,&r Building, &6P&r Social, &6V&r Voice Chat, &6.&r Config"
 	]
 	quest.178EB94C72B16D88.title: "Scavenger Hunt: Bucket of Tadpole"
 	quest.17B0994740977E5A.quest_desc: [
@@ -745,7 +750,7 @@
 		""
 		"There are several primary mods which grant you magical powers: &lHexerei&r, &lEnchanted&r, &lHexalia&r, and &lRoots&r. In this modpack, they are &awoven together to provide a cohesive experience&r, and as such may surprise you if you've played them before."
 		""
-		"&lHexerei's&r &bBook of Shadows&r will serve as a reference for the mechanics of that mod, and &lEnchanted's&r &bArt of Witchcraft&r - and the other volumes you'll discover as you go - will do the same for that mod. When the mechanics of the mods diverge from the guidebooks, &dthese quests will provide you the correct steps&r."
+		"&lHexerei's&r &bBook of Shadows&r, &lEnchanted's&r &bArt of Witchcraft&r, and &lHexalia's&r &bVerdant Grimoire&r will serve as a reference for the mechanics of each respective mod. When the mechanics of the mods diverge from the guidebooks, &dthese quests will provide you the correct steps&r."
 		""
 		"&dNote&r: Books are important in real life, as well! &aIf you are interested in modern witchcraft&r, I recommend the following books:"
 		""
@@ -771,9 +776,9 @@
 	]
 	quest.187EB99C04A3BE37.title: "Erasers"
 	quest.18B7D6B02C97FF23.quest_desc: [
-		"A skilled farmer doesn't just wait for nature to take her course - they help it along! One of the ways you can do this is through &bFertilizer&r. Now, you may have already encountered this, but &bBone Meal&r no longer works the way you may be used to. Although it can still be used &aon grass&r, and to &aduplicate small flowers&r, if you want to grow &bSaplings&r or &bCrops&r with it, you will want &bFertilizer&r!"
+		"A skilled farmer doesn't just wait for nature to take her course - they help it along! One of the ways you can do this is through &bFertilizer&r. Now, you may have already encountered this, but &bBone Meal&r no longer works on &bCrops&r. It still works &aon grass&r, &aon saplings&r, and to &aduplicate small flowers&r, but if you want to grow &bCrops&r, you will want &bFertilizer&r!"
 		""
-		"You can craft a single &bFertilizer&r by &6inserting rotten flesh&r to either the &bSilo&r or the &bMincer&r (the latter is much faster but requires manual grinding). Then, if you wish, you can make that Fertilizer &amore potent by aging it&r. Place the &bFertilizer&r in a &bAging Cask&r with some organic matter such as &bTree Bark&r or &bStraw&r, and &await for nature to take her course&r."
+		"You can make &bFertilizer&r by &6inserting rotten flesh or bone meal&r into the &bSilo&r (one each makes one Fertilizer), or rotten flesh into the &bMincer&r (much faster, but requires manual grinding). Then, if you wish, you can make that Fertilizer &amore potent by aging it&r. Place the &bFertilizer&r in a &bAging Cask&r with some organic matter such as &bTree Bark&r or &bStraw&r, and &await for nature to take her course&r."
 		""
 		"What? What do you mean, I just said not to do that? Oh. So I did. Well, you can always use &bTime in a Bottle&r to help it along, little guppy..."
 	]
@@ -814,7 +819,7 @@
 	]
 	quest.19ED6330FD3E968C.quest_desc: [
 		"Normally, to get to &dThe End&r requires regular old &bEnder Eyes&r, for both seeking and filling the portal frames. However, magic has warped this world, making it more difficult to face the final dimension."
-		"There are, instead, 16 other eyes (of which you need 12), which can be found in various ways. &6See the following quests&r for more information on them."
+		"There are, instead, 20 other eyes (of which you need 12), which can be found in various ways. &6See the following quests&r for more information on them."
 	]
 	quest.19ED6330FD3E968C.quest_subtitle: "I've got my eye on the End"
 	quest.19ED6330FD3E968C.title: "Obtain an End Eye"
@@ -1023,6 +1028,8 @@
 		""
 		"The Teams screen is accessible in the &ctop left of your inventory&r. From there, you can &acreate a party&r. You can invite others if you want to share quest progress, otherwise you can simply add other players as allies via the &bManage Allies&r screen."
 		""
+		"&dParty or allies?&r Everyone in a &bparty&r shares &aone quest book&r, so quest progress is shared, and quest mail goes to your &bteam mailbox&r. Even a party of just you works this way, so &6bind your mailbox with a &bTeam Binding Card&r (see &dMailbox Intricacies&r). &bAllies&r keep their own quest books and mailboxes, but can be given &aaccess to your claimed chunks&r."
+		""
 		"{image:fabled_wylds:textures/questimages/ftbmenu.png width:200 height:150 align:1}"
 		""
 		"{image:fabled_wylds:textures/questimages/createaparty.png width:100 height:75 align:1 fit:true}"
@@ -1161,6 +1168,8 @@
 		"The &bMortar and Pestle&r is a tool for grinding herbs. It will allow you to &amake &bSeed Mixture&r for taming &eRavens&r, craft &bmagical ingredients&r, and most importantly - &aconcoct new spells&r!"
 		""
 		"It can't be crafted, so you'll have to &6buy it from the &bQuest Shoppe&r."
+		""
+		"{\"text\":\"Pestle and Mortar\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"0B0B5160EA821956/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.24C19E2033095FFA.quest_subtitle: "pester a mortal"
 	quest.24C19E2033095FFA.title: "Obtain a Pestle and Mortar"
@@ -1258,7 +1267,7 @@
 		""
 		"The reward from this quest is a &bHearth Recall&r - a rune which, when activated, will &aallow you to either set your home or teleport there&r. In order to switch between Binding and Teleporting modes, &6shift right click&r the item."
 		""
-		"&dHave an FTB Teams Team?&r This quest also gives you a &bTeam Binding Card&r, which you can &6crouch-click onto your mailbox&r to have your team's winnings sent there! &cUse the card instead of claiming with empty hands&r, or it won't be able to bind. Already claimed it? Just break the mailbox, place it again, and use the card. Anything mailed before then will wait and arrive once it's bound. Lost the card? Grab another from the &6sidebar button&r in your questbook."
+		"&dIn an FTB Teams party?&r Even a party of just you counts! This quest also gives you a &bTeam Binding Card&r. &6Crouch-click it onto your mailbox&r to make it your team's mailbox, because &aonce you're in a party, quest rewards only go to a team mailbox&r! Already claimed it with empty hands? No worries, &athe card works on your own mailbox too&r! Anything mailed before then will wait and arrive once it's bound. Lost the card? Grab another from the &6sidebar button&r in your questbook."
 	]
 	quest.289832F0B384ABA7.title: "Choose a Mailbox"
 	quest.28ABA60CD070005E.quest_desc: [
@@ -1283,7 +1292,7 @@
 		""
 		"&dWant to invite others to your &bSoulHome&r? Craft a &bBound Soul Key&r and gift it to them (perhaps via mailbox)!"
 		""
-		"This quest's reward allows you to choose the mailbox in the color of your dreams~! Once you place the mailbox, &6crouch right click with both hands empty&r to claim it. &dIn an FTB Team?&r Use your &bTeam Binding Card&r on it instead of your empty hands!"
+		"This quest's reward allows you to choose the mailbox in the color of your dreams~! Once you place the mailbox, &6crouch right click with both hands empty&r to claim it. &dIn an FTB Team?&r Use your &bTeam Binding Card&r on it instead of your empty hands (yes, even a team of one)! And if you share your team with others, &cdon't put the team mailbox in your SoulHome&r, since your teammates can't get in without a &bBound Soul Key&r."
 		""
 		"And don't forget to check out the quest on &dLoading Chunks&r to keep your garden and furnace active while you're away!"
 		""
@@ -1314,6 +1323,15 @@
 	quest.2A52CFAE2D88AC1D.quest_subtitle: "You did it!"
 	quest.2A52CFAE2D88AC1D.title: "Finally: The Highlands!"
 	quest.2A61057B25357F37.quest_desc: ["If you can manage to slay 500 &eCreepers&r, then you shall have earned this &bCreeper Spawn Egg&r."]
+	quest.2A6D93C15E7B4F08.quest_desc: [
+		"Can't remember where all the chalk goes? You can &6craft a circle straight onto a blank &bCircle Talisman&r instead of drawing it!"
+		""
+		"Put the &bTalisman&r in the &6middle of a crafting grid&r and a &bGolden Chalk&r to its &cleft&r. Then add the chalk for each ring you want: &ctop&r for the &bsmall ring&r, &cbottom&r for the &bmedium ring&r, and &cright&r for the &blarge ring&r."
+		""
+		"The &bGolden Chalk&r loses one use, but your other chalks &astay in the grid&r. Then just &6use the &bTalisman&r on the ground to set the whole circle down!"
+	]
+	quest.2A6D93C15E7B4F08.quest_subtitle: "h-o-t t-o g-o"
+	quest.2A6D93C15E7B4F08.title: "Circles on the Go"
 	quest.2A92C1EA313D6FFA.quest_desc: [
 		"&aTame:&r Feed it &bGlow Berries&r."
 		""
@@ -1390,6 +1408,15 @@
 		"It's...actually a bit overwhelming, to be honest. So be careful!"
 	]
 	quest.2BB8D1410BD7C040.title: "Bulk Research"
+	quest.2BFC68C693D9FB8D.quest_desc: [
+		"Got your hands on &bThe Magician&r? While that card is in your inventory (or your equipped &bTarot Deck&r), &agolden things won't break&r - and that includes your &bGolden Chalk&r!"
+		""
+		"Draw as many circle centers as you like. Crafting a &bCircle Talisman&r still wears the chalk down, though, card or no card."
+		""
+		"Oh, and &dkeep dropped chalk away from Piglins&r. They love anything golden!"
+	]
+	quest.2BFC68C693D9FB8D.quest_subtitle: "Chalk that never wears down"
+	quest.2BFC68C693D9FB8D.title: "A Magician's Touch"
 	quest.2BFD231209D227FC.quest_desc: [
 		"&lAstikor Carts&r adds some delightful horse-drawn &bCarts&r, which are both useful and decorative. For this quest, let's focus on the latter."
 		""
@@ -1455,6 +1482,10 @@
 		"Then &6click the &bRitual Table&r with your &bHex Focus&r, wait for the offerings to be accepted, and then &6slay a hostile creature within 8 blocks&r of the Ritual Table &6using an &bAthame&r."
 		""
 		"Be aware that &dthe summoned entity will be wild&r - be prepared with a &bMob Catcher Upgrade&r on your backpack or some other way to contain it!"
+		""
+		"Click here for info about Mob Catcher Upgrades:"
+		""
+		"{\"text\":\"Who Let the Cows In?\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4C17A9D3E85B2F60/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.2D0CDD91CFAA0937.title: "To Summon Silk"
 	quest.2D137E6E0AD9F560.quest_desc: ["&eApple Cows&r are delightful creatures which grow &bApples&r upon their backs. You can &ashear them&r to obtain these tasty treats, but beware that &dthey do not regrow&r. Or, perhaps they might, but no one really understands how or why..."]
@@ -1785,13 +1816,13 @@
 	quest.3616B1DD943ADB00.quest_desc: [
 		"Many quest rewards will be sent to your &bMailbox&r, which you'll receive in the next chapter, so you'll need to place it in the world and claim it to receive your loot!"
 		""
-		"If you make an &aFTB Team&r, regardless of whether you're in singleplayer or multiplayer, you'll need to use a &bTeam Binding Card&r to claim your mailbox in order to receive your rewards. You can obtain one for free by clicking this button in the top right of your Quest Book:"
+		"If you make an &aFTB Team&r, even one with only you in it, and whether you're in singleplayer or multiplayer, you'll need to use a &bTeam Binding Card&r to claim your mailbox in order to receive your rewards. You can obtain one for free by clicking this button in the top right of your Quest Book:"
 		""
 		"{image:quest_enhance:textures/ftb/clipboard_1792621465828.png width:345 height:196 align:center fit:false}"
 		""
 		"Then, &6shift+right click this onto your &bMailbox&r to bind the mailbox to your team. This will ensure that you never miss out on quest rewards!"
 		""
-		"&cDon't claim the mailbox with empty hands first&r, or the card won't be able to bind it. If that already happened, just break the mailbox, place it again, and use the card."
+		"&aAlready claimed your mailbox with empty hands?&r No problem! &6Use the card on it anyway&r, and it'll become your team's mailbox. Your team can only have one at a time, so if there's already one out there, you'll need to remove it first. Your team mailbox gets all of your quest mail. A personal mailbox is only for &aletters other players send to you by name&r, so &aclaim a second mailbox&r if you want those too."
 	]
 	quest.3616B1DD943ADB00.title: "Mailbox Intricacies"
 	quest.3657239C35390F17.quest_desc: [
@@ -1970,6 +2001,8 @@
 		""
 		"&aSpecial:&r Can be set to follow, sit, wander or help (gather, harvest or pickpocket). Rides on brooms."
 	]
+	quest.3B7E51C0A92D4F18.quest_desc: ["Throw a &6Brick&r at a &cPiglin Brute&r."]
+	quest.3B7E51C0A92D4F18.title: "Stonewall Was a Riot"
 	quest.3B84722A9CD28821.quest_desc: [
 		"Those who experiment with altering their states may find themselves in quite the situation, not entirely knowing how they arrived at this conclusion."
 		""
@@ -2333,13 +2366,6 @@
 		"In this &bCatalogue&r, you can spend &bNumismatic Coins&r &adirectly from your bank balance&r - although of course you can also pay &avia your inventory&r. Simply &6click the quest task&r to place your order, then &6click the reward&r to have it &asent automatically to your mailbox&r. You &odo&r have a mailbox, don't you?"
 	]
 	quest.4971EB753FE0E6CC.title: "The Savvy Witch's Sundry"
-	quest.49CDE7A37CA100C0.quest_desc: [
-		"Tired of rummaging through chests for ingredients? &bPull It&r is here to help!"
-		""
-		"Open a &bCrafting Table&r, find the recipe you want in &bJEI&r or the &brecipe book&r, and &6click the little Pull button&r. The ingredients will &ahop into the grid&r all by themselves, first from your pockets and then from &aany chests within 16 blocks&r of the table!"
-	]
-	quest.49CDE7A37CA100C0.quest_subtitle: "no more chest diving"
-	quest.49CDE7A37CA100C0.title: "Ingredients, Come Hither!"
 	quest.49EA7F3135E2CC74.quest_desc: [
 		"The Blue &cSempiternal Sanctum&r grants a chance at the &bEssence of Calming&r."
 		""
@@ -2359,9 +2385,9 @@
 		""
 		"While you can eventually craft better &bBackpacks&r, in the meantime you'll certainly want this basic one! Do check them out - the smartest witch knows that inventory management is crucial!"
 		""
-		"Also, take this &bWishlist&r. If you &6hover over an item in JEI and press the hotkey&r (K by default), it will wishlist that item. Wishlisted items will &aglow yellow&r if you see them in the world, or find them in chests! Very helpful if you have a terrible memory, like I do."
+		"Also, take this &bWishlist&r. If you &6hover over an item in JEI and press the hotkey&r (no key by default, so &6set one in Controls&r), it will wishlist that item. Wishlisted items will &aglow yellow&r if you see them in the world, or find them in chests! Very helpful if you have a terrible memory, like I do."
 		""
-		"Finally, the &bTool Belt&r is a &bcurio&r which allows you to &astore your tools in a radial wheel and summon them with a hotkey&r (Y by default). It can be upgraded to &ahold more tools&r!"
+		"Finally, the &bTool Belt&r is a &bcurio&r which allows you to &astore your tools in a radial wheel and summon them with a hotkey&r (set one in Controls, or open it from the &bInventory wheel&r, &6I&r by default). It can be upgraded to &ahold more tools&r!"
 	]
 	quest.4ABFB1778565B4B7.title: "Obtain Stone Tools"
 	quest.4ADE26321BA3720D.quest_desc: ["The &bCrafting&r and &bStonecutter&r upgrades provide those &acrafting interfaces&r in the storage you place them in."]
@@ -2427,6 +2453,13 @@
 	]
 	quest.4C17A9D3E85B2F60.quest_subtitle: "gotta stash 'em all"
 	quest.4C17A9D3E85B2F60.title: "Who Let the Cows In?"
+	quest.4C1AC1F6DF6EF392.quest_desc: [
+		"Tame your very first &bmount&r, whether that's a trusty &bHorse&r, a mighty &bDonkey&r, or perhaps merely the lowly &eSky Whale&r..."
+		""
+		"Then, take this saddle - you'll need it!"
+	]
+	quest.4C1AC1F6DF6EF392.quest_subtitle: "saddle up"
+	quest.4C1AC1F6DF6EF392.title: "Tame a Mount"
 	quest.4C4835404E2B4DA3.quest_desc: [
 		"Isn't it preposterous that you have to &acommit murder in order to sleep at night&r in early game? Okay, maybe I'm being a little dramatic. But if you ask the &eSheep&r..."
 		""
@@ -2752,6 +2785,15 @@
 		"&bDisenchantment&r can be pursued either through &lCognition's&r &bPrecision Dispeller&r, or &lTombstone's&r &bBook of Disenchantment&r."
 	]
 	quest.54F9B41F96399DE6.title: "Challenging Enchanting"
+	quest.552C489AABEC3B81.quest_desc: [
+		"Want a little one of your own? To breed two mounts, &6each Rider feeds their own mount&r its &bbreeding food&r (the &bRider's Codex&r lists it for every mount). Keep in mind that &ano one can be riding either of them&r - they need a little privacy!"
+		""
+		"&dThe foal can only be tamed by its parents' Riders, or by someone on one of the parents' &bTrusted Riders&d lists&r. And those lists are &alocked in the moment the foal is born&r, so adding a friend afterwards won't help!"
+		""
+		"Promised the little one to someone else? No problem! Once it grows up, simply &6tame the foal yourself&r, then &6Give it to a player nearby&r from its mount screen. Your friend needs to be &awithin 32 blocks of the foal&r, and they'll have a minute to accept."
+	]
+	quest.552C489AABEC3B81.quest_subtitle: "it takes a village"
+	quest.552C489AABEC3B81.title: "Foal Play"
 	quest.55E84F0C46D17AF5.title: "The Cooking Pot"
 	quest.561E0AC36A0C1DB4.quest_desc: ["To use the &bFondue Pot&r, you must first place it atop a &bStove&r, and then &6right click it with a &bCheese Wheel&r to fill it. Once filled, take some &bBread&r and &6dip it in&r - you can get up to &a3 servings&r of a highly nutritious food this way!"]
 	quest.561E0AC36A0C1DB4.quest_subtitle: "well that's a 'fon' how 'due' you do"
@@ -3303,6 +3345,8 @@
 		"&dJust don't lose it somewhere.&r"
 	]
 	quest.6819C7C95702C406.quest_desc: [
+		"The &bRiver Dragonfly&r is unfortunately not an actual dragon, but rather a flittering insect with multifaceted eyes - capable of calculating information at record speed, but also dumb as hell. Still, it could make for a fine pet!"
+		""
 		"&aTame:&r Feed it &bSpider Eyes&r. 10% chance each, and the eye is used up every try."
 		""
 		"&aBreed:&r Can't be bred."
@@ -3416,6 +3460,8 @@
 	quest.6B3AD3CDE8EC90F1.quest_desc: ["Mushrooms are rad as hell. Why not try collecting all of them? Then you can have a super beautiful mushroom glade."]
 	quest.6B3AD3CDE8EC90F1.quest_subtitle: "Is fungiphilia a thing?"
 	quest.6B3AD3CDE8EC90F1.title: "Cool Mushrooms"
+	quest.6B4301F21F436BE6.quest_desc: ["For the low, low price of only 1 &bCog&r, you can add &ban additional Back Slot&r to your &acurios screen&r!"]
+	quest.6B4301F21F436BE6.title: "New Back Slot"
 	quest.6BADAB3BD0E50555.quest_desc: [
 		"The Yellow &cSempiternal Sanctum&r grants a chance at the &bEssence of Radiance&r."
 		""
@@ -3836,6 +3882,15 @@
 		"The &bAdvanced Void Upgrade&r is capable of sorting by NBT and Damage levels."
 	]
 	quest.775A1B6549572BEB.quest_subtitle: "a very important upgrade"
+	quest.776205CC9B9B4AE5.quest_desc: [
+		"The acquisition of milk is slightly different in this world: &eCows&r, &eMooshrooms&r and &eGoats&r &aonly make milk after they've given birth&r! Until then, they'll just tell you there's no milk yet. Also, only &aadult females&r can be milked, much like with humans."
+		""
+		"Once she's had her baby, a &eGoat&r is ready to milk right away, while a &eCow&r needs a little while first. After that, they'll keep refilling, and &awell cared for mamas refill much faster&r, especially in the first few days after the birth."
+		""
+		"Simply &6right click&r a new mama with an empty &bBucket&r to collect it!"
+	]
+	quest.776205CC9B9B4AE5.quest_subtitle: "no calf, no milk"
+	quest.776205CC9B9B4AE5.title: "Got Milk?"
 	quest.7772726C85289C61.quest_desc: [
 		"&aTame:&r Offer it &bTropical Fish&r. Each one has a 25% chance to work."
 		""
@@ -4275,6 +4330,7 @@
 	task.4C95BB438E558893.title: "Catacombs"
 	task.4D969F11A701F8AA.title: "I know how to find things now"
 	task.4DE3FFC7902D0918.title: "Costs 3 Spurs"
+	task.4E1B7A9C3D2F6A51.title: "Got it!"
 	task.4E2FF7B49BA9BA6D.title: "Any #starcatcher:fishable"
 	task.4F0987E03DD1E00D.title: "Costs 1 Cog"
 	task.4F2FBE539DFDE88D.title: "Break a Corn Stalk"
@@ -4292,11 +4348,13 @@
 	task.59EA11202D9F3D76.title: "take a selfie"
 	task.5BB17C6CE788EEB2.title: "Any Storage Drawer"
 	task.5C38CC3AC00671E9.title: "Completion Quests"
+	task.5D2A8C4E71F06B39.title: "Brick a Piglin Brute"
 	task.5D2FC3F7E82A27A3.title: "Adding Allies"
 	task.5D7EA7B67F1F9F73.title: "Costs 1 Cog"
 	task.5E7E3CBE596D78D9.title: "Any #redomesticate:pet_beds"
 	task.5F248220494492C8.title: "Any #numismatics:cards"
 	task.5FF8A041ABE1A591.title: "Break Wild Rice"
+	task.603A9BEEAC0A338D.title: "Tame a mount"
 	task.60539EB1975FB837.title: "Completing Chapters"
 	task.61CD6FB33F9A4C16.title: "Costs 1 Crown"
 	task.622EAF6F71EEB2A7.title: "Location Quests"
@@ -4321,10 +4379,11 @@
 	task.70CF21FB5F2B81C3.title: "Find the Sempirternal Sanctum Green"
 	task.70ED8357EEA2ACA4.title: "Get to know the mods"
 	task.71D8DB66FFBA29DA.title: "Upgrade Your Backpack"
+	task.727C056A5233BCF8.title: "Costs 1 Cog"
 	task.72B0AB04DADAEDAD.title: "Costs 3 Spurs"
 	task.7322E142A1A29576.title: "Break Wild Red Grapes"
 	task.738AD02977D1375C.title: "Boss Quest"
-	task.74CC99CDD7A85AA2.title: "Any #c:eyes"
+	task.74CC99CDD7A85AA2.title: "Obtain any End Eye"
 	task.7549AF56D6AC058D.title: "Beta Status"
 	task.7549C9519A09C44D.title: "Any Exporter"
 	task.75D978C04D89D204.title: "Find the Aurora Palace"
