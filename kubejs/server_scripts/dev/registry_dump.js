@@ -69,6 +69,15 @@ const rdDumpEntities = rdSrv => {
 	return rdOut
 }
 
+const $DumpBlock = Java.loadClass('net.minecraft.world.level.block.Block')
+
+// block an item places, null if it doesn't. altar tooltip generator needs it (seeds -> crops)
+const rdPlacedBlock = rdItem => {
+	let rdBlock = $DumpBlock.byItem(rdItem)
+	let rdId = String($DumpBuiltIn.BLOCK.getKey(rdBlock))
+	return rdId == 'minecraft:air' ? null : rdId
+}
+
 const rdDumpItems = rdSrv => {
 	const rdOut = []
 	rdSrv.registryAccess().registryOrThrow($RegistryDumpKeys.ITEM).holders().toList().forEach(rdH => {
@@ -79,6 +88,7 @@ const rdDumpItems = rdSrv => {
 			id: String(rdH.key().location()),
 			name: String(rdItem.getDescription().getString()),
 			food: rdFood,
+			block: rdPlacedBlock(rdItem),
 			tags: rdDumpTags(rdH)
 		})
 	})
@@ -110,6 +120,41 @@ const rdDumpIds = rdColl => {
 	const rdOut = []
 	rdColl.forEach(rdX => rdOut.push({ id: String(rdX) }))
 	return rdOut
+}
+
+// altar tooltip table for client_scripts/tooltips/altar_tooltips.js, so the client never touches item/block classes
+const rdAltarEntry = (rdOut, rdItemId, rdBlockId, rdBlockTags) => {
+	if (!rdBlockId) return
+	let rdEntry = {}
+	let rdUp = global.ALTAR_UPGRADES[rdBlockId]
+	if (rdUp) rdEntry.up = [String(rdUp[0]), rdUp[1], rdUp[2]]
+	let rdSrc = global.ALTAR_BLOCKS[rdBlockId]
+	if (rdSrc) {
+		rdEntry.src = [rdSrc[0], rdSrc[1]]
+	} else {
+		// no block entry, enchanted uses the first tag that has one
+		let rdTag = (rdBlockTags[rdBlockId] || []).find(rdT => global.ALTAR_TAGS[rdT])
+		if (rdTag) rdEntry.tag = [rdTag, global.ALTAR_TAGS[rdTag][0], global.ALTAR_TAGS[rdTag][1]]
+	}
+	if (rdEntry.up || rdEntry.src || rdEntry.tag) rdOut[rdItemId] = rdEntry
+}
+
+const rdAltarTable = rdSrv => {
+	const rdBlockTags = {}
+	rdSrv.registryAccess().registryOrThrow($RegistryDumpKeys.BLOCK).holders().toList().forEach(rdH => {
+		rdBlockTags[String(rdH.key().location())] = rdDumpTags(rdH)
+	})
+	const rdOut = {}
+	rdSrv.registryAccess().registryOrThrow($RegistryDumpKeys.ITEM).holders().toList().forEach(rdH =>
+		rdAltarEntry(rdOut, String(rdH.key().location()), rdPlacedBlock(rdH.value()), rdBlockTags))
+	return rdOut
+}
+
+// no const inside the try (rhino)
+const rdWriteAltar = (rdServer, rdSay) => {
+	const rdAltar = rdAltarTable(rdServer)
+	JsonIO.write('kubejs/config/altar_tooltips.json', rdAltar)
+	rdSay(`registrydump: altar tooltips = ${Object.keys(rdAltar).length}`)
 }
 
 ServerEvents.commandRegistry(rdEvent => {
@@ -167,6 +212,13 @@ ServerEvents.commandRegistry(rdEvent => {
 				JsonIO.write('local/kubejs/registry_dump_mods.json', rdModMap())
 			} catch (rdErr) {
 				console.error(`[registrydump] mods failed: ${rdErr}`)
+			}
+			// ships with the pack, the client reads it instead of looking blocks up itself
+			try {
+				rdWriteAltar(rdServer, rdSay)
+			} catch (rdErr) {
+				console.error(`[registrydump] altar tooltips failed: ${rdErr}`)
+				rdSay('registrydump: altar tooltips FAILED, see log')
 			}
 			rdSay('registrydump: done')
 			return 1

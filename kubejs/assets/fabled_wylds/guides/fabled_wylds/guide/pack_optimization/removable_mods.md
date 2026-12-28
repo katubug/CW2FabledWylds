@@ -28,7 +28,6 @@ navigation:
 | Mod | Libraries freed | Notes |
 |---|---|---|
 | Atmosfera |  |  |
-| CITResewn |  |  |
 | CleanView |  |  |
 | Drippy Loading Screen | FancyMenu, Konkrete |  |
 | FancyMenu | Konkrete, Melody |  |

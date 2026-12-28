@@ -1,43 +1,46 @@
+// altar power tooltips. the table comes from /registrydump (dev) -> kubejs/config/altar_tooltips.json,
+// so nothing here touches item or block classes. the old version read item.block on every item and
+// rhino kept a method cache for every class it saw, ~300MB
 
 const ALTAR_SLOT_NAMES = { torch: 'candle', chalice: 'chalice', skull: 'skull', infinity_egg: 'egg' }
 
-ItemEvents.modifyTooltips(event => {
-    event.modifyAll(text => text.dynamic('altar_power'))
-})
+const altarLoadTable = () => {
+    // missing file comes back as a java null, String() of that is "null"
+    let raw = String(JsonIO.readString('kubejs/config/altar_tooltips.json'))
+    let table = raw && raw != 'null' ? JSON.parse(raw) : null
+    if (!table || typeof table != 'object') {
+        console.warn('[altar tooltips] no kubejs/config/altar_tooltips.json, run /registrydump')
+        return {}
+    }
+    return table
+}
 
-ItemEvents.dynamicTooltips('altar_power', event => {
-    let block = event.item.item.block
-    if (!block) return
-    let id = String(block.id)
-
-    let up = global.ALTAR_UPGRADES[id]
-    if (up) {
+const altarLines = entry => {
+    let lines = []
+    if (entry.up) {
         let bits = []
-        if (up[1] > 0) bits.push('+' + Math.round(up[1] * 100) + '% max power')
-        if (up[2] > 0) bits.push('+' + Math.round(up[2] * 100) + '% recharge')
-        event.add([
-            Text.of('Altar upgrade: ' + bits.join(', ')).lightPurple(),
-            Text.of('Only the best ' + (ALTAR_SLOT_NAMES[up[0]] || up[0]) + ' on the altar counts').darkGray()
-        ])
+        if (entry.up[1] > 0) bits.push('+' + Math.round(entry.up[1] * 100) + '% max power')
+        if (entry.up[2] > 0) bits.push('+' + Math.round(entry.up[2] * 100) + '% recharge')
+        lines.push(Text.of('Altar upgrade: ' + bits.join(', ')).lightPurple())
+        lines.push(Text.of('Only the best ' + (ALTAR_SLOT_NAMES[entry.up[0]] || entry.up[0]) + ' on the altar counts').darkGray())
     }
+    if (entry.src) {
+        lines.push(Text.of('Witchery power: +' + entry.src[0] + ' each, up to ' + entry.src[1]).lightPurple())
+    } else if (entry.tag) {
+        lines.push(Text.of('Witchery power: +' + entry.tag[1] + ' each, up to ' + entry.tag[2]).lightPurple())
+        lines.push(Text.of('Limit shared with all #' + entry.tag[0]).darkGray())
+    }
+    return lines
+}
 
-    let src = global.ALTAR_BLOCKS[id]
-    if (src) {
-        event.add([Text.of('Witchery power: +' + src[0] + ' each, up to ' + src[1]).lightPurple()])
-        return
-    }
-
-    // no block entry, so enchanted uses the first tag that has one
-    let tags = block.tags
-    for (let i = 0; i < tags.size(); i++) {
-        let tag = String(tags.get(i))
-        let t = global.ALTAR_TAGS[tag]
-        if (t) {
-            event.add([
-                Text.of('Witchery power: +' + t[0] + ' each, up to ' + t[1]).lightPurple(),
-                Text.of('Limit shared with all #' + tag).darkGray()
-            ])
-            return
-        }
-    }
+ItemEvents.modifyTooltips(event => {
+    let table = altarLoadTable()
+    // items with the same text share one add() call
+    let groups = {}
+    Object.keys(table).forEach(id => {
+        let key = JSON.stringify(table[id])
+        if (!groups[key]) groups[key] = { entry: table[id], ids: [] }
+        groups[key].ids.push(id)
+    })
+    Object.keys(groups).forEach(key => event.add(groups[key].ids, altarLines(groups[key].entry)))
 })

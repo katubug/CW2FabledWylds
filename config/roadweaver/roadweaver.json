@@ -94,7 +94,7 @@
     "otherStructureRoadOffset": 15
   },
   "planning": {
-    "initialPlanRadiusChunks": 128,
+    "initialPlanRadiusChunks": 64,
     "dynamicPlanEnabled": true,
     "dynamicPlanRadiusChunks": 128,
     "dynamicPlanStrideChunks": 64,
