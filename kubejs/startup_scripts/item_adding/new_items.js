@@ -34,6 +34,40 @@ event.create('ultimate_cheeseburger').food(food => {
       .removeEffect('minecraft:poison')
       })
 
+// any cooked fish, see food_recipes.js
+event.create('grilled_fish_plate').displayName('Grilled Fish Plate').maxStackSize(16).food(food => {
+    food
+      .nutrition(14)
+      .saturation(0.75)
+      .effect('farmersdelight:nourishment', 3600, 0, 1)
+      .usingConvertsTo('minecraft:bowl')
+      })
+
+event.create('fish_sandwich').displayName('Fish Sandwich').food(food => {
+    food
+      .nutrition(8)
+      .saturation(0.8)
+      })
+
+// strawberry cow drops, same stats as beef / steak / FD hamburger
+event.create('strawberry_beef').displayName('Strawberry Beef').food(food => {
+    food
+      .nutrition(3)
+      .saturation(0.3)
+      })
+
+event.create('strawberry_steak').displayName('Strawberry Steak').food(food => {
+    food
+      .nutrition(8)
+      .saturation(0.8)
+      })
+
+event.create('strawberry_burger').displayName('Strawberry Burger').food(food => {
+    food
+      .nutrition(11)
+      .saturation(0.8)
+      })
+
 	// [id, display name, tooltip]
 	const keepsakes = [
 		['ravens_quill', "Raven's Quill", 'Keepsake for completing the Witchery chapter.'],

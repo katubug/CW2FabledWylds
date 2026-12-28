@@ -1,0 +1,28 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "moresnifferflowers:gloomberry_vine"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "moresnifferflowers:gloomberry_vine",
+  "input": {
+    "item": "moresnifferflowers:gloomberry_vine_seeds"
+  },
+  "drops": [
+    {
+      "type": "botanypots:items",
+      "items": [
+        {
+          "result": {
+            "id": "moresnifferflowers:gloomberry",
+            "count": 2
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -128,12 +128,12 @@
 		}
 		{
 			click_action: "none:"
-			height: 5.0d
+			height: 6.5d
 			id: "584BE2F44EBF8F21"
-			image: "gabrielequests-mannequin:head=broom_closet:druid_horns,chest=,legs=,feet=,main=,off=,rot=30x-2"
+			image: "entity:minecraft:armor_stand[nbt={ShowArms:1b,NoBasePlate:1b,Rotation:[30.0f,0.0f],ArmorItems:[{},{},{},{id:\"broom_closet:druid_horns\",count:1}]}]"
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
-			width: 1.0d
+			width: 2.5d
 			x: -16.5d
 			y: -2.0d
 		}
@@ -163,78 +163,78 @@
 		}
 		{
 			click_action: "none:"
-			height: 5.0d
+			height: 6.5d
 			id: "4C126EB6F74B42BE"
-			image: "gabrielequests-mannequin:head=broom_closet:cat_ears,chest=,legs=,feet=,main=,off=,rot=346x0"
+			image: "entity:minecraft:armor_stand[nbt={ShowArms:1b,NoBasePlate:1b,Rotation:[346.0f,0.0f],ArmorItems:[{},{},{},{id:\"broom_closet:cat_ears\",count:1}]}]"
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
-			width: 1.0d
+			width: 2.5d
 			x: -8.0d
 			y: -2.0d
 		}
 		{
 			click_action: "none:"
-			height: 5.0d
+			height: 6.5d
 			id: "36F6CD8E4DFD88E4"
-			image: "gabrielequests-mannequin:head=broom_closet:demon_horns,chest=,legs=,feet=,main=,off=,rot=0x0"
+			image: "entity:minecraft:armor_stand[nbt={ShowArms:1b,NoBasePlate:1b,Rotation:[0.0f,0.0f],ArmorItems:[{},{},{},{id:\"broom_closet:demon_horns\",count:1}]}]"
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
-			width: 1.0d
+			width: 2.5d
 			x: -12.0d
 			y: -1.0d
 		}
 		{
 			click_action: "none:"
-			height: 5.0d
+			height: 6.5d
 			id: "1C62A1C21E801DEC"
-			image: "gabrielequests-mannequin:head=broom_closet:elf_ears,chest=,legs=,feet=,main=,off=,rot=30x-2"
+			image: "entity:minecraft:armor_stand[nbt={ShowArms:1b,NoBasePlate:1b,Rotation:[30.0f,0.0f],ArmorItems:[{},{},{},{id:\"broom_closet:elf_ears\",count:1}]}]"
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
-			width: 1.0d
+			width: 2.5d
 			x: -16.5d
 			y: 3.0d
 		}
 		{
 			click_action: "none:"
-			height: 5.0d
+			height: 6.5d
 			id: "63404C2F8B909526"
-			image: "gabrielequests-mannequin:head=broom_closet:frog,chest=,legs=,feet=,main=,off=,rot=338x0"
+			image: "entity:minecraft:armor_stand[nbt={ShowArms:1b,NoBasePlate:1b,Rotation:[338.0f,0.0f],ArmorItems:[{},{},{},{id:\"broom_closet:frog\",count:1}]}]"
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
-			width: 1.0d
+			width: 2.5d
 			x: -13.0d
 			y: 3.5d
 		}
 		{
 			click_action: "none:"
-			height: 5.0d
+			height: 6.5d
 			id: "78EB3B274E36BCB2"
-			image: "gabrielequests-mannequin:head=broom_closet:frog_top_hat,chest=,legs=,feet=,main=,off=,rot=356x-16"
+			image: "entity:minecraft:armor_stand[nbt={ShowArms:1b,NoBasePlate:1b,Rotation:[356.0f,0.0f],ArmorItems:[{},{},{},{id:\"broom_closet:frog_top_hat\",count:1}]}]"
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
-			width: 1.0d
+			width: 2.5d
 			x: -8.0d
 			y: 3.5d
 		}
 		{
 			click_action: "none:"
-			height: 5.0d
+			height: 6.5d
 			id: "6C5717D473144241"
-			image: "gabrielequests-mannequin:head=broom_closet:goblin_ears,chest=,legs=,feet=,main=,off=,rot=38x-4"
+			image: "entity:minecraft:armor_stand[nbt={ShowArms:1b,NoBasePlate:1b,Rotation:[38.0f,0.0f],ArmorItems:[{},{},{},{id:\"broom_closet:goblin_ears\",count:1}]}]"
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
-			width: 1.0d
+			width: 2.5d
 			x: -14.5d
 			y: 6.5d
 		}
 		{
 			click_action: "none:"
-			height: 5.0d
+			height: 6.5d
 			id: "1EDF8B138D70450D"
-			image: "gabrielequests-mannequin:head=broom_closet:antlers,chest=,legs=,feet=,main=,off=,rot=324x-2"
+			image: "entity:minecraft:armor_stand[nbt={ShowArms:1b,NoBasePlate:1b,Rotation:[324.0f,0.0f],ArmorItems:[{},{},{},{id:\"broom_closet:antlers\",count:1}]}]"
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
-			width: 1.0d
+			width: 2.5d
 			x: -10.0d
 			y: 6.5d
 		}
@@ -1395,8 +1395,258 @@
 				tags: ["price_64"]
 				type: "custom"
 			}]
-			x: -2.0d
+			x: -2.5d
 			y: 4.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "artifacts:cross_necklace"
+			}
+			id: "7FD16DAD74E1E3AC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				command: "/curios add necklace @p 1"
+				console: true
+				feedback_message: "You have received 1 additional Necklace Slot!"
+				icon: {
+					id: "artifacts:cross_necklace"
+				}
+				id: "30F91ED79EF8A482"
+				permission_level: 4
+				team_reward: false
+				type: "command"
+			}]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "artifacts:cross_necklace"
+				}
+				id: "6D75E9BA69B0171E"
+				tags: ["price_256"]
+				type: "custom"
+			}]
+			x: 0.5d
+			y: 4.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "artifacts:charm_of_shrinking"
+			}
+			id: "6299EAA74842E183"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				command: "/curios add charm @p 1"
+				console: true
+				feedback_message: "You have received 1 additional Charm Slot!"
+				icon: {
+					id: "artifacts:charm_of_shrinking"
+				}
+				id: "13266A09D1D69EB1"
+				permission_level: 4
+				team_reward: false
+				type: "command"
+			}]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "artifacts:charm_of_shrinking"
+				}
+				id: "75A8E7C1CA325356"
+				tags: ["price_64"]
+				type: "custom"
+			}]
+			x: -3.5d
+			y: 5.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "artifacts:power_glove"
+			}
+			id: "23758B399E5705E8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				command: "/curios add hands @p 1"
+				console: true
+				feedback_message: "You have received 1 additional Hands Slot!"
+				icon: {
+					id: "artifacts:power_glove"
+				}
+				id: "41AC47DC8069BF9D"
+				permission_level: 4
+				team_reward: false
+				type: "command"
+			}]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "artifacts:power_glove"
+				}
+				id: "6C5E13DCEDF78E08"
+				tags: ["price_64"]
+				type: "custom"
+			}]
+			x: -1.5d
+			y: 5.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "artifacts:running_shoes"
+			}
+			id: "2C0AEB1757188A13"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				command: "/curios add feet @p 1"
+				console: true
+				feedback_message: "You have received 1 additional Feet Slot!"
+				icon: {
+					id: "artifacts:running_shoes"
+				}
+				id: "5659F20788126936"
+				permission_level: 4
+				team_reward: false
+				type: "command"
+			}]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "artifacts:running_shoes"
+				}
+				id: "318252F1DB845D8F"
+				tags: ["price_64"]
+				type: "custom"
+			}]
+			x: -0.5d
+			y: 5.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "1A162388FBAA2148"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				command: "/curios add trinket @p 1"
+				console: true
+				feedback_message: "You have received 1 additional Trinket Slot!"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "202915240449CB0E"
+				permission_level: 4
+				team_reward: false
+				type: "command"
+			}]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "50F826339358488D"
+				tags: ["price_64"]
+				type: "custom"
+			}]
+			x: 0.5d
+			y: 5.0d
 		}
 		{
 			extraquests_calendar: {
@@ -1445,7 +1695,7 @@
 				tags: ["price_256"]
 				type: "custom"
 			}]
-			x: -1.0d
+			x: -1.5d
 			y: 4.0d
 		}
 		{
@@ -1570,7 +1820,7 @@
 				tags: ["price_64"]
 				type: "custom"
 			}]
-			x: 0.0d
+			x: -0.5d
 			y: 4.0d
 		}
 		{
@@ -1615,7 +1865,7 @@
 				tags: ["price_64"]
 				type: "custom"
 			}]
-			x: -3.5d
+			x: -4.0d
 			y: -2.5d
 		}
 		{
@@ -2080,7 +2330,7 @@
 				tags: ["price_3"]
 				type: "custom"
 			}]
-			x: -2.5d
+			x: -3.0d
 			y: -2.5d
 		}
 		{
@@ -2131,7 +2381,151 @@
 				tags: ["price_3"]
 				type: "custom"
 			}]
-			x: -1.5d
+			x: -2.0d
+			y: -2.5d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "6FC00231F22FCC16"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				exclude_from_claim_all: true
+				hide_contents: false
+				id: "7D0B511BAF5854EC"
+				is_ender: false
+				is_team_reward: false
+				item: {
+					count: 1
+					id: "contact:envelope"
+				}
+				target_addressee: "Katu Starshine"
+				team_reward: false
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel"
+			}]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "contact:envelope"
+				}
+				id: "7A7E2849C964DE78"
+				tags: ["price_3"]
+				type: "custom"
+			}]
+			x: -1.0d
+			y: -2.5d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "1291F04B8D98A844"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				exclude_from_claim_all: true
+				hide_contents: false
+				id: "32394E7A7037D298"
+				is_ender: false
+				is_team_reward: false
+				item: {
+					count: 1
+					id: "contact:wrapping_paper"
+				}
+				target_addressee: "Katu Starshine"
+				team_reward: false
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel"
+			}]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "contact:wrapping_paper"
+				}
+				id: "4B147AD8D6FE37D3"
+				tags: ["price_4"]
+				type: "custom"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "5E875D52A9A1553C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6078F6F77A5DF760"
+				table_id: 3545236061010584051L
+				team_reward: false
+				type: "choice"
+			}]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "contact:postcard"
+				}
+				id: "6C7C443555A0365C"
+				tags: ["price_4"]
+				type: "custom"
+			}]
+			x: 1.0d
 			y: -2.5d
 		}
 		{
@@ -2289,7 +2683,7 @@
 				tags: ["price_64"]
 				type: "custom"
 			}]
-			x: -3.0d
+			x: -3.5d
 			y: 4.0d
 		}
 		{

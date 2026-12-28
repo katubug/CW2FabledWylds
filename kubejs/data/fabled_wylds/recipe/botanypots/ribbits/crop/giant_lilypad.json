@@ -1,0 +1,18 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "ribbits:giant_lilypad"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "ribbits:giant_lilypad",
+  "soil": {
+    "tag": "botanypots:soil/water"
+  },
+  "input": {
+    "item": "ribbits:giant_lilypad"
+  }
+}

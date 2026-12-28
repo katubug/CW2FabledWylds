@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "dreamwoods:morning_glory"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "dreamwoods:morning_glory",
+  "input": {
+    "item": "dreamwoods:morning_glory"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "betterend:charnia_purple"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "betterend:charnia_purple",
+  "soil": {
+    "tag": "botanypots:soil/water"
+  },
+  "input": {
+    "item": "betterend:charnia_purple"
+  }
+}

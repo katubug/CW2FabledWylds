@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "dreamwoods:frozen_bush"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "dreamwoods:frozen_bush",
+  "input": {
+    "item": "dreamwoods:frozen_bush"
+  }
+}

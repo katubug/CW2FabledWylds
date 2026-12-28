@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "minecraft:pale_hanging_moss"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "minecraft:pale_hanging_moss",
+  "input": {
+    "item": "minecraft:pale_hanging_moss"
+  }
+}

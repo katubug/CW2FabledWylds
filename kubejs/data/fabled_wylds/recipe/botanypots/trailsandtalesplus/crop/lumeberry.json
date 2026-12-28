@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "trailsandtalesplus:lumeberry_vine"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "trailsandtalesplus:lumeberry_vine",
+  "input": {
+    "item": "trailsandtalesplus:lumeberry"
+  }
+}

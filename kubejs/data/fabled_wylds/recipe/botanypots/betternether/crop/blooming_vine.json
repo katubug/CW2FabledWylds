@@ -1,0 +1,18 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "betternether:blooming_vine"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "betternether:blooming_vine",
+  "soil": {
+    "tag": "botanypots:soil/nether"
+  },
+  "input": {
+    "item": "betternether:blooming_vine"
+  }
+}

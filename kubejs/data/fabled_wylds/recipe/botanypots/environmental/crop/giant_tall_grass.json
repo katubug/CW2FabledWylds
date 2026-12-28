@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "environmental:giant_tall_grass"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "environmental:giant_tall_grass",
+  "input": {
+    "item": "environmental:giant_tall_grass"
+  }
+}

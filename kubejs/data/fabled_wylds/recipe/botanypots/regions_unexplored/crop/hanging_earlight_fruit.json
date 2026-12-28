@@ -1,0 +1,31 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "regions_unexplored:hanging_earlight"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "regions_unexplored:hanging_earlight",
+  "soil": {
+    "tag": "botanypots:soil/nether"
+  },
+  "input": {
+    "item": "regions_unexplored:hanging_earlight_fruit"
+  },
+  "drops": [
+    {
+      "type": "botanypots:items",
+      "items": [
+        {
+          "result": {
+            "id": "regions_unexplored:hanging_earlight_fruit",
+            "count": 1
+          }
+        }
+      ]
+    }
+  ]
+}

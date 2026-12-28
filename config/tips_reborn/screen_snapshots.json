@@ -1,0 +1,1162 @@
+{
+  "snapshots": {
+    "net.mehvahdjukaar.moonlight.core.client.config.ModsTilesScreen": {
+      "key": "net.mehvahdjukaar.moonlight.core.client.config.ModsTilesScreen",
+      "displayName": "Configurable Mods",
+      "screenWidth": 700,
+      "screenHeight": 450,
+      "widgets": [
+        {
+          "x": 295,
+          "y": 21,
+          "width": 110,
+          "height": 14,
+          "label": "Search...",
+          "panel": false
+        },
+        {
+          "x": 406,
+          "y": 21,
+          "width": 14,
+          "height": 14,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 196,
+          "y": 422,
+          "width": 140,
+          "height": 20,
+          "label": "Discover Mods",
+          "panel": false
+        },
+        {
+          "x": 340,
+          "y": 422,
+          "width": 20,
+          "height": 20,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 364,
+          "y": 422,
+          "width": 140,
+          "height": 20,
+          "label": "Back",
+          "panel": false
+        }
+      ],
+      "liveCaptured": true
+    },
+    "net.neoforged.neoforge.client.gui.ModListScreen": {
+      "key": "net.neoforged.neoforge.client.gui.ModListScreen",
+      "displayName": "Mods",
+      "screenWidth": 700,
+      "screenHeight": 450,
+      "widgets": [
+        {
+          "x": 6,
+          "y": 32,
+          "width": 234,
+          "height": 331,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 6,
+          "y": 378,
+          "width": 234,
+          "height": 14,
+          "label": "Search",
+          "panel": false
+        },
+        {
+          "x": 370,
+          "y": 424,
+          "width": 200,
+          "height": 20,
+          "label": "Done",
+          "panel": false
+        },
+        {
+          "x": 6,
+          "y": 398,
+          "width": 234,
+          "height": 20,
+          "label": "Config",
+          "panel": false
+        },
+        {
+          "x": 6,
+          "y": 424,
+          "width": 234,
+          "height": 20,
+          "label": "Open mods folder",
+          "panel": false
+        },
+        {
+          "x": 6,
+          "y": 6,
+          "width": 77,
+          "height": 20,
+          "label": "Off",
+          "panel": false
+        },
+        {
+          "x": 85,
+          "y": 6,
+          "width": 77,
+          "height": 20,
+          "label": "A-Z",
+          "panel": false
+        },
+        {
+          "x": 164,
+          "y": 6,
+          "width": 77,
+          "height": 20,
+          "label": "Z-A",
+          "panel": false
+        }
+      ],
+      "liveCaptured": true
+    },
+    "net.bleaktorium.dnd_cosmetic_additions.cosmetic.Client.GlamScreen": {
+      "key": "net.bleaktorium.dnd_cosmetic_additions.cosmetic.Client.GlamScreen",
+      "displayName": "Gale's Glam",
+      "screenWidth": 700,
+      "screenHeight": 450,
+      "widgets": [
+        {
+          "x": 356,
+          "y": 203,
+          "width": 6,
+          "height": 9,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 384,
+          "y": 203,
+          "width": 6,
+          "height": 9,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 397,
+          "y": 203,
+          "width": 6,
+          "height": 9,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 425,
+          "y": 203,
+          "width": 6,
+          "height": 9,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 356,
+          "y": 236,
+          "width": 6,
+          "height": 9,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 384,
+          "y": 236,
+          "width": 6,
+          "height": 9,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 397,
+          "y": 236,
+          "width": 6,
+          "height": 9,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 425,
+          "y": 236,
+          "width": 6,
+          "height": 9,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 356,
+          "y": 269,
+          "width": 6,
+          "height": 9,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 384,
+          "y": 269,
+          "width": 6,
+          "height": 9,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 397,
+          "y": 269,
+          "width": 6,
+          "height": 9,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 425,
+          "y": 269,
+          "width": 6,
+          "height": 9,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 274,
+          "y": 281,
+          "width": 7,
+          "height": 7,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 327,
+          "y": 282,
+          "width": 7,
+          "height": 7,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 271,
+          "y": 300,
+          "width": 14,
+          "height": 14,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 297,
+          "y": 300,
+          "width": 14,
+          "height": 14,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 323,
+          "y": 300,
+          "width": 14,
+          "height": 14,
+          "label": "",
+          "panel": false
+        }
+      ],
+      "liveCaptured": true
+    },
+    "net.irisshaders.iris.gui.screen.ShaderPackScreen": {
+      "key": "net.irisshaders.iris.gui.screen.ShaderPackScreen",
+      "displayName": "Shader Packs",
+      "screenWidth": 700,
+      "screenHeight": 450,
+      "widgets": [
+        {
+          "x": 0,
+          "y": 36,
+          "width": 700,
+          "height": 360,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 404,
+          "y": 423,
+          "width": 100,
+          "height": 20,
+          "label": "Done",
+          "panel": false
+        },
+        {
+          "x": 300,
+          "y": 423,
+          "width": 100,
+          "height": 20,
+          "label": "Apply",
+          "panel": false
+        },
+        {
+          "x": 196,
+          "y": 423,
+          "width": 100,
+          "height": 20,
+          "label": "Cancel",
+          "panel": false
+        },
+        {
+          "x": 196,
+          "y": 399,
+          "width": 152,
+          "height": 20,
+          "label": "Open Shader Pack Folder...",
+          "panel": false
+        },
+        {
+          "x": 352,
+          "y": 399,
+          "width": 152,
+          "height": 20,
+          "label": "Shader Pack Settings...",
+          "panel": false
+        },
+        {
+          "x": 650,
+          "y": 411,
+          "width": 20,
+          "height": 20,
+          "label": "Hide GUI",
+          "panel": false
+        }
+      ],
+      "liveCaptured": true
+    },
+    "net.caffeinemc.mods.sodium.client.gui.VideoSettingsScreen": {
+      "key": "net.caffeinemc.mods.sodium.client.gui.VideoSettingsScreen",
+      "displayName": "Sodium Renderer Settings",
+      "screenWidth": 700,
+      "screenHeight": 450,
+      "widgets": [],
+      "liveCaptured": true
+    },
+    "minecraft:options": {
+      "key": "minecraft:options",
+      "displayName": "Options",
+      "screenWidth": 700,
+      "screenHeight": 450,
+      "widgets": [
+        {
+          "x": 508,
+          "y": 29,
+          "width": 20,
+          "height": 20,
+          "label": "MidnightConfig Overview",
+          "panel": false
+        },
+        {
+          "x": 196,
+          "y": 29,
+          "width": 150,
+          "height": 20,
+          "label": "FOV: 83",
+          "panel": false
+        },
+        {
+          "x": 354,
+          "y": 29,
+          "width": 130,
+          "height": 20,
+          "label": "Difficulty: Normal",
+          "panel": false
+        },
+        {
+          "x": 484,
+          "y": 29,
+          "width": 20,
+          "height": 20,
+          "label": "Difficulty lock",
+          "panel": false
+        },
+        {
+          "x": 196,
+          "y": 91,
+          "width": 150,
+          "height": 20,
+          "label": "Skin Customization...",
+          "panel": false
+        },
+        {
+          "x": 354,
+          "y": 91,
+          "width": 150,
+          "height": 20,
+          "label": "Music & Sounds...",
+          "panel": false
+        },
+        {
+          "x": 196,
+          "y": 115,
+          "width": 150,
+          "height": 20,
+          "label": "Video Settings...",
+          "panel": false
+        },
+        {
+          "x": 354,
+          "y": 115,
+          "width": 150,
+          "height": 20,
+          "label": "Controls...",
+          "panel": false
+        },
+        {
+          "x": 196,
+          "y": 139,
+          "width": 150,
+          "height": 20,
+          "label": "Language...",
+          "panel": false
+        },
+        {
+          "x": 354,
+          "y": 139,
+          "width": 150,
+          "height": 20,
+          "label": "Chat Settings...",
+          "panel": false
+        },
+        {
+          "x": 196,
+          "y": 163,
+          "width": 150,
+          "height": 20,
+          "label": "Resource Packs...",
+          "panel": false
+        },
+        {
+          "x": 354,
+          "y": 163,
+          "width": 150,
+          "height": 20,
+          "label": "Accessibility Settings...",
+          "panel": false
+        },
+        {
+          "x": 196,
+          "y": 187,
+          "width": 150,
+          "height": 20,
+          "label": "Telemetry Data...",
+          "panel": false
+        },
+        {
+          "x": 354,
+          "y": 187,
+          "width": 150,
+          "height": 20,
+          "label": "Credits & Attribution...",
+          "panel": false
+        },
+        {
+          "x": 196,
+          "y": 211,
+          "width": 150,
+          "height": 20,
+          "label": "Spyglass Improvements Settings",
+          "panel": false
+        },
+        {
+          "x": 250,
+          "y": 424,
+          "width": 200,
+          "height": 20,
+          "label": "Done",
+          "panel": false
+        }
+      ],
+      "liveCaptured": true
+    },
+    "net.joefoxe.hexerei.screen.MixingCauldronScreen": {
+      "key": "net.joefoxe.hexerei.screen.MixingCauldronScreen",
+      "displayName": "Mixing Cauldron",
+      "screenWidth": 700,
+      "screenHeight": 450,
+      "widgets": [
+        {
+          "x": 262,
+          "y": 142,
+          "width": 176,
+          "height": 166,
+          "label": "Mixing Cauldron",
+          "panel": true
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 85,
+          "height": 51,
+          "label": "",
+          "panel": false
+        }
+      ],
+      "liveCaptured": true
+    },
+    "mezz.jei.gui.recipes.RecipesGui": {
+      "key": "mezz.jei.gui.recipes.RecipesGui",
+      "displayName": "Recipes",
+      "screenWidth": 700,
+      "screenHeight": 450,
+      "widgets": [
+        {
+          "x": 50,
+          "y": 424,
+          "width": 20,
+          "height": 20,
+          "label": "Just Enough Structures",
+          "panel": false
+        }
+      ],
+      "liveCaptured": true
+    },
+    "minecraft:chat": {
+      "key": "minecraft:chat",
+      "displayName": "Chat screen",
+      "screenWidth": 700,
+      "screenHeight": 450,
+      "widgets": [],
+      "liveCaptured": true
+    },
+    "de.keksuccino.fancymenu.util.rendering.ui.screen.texteditor.TextEditorWindowBody": {
+      "key": "de.keksuccino.fancymenu.util.rendering.ui.screen.texteditor.TextEditorWindowBody",
+      "displayName": "Text Content",
+      "screenWidth": 637,
+      "screenHeight": 397,
+      "widgets": [
+        {
+          "x": 412,
+          "y": 362,
+          "width": 100,
+          "height": 20,
+          "label": "Cancel",
+          "panel": false
+        },
+        {
+          "x": 517,
+          "y": 362,
+          "width": 100,
+          "height": 20,
+          "label": "Done",
+          "panel": false
+        },
+        {
+          "x": 517,
+          "y": 15,
+          "width": 100,
+          "height": 20,
+          "label": "Placeholders",
+          "panel": false
+        }
+      ],
+      "liveCaptured": true
+    },
+    "de.keksuccino.fancymenu.util.rendering.ui.screen.TextInputWindowBody": {
+      "key": "de.keksuccino.fancymenu.util.rendering.ui.screen.TextInputWindowBody",
+      "displayName": "TextInputWindowBody",
+      "screenWidth": 328,
+      "screenHeight": 111,
+      "widgets": [
+        {
+          "x": 40,
+          "y": 19,
+          "width": 248,
+          "height": 20,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 59,
+          "y": 71,
+          "width": 100,
+          "height": 20,
+          "label": "Cancel",
+          "panel": false
+        },
+        {
+          "x": 169,
+          "y": 71,
+          "width": 100,
+          "height": 20,
+          "label": "Done",
+          "panel": false
+        }
+      ],
+      "liveCaptured": true
+    },
+    "de.keksuccino.fancymenu.customization.layout.editor.LayoutEditorScreen": {
+      "key": "de.keksuccino.fancymenu.customization.layout.editor.LayoutEditorScreen",
+      "displayName": "LayoutEditorScreen",
+      "screenWidth": 700,
+      "screenHeight": 450,
+      "widgets": [],
+      "liveCaptured": true
+    },
+    "minecraft:title": {
+      "key": "minecraft:title",
+      "displayName": "Cottage Witch 2: Fabled Wylds",
+      "screenWidth": 700,
+      "screenHeight": 450,
+      "widgets": [
+        {
+          "x": 427,
+          "y": 225,
+          "width": 42,
+          "height": 20,
+          "label": "???",
+          "panel": false
+        },
+        {
+          "x": 50,
+          "y": 300,
+          "width": 200,
+          "height": 20,
+          "label": "Support the Pack",
+          "panel": false
+        },
+        {
+          "x": 50,
+          "y": 225,
+          "width": 200,
+          "height": 20,
+          "label": "Singleplayer",
+          "panel": false
+        },
+        {
+          "x": 50,
+          "y": 250,
+          "width": 200,
+          "height": 20,
+          "label": "Multiplayer",
+          "panel": false
+        },
+        {
+          "x": 5,
+          "y": 275,
+          "width": 200,
+          "height": 20,
+          "label": "Minecraft Realms",
+          "panel": false
+        },
+        {
+          "x": 50,
+          "y": 275,
+          "width": 200,
+          "height": 20,
+          "label": "Mods",
+          "panel": false
+        },
+        {
+          "x": 195,
+          "y": 350,
+          "width": 20,
+          "height": 20,
+          "label": "Language...",
+          "panel": false
+        },
+        {
+          "x": 50,
+          "y": 325,
+          "width": 98,
+          "height": 20,
+          "label": "Options...",
+          "panel": false
+        },
+        {
+          "x": 152,
+          "y": 325,
+          "width": 98,
+          "height": 20,
+          "label": "Quit Game",
+          "panel": false
+        },
+        {
+          "x": 90,
+          "y": 350,
+          "width": 20,
+          "height": 20,
+          "label": "Accessibility Settings...",
+          "panel": false
+        },
+        {
+          "x": 222,
+          "y": 30,
+          "width": 256,
+          "height": 51,
+          "label": "Minecraft Logo",
+          "panel": false
+        },
+        {
+          "x": 423,
+          "y": 49,
+          "width": 100,
+          "height": 40,
+          "label": "Vanilla Splash Text",
+          "panel": false
+        },
+        {
+          "x": 318,
+          "y": 422,
+          "width": 62,
+          "height": 18,
+          "label": "Realms Notification Icons",
+          "panel": false
+        },
+        {
+          "x": 514,
+          "y": 405,
+          "width": 151,
+          "height": 29,
+          "label": "Branding",
+          "panel": false
+        },
+        {
+          "x": 160,
+          "y": 350,
+          "width": 20,
+          "height": 20,
+          "label": "D",
+          "panel": false
+        },
+        {
+          "x": 50,
+          "y": 350,
+          "width": 20,
+          "height": 20,
+          "label": "q",
+          "panel": false
+        },
+        {
+          "x": 125,
+          "y": 350,
+          "width": 20,
+          "height": 20,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 230,
+          "y": 350,
+          "width": 20,
+          "height": 20,
+          "label": "s",
+          "panel": false
+        }
+      ],
+      "liveCaptured": true
+    },
+    "minecraft:world_selection": {
+      "key": "minecraft:world_selection",
+      "displayName": "Select World",
+      "screenWidth": 700,
+      "screenHeight": 450,
+      "widgets": [
+        {
+          "x": 250,
+          "y": 22,
+          "width": 200,
+          "height": 20,
+          "label": "search for worlds",
+          "panel": false
+        },
+        {
+          "x": 0,
+          "y": 48,
+          "width": 700,
+          "height": 338,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 196,
+          "y": 398,
+          "width": 150,
+          "height": 20,
+          "label": "Play Selected World",
+          "panel": false
+        },
+        {
+          "x": 354,
+          "y": 398,
+          "width": 150,
+          "height": 20,
+          "label": "Create New World",
+          "panel": false
+        },
+        {
+          "x": 196,
+          "y": 422,
+          "width": 72,
+          "height": 20,
+          "label": "Edit",
+          "panel": false
+        },
+        {
+          "x": 274,
+          "y": 422,
+          "width": 72,
+          "height": 20,
+          "label": "Delete",
+          "panel": false
+        },
+        {
+          "x": 354,
+          "y": 422,
+          "width": 72,
+          "height": 20,
+          "label": "Re-Create",
+          "panel": false
+        },
+        {
+          "x": 432,
+          "y": 422,
+          "width": 72,
+          "height": 20,
+          "label": "Back",
+          "panel": false
+        }
+      ],
+      "liveCaptured": true
+    },
+    "net.minecraft.client.gui.screens.worldselection.CreateWorldScreen": {
+      "key": "net.minecraft.client.gui.screens.worldselection.CreateWorldScreen",
+      "displayName": "Create New World",
+      "screenWidth": 700,
+      "screenHeight": 450,
+      "widgets": [
+        {
+          "x": 196,
+          "y": 424,
+          "width": 150,
+          "height": 20,
+          "label": "Create New World",
+          "panel": false
+        },
+        {
+          "x": 354,
+          "y": 424,
+          "width": 150,
+          "height": 20,
+          "label": "Cancel",
+          "panel": false
+        },
+        {
+          "x": 246,
+          "y": 78,
+          "width": 208,
+          "height": 20,
+          "label": "World Name",
+          "panel": false
+        },
+        {
+          "x": 245,
+          "y": 106,
+          "width": 210,
+          "height": 20,
+          "label": "Game Mode: Survival",
+          "panel": false
+        },
+        {
+          "x": 245,
+          "y": 134,
+          "width": 210,
+          "height": 20,
+          "label": "Difficulty: Normal",
+          "panel": false
+        },
+        {
+          "x": 245,
+          "y": 162,
+          "width": 210,
+          "height": 20,
+          "label": "Allow Commands: OFF",
+          "panel": false
+        },
+        {
+          "x": 245,
+          "y": 190,
+          "width": 210,
+          "height": 20,
+          "label": "RoadWeaver Config",
+          "panel": false
+        }
+      ],
+      "liveCaptured": true
+    },
+    "minecraft:generic_message": {
+      "key": "minecraft:generic_message",
+      "displayName": "Reading world data...",
+      "screenWidth": 700,
+      "screenHeight": 450,
+      "widgets": [],
+      "liveCaptured": true
+    },
+    "minecraft:progress": {
+      "key": "minecraft:progress",
+      "displayName": "ProgressScreen",
+      "screenWidth": 700,
+      "screenHeight": 450,
+      "widgets": [
+        {
+          "x": 100,
+          "y": 310,
+          "width": 500,
+          "height": 40,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 100,
+          "y": 323,
+          "width": 500,
+          "height": 22,
+          "label": "",
+          "panel": false
+        }
+      ],
+      "liveCaptured": true
+    },
+    "minecraft:loading": {
+      "key": "minecraft:loading",
+      "displayName": "LevelLoadingScreen",
+      "screenWidth": 698,
+      "screenHeight": 448,
+      "widgets": [
+        {
+          "x": 299,
+          "y": 204,
+          "width": 100,
+          "height": 100,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 249,
+          "y": 208,
+          "width": 200,
+          "height": 28,
+          "label": "100%",
+          "panel": false
+        }
+      ],
+      "liveCaptured": true
+    },
+    "minecraft:receiving_level": {
+      "key": "minecraft:receiving_level",
+      "displayName": "ReceivingLevelScreen",
+      "screenWidth": 698,
+      "screenHeight": 448,
+      "widgets": [
+        {
+          "x": 249,
+          "y": 174,
+          "width": 200,
+          "height": 9,
+          "label": "Loading terrain...",
+          "panel": false
+        }
+      ],
+      "liveCaptured": true
+    },
+    "minecraft:container": {
+      "key": "minecraft:container",
+      "displayName": "CreativeModeInventoryScreen",
+      "screenWidth": 698,
+      "screenHeight": 448,
+      "widgets": [
+        {
+          "x": 251,
+          "y": 156,
+          "width": 195,
+          "height": 136,
+          "label": "",
+          "panel": true
+        },
+        {
+          "x": 251,
+          "y": 106,
+          "width": 20,
+          "height": 20,
+          "label": "<",
+          "panel": false
+        },
+        {
+          "x": 426,
+          "y": 106,
+          "width": 20,
+          "height": 20,
+          "label": ">",
+          "panel": false
+        },
+        {
+          "x": 333,
+          "y": 162,
+          "width": 89,
+          "height": 9,
+          "label": "Search Items",
+          "panel": false
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 85,
+          "height": 51,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 326,
+          "y": 164,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        }
+      ],
+      "liveCaptured": true
+    },
+    "dev.ftb.mods.ftblibrary.ui.ScreenWrapper": {
+      "key": "dev.ftb.mods.ftblibrary.ui.ScreenWrapper",
+      "displayName": "ScreenWrapper",
+      "screenWidth": 698,
+      "screenHeight": 448,
+      "widgets": [],
+      "liveCaptured": true
+    },
+    "minecraft:pause": {
+      "key": "minecraft:pause",
+      "displayName": "Game Menu",
+      "screenWidth": 698,
+      "screenHeight": 448,
+      "widgets": [
+        {
+          "x": 247,
+          "y": 114,
+          "width": 204,
+          "height": 20,
+          "label": "Back to Game",
+          "panel": false
+        },
+        {
+          "x": 247,
+          "y": 138,
+          "width": 98,
+          "height": 20,
+          "label": "Advancements",
+          "panel": false
+        },
+        {
+          "x": 353,
+          "y": 138,
+          "width": 98,
+          "height": 20,
+          "label": "Statistics",
+          "panel": false
+        },
+        {
+          "x": 247,
+          "y": 162,
+          "width": 98,
+          "height": 20,
+          "label": "Give Feedback",
+          "panel": false
+        },
+        {
+          "x": 353,
+          "y": 162,
+          "width": 98,
+          "height": 20,
+          "label": "Report Bugs",
+          "panel": false
+        },
+        {
+          "x": 247,
+          "y": 186,
+          "width": 98,
+          "height": 20,
+          "label": "Options...",
+          "panel": false
+        },
+        {
+          "x": 353,
+          "y": 186,
+          "width": 98,
+          "height": 20,
+          "label": "Open to LAN",
+          "panel": false
+        },
+        {
+          "x": 247,
+          "y": 210,
+          "width": 204,
+          "height": 20,
+          "label": "Mods",
+          "panel": false
+        },
+        {
+          "x": 247,
+          "y": 234,
+          "width": 204,
+          "height": 20,
+          "label": "Save and Quit to Title",
+          "panel": false
+        },
+        {
+          "x": 223,
+          "y": 234,
+          "width": 20,
+          "height": 20,
+          "label": "Open Field Guide",
+          "panel": false
+        },
+        {
+          "x": 455,
+          "y": 186,
+          "width": 20,
+          "height": 20,
+          "label": "q",
+          "panel": false
+        },
+        {
+          "x": 223,
+          "y": 162,
+          "width": 20,
+          "height": 20,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 455,
+          "y": 210,
+          "width": 20,
+          "height": 20,
+          "label": "s",
+          "panel": false
+        }
+      ],
+      "liveCaptured": true
+    }
+  },
+  "recentCustomKeys": [
+    "dev.ftb.mods.ftblibrary.ui.ScreenWrapper",
+    "de.keksuccino.fancymenu.customization.layout.editor.LayoutEditorScreen",
+    "de.keksuccino.fancymenu.util.rendering.ui.screen.TextInputWindowBody",
+    "de.keksuccino.fancymenu.util.rendering.ui.screen.texteditor.TextEditorWindowBody",
+    "mezz.jei.gui.recipes.RecipesGui",
+    "net.joefoxe.hexerei.screen.MixingCauldronScreen",
+    "net.caffeinemc.mods.sodium.client.gui.VideoSettingsScreen",
+    "net.irisshaders.iris.gui.screen.ShaderPackScreen",
+    "net.bleaktorium.dnd_cosmetic_additions.cosmetic.Client.GlamScreen",
+    "net.neoforged.neoforge.client.gui.ModListScreen",
+    "net.mehvahdjukaar.moonlight.core.client.config.ModsTilesScreen"
+  ]
+}

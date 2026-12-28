@@ -250,7 +250,6 @@ global.NUKED_ITEMS = [
     'hearthandharvest:apple_crate',
     'hearthandharvest:chocolate_bar',
     'hearthandharvest:glow_berry_crate',
-    'hearthandharvest:green_grape_crate',
     'hearthandharvest:manure',
     'hearthandharvest:manure_bag',
     'hearthandharvest:manure_block',
@@ -263,7 +262,6 @@ global.NUKED_ITEMS = [
     'hearthandharvest:polished_manure_slab',
     'hearthandharvest:polished_manure_stairs',
     'hearthandharvest:polished_manure_wall',
-    'hearthandharvest:red_grape_crate',
     'hearthandharvest:sweet_berry_crate',
     'hearthandharvest:wet_manure_brick',
     'hearthandharvest:pitchfork',
@@ -278,9 +276,11 @@ global.NUKED_ITEMS = [
     // hexerei
     'hexerei:dowsing_rod',
     'hexerei:mandrake_root',
-    'hexerei:milk_bottle',
+    'hexerei:mandrake_seeds',
     // luckyswardrobe
     'luckyswardrobe:farmer_hat',
+    // livestock
+    'livestock:salt',
     // meadow
     'meadow:alpine_salt',
     'meadow:cheese_wheel',
@@ -289,6 +289,7 @@ global.NUKED_ITEMS = [
     'meadow:goat_cheese_slice',
     'meadow:watering_can',
     // mysticsbiomes
+    'mysticsbiomes:cherries',
     'mysticsbiomes:strawberry',
     // numismatics
     'numismatics:blurple_card',
@@ -312,13 +313,7 @@ global.NUKED_ITEMS = [
     'numismatics:wasabi_card',
     'numismatics:wasabi_id_card',
     // plushie_buddies
-    'plushie_buddies:plushie_chewie',
-    'plushie_buddies:plushie_dan_rolo',
-    'plushie_buddies:plushie_dark_father',
-    'plushie_buddies:plushie_emperor',
     'plushie_buddies:plushie_peter',
-    'plushie_buddies:plushie_storm_soldier',
-    'plushie_buddies:plushie_yoga',
     'plushie_buddies:sewing_needle',
     'plushie_buddies:stuffing',
     'plushie_buddies:workbench',
@@ -568,6 +563,11 @@ global.NUKED_ITEMS = [
     'refinedstorage:pattern_grid',
     'refinedstorage:pattern',
     'refinedstorage:autocrafting_upgrade',
+    'refinedstorage:raw_basic_processor',
+    'refinedstorage:raw_improved_processor',
+    'refinedstorage:raw_advanced_processor',
+    'refinedstorage:processor_binding',
+    'refinedstorage:silicon',
     'refinedstorage:magenta_autocrafting_monitor',
     'refinedstorage:orange_autocrafting_monitor',
     'refinedstorage:white_autocrafting_monitor',

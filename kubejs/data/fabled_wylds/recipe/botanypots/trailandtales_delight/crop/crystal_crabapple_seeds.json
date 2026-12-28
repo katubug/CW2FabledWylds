@@ -1,0 +1,34 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "trailandtales_delight:budding_crystal_crabapple"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "trailandtales_delight:budding_crystal_crabapple",
+  "input": {
+    "item": "trailandtales_delight:crystal_crabapple_seeds"
+  },
+  "drops": [
+    {
+      "type": "botanypots:items",
+      "items": [
+        {
+          "result": {
+            "id": "trailandtales_delight:crystal_crabapple",
+            "count": 1
+          }
+        },
+        {
+          "result": {
+            "id": "trailandtales_delight:crystal_sapling",
+            "count": 1
+          }
+        }
+      ]
+    }
+  ]
+}

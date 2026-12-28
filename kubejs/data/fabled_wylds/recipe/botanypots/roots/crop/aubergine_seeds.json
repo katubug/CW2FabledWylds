@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "roots:aubergine_crop"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "roots:aubergine_crop",
+  "input": {
+    "item": "roots:aubergine_seeds"
+  }
+}

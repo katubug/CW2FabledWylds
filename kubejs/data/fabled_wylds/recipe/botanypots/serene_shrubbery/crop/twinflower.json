@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "serene_shrubbery:twinflower"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "serene_shrubbery:twinflower",
+  "input": {
+    "item": "serene_shrubbery:twinflower"
+  }
+}

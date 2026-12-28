@@ -1,0 +1,18 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "betterend:chorus_mushroom_seed"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "betterend:chorus_mushroom_seed",
+  "soil": {
+    "tag": "botanypots:soil/end"
+  },
+  "input": {
+    "item": "betterend:chorus_mushroom_seed"
+  }
+}

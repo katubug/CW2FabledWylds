@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "roots:wildewheet_crop"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "roots:wildewheet_crop",
+  "input": {
+    "item": "roots:wildewheet_seeds"
+  }
+}

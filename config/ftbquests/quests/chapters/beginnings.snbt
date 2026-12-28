@@ -125,12 +125,9 @@
 						components: {
 							"eccentrictome:tome_data": {
 								books: {
-									betternether: [{
-										components: {
-											"patchouli:book": "betternether:betternether_book"
-										}
+									aspectalchemy: [{
 										count: 1
-										id: "patchouli:guide_book"
+										id: "aspectalchemy:alchemists_guide"
 									}]
 									buildinggadgets2: [{
 										components: {
@@ -162,6 +159,13 @@
 										count: 1
 										id: "ftbquests:book"
 									}]
+									guideme: [{
+										components: {
+											"guideme:guide_id": "fabled_wylds:guide"
+										}
+										count: 1
+										id: "guideme:guide"
+									}]
 									hexalia: [{
 										count: 1
 										id: "hexalia:verdant_grimoire"
@@ -171,108 +175,6 @@
 											components: {
 												"hexerei:book": {
 													book: "hexerei:book_of_shadows"
-													bookmarks: [
-														{
-															color: "white"
-															id: ""
-															index: 0
-														}
-														{
-															color: "white"
-															id: ""
-															index: 1
-														}
-														{
-															color: "white"
-															id: ""
-															index: 2
-														}
-														{
-															color: "white"
-															id: ""
-															index: 3
-														}
-														{
-															color: "white"
-															id: ""
-															index: 4
-														}
-														{
-															color: "white"
-															id: ""
-															index: 5
-														}
-														{
-															color: "white"
-															id: ""
-															index: 6
-														}
-														{
-															color: "white"
-															id: ""
-															index: 7
-														}
-														{
-															color: "white"
-															id: ""
-															index: 8
-														}
-														{
-															color: "white"
-															id: ""
-															index: 9
-														}
-														{
-															color: "white"
-															id: ""
-															index: 10
-														}
-														{
-															color: "white"
-															id: ""
-															index: 11
-														}
-														{
-															color: "white"
-															id: ""
-															index: 12
-														}
-														{
-															color: "white"
-															id: ""
-															index: 13
-														}
-														{
-															color: "white"
-															id: ""
-															index: 14
-														}
-														{
-															color: "white"
-															id: ""
-															index: 15
-														}
-														{
-															color: "white"
-															id: ""
-															index: 16
-														}
-														{
-															color: "white"
-															id: ""
-															index: 17
-														}
-														{
-															color: "white"
-															id: ""
-															index: 18
-														}
-														{
-															color: "white"
-															id: ""
-															index: 19
-														}
-													]
 													chapter: 0
 													opened: 0b
 													page: 0
@@ -296,6 +198,10 @@
 											id: "hexerei:book_of_colors"
 										}
 									]
+									icys-better-horses: [{
+										count: 1
+										id: "icys-better-horses:stable_handbook"
+									}]
 									livestock: [{
 										count: 1
 										id: "livestock:farm_guide_book"
@@ -304,13 +210,6 @@
 										count: 1
 										id: "longwings:butterfly_handbook"
 									}]
-									modonomicon: [{
-										components: {
-											"modonomicon:book_id": "icys-better-horses:stable_handbook"
-										}
-										count: 1
-										id: "modonomicon:modonomicon"
-									}]
 									moresnifferflowers: [{
 										count: 1
 										id: "moresnifferflowers:beroot_cook_book"
@@ -318,6 +217,10 @@
 									numismatics: [{
 										count: 1
 										id: "numismatics:banking_guide"
+									}]
+									pikafishing: [{
+										count: 1
+										id: "pikafishing:fishing_guide"
 									}]
 									refineddelight: [{
 										components: {
@@ -341,13 +244,6 @@
 									twilightdelight: [{
 										components: {
 											"patchouli:book": "twilightdelight:twilight_guide"
-										}
-										count: 1
-										id: "patchouli:guide_book"
-									}]
-									weaversparadise: [{
-										components: {
-											"patchouli:book": "weaversparadise:weavers_manual"
 										}
 										count: 1
 										id: "patchouli:guide_book"

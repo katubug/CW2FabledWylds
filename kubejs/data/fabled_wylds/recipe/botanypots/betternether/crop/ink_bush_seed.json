@@ -1,0 +1,31 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "betternether:ink_bush_seed"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "betternether:ink_bush_seed",
+  "soil": {
+    "tag": "botanypots:soil/nether"
+  },
+  "input": {
+    "item": "betternether:ink_bush_seed"
+  },
+  "drops": [
+    {
+      "type": "botanypots:items",
+      "items": [
+        {
+          "result": {
+            "id": "betternether:ink_bush_seed",
+            "count": 3
+          }
+        }
+      ]
+    }
+  ]
+}

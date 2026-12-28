@@ -1,0 +1,18 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "dreamwoods:small_cacti"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "dreamwoods:small_cacti",
+  "soil": {
+    "tag": "botanypots:soil/sand"
+  },
+  "input": {
+    "item": "dreamwoods:small_cacti"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "moresnifferflowers:sourlemone"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "moresnifferflowers:sourlemone",
+  "soil": {
+    "tag": "botanypots:soil/water"
+  },
+  "input": {
+    "item": "moresnifferflowers:sourlemone_seeds"
+  },
+  "drops": [
+    {
+      "type": "botanypots:items",
+      "items": [
+        {
+          "result": {
+            "id": "moresnifferflowers:sour_spice",
+            "count": 1
+          }
+        }
+      ]
+    }
+  ]
+}

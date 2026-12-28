@@ -1,0 +1,38 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "betternether:golden_lumabus_seed"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "betternether:golden_lumabus_seed",
+  "soil": {
+    "tag": "botanypots:soil/nether"
+  },
+  "input": {
+    "item": "betternether:golden_lumabus_seed"
+  },
+  "drops": [
+    {
+      "type": "botanypots:items",
+      "items": [
+        {
+          "result": {
+            "id": "betternether:glowstone_pile",
+            "count": 2
+          }
+        },
+        {
+          "result": {
+            "id": "betternether:golden_lumabus_seed",
+            "count": 1
+          },
+          "chance": 0.5
+        }
+      ]
+    }
+  ]
+}

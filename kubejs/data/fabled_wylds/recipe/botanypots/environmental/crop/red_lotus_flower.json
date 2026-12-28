@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "environmental:red_lotus_flower"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "environmental:red_lotus_flower",
+  "input": {
+    "item": "environmental:red_lotus_flower"
+  }
+}

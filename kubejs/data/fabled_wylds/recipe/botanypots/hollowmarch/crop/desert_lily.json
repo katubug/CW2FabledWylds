@@ -1,0 +1,18 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "hollowmarch:desert_lily"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "hollowmarch:desert_lily",
+  "soil": {
+    "tag": "botanypots:soil/sand"
+  },
+  "input": {
+    "item": "hollowmarch:desert_lily"
+  }
+}

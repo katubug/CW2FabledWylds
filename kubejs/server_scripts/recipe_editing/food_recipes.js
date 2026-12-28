@@ -107,4 +107,29 @@ ServerEvents.recipes(event => {
 	})
 	*/
 
+	//generic fish dishes, kept off the salmon recipes' ingredient lists
+	event.shapeless('kubejs:grilled_fish_plate', [
+		'#c:foods/cooked_fish',
+		'minecraft:baked_potato',
+		'#c:crops/tomato',
+		'#c:crops/onion',
+		'minecraft:bowl'
+	])
+
+	event.custom({
+		type: 'farm_and_charm:cutting_board_assembly',
+		ingredients: [
+			{ tag: 'bakery:bread' },
+			{ tag: 'c:foods/cooked_fish' },
+			{ tag: 'farm_and_charm:tomato' }
+		],
+		result: { id: 'kubejs:fish_sandwich', count: 2 }
+	})
+
+	//strawberry cow meat
+	event.smelting('kubejs:strawberry_steak', 'kubejs:strawberry_beef').xp(0.35)
+	event.smoking('kubejs:strawberry_steak', 'kubejs:strawberry_beef').xp(0.35)
+	event.campfireCooking('kubejs:strawberry_steak', 'kubejs:strawberry_beef').xp(0.35).cookingTime(600)
+	event.custom({ type: 'farm_and_charm:cutting_board_assembly', ingredients: [{ item: 'kubejs:strawberry_steak' },{ tag: 'c:crops/cabbage' },{ tag: 'c:nut_butter' },{ tag: 'c:fruits/strawberries' }], result: { id: 'kubejs:strawberry_burger', count: 1 } })
+
 })

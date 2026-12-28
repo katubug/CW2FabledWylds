@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "roots:pereskia_crop"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "roots:pereskia_crop",
+  "input": {
+    "item": "roots:pereskia_bulb"
+  }
+}

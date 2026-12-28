@@ -1,0 +1,28 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "moresnifferflowers:dyespria_plant"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "moresnifferflowers:dyespria_plant",
+  "input": {
+    "item": "moresnifferflowers:dyespria_seeds"
+  },
+  "drops": [
+    {
+      "type": "botanypots:items",
+      "items": [
+        {
+          "result": {
+            "id": "moresnifferflowers:dyespria",
+            "count": 1
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "moresnifferflowers:vivicus_leaves_sprout"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "moresnifferflowers:vivicus_leaves_sprout",
+  "input": {
+    "item": "moresnifferflowers:vivicus_leaves_sprout"
+  }
+}

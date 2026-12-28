@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "#A#",
+    "ABA",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "refinedstorage:quartz_enriched_iron"
+    },
+    "A": {
+      "tag": "c:ender_pearls"
+    },
+    "B": {
+      "item": "refinedstorage:advanced_processor"
+    }
+  },
+  "result": {
+    "id": "refinedstorage:range_upgrade",
+    "count": 1
+  }
+}

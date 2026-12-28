@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "dreamwoods:medinilla_flowers"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "dreamwoods:medinilla_flowers",
+  "input": {
+    "item": "dreamwoods:medinilla_flowers"
+  }
+}

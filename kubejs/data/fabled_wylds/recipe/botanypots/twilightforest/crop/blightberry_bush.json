@@ -1,0 +1,31 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "twilightforest:blightberry_bush"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "twilightforest:blightberry_bush",
+  "soil": {
+    "tag": "botanypots:soil/nether"
+  },
+  "input": {
+    "item": "twilightforest:blightberry_bush"
+  },
+  "drops": [
+    {
+      "type": "botanypots:items",
+      "items": [
+        {
+          "result": {
+            "id": "twilightforest:blightberry",
+            "count": 1
+          }
+        }
+      ]
+    }
+  ]
+}

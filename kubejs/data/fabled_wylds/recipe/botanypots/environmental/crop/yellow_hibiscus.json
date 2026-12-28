@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "environmental:yellow_hibiscus"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "environmental:yellow_hibiscus",
+  "input": {
+    "item": "environmental:yellow_hibiscus"
+  }
+}

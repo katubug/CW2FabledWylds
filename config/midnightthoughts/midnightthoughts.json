@@ -1,5 +1,6 @@
 {
   "sleepOverlay": {
+    "enabled": true,
     "minSlideDisplayTimeMs": 6000,
     "maxSlideDisplayTimeMs": 8000,
     "fadeInDurationMs": 300,
@@ -11,11 +12,10 @@
     "imageOpacity": 0.6,
     "specialSlideChance": 0.05,
     "enableStarDust": true,
+    "enableNightmareGlow": true,
     "enableSpaceObjects": true,
     "showSlideProgress": true,
-    "enableOverlay": true,
     "enableImage": true,
-    "enableDailySummaryScreen": true,
     "userContentReplaces": false,
     "hideChatWhenSleeping": true,
     "hideHudMessagesWhenSleeping": true,
@@ -237,20 +237,22 @@
       }
     }
   },
-  "mvp": {
-    "enabled": true,
-    "minScoreRequired": 10,
+  "scoring": {
     "pointsPerDistance100": 2,
     "pointsPerBlock": 3,
     "pointsPerMob": 15,
     "pointsPerJump10": 1,
     "penaltyPerDeath": 30,
-    "mvpWellRestedDurationMinutes": 21
-  },
-  "experience": {
-    "enabled": true,
-    "experiencePerPoint": 0.03,
-    "maxExperiencePerSleep": 0
+    "mvp": {
+      "enabled": true,
+      "minScoreRequired": 10,
+      "wellRestedDurationMinutes": 21
+    },
+    "experience": {
+      "enabled": true,
+      "experiencePerPoint": 0.03,
+      "maxExperiencePerSleep": 0
+    }
   },
   "comfort": {
     "enabled": true,
@@ -276,10 +278,14 @@
   },
   "ui": {
     "theme": "magic",
+    "showSummary": true,
     "wellRestedHudPosition": "left",
     "wellRestedHudStyle": "moonlight",
     "hideWellRestedHud": false,
     "hideSleepingPlayersHud": false,
+    "sleepingPlayersHudPosition": "left"
+  },
+  "personal": {
     "summaryScale": 1,
     "showComfortTooltip": true
   },

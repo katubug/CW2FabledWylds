@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "dreamwoods:swamp_moonpuff_vine"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "dreamwoods:swamp_moonpuff_vine",
+  "input": {
+    "item": "dreamwoods:swamp_moonpuff_vine"
+  }
+}

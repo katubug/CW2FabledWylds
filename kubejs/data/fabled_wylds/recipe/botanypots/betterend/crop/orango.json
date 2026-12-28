@@ -1,0 +1,18 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "betterend:orango"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "betterend:orango",
+  "soil": {
+    "tag": "botanypots:soil/end"
+  },
+  "input": {
+    "item": "betterend:orango"
+  }
+}

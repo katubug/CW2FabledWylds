@@ -27,6 +27,15 @@ ServerEvents.recipes(event => {
 		'farm_and_charm:cutting_board_assembly',
 	]
 
+	// re-added recipes dodge the nuke, so don't bring back ones that make nuked items
+	const replaceNuked = new Set(global.NUKED_ITEMS)
+	const makesNuked = json => {
+		let outs = [json.result, json.output, json.results].filter(o => o != null)
+		let ids = []
+		outs.forEach(o => (Array.isArray(o) ? o : [o]).forEach(s => ids.push(typeof s === 'string' ? s : (s.id || s.item))))
+		return ids.some(id => replaceNuked.has(String(id)))
+	}
+
 	for (const type of customRecipeTypes) {
 		event.forEachRecipe({ type }, r => {
 			const json = JSON.parse(r.json.toString())
@@ -49,7 +58,7 @@ ServerEvents.recipes(event => {
 
 			if (changed) {
 				event.remove({ id: r.getId() })
-				event.custom(json).id(r.getId())
+				if (!makesNuked(json)) event.custom(json).id(r.getId())
 			}
 		})
 	}
@@ -262,5 +271,11 @@ ServerEvents.recipes(event => {
 		'quark:calcite_bricks_slab',
 		'architects_palette:calcite_brick_slab'
 	)
+
+
+	// cluttered glowshroom terrariums use a red mushroom, swap in actual glowshrooms
+	;['blue', 'green', 'pink', 'purple', 'yellow'].forEach(c => {
+		event.replaceInput({ id: `cluttered:glowshroom_terrarium_${c}` }, 'minecraft:red_mushroom', '#fabled_wylds:glowshrooms')
+	})
 
 })

@@ -1,0 +1,28 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "autumnity:foul_berry_bush"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "autumnity:foul_berry_bush",
+  "input": {
+    "item": "autumnity:foul_berries"
+  },
+  "drops": [
+    {
+      "type": "botanypots:items",
+      "items": [
+        {
+          "result": {
+            "id": "autumnity:foul_berries",
+            "count": 3
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "betternether:lucis_spore"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "betternether:lucis_spore",
+  "soil": {
+    "tag": "botanypots:soil/nether"
+  },
+  "input": {
+    "item": "betternether:lucis_spore"
+  },
+  "drops": [
+    {
+      "type": "botanypots:items",
+      "items": [
+        {
+          "result": {
+            "id": "betternether:glowstone_pile",
+            "count": 3
+          }
+        },
+        {
+          "result": {
+            "id": "betternether:lucis_spore",
+            "count": 1
+          },
+          "chance": 0.5
+        }
+      ]
+    }
+  ]
+}

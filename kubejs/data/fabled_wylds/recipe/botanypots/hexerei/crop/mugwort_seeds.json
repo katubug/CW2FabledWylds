@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "hexerei:mugwort_bush"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "hexerei:mugwort_bush",
+  "input": {
+    "item": "hexerei:mugwort_seeds"
+  }
+}

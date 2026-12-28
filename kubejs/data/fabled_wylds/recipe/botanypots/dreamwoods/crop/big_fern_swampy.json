@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "dreamwoods:big_fern_swampy"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "dreamwoods:big_fern_swampy",
+  "input": {
+    "item": "dreamwoods:big_fern_swampy"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "moresnifferflowers:garbush_bottom"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "moresnifferflowers:garbush_bottom",
+  "input": {
+    "item": "moresnifferflowers:garbush_seeds"
+  },
+  "drops": [
+    {
+      "type": "botanypots:items",
+      "items": [
+        {
+          "result": {
+            "id": "moresnifferflowers:garnet_block",
+            "count": 1
+          }
+        }
+      ]
+    }
+  ]
+}

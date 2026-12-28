@@ -1913,7 +1913,6 @@
 			y: -4.800000000000001d
 		}
 		{
-			dependencies: ["3D7070B95990779A"]
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
@@ -2042,7 +2041,7 @@
 						timer_start: "FIRST_PROGRESS"
 					}
 					id: "06DE166EAF4D4336"
-					item: { count: 1, id: "refinedstorage:processor_binding" }
+					item: { count: 1, id: "minecraft:string" }
 					type: "item"
 				}
 				{
@@ -2058,7 +2057,7 @@
 						timer_start: "FIRST_PROGRESS"
 					}
 					id: "58F6FF00F0EEBD7F"
-					item: { count: 1, id: "refinedstorage:silicon" }
+					item: { count: 1, id: "minecraft:amethyst_shard" }
 					type: "item"
 				}
 				{
@@ -2142,34 +2141,27 @@
 				weekly: 0b
 			}
 			id: "03FE65A89FCCC2B2"
-			preset: "progression"
+			preset: "milestone"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "70984F0CD051519E"
-					table_id: 5770973074849872376L
-					type: "random"
+			rewards: [{
+				exclude_from_claim_all: true
+				hide_contents: false
+				id: "56B875BD27C79C06"
+				is_ender: false
+				is_team_reward: false
+				item: {
+					count: 1
+					id: "kubejs:instant_archive"
 				}
-				{
-					count: 5
-					id: "1D8E0C393C5B51B8"
-					item: {
-						count: 1
-						id: "refinedstorage:silicon"
-					}
-					type: "item"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "6112F9CC95C60156"
-					table_id: 4677100888499229506L
-					type: "random"
-				}
-			]
+				target_addressee: "Katu Starshine"
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel"
+			}]
 			shape: "hexagon"
 			tasks: [
 				{
+					TargetAddressee: "Katu Starshine"
+					count: 3L
 					extraquests_options: {
 						aggregation: "AUTO"
 						duration: 600L
@@ -2181,11 +2173,13 @@
 						timer_enabled: 0b
 						timer_start: "FIRST_PROGRESS"
 					}
-					id: "38B15DED67689593"
-					item: { count: 1, id: "refinedstorage:disk_drive" }
-					type: "item"
+					id: "648636642DAA633C"
+					item: { count: 1, id: "refinedstorage:machine_casing" }
+					type: "contactquests:parcel_task"
 				}
 				{
+					TargetAddressee: "Katu Starshine"
+					count: 3L
 					extraquests_options: {
 						aggregation: "AUTO"
 						duration: 600L
@@ -2197,89 +2191,16 @@
 						timer_enabled: 0b
 						timer_start: "FIRST_PROGRESS"
 					}
-					id: "5EC8A1484AAD1501"
-					item: { count: 1, id: "refinedstorage:1k_storage_part" }
-					type: "item"
-				}
-				{
-					extraquests_options: {
-						aggregation: "AUTO"
-						duration: 600L
-						minimum_contribution: 0L
-						reset_damage: 0b
-						reset_death: 1b
-						reset_logout: 0b
-						shared: 0b
-						timer_enabled: 0b
-						timer_start: "FIRST_PROGRESS"
-					}
-					id: "7F95CF477C4DC937"
-					item: { count: 1, id: "refinedstorage:storage_housing" }
-					type: "item"
+					id: "5C3648729B610083"
+					item: { count: 1, id: "glassential:glass_redstone" }
+					type: "contactquests:parcel_task"
 				}
 			]
-			x: 7.0d
-			y: 9.5d
-		}
-		{
-			dependencies: ["03FE65A89FCCC2B2"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				hide_inactive: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			id: "6863A909FC7B35EB"
-			preset: "progression"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "76022BBCA0DBC4A4"
-					table_id: 5770973074849872376L
-					type: "random"
-				}
-				{
-					id: "4416666A53FDA12A"
-					item: {
-						count: 1
-						id: "minecraft:crafting_table"
-					}
-					type: "item"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "16F9246CA747A2A1"
-					table_id: 4677100888499229506L
-					type: "random"
-				}
-			]
-			shape: "hexagon"
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "6826FCCF1888C20C"
-				item: { components: { "ftbfiltersystem:filter": "or(item_tag(refinedstorage:grids))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
 			x: 7.0d
 			y: 11.5d
 		}
 		{
-			dependencies: ["6863A909FC7B35EB"]
+			dependencies: ["03FE65A89FCCC2B2"]
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
@@ -2349,7 +2270,7 @@
 			y: 14.0d
 		}
 		{
-			dependencies: ["6863A909FC7B35EB"]
+			dependencies: ["03FE65A89FCCC2B2"]
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
@@ -2432,7 +2353,7 @@
 			y: 16.0d
 		}
 		{
-			dependencies: ["6863A909FC7B35EB"]
+			dependencies: ["03FE65A89FCCC2B2"]
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
@@ -2507,7 +2428,7 @@
 			y: 14.0d
 		}
 		{
-			dependencies: ["6863A909FC7B35EB"]
+			dependencies: ["03FE65A89FCCC2B2"]
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
@@ -2559,7 +2480,7 @@
 			y: 9.5d
 		}
 		{
-			dependencies: ["6863A909FC7B35EB"]
+			dependencies: ["03FE65A89FCCC2B2"]
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
@@ -2654,7 +2575,7 @@
 				weekly: 0b
 			}
 			id: "77CCB6AADE2F5679"
-			preset: "item"
+			preset: "completion"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
@@ -2693,11 +2614,11 @@
 				item: { count: 1, id: "rsinfinitybooster:infinity_card" }
 				type: "item"
 			}]
-			x: 9.0d
-			y: 7.5d
+			x: 11.0d
+			y: 8.0d
 		}
 		{
-			dependencies: ["6863A909FC7B35EB"]
+			dependencies: ["03FE65A89FCCC2B2"]
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
@@ -2788,7 +2709,7 @@
 			y: 11.0d
 		}
 		{
-			dependencies: ["6863A909FC7B35EB"]
+			dependencies: ["03FE65A89FCCC2B2"]
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
@@ -2832,6 +2753,50 @@
 			}]
 			x: 12.0d
 			y: 12.5d
+		}
+		{
+			dependencies: ["03FE65A89FCCC2B2"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "1A9F05789FCD9BFA"
+			preset: "info"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				hide_contents: false
+				id: "0F03779B6B6F7AF1"
+				is_ender: false
+				is_team_reward: false
+				table_id: 6895470215093009548L
+				target_addressee: "Katu Starshine"
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel_random"
+			}]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "7A76BC4FB292287D"
+				type: "checkmark"
+			}]
+			x: 9.0d
+			y: 7.5d
 		}
 	]
 }

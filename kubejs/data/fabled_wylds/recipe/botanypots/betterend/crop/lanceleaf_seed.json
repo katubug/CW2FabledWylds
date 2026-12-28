@@ -1,0 +1,38 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "betterend:lanceleaf_seed"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "betterend:lanceleaf_seed",
+  "soil": {
+    "tag": "botanypots:soil/end"
+  },
+  "input": {
+    "item": "betterend:lanceleaf_seed"
+  },
+  "drops": [
+    {
+      "type": "botanypots:items",
+      "items": [
+        {
+          "result": {
+            "id": "betterend:lanceleaf_seed",
+            "count": 2
+          }
+        },
+        {
+          "result": {
+            "id": "betterend:lanceleaf_seed",
+            "count": 1
+          },
+          "chance": 0.5
+        }
+      ]
+    }
+  ]
+}

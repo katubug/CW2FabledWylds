@@ -582,7 +582,7 @@ const MARKET_STOCK = [
 			'hexalia:willow_sapling',
 			'hexalia:witchweed',
 			'hexerei:mahogany_sapling',
-			'hexerei:sage_seed',
+			'hexerei:sage_seeds',
 			'hexerei:willow_sapling',
 			'hexerei:witch_hazel_sapling',
 			'kubejs:greatwood_sapling',

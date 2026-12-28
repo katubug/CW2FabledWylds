@@ -8,7 +8,7 @@ BlockEvents.rightClicked(event => {
 	if (hand != 'MAIN_HAND') return;
 
 	// chocolate gateau upgrade
-	const cherries = ['mysticsbiomes:cherries', 'hearthandharvest:cherry', 'environmental:cherries'];
+	const cherries = ['hearthandharvest:cherry', 'environmental:cherries'];
 	if (cherries.includes(item.id)) {
 		if (block.id == 'bakery:chocolate_cake' && block.properties.cuts == '0') {
 			item.count--;

@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "mynethersdelight:bullet_pepper"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "mynethersdelight:bullet_pepper",
+  "input": {
+    "item": "mynethersdelight:bullet_pepper"
+  }
+}

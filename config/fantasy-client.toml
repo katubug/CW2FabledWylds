@@ -161,11 +161,13 @@ configVersion = 2
 	theme = "fantasy:wildwood"
 	#Open the Rider's Codex's entries as a book held open in the world, its pages turning, with the mount standing on a paper scene of where it lives. Off: the codex opens the Riders Encyclopedia screen instead. Only you see your book.
 	worldBook = true
+	#Use the Riders Encyclopedia: open it with its key or the Rider's Codex, and be told when you discover a mount. Off: it never opens and nothing about it pops up for you (no discovery notes, no encyclopedia advancements, no Rider's Codex handed to you). What you discover is still recorded, so it is all there when you turn it back on. The Config button in the mod list switches it too.
+	encyclopedia = true
 
 #The quest tracker on the screen and the narrator's letters. The HUD editor (the Field Journal's Quest tracker button) moves, resizes, minimizes and hides the tracker too.
 [quests]
 	#Show the quest tracker: the tracked quest's stage, objectives and where to go.
-	tracker = true
+	tracker = false
 	#Show the tracker as one line: the quest and how far along it is.
 	trackerMinimized = false
 	#How big the tracker and its text are drawn, and the Spirit marker with them: SMALL, MEDIUM or LARGE (the GUI scale). Each keeps the text crisp, so at a low GUI scale two of them can look the same.

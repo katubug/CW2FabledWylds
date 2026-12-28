@@ -206,7 +206,7 @@
 					id: "1FB7B986F959CCE1"
 					item: {
 						count: 1
-						id: "hexerei:sage_seed"
+						id: "hexerei:sage_seeds"
 					}
 					type: "item"
 				}
@@ -834,7 +834,7 @@
 					timer_start: "FIRST_PROGRESS"
 				}
 				id: "6D8496FFCD25B7E8"
-				item: { count: 1, id: "hexerei:book_of_shadows_altar" }
+				item: { count: 1, id: "hexerei:mahogany_altar" }
 				type: "item"
 			}]
 			x: -3.0d

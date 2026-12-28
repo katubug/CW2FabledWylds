@@ -256,6 +256,17 @@
           }
         ]
       }
+    },    "ominous_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "endrem:ominous_eye"
+            ]
+          }
+        ]
+      }
     }
   },
   "requirements": [
@@ -279,7 +290,7 @@
       "potato_eye",
       "trial_eye",
       "fishing_eye",
-      "sculk_eye"
+      "sculk_eye", "ominous_eye"
     ]
   ]
 }

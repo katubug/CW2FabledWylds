@@ -1,0 +1,18 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "enchanted:water_artichoke"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "enchanted:water_artichoke",
+  "soil": {
+    "tag": "botanypots:soil/water"
+  },
+  "input": {
+    "item": "enchanted:water_artichoke_seeds"
+  }
+}

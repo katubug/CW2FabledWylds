@@ -1,0 +1,28 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "trailsandtalesplus:glowing_torchflower_crop"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "trailsandtalesplus:glowing_torchflower_crop",
+  "input": {
+    "item": "trailsandtalesplus:glowing_torchflower_crop"
+  },
+  "drops": [
+    {
+      "type": "botanypots:items",
+      "items": [
+        {
+          "result": {
+            "id": "trailsandtalesplus:glowing_torchflower",
+            "count": 1
+          }
+        }
+      ]
+    }
+  ]
+}

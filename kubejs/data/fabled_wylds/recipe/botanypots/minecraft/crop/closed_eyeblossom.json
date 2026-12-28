@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "minecraft:closed_eyeblossom"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "minecraft:closed_eyeblossom",
+  "input": {
+    "item": "minecraft:closed_eyeblossom"
+  }
+}

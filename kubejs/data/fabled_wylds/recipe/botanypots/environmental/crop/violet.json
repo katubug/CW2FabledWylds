@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "environmental:violet"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "environmental:violet",
+  "input": {
+    "item": "environmental:violet"
+  }
+}

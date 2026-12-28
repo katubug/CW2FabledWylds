@@ -1,0 +1,18 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 61842097,
+    "spacing": 8,
+    "separation": 3
+  },
+  "structures": [
+    {
+      "structure": "fabled_wylds:seabed_dig_warm",
+      "weight": 1
+    },
+    {
+      "structure": "fabled_wylds:seabed_dig_cold",
+      "weight": 1
+    }
+  ]
+}

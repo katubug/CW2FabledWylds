@@ -53,6 +53,9 @@
 	# Default: 8
 	# Range: 0 ~ 32
 	naturesRitualCropRequirement = 8
+	# Default: 4096
+	# Range: > 1
+	gatewayMaxDistance = 4096
 
 [plants]
 	# Default: 2400
@@ -91,3 +94,15 @@
 	# Default: 8.0
 	# Range: 1.0 ~ 64.0
 	lourdesEffectRadius = 8.0
+	#Radius in blocks around an active Waylock that intercepts teleports.
+	# Default: 24
+	# Range: 1 ~ 64
+	waylockRadius = 24
+	#Successful charges needed to fill one bottle of Warp Sap.
+	# Default: 5
+	# Range: 1 ~ 100
+	waylockRequiredInterceptions = 5
+	#Ticks between charges. Teleports are still intercepted during this delay.
+	# Default: 100
+	# Range: 0 ~ 24000
+	waylockCooldown = 100

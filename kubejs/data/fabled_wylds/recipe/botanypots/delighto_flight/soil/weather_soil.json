@@ -1,0 +1,13 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "delighto_flight:weather_soil"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_soil",
+  "block": "delighto_flight:weather_soil",
+  "growth_modifier": 0.1
+}

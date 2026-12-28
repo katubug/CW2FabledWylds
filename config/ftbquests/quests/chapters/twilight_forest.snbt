@@ -34,9 +34,9 @@
 		}
 		{
 			click_action: "none:"
-			height: 5.0d
+			height: 3.8d
 			id: "553D8D195D32F582"
-			image: "gabrielequests-portal:id=twilightforest:twilight_portal,frame=minecraft:grass_block,shape=flat,size=2x1x2,axis=x,corners=1,lit=1,base=1,decor=1,eyes=0,view=0,rot=160x40"
+			image: "fabled_wylds:textures/questui/illustrations/twilight_portal.png"
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
 			width: 5.0d

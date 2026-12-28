@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "serene_shrubbery:white_butterfly_bush"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "serene_shrubbery:white_butterfly_bush",
+  "input": {
+    "item": "serene_shrubbery:white_butterfly_bush"
+  }
+}

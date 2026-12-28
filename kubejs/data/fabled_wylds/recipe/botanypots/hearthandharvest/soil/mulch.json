@@ -1,0 +1,13 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "hearthandharvest:mulch"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_soil",
+  "block": "hearthandharvest:mulch",
+  "growth_modifier": 0.1
+}

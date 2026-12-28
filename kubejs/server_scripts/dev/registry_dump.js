@@ -85,6 +85,33 @@ const rdDumpItems = rdSrv => {
 	return rdOut
 }
 
+const $DumpBuiltIn = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
+
+// id + display name, for blocks
+const rdDumpNamed = (rdSrv, rdKey) => {
+	const rdOut = []
+	rdSrv.registryAccess().registryOrThrow(rdKey).holders().toList().forEach(rdH => {
+		let rdName = ''
+		try { rdName = String(rdH.value().getName().getString()) } catch (rdErr) {}
+		rdOut.push({ id: String(rdH.key().location()), name: rdName, tags: rdDumpTags(rdH) })
+	})
+	return rdOut
+}
+
+const rdDumpRecipes = rdSrv => {
+	const rdOut = []
+	rdSrv.getRecipeManager().getRecipes().forEach(rdH => {
+		rdOut.push({ id: String(rdH.id()), type: String($DumpBuiltIn.RECIPE_TYPE.getKey(rdH.value().getType())) })
+	})
+	return rdOut
+}
+
+const rdDumpIds = rdColl => {
+	const rdOut = []
+	rdColl.forEach(rdX => rdOut.push({ id: String(rdX) }))
+	return rdOut
+}
+
 ServerEvents.commandRegistry(rdEvent => {
 	rdEvent.register(rdEvent.commands.literal('registrydump')
 		.requires(rdS => rdS.hasPermission(2))
@@ -99,7 +126,33 @@ ServerEvents.commandRegistry(rdEvent => {
 				custom_stats: () => rdDumpSimple(rdServer, $RegistryDumpKeys.CUSTOM_STAT),
 				recipe_types: () => rdDumpSimple(rdServer, $RegistryDumpKeys.RECIPE_TYPE),
 				biomes: () => rdDumpSimple(rdServer, $RegistryDumpKeys.BIOME),
-				structures: () => rdDumpSimple(rdServer, $RegistryDumpKeys.STRUCTURE)
+				structures: () => rdDumpSimple(rdServer, $RegistryDumpKeys.STRUCTURE),
+				// extra stuff for /whats-new
+				blocks: () => rdDumpNamed(rdServer, $RegistryDumpKeys.BLOCK),
+				fluids: () => rdDumpSimple(rdServer, $RegistryDumpKeys.FLUID),
+				enchantments: () => rdDumpSimple(rdServer, $RegistryDumpKeys.ENCHANTMENT),
+				potions: () => rdDumpSimple(rdServer, $RegistryDumpKeys.POTION),
+				villager_professions: () => rdDumpSimple(rdServer, $RegistryDumpKeys.VILLAGER_PROFESSION),
+				poi_types: () => rdDumpSimple(rdServer, $RegistryDumpKeys.POINT_OF_INTEREST_TYPE),
+				damage_types: () => rdDumpSimple(rdServer, $RegistryDumpKeys.DAMAGE_TYPE),
+				dimension_types: () => rdDumpSimple(rdServer, $RegistryDumpKeys.DIMENSION_TYPE),
+				structure_sets: () => rdDumpSimple(rdServer, $RegistryDumpKeys.STRUCTURE_SET),
+				placed_features: () => rdDumpSimple(rdServer, $RegistryDumpKeys.PLACED_FEATURE),
+				painting_variants: () => rdDumpSimple(rdServer, $RegistryDumpKeys.PAINTING_VARIANT),
+				banner_patterns: () => rdDumpSimple(rdServer, $RegistryDumpKeys.BANNER_PATTERN),
+				jukebox_songs: () => rdDumpSimple(rdServer, $RegistryDumpKeys.JUKEBOX_SONG),
+				particle_types: () => rdDumpSimple(rdServer, $RegistryDumpKeys.PARTICLE_TYPE),
+				sound_events: () => rdDumpSimple(rdServer, $RegistryDumpKeys.SOUND_EVENT),
+				creative_tabs: () => rdDumpSimple(rdServer, $RegistryDumpKeys.CREATIVE_MODE_TAB),
+				menus: () => rdDumpSimple(rdServer, $RegistryDumpKeys.MENU),
+				recipe_serializers: () => rdDumpSimple(rdServer, $RegistryDumpKeys.RECIPE_SERIALIZER),
+				data_components: () => rdDumpSimple(rdServer, $RegistryDumpKeys.DATA_COMPONENT_TYPE),
+				block_entity_types: () => rdDumpSimple(rdServer, $RegistryDumpKeys.BLOCK_ENTITY_TYPE),
+				recipes: () => rdDumpRecipes(rdServer),
+				advancements: () => rdDumpIds(rdServer.getAdvancements().getAllAdvancements().stream().map(rdA => rdA.id()).toList()),
+				loot_tables: () => rdDumpIds(rdServer.reloadableRegistries().getKeys($RegistryDumpKeys.LOOT_TABLE)),
+				commands: () => rdDumpIds(rdServer.getCommands().getDispatcher().getRoot().getChildren().stream().map(rdN => rdN.getName()).toList()),
+				dimensions: () => rdDumpIds(rdServer.levelKeys().stream().map(rdK => rdK.location()).toList())
 			}
 			Object.keys(rdJobs).forEach(rdName => {
 				try {

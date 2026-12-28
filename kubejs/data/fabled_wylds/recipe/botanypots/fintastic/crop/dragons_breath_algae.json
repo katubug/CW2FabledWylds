@@ -1,0 +1,18 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "fintastic:dragons_breath_algae"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "fintastic:dragons_breath_algae",
+  "soil": {
+    "tag": "botanypots:soil/water"
+  },
+  "input": {
+    "item": "fintastic:dragons_breath_algae"
+  }
+}

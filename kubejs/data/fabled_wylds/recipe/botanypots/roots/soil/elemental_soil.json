@@ -1,0 +1,12 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "roots:elemental_soil"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_soil",
+  "block": "roots:elemental_soil"
+}

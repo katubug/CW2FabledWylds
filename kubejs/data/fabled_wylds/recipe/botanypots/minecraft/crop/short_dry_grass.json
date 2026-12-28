@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "minecraft:short_dry_grass"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "minecraft:short_dry_grass",
+  "input": {
+    "item": "minecraft:short_dry_grass"
+  }
+}

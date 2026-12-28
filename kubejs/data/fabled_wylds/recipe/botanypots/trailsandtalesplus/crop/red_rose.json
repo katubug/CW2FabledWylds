@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "trailsandtalesplus:red_rose"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "trailsandtalesplus:red_rose",
+  "input": {
+    "item": "trailsandtalesplus:red_rose"
+  }
+}

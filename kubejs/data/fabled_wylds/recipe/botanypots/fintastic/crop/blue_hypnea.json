@@ -1,0 +1,31 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "fintastic:blue_hypnea"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "fintastic:blue_hypnea",
+  "soil": {
+    "tag": "botanypots:soil/water"
+  },
+  "input": {
+    "item": "fintastic:blue_hypnea"
+  },
+  "drops": [
+    {
+      "type": "botanypots:items",
+      "items": [
+        {
+          "result": {
+            "id": "fintastic:blue_hypnea",
+            "count": 1
+          }
+        }
+      ]
+    }
+  ]
+}

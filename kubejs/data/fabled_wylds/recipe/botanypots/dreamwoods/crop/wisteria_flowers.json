@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "dreamwoods:wisteria_flowers"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "dreamwoods:wisteria_flowers",
+  "input": {
+    "item": "dreamwoods:wisteria_flowers"
+  }
+}

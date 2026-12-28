@@ -1,0 +1,35 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "mysticsbiomes:strawberry_bush"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "mysticsbiomes:strawberry_bush",
+  "input": {
+    "item": "mysticsbiomes:sweet_strawberry"
+  },
+  "drops": [
+    {
+      "type": "botanypots:items",
+      "items": [
+        {
+          "result": {
+            "id": "farm_and_charm:strawberry",
+            "count": 2
+          }
+        },
+        {
+          "result": {
+            "id": "mysticsbiomes:sweet_strawberry",
+            "count": 1
+          },
+          "chance": 0.1
+        }
+      ]
+    }
+  ]
+}

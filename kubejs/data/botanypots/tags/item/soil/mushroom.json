@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "regions_unexplored:mycotoxic_nylium",
+      "required": false
+    },
+    {
+      "id": "betternether:nether_mycelium",
+      "required": false
+    },
+    {
+      "id": "betternether:mushroom_grass",
+      "required": false
+    },
+    {
+      "id": "betternether:sepia_mushroom_grass",
+      "required": false
+    },
+    {
+      "id": "betternether:ceiling_mushrooms",
+      "required": false
+    },
+    {
+      "id": "betterend:chorus_nylium",
+      "required": false
+    }
+  ]
+}

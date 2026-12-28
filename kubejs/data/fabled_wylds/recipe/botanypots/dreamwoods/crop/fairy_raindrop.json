@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "dreamwoods:fairy_raindrop"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "dreamwoods:fairy_raindrop",
+  "input": {
+    "item": "dreamwoods:fairy_raindrop"
+  }
+}

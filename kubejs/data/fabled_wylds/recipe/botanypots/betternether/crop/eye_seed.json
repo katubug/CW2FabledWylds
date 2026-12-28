@@ -1,0 +1,38 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "betternether:eye_seed"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "betternether:eye_seed",
+  "soil": {
+    "tag": "botanypots:soil/nether"
+  },
+  "input": {
+    "item": "betternether:eye_seed"
+  },
+  "drops": [
+    {
+      "type": "botanypots:items",
+      "items": [
+        {
+          "result": {
+            "id": "minecraft:slime_ball",
+            "count": 2
+          }
+        },
+        {
+          "result": {
+            "id": "betternether:eye_seed",
+            "count": 1
+          },
+          "chance": 0.5
+        }
+      ]
+    }
+  ]
+}

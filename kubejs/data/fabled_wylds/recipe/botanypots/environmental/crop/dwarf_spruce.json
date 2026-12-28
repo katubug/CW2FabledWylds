@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "environmental:dwarf_spruce"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "environmental:dwarf_spruce",
+  "input": {
+    "item": "environmental:dwarf_spruce"
+  }
+}

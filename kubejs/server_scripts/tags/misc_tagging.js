@@ -1,8 +1,15 @@
 ServerEvents.tags('item', event => {
+	// roots dropped its fd knife tags
+	event.add('farmersdelight:tools/knives',
+		'roots:copper_knife',
+		'roots:golden_knife',
+		'roots:silver_knife',
+		'roots:wooden_knife'
+	)
 
 	//hexerei sage seeds
 	event.add('c:seeds',
-		'hexerei:sage_seed'
+		'hexerei:sage_seeds'
 	)
 
 	//pigeons eat any seeds

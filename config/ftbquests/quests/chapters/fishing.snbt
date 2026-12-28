@@ -754,7 +754,7 @@
 					timer_start: "FIRST_PROGRESS"
 				}
 				id: "4E2FF7B49BA9BA6D"
-				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(starcatcher:fishable)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(starcatcher:displayable_fishes)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: -5.5d
@@ -3450,12 +3450,18 @@
 			preset: "item"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
+				exclude_from_claim_all: true
+				hide_contents: false
 				id: "763657F63CDBF18C"
+				is_ender: false
+				is_team_reward: false
 				item: {
 					count: 1
 					id: "starcatcher:tackle_box_black"
 				}
-				type: "item"
+				target_addressee: "Katu Starshine"
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel"
 			}]
 			tasks: [{
 				extraquests_options: {

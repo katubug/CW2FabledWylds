@@ -81,6 +81,16 @@ ServerEvents.tags('block', event => {
 		'livestock:parrot_nest'
 	])
 
+	// diagonal windows eats connected textures on these
+	event.add('diagonalwindows:non_diagonal_windows', [
+		/^hexerei:.*window_pane$/,
+		/^create:.*_window_pane$/,
+		/^create:.*framed_glass_pane$/
+	])
+
 	// little joys dig spots only dig on shovel blocks
 	event.add('minecraft:mineable/shovel', 'minecraft:moss_block')
+
+	// raked gravel counts as road for via romana
+	event.add('via_romana:path_block', 'supplementaries:raked_gravel', 'dawnoftimebuilder:straight_raked_gravel', 'dawnoftimebuilder:curved_raked_gravel')
 })

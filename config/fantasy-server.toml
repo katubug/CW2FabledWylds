@@ -39,6 +39,8 @@ configVersion = 2
 	# Default: 10
 	# Range: 0 ~ 60
 	deathSlowFallSeconds = 10
+	#Let a mount fly in the dimension it lives in even when allowedDimensions leaves it out: the Nether's own flyers fly in the Nether, where other mounts walk. A mount's homes are set in data packs (movement.flight.home_dimensions). Off: only allowedDimensions counts.
+	flyInHomeDimension = true
 
 #Server-wide switches for mount abilities.
 [abilities]
@@ -282,6 +284,8 @@ configVersion = 2
 	showWorldSettings = true
 	#Players may read the Rider's Codex as the world book: held open before them in the world, at its own view (each player still chooses with their own ui.worldBook). Off: the codex opens the Riders Encyclopedia screen for everyone, and a book open now shuts. For a modpack whose camera or field-of-view mods clash with the book's view.
 	worldBook = true
+	#The Riders Encyclopedia. Off: no player can open it (its key and the Rider's Codex do nothing), and nothing about it reaches anyone: no discovery notes, no encyclopedia advancements or their pop-ups, no Rider's Codex handed out. Every player's discoveries are still recorded, so when it is turned back on their entries, advancements and codex are all there. Each player can also turn it off for themselves (ui.encyclopedia in their own fantasy-client.toml).
+	enabled = true
 
 #Quests: the narrator (in the shipped quests Professor Thornquill, the wandering bestiarist) writes to players in their Field Journal when they meet or tame a mount, with tasks about it. Rewards and hints are scaled in fantasy-balance.toml; the quests and the people in them are data (data/<namespace>/fantasy_quest and fantasy_quest_speaker).
 [quests]
@@ -846,6 +850,36 @@ configVersion = 2
 
 	#Settings for the leafcutter ant.
 	[mounts.leafcutter_ant]
+		#If false, this mount can't be spawned, tamed or ridden and doesn't spawn naturally.
+		enabled = true
+		#Allow natural spawns in the wild.
+		wildSpawns = true
+		#Cap on riders (0 = as many seats as the mount has).
+		# Default: 0
+		# Range: 0 ~ 8
+		maxRiders = 0
+		#Allow breeding.
+		allowBreeding = true
+		#Ability ids to switch off for this mount, e.g. ["fantasy:frost_walk"].
+		disabledAbilities = []
+
+	#Settings for the basilisk.
+	[mounts.basilisk]
+		#If false, this mount can't be spawned, tamed or ridden and doesn't spawn naturally.
+		enabled = true
+		#Allow natural spawns in the wild.
+		wildSpawns = true
+		#Cap on riders (0 = as many seats as the mount has).
+		# Default: 0
+		# Range: 0 ~ 8
+		maxRiders = 0
+		#Allow breeding.
+		allowBreeding = true
+		#Ability ids to switch off for this mount, e.g. ["fantasy:frost_walk"].
+		disabledAbilities = []
+
+	#Settings for the crag ram.
+	[mounts.crag_ram]
 		#If false, this mount can't be spawned, tamed or ridden and doesn't spawn naturally.
 		enabled = true
 		#Allow natural spawns in the wild.

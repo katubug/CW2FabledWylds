@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "serene_shrubbery:blanketflower_triple"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "serene_shrubbery:blanketflower_triple",
+  "input": {
+    "item": "serene_shrubbery:blanketflower_triple"
+  }
+}

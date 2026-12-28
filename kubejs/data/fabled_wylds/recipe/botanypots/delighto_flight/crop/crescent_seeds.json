@@ -1,0 +1,34 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "delighto_flight:crescent_stem"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "delighto_flight:crescent_stem",
+  "input": {
+    "item": "delighto_flight:crescent_seeds"
+  },
+  "drops": [
+    {
+      "type": "botanypots:items",
+      "items": [
+        {
+          "result": {
+            "id": "delighto_flight:waxing_crescent_silvermelon",
+            "count": 1
+          }
+        },
+        {
+          "result": {
+            "id": "delighto_flight:waning_crescent_silvermelon",
+            "count": 1
+          }
+        }
+      ]
+    }
+  ]
+}

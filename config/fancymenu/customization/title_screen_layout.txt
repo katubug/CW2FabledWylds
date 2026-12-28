@@ -3,7 +3,7 @@ type = fancymenu_layout
 layout-meta {
   identifier = title_screen
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1796349572864
+  last_edited_time = 1798403836990
   is_enabled = true
   widget_identifier_revision = 2
   randommode = false
@@ -11,7 +11,7 @@ layout-meta {
   randomonlyfirsttime = false
   layout_index = 0
   custom_menu_title = Cottage Witch 2: Fabled Wylds
-  [loading_requirement_container_meta:a2fefd52-0766-460b-8478-c83ba74ef8db-1796349480683] = [groups:][instances:]
+  [loading_requirement_container_meta:e061719b-fba5-416b-8a58-94a3f2ad401f-1798403733345] = [groups:][instances:]
 }
 
 menu_background {

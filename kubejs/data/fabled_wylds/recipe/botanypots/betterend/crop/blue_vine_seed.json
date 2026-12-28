@@ -1,0 +1,38 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "betterend:blue_vine_seed"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "betterend:blue_vine_seed",
+  "soil": {
+    "tag": "botanypots:soil/end"
+  },
+  "input": {
+    "item": "betterend:blue_vine_seed"
+  },
+  "drops": [
+    {
+      "type": "botanypots:items",
+      "items": [
+        {
+          "result": {
+            "id": "betterend:blue_vine_lantern",
+            "count": 1
+          }
+        },
+        {
+          "result": {
+            "id": "betterend:blue_vine_seed",
+            "count": 1
+          },
+          "chance": 0.5
+        }
+      ]
+    }
+  ]
+}

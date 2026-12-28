@@ -1,0 +1,18 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "betterend:clawfern"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "betterend:clawfern",
+  "soil": {
+    "tag": "botanypots:soil/end"
+  },
+  "input": {
+    "item": "betterend:clawfern"
+  }
+}

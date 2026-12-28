@@ -1,0 +1,59 @@
+# JEI Biome 功能与外观配置 / JEI Biome feature & appearance configuration
+# 功能开关修改后需要重启游戏生效；外观配置修改保存后约 0.5 秒自动生效
+# Feature toggles require a restart; appearance overrides apply automatically within ~0.5s
+
+# 是否显示群系自身/地表候选方块 / Whether to display biome terrain/surface candidate blocks
+show_terrain_blocks=true
+
+# 是否显示地表地物方块 / Whether to display surface feature blocks
+show_surface_feature_blocks=true
+
+# 是否显示地下地物方块 / Whether to display underground feature blocks
+show_underground_feature_blocks=true
+
+# 是否显示矿石方块及矿物分布提示 / Whether to display ore blocks and ore distribution tooltips
+show_ore_blocks=true
+
+# 是否显示生物生成分类、刷怪蛋和生物掉落物 / Whether to display mob spawning, spawn eggs, and mob drops
+show_mob_spawns=true
+
+# 是否排除普通群系中仅在地下史莱姆区块生成的原版史莱姆（保留带 #minecraft:allows_surface_slime_spawns 标签的沼泽类群系）
+# Whether to exclude vanilla slime spawns in non-swamp biomes (slime chunks only), keeping #minecraft:allows_surface_slime_spawns biomes
+exclude_slime_chunk_spawns=true
+
+# --- 外观覆写（全部留空则自动继承 config/hpslib/ui.toml 与资源包材质） ---
+# --- Appearance overrides (leave empty to inherit config/hpslib/ui.toml & resource pack textures) ---
+
+# 面板背景模式：留空继承全局，或填 texture / transparent / color
+# Panel background mode: leave empty to inherit, or texture / transparent / color
+panel_background_mode=
+
+# 面板背景贴图：填资源包路径（namespace:path）或 config/jei_biome/textures/ 下的 PNG 文件名
+# Panel background texture: resource location (namespace:path) or PNG filename in config/jei_biome/textures/
+panel_background_texture=
+
+# color 模式下的面板填充与描边颜色（ARGB 十六进制，如 #1A000000）
+# Panel fill and border colors in color mode (ARGB hex, e.g. #1A000000)
+panel_background_color=
+panel_border_top_left_color=
+panel_border_bottom_right_color=
+
+# 滚动条模式：留空继承全局，或填 auto / texture / color
+# Scrollbar mode: leave empty to inherit, or auto / texture / color
+scrollbar_mode=
+
+# 滚动条轨道与滑块贴图（texture 模式或无 JEI 回退时使用）
+# Scrollbar track & thumb textures
+scrollbar_track_texture=
+scrollbar_thumb_texture=
+
+# color 模式下的滚动条颜色（ARGB 十六进制）
+# Scrollbar colors in color mode (ARGB hex)
+scrollbar_track_color=
+scrollbar_thumb_color=
+scrollbar_thumb_border_color=
+
+# 群系标题与分组小标题文字颜色（如深色材质包可设 #FFE5E5E5 / #FFBBBBBB）
+# Biome header and section title text colors (e.g. #FFE5E5E5 / #FFBBBBBB for dark resource packs)
+header_text_color=
+section_text_color=

@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "autumnity:autumn_crocus"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "autumnity:autumn_crocus",
+  "input": {
+    "item": "autumnity:autumn_crocus"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "fabled_wylds:seabed_dig/sand_mound",
+        "processors": "fabled_wylds:seabed_dig_warm",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "fabled_wylds:seabed_dig/gravel_patch",
+        "processors": "fabled_wylds:seabed_dig_warm",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "fabled_wylds:seabed_dig/mixed_heap",
+        "processors": "fabled_wylds:seabed_dig_warm",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "fabled_wylds:seabed_dig/coral_rubble",
+        "processors": "fabled_wylds:seabed_dig_warm",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

@@ -186,7 +186,7 @@ ServerEvents.recipes(event => {
 			D: 'hexalia:chillberries'
 		}
 	)
-	//Cherry Pie
+	//Sweet Cherry Pie (mb pie, renamed)
 	event.shaped(
 		Item.of('mysticsbiomes:cherry_pie'),
 		[
@@ -196,7 +196,7 @@ ServerEvents.recipes(event => {
 		], {
 			A: 'farmersdelight:pie_crust',
 			C: 'bakery:cake_dough',
-			D: 'hearthandharvest:cherry_jam'
+			D: 'environmental:cherries'
 		}
 	)
 	//Peach Pie

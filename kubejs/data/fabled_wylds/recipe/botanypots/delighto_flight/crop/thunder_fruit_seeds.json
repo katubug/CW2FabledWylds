@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "delighto_flight:thunder_vine"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "delighto_flight:thunder_vine",
+  "input": {
+    "item": "delighto_flight:thunder_fruit_seeds"
+  }
+}

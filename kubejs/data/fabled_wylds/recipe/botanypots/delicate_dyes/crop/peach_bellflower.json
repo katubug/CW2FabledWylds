@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "delicate_dyes:peach_bellflower"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "delicate_dyes:peach_bellflower",
+  "input": {
+    "item": "delicate_dyes:peach_bellflower"
+  }
+}

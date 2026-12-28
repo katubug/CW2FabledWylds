@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "ribbits:umbrella_leaf"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "ribbits:umbrella_leaf",
+  "input": {
+    "item": "ribbits:umbrella_leaf"
+  }
+}

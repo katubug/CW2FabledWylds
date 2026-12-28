@@ -70,12 +70,37 @@
     "block_properties": false,
     "mod_name": true
   },
+  "beautify": {
+    "lamp_jar.glowstone_dust": true,
+    "trellis.pot_plant": true,
+    "hanging_pot.pot_flower": true,
+    "multi_flower_pot.plants": true
+  },
   "redomesticate": {
     "collar_tag": true,
     "pet_owner": true
   },
   "delighto_flight": {
     "crop_progress": true
+  },
+  "aspectalchemy": {
+    "cauldron": true,
+    "cauldron_fluid_suppressor": true
+  },
+  "hearthandharvest": {
+    "tree_tapper": true,
+    "corn_stalk": true,
+    "stomping_basin": true,
+    "jars": true,
+    "trough": true,
+    "crate": true,
+    "keg": true,
+    "trellis_plant": true,
+    "scarecrow": true,
+    "cask": true,
+    "watering_can": true,
+    "sprinkler": true,
+    "fruit_tree": true
   },
   "betternether": {
     "plant_growth": true
@@ -138,6 +163,7 @@
     "photograph_frame": true
   },
   "contactquests": {
+    "mail_machine": true,
     "mailbox_team_info": true
   },
   "betterend": {

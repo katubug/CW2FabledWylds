@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "hexalia:cottonwood_catkin"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "hexalia:cottonwood_catkin",
+  "input": {
+    "item": "hexalia:cottonwood_catkin"
+  }
+}

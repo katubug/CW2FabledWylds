@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "environmental:bird_of_paradise"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "environmental:bird_of_paradise",
+  "input": {
+    "item": "environmental:bird_of_paradise"
+  }
+}

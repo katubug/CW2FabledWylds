@@ -41,3 +41,8 @@ ServerEvents.recipes(event => {
 		})
 	})
 })
+
+// no uncrafting loaded talismans for free chalk
+ServerEvents.tags('item', event => {
+	event.add('twilightforest:banned_uncraftables', 'enchanted:circle_talisman')
+})

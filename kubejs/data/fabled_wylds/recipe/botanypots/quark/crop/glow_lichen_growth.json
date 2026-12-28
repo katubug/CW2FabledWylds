@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "quark:glow_lichen_growth"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "quark:glow_lichen_growth",
+  "input": {
+    "item": "quark:glow_lichen_growth"
+  }
+}

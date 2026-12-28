@@ -15,3 +15,14 @@ soulhomeResetPhantomTimer = true
 #Whether a player's first soul key use opens the island picker instead of SoulHome's random island.
 #Requires SoulHome.
 soulhomeIslandPicker = true
+#How far (in blocks) the Wayfarer's Compass looks for structures around the player.
+#Larger values make each search slower.
+# Default: 1024
+# Range: 64 ~ 8192
+compassSearchRadius = 1024
+#Cooldown (in ticks) between uses of the Wayfarer's Compass.
+# Default: 20
+# Range: 0 ~ 1200
+compassCooldownTicks = 20
+#Whether the Wayfarer's Compass shows the distance to the structure in Selective mode.
+compassShowDistance = true

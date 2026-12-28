@@ -158,13 +158,18 @@
 	]
 	quest.03C828F2F895A23C.quest_desc: ["While you're fighting the &eAlpha Yeti&r, why not trip him up a little bit by &6casting &bRoses Thorns&r at his feet?"]
 	quest.03FE65A89FCCC2B2.quest_desc: [
-		"First things first, you'll need a repository for holding your things! The &bGlyphic Repository&r is a block that holds up to 8 &bGlyphstones&r, each capable of holding anywhere between &a1,000 and 64,000 items&r. You can connect as many Repositories to your system as you like, but let's start with the &bPrimal Glyphstone&r."
+		"To get up and running quickly, the witches of Sabbath Central have invented a device called an &bInstant Archive&r, which will &aautomatically build you a basic storage system&r and even grant you a &bGlyphstone&r to use in it."
 		""
-		"To start storing things, &6craft&r a &bPrimal Storage Glyph&r and a protective &bStone Casing&r to house it, then craft the two together to make a &bGlyphstone&r. An empty &bGlyphstone&r can be &6right clicked in your hand&r to get its &bStorage Glyph&r back."
+		"You'll need to gather some materials, and &amail them to me&r - &eKatu Starshine&r. Once received, I'll mail you the &bInstant Archive&r - which you can then &6right click on the block you'd like to place it on&r. It requires 2 blocks, stacked vertically, to be open. The &bGlyphstone&r you receive after placing the archive should be &6inserted into the Repository&r so that you can use it!"
+		""
+		"The &bGlyphic Repository&r is a block that holds up to 8 &bGlyphstones&r, each capable of holding anywhere between &a1,000 and 64,000 items&r. You can connect as many Repositories to your system as you like."
+		""
+		"Remember: &aeverything must be touching&r another part of your system, or be linked to it with &bCable&r."
 		""
 		"Note: &dfluid storage is disabled&r for this mod. &bGlyphstones&r only hold items."
 	]
 	quest.03FE65A89FCCC2B2.quest_subtitle: "a place to keep your stuff"
+	quest.03FE65A89FCCC2B2.title: "Storage in a Bottle"
 	quest.041330E9AC7E1769.quest_desc: [
 		"The &cSwamp Dungeon&r is an ancient ruin filled with &eUndead&r, but home to &apotential treasures&r! You can find them, oddly enough, in &cSwamps&r, and you can of course use the &bExplorer's Compass&r to locate one!"
 		""
@@ -213,7 +218,7 @@
 		""
 		"&6Left click an &bHerb Jar to withdraw&r 1 item. &6Crouch and left click&r to remove a stack."
 		""
-		"&eFamiliar Ravens&r will &agather and deposit harvested herbs&r if the button inside the jar (&6crouch right click&r to access) is pressed."
+		"&eFamiliar Crows&r will &agather and deposit harvested herbs&r if the button inside the jar (&6crouch right click&r to access) is pressed."
 	]
 	quest.05772A2D60C9FF3D.quest_subtitle: "Totally herbaceous, dude"
 	quest.05772A2D60C9FF3D.title: "Obtain an Herb Jar"
@@ -390,6 +395,7 @@
 		""
 		"To &aseparate enchantments&r, you can &6place the book with multiple enchantments&r in one slot and a &bBook&r in the next, and it will &aremove just one enchantment at a time&r."
 	]
+	quest.0BDF6D5ED0A22E48.quest_subtitle: "take it back, take it back!"
 	quest.0BDF6D5ED0A22E48.title: "Obtain a Dis-Enchanting Table"
 	quest.0C0EB5F8CF5970B2.quest_desc: ["Need to tame something quickly? Why not &atame it instantly&r with the &bHeartseed&r!"]
 	quest.0C3A4C2AADB4DCD8.quest_desc: ["Although you can &acraft many of the &bFramed Blocks&r &adirectly&r, it's highly recommended to get a &bFraming Saw&r, which acts very similarly to a &bStonecutter&r, and will allow you to craft the basic &bFramed Cube&r and then &6alter it to a different shape&r."]
@@ -427,7 +433,7 @@
 	quest.0CE78F66E92FB026.title: "Obtain a Dipper"
 	quest.0D51CFD77E404109.quest_desc: ["The &bAttuned Stone&r is a crafting ingredient used in many recipes, such as the &bPoppet Shelf&r and &bDistillery&r."]
 	quest.0D51CFD77E404109.title: "Obtain Attuned Stone"
-	quest.0D8DA3376EF50A60.quest_desc: ["Equip your &eRaven&r with this &bAnkh&r to protect it from danger. It will grant it &aRegen&r while it's playing dead, and &aacts as a &bTotem of Undying&r in case the &eRaven&r dies."]
+	quest.0D8DA3376EF50A60.quest_desc: ["Equip your &eCrow&r with this &bAnkh&r to protect it from danger. It will grant it &aRegen&r while it's playing dead, and &aacts as a &bTotem of Undying&r in case the &eCrow&r dies."]
 	quest.0D9CF1E8881559EC.quest_desc: ["The &bRunic Shears&r are a tool which will allow you to &aharvest materials from animals without harming them&r. Helpful if you are a pacifist!"]
 	quest.0DC28A267878E6E1.quest_desc: ["Collect all the modded music discs. "]
 	quest.0DC28A267878E6E1.quest_subtitle: "Play that funky music"
@@ -533,7 +539,7 @@
 		"- &bWool Spindle&r: 1 &bWool&r (any color)"
 		"- &bSilk Spool&r: 5 &bString&r"
 		"- &bCotton Spool&r: 4 &bRaw Cotton&r"
-		"- &bJeans Spool&r: 4 &bCotton Spools&r"
+		"- &bDenim Spool&r: 4 &bCotton Spools&r"
 		""
 		"&bEmpty Spools&r are a &bStick&r between two &bButtons&r. Wool is the quickest to get going, so spin up a set of six!"
 	]
@@ -568,6 +574,14 @@
 	quest.124F16ECDD4B26A2.quest_desc: ["Using the tools you just acquired, you can now make &bStrawberry Preserves!&r"]
 	quest.125AC0EEF7096532.quest_desc: ["The &bImproved Upgrade&r gives you &aRedstone Mode&r control, and also allows you to change the &aDistribution mode&r, such as whether to deliver to the &afirst inventory&r, &aRound Robin&r, or &acompletely random&r."]
 	quest.126325966A77DF87.quest_desc: ["The &bSculk Eye&r is a treasure sought by the eyeless &eWarden&r. No one knows its origin, but it is only natural for those without sight to desire an eye of their very own. Search &cAncient City&r chests and hope that you find this eye before the &eWarden&r finds either of you."]
+	quest.1291F04B8D98A844.quest_desc: [
+		"Got a gift? Got a friend? Got &b4 Spurs&r?"
+		""
+		"Then you need &l8 Wrapping Paper&r from &zCrazy Joe's Paper Emporium&r! Wrap anything! Wrap everything!"
+		""
+		"&8no one has ever wrapped a present for joe&r"
+	]
+	quest.1291F04B8D98A844.title: "8 Wrapping Paper"
 	quest.129EB9D48551AA2E.quest_desc: ["The &bObsidian Pressure Plate&r can &aonly be activated by players&r, making it very useful for base entrances and such."]
 	quest.129EB9D48551AA2E.quest_subtitle: "It can sense your sentience"
 	quest.129EB9D48551AA2E.title: "A Player-Only Pressure Plate"
@@ -581,6 +595,8 @@
 	quest.12C571F5FBC6B57C.title: "Obtain Broom Waterproof Tip"
 	quest.12CC2182B839D954.quest_subtitle: "wither? i barely know 'er!"
 	quest.12DD1B7077C9973F.quest_desc: [
+		"&aFound:&r Flower, birch and dark forests, at night."
+		""
 		"&aTame:&r Offer it &bGlow Berries&r. Each one has a 25% chance to work."
 		""
 		"&aBreed:&r &bHoneycomb&r, &bGolden Carrots&r or &bGolden Apples&r."
@@ -588,6 +604,12 @@
 		"&aSpecial:&r Flies. Abilities: Moon Dust, Eyespot Flash, Moonrise, Feather Fall, Seasonal Flight, Glow."
 	]
 	quest.12FEBAA96A443199.quest_desc: ["Once you &acomplete the &lWitchery&r chapter, this quest will be completable!"]
+	quest.130A8A33BCD133FA.quest_desc: [
+		"Every witch gets a &bGebo&r scroll on their first day. Hold onto it, because you'll need a &bSpellbook&r to learn it."
+		""
+		"More Gebo scrolls can be made from &bPaper&r, &bCoal&r or &bInk&r, and a &bFeather&r."
+	]
+	quest.130A8A33BCD133FA.title: "A Scroll in Your Pocket"
 	quest.130C66471B8C8E27.quest_desc: [
 		"From &lHexalia&r. A small, standalone brewing vessel for Hexalia's custom Herbal Brews."
 		""
@@ -617,6 +639,8 @@
 		"You can use the reward from this quest to &aset your respawn point in the Nether&r, if you so choose. Simply &6place it down&r and &6feed it &bGlowstone&r."
 	]
 	quest.13C0DC76BB0AD7CB.quest_subtitle: "welcome to hell"
+	quest.13E89130C46234E0.quest_desc: ["Crafting &bFlying Salve&r with your &bBroom&r lets the broom ride in your &aCurios broom slot&r. From there, the &6Summon Broom&r key pops it right under you."]
+	quest.13E89130C46234E0.title: "Witch's Flight Kit"
 	quest.141887F26E89BAE8.quest_desc: ["&bRope&r can be used to make tools such as the &bSafety Net&r, which &anegates falling damage when landed on&r. It can also be crafted into &bRope Arrows&r, which will unroll a length of rope to the ground beneath where the arrow lands, allowing you to climb up it."]
 	quest.141887F26E89BAE8.quest_subtitle: "Always practice rope safety"
 	quest.141887F26E89BAE8.title: "Obtain Rope"
@@ -728,6 +752,8 @@
 	quest.17B1B60D2637200D.quest_desc: [
 		"&eStag Beetles&r are majestic, horned bug-beasts, and can be found in &cforests&r."
 		""
+		"&aFound:&r Forests and lush biomes."
+		""
 		"&aTame:&r Feed it any &bBerries&r."
 		""
 		"&aBreed:&r Any &bBerries&r."
@@ -735,6 +761,8 @@
 		"&aSpecial:&r Defends its owner. Projectiles can't hurt it."
 	]
 	quest.180550A6A05F3D22.quest_desc: [
+		"&aFound:&r Meadows, Windswept Hills, Stony Peaks and Cherry Groves."
+		""
 		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best food for this is &bGolden Apples&r, then &bHay Bales&r."
 		""
 		"&aBreed:&r &bGolden Carrots&r or &bGolden Apples&r."
@@ -783,6 +811,8 @@
 		"What? What do you mean, I just said not to do that? Oh. So I did. Well, you can always use &bTime in a Bottle&r to help it along, little guppy..."
 	]
 	quest.18C5A10B8C25EA5A.quest_desc: [
+		"&aFound:&r The End Highlands and Midlands."
+		""
 		"&aTame:&r Offer it &bAmethyst Shards&r. Each one has a 25% chance to work."
 		""
 		"&aBreed:&r &bGlow Berries&r, &bGolden Carrots&r or &bGolden Apples&r."
@@ -799,18 +829,24 @@
 	quest.18E1F3797BC552D0.quest_desc: ["Every time you go Starcatching, there is a 1% chance that you will catch a &bGolden variant&r of the fish you're reeling in! Equip the &bGold Hook&r and &bGold Bobber&r to increase those chances ever so slightly."]
 	quest.18E1F3797BC552D0.title: "Golden Fish"
 	quest.18FBD583057D165F.quest_desc: [
+		"&aFound:&r Nether Wastes and Basalt Deltas."
+		""
 		"&aTame:&r Offer it &bBlaze Rods&r. Each one has a 20% chance to work."
 		""
 		"&aBreed:&r &bGlistering Melon Slices&r, &bGolden Carrots&r or &bGolden Apples&r."
 		""
 		"&aSpecial:&r Flies. Abilities: Feather Fall, Rebirth, Fireproof, Glow, Flame Tornado, Phoenix Tears, Sunfire Breath."
 	]
-	quest.18FD7541912B5772.quest_desc: ["Create some &bMixed Seeds&r in order to tame &eWild Ravens&r. Once you tame a Raven Familiar, they will help you with tasks around your hut!"]
+	quest.18FD7541912B5772.quest_desc: ["Create some &bMixed Seeds&r in order to tame &eWild Crows&r. Once you tame a Crow Familiar, they will help you with tasks around your hut!"]
 	quest.18FD7541912B5772.quest_subtitle: "Squawk goals"
 	quest.18FD7541912B5772.title: "Mix some Seeds in your Mortar"
+	quest.19016747E909AA6A.quest_desc: ["&bFruiting Cherry Trees&r grow in &cCherry Groves&r. Pick the ripe cherries by hand, or &6knock them down with an arrow or snowball&r."]
+	quest.19016747E909AA6A.title: "Shake the Branches"
 	quest.196ECF57CAC465DF.quest_desc: ["Hidden away in &cSwamps&r is the &cDark Coven&r, a city of &eWitches&r who are up to no good. If you are &6wearing their robes&r, they will ignore you. But anyone not perceived to be one of them is considered an enemy."]
 	quest.196ECF57CAC465DF.title: "Discover the Dark Coven"
 	quest.197CC145642C2367.quest_desc: [
+		"&aFound:&r Jungles, forests, swamps and plains, especially near jungle temples and plains villages."
+		""
 		"&aTame:&r Feed it &bMelon Seeds&r."
 		""
 		"&aBreed:&r &bMelon Slices&r."
@@ -824,19 +860,32 @@
 	quest.19ED6330FD3E968C.quest_subtitle: "I've got my eye on the End"
 	quest.19ED6330FD3E968C.title: "Obtain an End Eye"
 	quest.1A0276ECB2AFC94E.quest_desc: [
+		"&aFound:&r Plains and forests, near farms with lots of crops or near crow nests."
+		""
 		"&aTame:&r Feed it &bCorn Kernels&r by hand or throw them on the ground near it, or drop something shiny for it to steal. Sneak to win its trust, since sprinting scares it off."
 		""
 		"&aBreed:&r Can't be bred."
 		""
 		"&aSpecial:&r Rides on your shoulder and fetches things. &cCookies are poisonous to it.&r"
 	]
+	quest.1A162388FBAA2148.quest_desc: ["For the low, low price of only 1 &bCog&r, you can add &ban additional Trinket Slot&r to your &acurios screen&r!"]
+	quest.1A162388FBAA2148.title: "New Trinket Slot"
 	quest.1A996B00C60CEF4C.quest_desc: [
 		"The &eRed Panda&r might have \"panda\" in the name, but it's actually more closely related to the Raccoon! They are mischievous little creatures who will stand on their hind legs with their arms in the air, to try to scare you off."
+		""
+		"&aFound:&r Jungles."
 		""
 		"&aTame:&r Feed it &bSweet Berries&r."
 		""
 		"&aBreed:&r &bBamboo&r."
 	]
+	quest.1A9F05789FCD9BFA.quest_desc: [
+		"Sometimes two recipes share the same ingredients! When that happens, the &bRecipe Selection&r button on the &6left side of your Crafting Runic Console&r will &aglow gold&r."
+		""
+		"Click it to pick what you'd like to craft, and the Console will remember your choice. If you're used to picking from the output slot, this one's a little different!"
+	]
+	quest.1A9F05789FCD9BFA.quest_subtitle: "make up your mind"
+	quest.1A9F05789FCD9BFA.title: "Choose Your Recipes"
 	quest.1ACFAAF917E5016A.quest_desc: ["While we're gearing up like bees (bee-ring up? No, no... sorry), why not &acraft some of their weaponry&r?"]
 	quest.1ACFAAF917E5016A.title: "Bee Weaponry"
 	quest.1AEC1D8D5B347535.quest_desc: [
@@ -898,6 +947,8 @@
 	quest.1D27E531CF01450E.title: "Apothecary Cauldron \\& Mortar"
 	quest.1D28D1DF0BA0F0D6.quest_desc: ["The &bFramed Reinforcement&r is an item which, when &6right clicked on a &bFramed Block&r, will &agrant it &bBlast Resistance&r."]
 	quest.1D931D72566B3103.quest_desc: [
+		"&aFound:&r Dark Forests."
+		""
 		"&aTame:&r Feed it &bRaw Cod&r or &bRaw Salmon&r."
 		""
 		"&aBreed:&r &bRaw Rabbit&r, once tamed."
@@ -920,6 +971,8 @@
 	]
 	quest.1E53C205AD76513E.quest_subtitle: "Finally, your schoolhouse will be complete"
 	quest.1EB356C76B9C0AB2.quest_desc: [
+		"&aFound:&r Swamps, forests and Lush Caves."
+		""
 		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best food for this is &bGolden Apples&r, then &bMoss Blocks&r."
 		""
 		"&aBreed:&r &bMoss Blocks&r, &bGolden Carrots&r or &bGolden Apples&r."
@@ -1102,6 +1155,15 @@
 		"&6Place a Banner inside&r to display its pattern on that block."
 	]
 	quest.2288D26992644668.title: "Invisible Frames"
+	quest.229F4AE67E3407A5.quest_desc: [
+		"Can't remember where Sky Whales roam, or what a Jackalope eats? Your &bEccentric Tome&r has a &bguidebook&r tucked inside just for that!"
+		""
+		"Right now it's got information about the pack's &atameable animals&r, &amob and plant spawn locations&r, and tips for &alightening the pack&r if your computer is a potato. It's &6searchable&r, too!"
+		""
+		"You can also open it any time with &6/wiki&r, or type &6/wiki something&r to search for the term \"something\" - maybe &6/wiki raven&r or &6/wiki belladonna&r."
+	]
+	quest.229F4AE67E3407A5.quest_subtitle: "for when you forget which bug likes which leaf"
+	quest.229F4AE67E3407A5.title: "A Witch's Reference"
 	quest.229F4C47C5A09466.quest_desc: [
 		"I don't have any way of verifying that you actually did this quest, so I guess you can cheat if you want to."
 		""
@@ -1115,6 +1177,8 @@
 	quest.22ECD917EB584573.quest_subtitle: "put them back together"
 	quest.22ECD917EB584573.title: "Completed Fossils"
 	quest.230F870FB86A18B6.quest_desc: ["Similar to the &bPickarang&r, this item can be used to &amine blocks&r and &adefeat enemies&r. However, it also has an &aauto-smelting&r function!"]
+	quest.2317B52DB0B19FE6.quest_desc: ["The &bWitch Pouch&r holds up to &a1,024 of each rune&r and works from your belt, leggings slot or inventory. The &6Deposit&r button scoops your loose runes into it."]
+	quest.2317B52DB0B19FE6.title: "Pouch of Runes"
 	quest.232A634140B19B03.quest_desc: [
 		"To make a &bGrove&r, you'll first need &bGrove Stones&r, which can be crafted on the &bGrove Crafter&r once you've obtained sufficient &areputation&r. However, unlike the &bWild Grove Stone&r, these will not immediately be active once placed."
 		""
@@ -1138,6 +1202,8 @@
 	quest.232ACF9335E05EFA.quest_desc: [
 		"&eStick Bugs&r rely on their inanimate appearance to protect them from predators. They can be found in &cForests&r, and like all bugs, will &adance to music&r! However, they're kinda lazy otherwise and won't do much else as a pet."
 		""
+		"&aFound:&r Forests and lush biomes."
+		""
 		"&aTame:&r Feed it any &bLeaves&r."
 		""
 		"&aBreed:&r Any &bLeaves&r."
@@ -1145,6 +1211,8 @@
 	quest.2356716DE94666CF.quest_desc: ["The &bCursed Eye&r is found within the &dTreasure Bastion&r’s chests. It is a powerful, destructive artifact which the Piglins will defend with their lives."]
 	quest.236484A484723F55.quest_desc: ["Make yourself a &bRaw Stuffed Hoglin&r and &6place it in a &bCooking Pot&r with some other tasty ingredients, to create a &bStuffed Hoglin&r, which can be placed down and eaten as the centerpiece of the most indulgent feast!"]
 	quest.236484A484723F55.title: "Stuff a Hoglin"
+	quest.23758B399E5705E8.quest_desc: ["For the low, low price of only 1 &bCog&r, you can add &ban additional Hands Slot&r to your &acurios screen&r!"]
+	quest.23758B399E5705E8.title: "New Hands Slot"
 	quest.238028A4423EAF3F.quest_desc: ["&bNether Chalk&r is an advanced form of ritual chalk which calls upon &athe spirit of the Nether&r. It is used largely to cast &bCurses&r, or, if you like to make things very complicated, to &acook food&r. Beware burning it, however."]
 	quest.23E5790A6CC6524C.quest_desc: ["Earn yourself some loot by slaying a few Hydras and trading in their blood for something valuable!"]
 	quest.23E5790A6CC6524C.quest_subtitle: "A chance to use unwanted blood"
@@ -1165,7 +1233,7 @@
 		"...oh, you're staying. Well, hooray! Maybe check out the other quests, since you're here!"
 	]
 	quest.24C19E2033095FFA.quest_desc: [
-		"The &bMortar and Pestle&r is a tool for grinding herbs. It will allow you to &amake &bSeed Mixture&r for taming &eRavens&r, craft &bmagical ingredients&r, and most importantly - &aconcoct new spells&r!"
+		"The &bMortar and Pestle&r is a tool for grinding herbs. It will allow you to &amake &bSeed Mixture&r for taming &eCrows&r, craft &bmagical ingredients&r, and most importantly - &aconcoct new spells&r!"
 		""
 		"It can't be crafted, so you'll have to &6buy it from the &bQuest Shoppe&r."
 		""
@@ -1176,6 +1244,8 @@
 	quest.252C5BD652764DB8.quest_desc: ["You've found a &aLittle Joy&r! The &lLittle Joys&r mod provides little &adig spots&r, &afishing boost spots&r, and more! Seek them out and get a little extra reward out of your day. :)"]
 	quest.257F1DCDEC619664.quest_desc: ["The &bReplacer Satchel&r is incredibly useful, as it will &areplace broken &bBroom Brushes&r with ones in its inventory, beginning with the &6top left&r."]
 	quest.25C521A4BFCBEA8E.quest_desc: [
+		"&aFound:&r Cherry Groves, taigas and Groves."
+		""
 		"&aTame:&r Offer it &bSweet Berries or Blossom Berries&r. Each one has a 20% chance to work."
 		""
 		"&aBreed:&r &bRaw Meat&r, &bGlow Berries&r, &bGolden Carrots&r or &bGolden Apples&r."
@@ -1194,6 +1264,8 @@
 		""
 		"Be aware that they will &dhunt Chickens and Rabbits&r even once tamed, so be sure to keep your livestock separated from them!"
 		""
+		""
+		"&aFound:&r Forests and plains."
 		""
 		"&aTame:&r Feed it &bRaw Rabbit&r."
 		""
@@ -1308,6 +1380,8 @@
 	quest.2973338AB622C5D6.title: "Sack Up"
 	quest.29A6066615C12448.quest_desc: ["Obtain a full set of &bDiamond Armor&r to keep those cute cheeks of yours safe and sound."]
 	quest.29A6066615C12448.title: "The Full Set: Diamond Armor"
+	quest.29F23D241449D04C.quest_desc: ["&6Right click&r to throw a pair of &bDice&r. A witch makes her own luck, though. Try &6renaming them in an Anvil&r to something like &d\"rigged 6\"&r and see what happens..."]
+	quest.29F23D241449D04C.title: "Loaded Dice"
 	quest.2A171EE16DA22152.quest_desc: [""]
 	quest.2A171EE16DA22152.quest_subtitle: "compact deez"
 	quest.2A171EE16DA22152.title: "Compact Your Nuts"
@@ -1333,6 +1407,8 @@
 	quest.2A6D93C15E7B4F08.quest_subtitle: "h-o-t t-o g-o"
 	quest.2A6D93C15E7B4F08.title: "Circles on the Go"
 	quest.2A92C1EA313D6FFA.quest_desc: [
+		"&aFound:&r Forests, at night."
+		""
 		"&aTame:&r Feed it &bGlow Berries&r."
 		""
 		"&aBreed:&r Can't be bred."
@@ -1389,6 +1465,8 @@
 		"It is also significantly more expensive."
 	]
 	quest.2B82EA8B782784B1.quest_desc: [
+		"&aFound:&r Forests."
+		""
 		"&aTame:&r Feed it a &bSpider Eye&r or &bFermented Spider Eye&r. The first one always works."
 		""
 		"&aBreed:&r &bSpider Eyes&r or &bFermented Spider Eyes&r."
@@ -1402,6 +1480,11 @@
 	]
 	quest.2B8E1553C1487EBA.quest_subtitle: "your kobold is in another castle"
 	quest.2B8E1553C1487EBA.title: "Gain Access to the Final Castle"
+	quest.2B9333FE9D4A71A2.quest_desc: [
+		"The &bOminous Eye&r watched the last banner fall - and if you want it, you'll need to see that happen too."
+		""
+		"Drink an &bOminous Bottle&r and walk into a &cVillage&r to &abring a raid down on it&r. Fight off every wave, and the eye is your reward for &awinning the raid&r."
+	]
 	quest.2BB8D1410BD7C040.quest_desc: [
 		"In addition to your spyglass, you can also &aresearch using your &bCamera&r! Anything you snap a photo of will be unlocked in your &bField Guide&r, all at once!"
 		""
@@ -1425,16 +1508,18 @@
 		"{image:fabled_wylds:textures/questimages/astikorflowers.png width:100 height:100 align:1 fit:true}"
 	]
 	quest.2BFD231209D227FC.title: "Decorative Carts"
+	quest.2C0AEB1757188A13.quest_desc: ["For the low, low price of only 1 &bCog&r, you can add &ban additional Feet Slot&r to your &acurios screen&r!"]
+	quest.2C0AEB1757188A13.title: "New Feet Slot"
 	quest.2C24C18C174AD842.quest_desc: ["The &bNether Eye&r once belonged to a demon, who lost it in a mighty battle between the Aether and Nether. It can be found in chests inside - you guessed it - &dNether Fortresses&r."]
 	quest.2C2D6CE0A2EC3305.quest_desc: ["These fish are located in the &cOverworld&r, in &anegative y levels&r."]
 	quest.2C2D6CE0A2EC3305.title: "Catch Deep Fish"
 	quest.2C5A66D41574D508.title: "Catch Common Fish"
 	quest.2C760E07C84C91F2.quest_desc: [
-		"Ravens love music! If you ever lose track of them, you can instantly summon them using the &bRaven Flute&r. You'll need &bMahogany Wood&r and some &bDye&r in order to craft."
+		"Crows love music! If you ever lose track of them, you can instantly summon them using the &bCrow Flute&r. You'll need &bMahogany Wood&r and some &bDye&r in order to craft."
 		""
 		"&6Right click while holding the Flute&r to play a tune to call your &eFamiliars&r."
 		""
-		"If you &6crouch and right click a Raven with the Flute&r, you can Select it with the &aSelect&r button. Then, you can select &aPerch&r, and &6crouch and right click a block/inventory item with the Flute&r in order to tell your Raven to perch there. Ravens will bring items back to their perch when told to &aGather&r."
+		"If you &6crouch and right click a Crow with the Flute&r, you can Select it with the &aSelect&r button. Then, you can select &aPerch&r, and &6crouch and right click a block/inventory item with the Flute&r in order to tell your Crow to perch there. Crows will bring items back to their perch when told to &aGather&r."
 	]
 	quest.2C760E07C84C91F2.quest_subtitle: "Utterly Charming"
 	quest.2C905E4DE5051CC5.quest_desc: [
@@ -1457,6 +1542,8 @@
 	]
 	quest.2CAAC737A4D4FF60.title: "Deliver Fish"
 	quest.2CBAE768BB413915.quest_desc: [
+		"&aFound:&r Snowy Taigas, Groves and Snowy Slopes."
+		""
 		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best food for this is &bGolden Apples&r, then &bGlow Berries&r."
 		""
 		"&aBreed:&r &bGlow Berries&r, &bGolden Carrots&r or &bGolden Apples&r."
@@ -1464,6 +1551,8 @@
 		"&aSpecial:&r Flies. Abilities: Frost Walk, Yuletide Flight, Feather Fall, Sleigh Bells."
 	]
 	quest.2CD42793021D09DF.quest_desc: [
+		"&aFound:&r Jagged and Stony Peaks, Windswept Gravelly Hills and Savanna Plateaus."
+		""
 		"&aTame:&r Offer it &b3 Lightning Rods&r, one at a time."
 		""
 		"&aBreed:&r &bRaw Meat&r, &bGolden Carrots&r or &bGolden Apples&r."
@@ -1490,6 +1579,8 @@
 	quest.2D0CDD91CFAA0937.title: "To Summon Silk"
 	quest.2D137E6E0AD9F560.quest_desc: ["&eApple Cows&r are delightful creatures which grow &bApples&r upon their backs. You can &ashear them&r to obtain these tasty treats, but beware that &dthey do not regrow&r. Or, perhaps they might, but no one really understands how or why..."]
 	quest.2D348971CA7F2B32.quest_desc: [
+		"&aFound:&r The Bumblezone."
+		""
 		"&aTame:&r Feed it bee food. &bRoyal Jelly&r always works, &bHoney Buckets&r and &bBee Bread&r work 25% of the time."
 		""
 		"&aBreed:&r Can't be bred."
@@ -1497,6 +1588,8 @@
 		"&aSpecial:&r Saddle it to fly. Keep feeding it, and at 1000 friendship it becomes a Queen."
 	]
 	quest.2D3C06943B1BEAC9.quest_desc: [
+		"&aFound:&r Beaches and warm oceans."
+		""
 		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best food for this is &bGolden Apples&r, then &bSea Pickles&r."
 		""
 		"&aBreed:&r &bSea Pickles&r, &bGolden Carrots&r or &bGolden Apples&r."
@@ -1542,6 +1635,8 @@
 	]
 	quest.2E1A6A93F48AAF58.title: "Obtain a Warp Stone"
 	quest.2E23254C37B8D0AA.quest_desc: [
+		"&aFound:&r Snowy Plains, Frozen Peaks and Snowy Slopes."
+		""
 		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best foods for this are &bGolden Apples&r and &bHay Bales&r."
 		""
 		"&aBreed:&r &bPumpkin Pie&r, &bGolden Carrots&r or &bGolden Apples&r."
@@ -1569,6 +1664,8 @@
 	quest.2E90FA20CBA01CFD.quest_desc: [
 		"The &eShima Enaga&r is a snowy songbird, often compared to a ball of cotton fluff. Although it looks harmless, it is capable of such fierceness as &aconsuming seeds&r! And &acheeping&r! Truly a beast to behold."
 		""
+		"&aFound:&r Snowy biomes."
+		""
 		"&aTame:&r Feed it any &bSeeds&r."
 		""
 		"&aBreed:&r Any &bSeeds&r."
@@ -1576,9 +1673,9 @@
 	quest.2E90FA20CBA01CFD.quest_subtitle: "u got a prombel?"
 	quest.2EAC1A939E22DF84.quest_desc: ["For the low, low price of only 1 &bCog&r, you can add &ban additional Belt Slot&r to your &acurios screen&r!"]
 	quest.2EAC1A939E22DF84.title: "New Belt Slot"
-	quest.2EF910B028DA06B7.quest_desc: ["You can breed two tamed &eRavens&r by gifting one of them a shiny &bGolden Nugget&r. It will then bring it to its potential mate, and the two will pair up!"]
+	quest.2EF910B028DA06B7.quest_desc: ["You can breed two tamed &eCrows&r by gifting one of them a shiny &bGolden Nugget&r. It will then bring it to its potential mate, and the two will pair up!"]
 	quest.2EF910B028DA06B7.quest_subtitle: "Oooh, shiny!"
-	quest.2EF910B028DA06B7.title: "Breeding Ravens"
+	quest.2EF910B028DA06B7.title: "Breeding Crows"
 	quest.2F0321A50945B2B5.quest_desc: [
 		"The &bFilter Upgrade&r is meant to be used in conjunction with &bPipez&r or other item transport system."
 		""
@@ -1591,20 +1688,21 @@
 		"When a full set is equipped, the wearer is granted &a+2 Knockback Resist&r! However, it is mostly a cosmetic set."
 	]
 	quest.2F6C2F4DD36AE5E7.title: "The Full Set: Fur Armor"
+	quest.2F7FDAB58494A665.quest_desc: ["The &bTool Belt&r is a &bcurio&r which allows you to &astore your tools in a radial wheel and summon them with a hotkey&r (set one in Controls, or open it from the &bInventory wheel&r, &6I&r by default). It can be upgraded to &ahold more tools&r!"]
 	quest.2F933DC876021A85.quest_desc: [
-		"Once you meet your first &eRaven&r, you're ready to tame. Bring lots of &bSeed Mixture&r because they can be hard to win over!"
+		"Once you meet your first &eCrow&r, you're ready to tame. Bring lots of &bSeed Mixture&r because they can be hard to win over!"
 		""
-		"Once you have tamed the Raven Familiar, you can &6crouch and right click it&r to &aaccess its menu&r."
+		"Once you have tamed the Crow Familiar, you can &6crouch and right click it&r to &aaccess its menu&r."
 		"If you &6right click without crouching&r, you will &achange its mode&r to Sit, Follow, and more. You can do that in the menu, as well. By default, it will Follow and sit on your shoulder, unless you crouch."
 		""
-		"&aRavens can be equipped with hats and weapons&r via the menu. It can wear most helmets and wield most melee weapons. "
+		"&aCrows can be equipped with hats and weapons&r via the menu. It can wear most helmets and wield most melee weapons. "
 		""
 		"{image:hexerei:textures/book/pictures/crow_gui.png width:100 height:100 align:1}"
 		""
 		"Through the menu, you can instruct your &eFamiliar&r to help you farm your crops, or to follow you in combat, or even to &apickpocket villagers&r."
 	]
 	quest.2F933DC876021A85.quest_subtitle: "You look oddly Familiar"
-	quest.2F933DC876021A85.title: "Meet a Raven"
+	quest.2F933DC876021A85.title: "Meet a Crow"
 	quest.2FAC52F2A73A6732.quest_desc: ["This quest shape indicates the beginning of a questline."]
 	quest.2FC0EAD96E3C41D4.quest_desc: [
 		"&eTadpoles&r, otherwise known as \"the forbidden boba,\" are cute lil wiggly fellas who are particularly susceptible to &eAxolotls&r."
@@ -1612,6 +1710,8 @@
 		"They're also susceptible to &bBuckets&r, and if you should capture one in such a way, then you've completed this quest."
 	]
 	quest.2FDA1FA46F3681BB.quest_desc: [
+		"&aFound:&r Deserts, badlands and savannas."
+		""
 		"&aTame:&r Feed it &bApples&r."
 		""
 		"&aBreed:&r Any &bBerries&r."
@@ -1714,6 +1814,11 @@
 	]
 	quest.327D93798A7BE211.quest_subtitle: "A Cauldron that's just cauld-right!"
 	quest.327D93798A7BE211.title: "Obtain a Mixing Cauldron"
+	quest.3290FA316E0DACF7.quest_desc: [
+		"Patience is the road to wisdom. Every time you &6enchant something at an &bEnchanting Table&r, there's a &atiny chance&r (about 1 in 120) that a &bCryptic Eye&r just... appears in your pockets."
+		""
+		"Don't ask me where it comes from. I'm a witch, not a cryptographer."
+	]
 	quest.329CC0CC1B48C600.quest_desc: [
 		"The &bFilter Destination Tool&r is a multi-use tool which will allow you to &aset the destination&r of a &bfiltered item type&r."
 		""
@@ -1786,6 +1891,8 @@
 	quest.346AD14E27A84B57.quest_subtitle: "now you don't"
 	quest.346AD14E27A84B57.title: "Craft a Mob Charm"
 	quest.3479B38032B873F5.quest_desc: [
+		"&aFound:&r Deserts, snowy biomes, flower forests, taigas and meadows."
+		""
 		"&aTame:&r Feed it a &bHay Bale&r. Each one has a 33% chance to work."
 		""
 		"&aBreed:&r &bDandelions&r, &bCarrots&r or &bGolden Carrots&r."
@@ -1846,6 +1953,15 @@
 	quest.36AECC1DB196BCB0.title: "Dye Another Day"
 	quest.3705ABBD8EE1A369.quest_desc: ["The first time you trade with a villager, their &aprofession and possible trades will become locked&r. This is a good way to ensure that the &aLibrarian&r doesn't suddenly run away to join the circus."]
 	quest.3705ABBD8EE1A369.title: "Trade with a Villager"
+	quest.3722FECDA042AA87.quest_desc: [
+		"Juice goes in, wine comes out! Well, eventually."
+		""
+		"Set the &bKeg&r to &6Drain&r and put your &bGrape Juice&r in the &6middle slot&r to pour it into the tank. The slots on the left are for extra ingredients, and juice won't ferment if you put it there."
+		""
+		"After about &aa minute&r, the juice turns into &bWine&r. Switch the Keg to &6Fill&r and put an &bempty bottle&r in the middle slot to bottle it up."
+	]
+	quest.3722FECDA042AA87.quest_subtitle: "patience is a virtue (and an ingredient)"
+	quest.3722FECDA042AA87.title: "A Keg of Your Own"
 	quest.374F93068ED863F7.quest_desc: [
 		"Pottery &bSherds&r are relics of times long past, and also a handy crafting ingredient!"
 		""
@@ -1860,6 +1976,8 @@
 	quest.374F93068ED863F7.title: "Obtain A Sherd"
 	quest.376F0C3219E696C9.quest_desc: ["This quest is repeatable."]
 	quest.3789D6845CA7859C.quest_desc: [
+		"&aFound:&r The End."
+		""
 		"&aTame:&r Feed it &bChorus Fruit&r."
 		""
 		"&aBreed:&r Can't be bred."
@@ -1868,6 +1986,8 @@
 	]
 	quest.379BBBB45274DA68.title: "Tarot Cards 4"
 	quest.37D8B2E4B88D2A82.quest_desc: [
+		"&aFound:&r Windswept Hills and Jagged and Stony Peaks."
+		""
 		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best food for this is &bGolden Apples&r, then &bCooked Meat&r."
 		""
 		"&aBreed:&r &bRaw Meat&r, &bGolden Carrots&r or &bGolden Apples&r."
@@ -1896,6 +2016,8 @@
 	]
 	quest.38692155327FDE4B.title: "Storing your Circles"
 	quest.388AC30BCA13A7EE.quest_desc: [
+		"&aFound:&r Not in the wild! Pick up a spawn egg at the Quest Shoppe."
+		""
 		"&aTame:&r Take off your armour, then offer it &b5 Spider Eyes&r, one at a time. Then ride it until it accepts you. Or skip the offerings and ride it until it stops bucking you off."
 		""
 		"&aBreed:&r &bFermented Spider Eyes&r, &bGolden Carrots&r or &bGolden Apples&r."
@@ -1925,7 +2047,9 @@
 	quest.394A179160EB4AE8.quest_subtitle: "the bee's knees, and arms, and chest..."
 	quest.394A179160EB4AE8.title: "The Bee Armor"
 	quest.396C5F4A97427E6C.quest_desc: [
-		"You can &6fill your watering can with water&r at &aa nearby water source&r (it does not consume the source block). To &afill it with fertilizer&r, &6hold the &bFertilizer&6 in your off-hand&r and the &bWatering Can&r in your main hand, and &6right click&r."
+		"You can &6fill your watering can with water&r at &aa nearby water source&r (it does not consume the source block), from a &bCauldron&r, or just by &astanding out in the rain&r. To &afill it with fertilizer&r, &6hold the &bFertilizer&6 in your off-hand&r and the &bWatering Can&r in your main hand, and &6right click&r. You can also &6drop the fertilizer onto the can in your inventory&r."
+		""
+		"&dLike copper, your can will weather over time out in the rain.&r"
 		""
 		"Then, when you water your crops, it will not only &ahydrate the soil&r, but &aprovide a growth boost&r! You can also use it &aon grass&r to spawn tall grass and flowers."
 	]
@@ -1995,6 +2119,8 @@
 	]
 	quest.3B33F8C27B3361AC.title: "Find a Forest Raven"
 	quest.3B50E2767FD7DF5A.quest_desc: [
+		"&aFound:&r Forests."
+		""
 		"&aTame:&r Feed it &bSeed Mixture&r, or throw some on the ground near it."
 		""
 		"&aBreed:&r &bGold Nuggets&r, once tamed."
@@ -2009,6 +2135,8 @@
 		"This achievement involves getting &aevery vanilla effect&r at once, as well as the modded effects."
 	]
 	quest.3B91269E4145EE88.quest_desc: [
+		"&aFound:&r Swamps and Mangrove Swamps."
+		""
 		"&aTame:&r Feed it &bSpider Eyes&r. Each one has a 33% chance to work."
 		""
 		"&aBreed:&r &bSlime Balls&r."
@@ -2016,6 +2144,8 @@
 		"&aSpecial:&r Can be told to wander, stay or follow. Eats small Slimes, and Magma Cubes, which drop Froglights."
 	]
 	quest.3C2954049C653F39.quest_desc: [
+		"&aFound:&r Bamboo Jungles, Cherry Groves and Meadows."
+		""
 		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best food for this is &bGolden Apples&r, then &bGolden Carrots&r."
 		""
 		"&aBreed:&r &bGolden Carrots&r or &bGolden Apples&r."
@@ -2042,11 +2172,12 @@
 	quest.3D7070B95990779A.quest_subtitle: "its ~sophisticated~"
 	quest.3D7070B95990779A.title: "Backpack For The Discerning Gentlewitch"
 	quest.3D99932B0EAFD2DA.quest_desc: [
-		"&bCherry Trees&r can be found in most &cForests&r. To obtain them, you must &6right click the cherried leaves&r. They do not drop if the tree is broken."
+		"&bFruiting Cherry Trees&r grow in &cCherry Groves&r. &6Pick the ripe cherries by hand&r, or knock them down with an arrow or snowball. Every so often you'll find a &bSweet Cherry&r among them!"
 		""
 		"&bStrawberries&r can be found growing in both &ccold biomes such as Taiga&r, and also in &cJungle Biomes&r!"
 	]
 	quest.3D99932B0EAFD2DA.title: "Collect Crops: Misc"
+	quest.3D9E366EE991F649.quest_desc: ["The &bWither Eye&r has witnessed destruction. Defeat the &eWither&r and it &aalmost always drops one&r - sometimes two!"]
 	quest.3DFE6CC659B005C6.quest_desc: ["The &bBloom Basket&r is a decorative block which you can &afill with certain flowers&r, such as &bPansies&r, or &bTwinflowers&r!"]
 	quest.3E3157BF119F4F59.quest_desc: [
 		"The &bCompacting Drawer&r is super useful, as it &ataps into the fabric of reality itself&r to offer you &aa single item in multiple forms&r."
@@ -2067,6 +2198,8 @@
 		""
 		"If you should be so heartless as to kill one, they do &adrop &bSpider Silk&r, but as &dyou can find this resource through &bCocoons&r found throughout the world, there's little reason to hurt these sweet little beans."
 		""
+		"&aFound:&r Jungles, forests and lush biomes."
+		""
 		"&aTame:&r Feed it a &bDragonfly Wing&r."
 		""
 		"&aBreed:&r &bDragonfly Wings&r."
@@ -2086,6 +2219,8 @@
 	quest.3F5F93D7191952F9.quest_subtitle: "Taste the rainbow"
 	quest.3F5F93D7191952F9.title: "Obtain the Rainbow"
 	quest.3FA9AFFBB60DBC50.quest_desc: [
+		"&aFound:&r Frozen Peaks, Ice Spikes and Snowy Slopes."
+		""
 		"&aTame:&r Offer it &bBlue Ice&r. Each one has a 25% chance to work."
 		""
 		"&aBreed:&r &bRaw Fish&r, &bGolden Carrots&r or &bGolden Apples&r."
@@ -2095,6 +2230,9 @@
 	quest.3FAE926346F1E576.quest_desc: ["50 deaths, and you're just getting started! Congrats...I guess? Anyway, here &6take this Totem&r, it seems like you need it."]
 	quest.3FAE926346F1E576.quest_subtitle: "YOU DIED"
 	quest.3FAE926346F1E576.title: "Die 50 Times"
+	quest.3FC4C1CF960658BB.quest_desc: ["&6Strip a wild &bCinnamon Log&r in a &cJungle&r or &cSavanna&r for &bCinnamon Sticks&r - don't worry, the bark grows back in a few minutes. &6Cut the sticks on a &bCutting Board&r for &bGround Cinnamon&r."]
+	quest.3FC4C1CF960658BB.quest_subtitle: "a little spicy"
+	quest.3FC4C1CF960658BB.title: "Obtaining Cinnamon"
 	quest.4014D768E23552B0.quest_desc: [
 		"The Moon Dust Brush makes your broom go &asignificantly faster&r, especially during a &dFull Moon&r."
 		""
@@ -2214,6 +2352,8 @@
 	quest.435BD760D0F2E010.quest_subtitle: "So happy together"
 	quest.435BD760D0F2E010.title: "Obtain a Mushroom Colony"
 	quest.4388413B656A4336.title: "A Well-Equipped Chef"
+	quest.4398F2693072BEE0.quest_desc: ["To lay a haunted &eScarecrow&r to rest, &6shear it&r, then &6restuff it with a &bHay Bale&6 during the day&r."]
+	quest.4398F2693072BEE0.title: "Laid to Rest"
 	quest.439A33514ABCCEFA.quest_desc: ["The &bEpitaph&r is an item that the cautious witch should never be without! Upon death, it &aplaces a &bFleeting Memorial&r in your death location, allowing you to &bteleport directly back to your place of death&r from the nearest &bWaystone&r."]
 	quest.439BC18CF8CE9960.quest_desc: ["These teas may be unflavored, but they're certainly not flavorless! Although &bCeylon Black Tea&r, &bOolong Tea&r, and &bSencha Green Tea&r do not provide ingame effects, they do function as &adecoration blocks&r!"]
 	quest.439BC18CF8CE9960.title: "Plain Teas"
@@ -2247,6 +2387,8 @@
 		"Make sure you are &aon your best bee-haviour."
 	]
 	quest.4588533548E43907.quest_desc: [
+		"&aFound:&r Swamps and Mangrove Swamps, near water."
+		""
 		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best food for this is &bGolden Apples&r, then &bSlime Balls&r."
 		""
 		"&aBreed:&r &bSlime Balls&r, &bGolden Carrots&r or &bGolden Apples&r."
@@ -2256,6 +2398,15 @@
 	quest.45964A10A11F9924.title: "Basic Spawn Eggs"
 	quest.45ED6F2E8BA02BE1.quest_desc: ["The &bEnder Watcher&r transmits a Redstone signal when &aa player is looking at it&r. The signal intensity is determined by how far the player is."]
 	quest.45ED6F2E8BA02BE1.title: "Obtain an Ender Watcher"
+	quest.45FAB5C67F4D1847.quest_desc: [
+		"Wine starts the old-fashioned way: with your feet!"
+		""
+		"Toss &b4 Grapes&r into a &bStomping Basin&r and &6jump in&r to squish them into &b500 mB of Grape Juice&r. Place four basins in a 2x2 and they'll join into one big basin with room for more grapes."
+		""
+		"When you're done, &6scoop the juice out&r with a &bGlass Bottle&r or a &bJug&r."
+	]
+	quest.45FAB5C67F4D1847.quest_subtitle: "shoes optional. actually, shoes off"
+	quest.45FAB5C67F4D1847.title: "Grape Expectations"
 	quest.45FE520AC009290F.quest_desc: [
 		"The Red &cSempiternal Sanctum&r grants a chance at the &bEssence of Raging&r."
 		""
@@ -2281,6 +2432,8 @@
 	]
 	quest.4655801A35B3BAB2.title: "Happy Witch: Garden [Part 1]"
 	quest.4679A8470D12A21D.quest_desc: [
+		"&aFound:&r Oceans, ridden by Drowned."
+		""
 		"&aTame:&r Feed it a &bPufferfish&r or &bBucket of Pufferfish&r. Each one has a 33% chance to work."
 		""
 		"&aBreed:&r Can't be bred."
@@ -2297,11 +2450,19 @@
 	]
 	quest.470A6825C49EEFAF.title: "Defeat the Knight Phantoms"
 	quest.47639E492B01312E.quest_desc: ["You discovered an &cEnd City&r! These structures, once occupied by the &aEnder Elite&r, are now home to vicious &eShulkers&r, who want nothing more than to &aensure you never touch solid ground again&r."]
+	quest.477AFB2C4B39AE1E.quest_desc: ["Toss a &bBone&r into a &bMixing Cauldron&r of &bLava&r with a &aheat source underneath&r to char it. Grind it in a &bPestle and Mortar&r for &bCharred Bone Dust&r, which you'll want for runes."]
+	quest.477AFB2C4B39AE1E.title: "Charred to the Bone"
 	quest.47A3914CBE99E42D.quest_desc: [
 		"This chapter will help you &atrack your progress through the modpack&r. As you complete &bchapters of the Quest Book&r, you'll be awarded &bKeepsakes&r, all of which contribute to one &afinal rite&r: &dthe Rite of the Wyldkeeper&r."
 		""
 		"Although &lCottage Witch&r is primarily a sandbox, this is your overarching goal as you complete the tasks that bring you the most joy. It can be ignored if you wish, but &agrants some special rewards&r."
 	]
+	quest.47D3C476999959D4.quest_desc: [
+		"&bEggnog&r, &bMulled Cider&r and &bMulled Wine&r give you &aWarmth&r, which keeps the cold away and lets you &awalk on Powder Snow&r."
+		""
+		"Standing near a lit &bCampfire&r, &bStove&r or &bFurnace&r warms you up and slowly heals you, too."
+	]
+	quest.47D3C476999959D4.title: "Hearthside"
 	quest.486FE1761F7E41E3.quest_desc: [
 		"You did it! You've finally obtained the holy grail of foods: &bcheese&r. There are a number of incredible dishes which can be made with &ole fromage&r (pardon my French), but why not go straight to the source and make some &bFondue&r? You'll need a &bWhole Cheese Wheel&r for that, but for many recipes, you need just &aa single slice&r!"
 		""
@@ -2319,6 +2480,8 @@
 	quest.48D0F767CFD4070B.quest_subtitle: "you're the staff manager now"
 	quest.48D0F767CFD4070B.title: "A Trusty Staff"
 	quest.48F0A2CB43768AFA.quest_desc: [
+		"&aFound:&r Jungles."
+		""
 		"&aTame:&r Feed it a &bGaleberries Cookie&r."
 		""
 		"&aBreed:&r Can't be bred."
@@ -2378,6 +2541,17 @@
 	quest.49EA7F3135E2CC74.quest_subtitle: "the color of peace"
 	quest.49EA7F3135E2CC74.title: "Sempiternal Sanctum: Blue"
 	quest.49EE2D61A0D4D01C.title: "The Crock Pot"
+	quest.4A2C47014655841B.quest_desc: [
+		"Your &bMailbox&r only &areceives&r mail. To send something out into the world, you'll need a &bMail Drop Box&r!"
+		""
+		"First, get your mail ready: &6seal a &bLetter&r in an &bEnvelope&r, write a &bPostcard&r, or &6right-click &bWrapping Paper&r to pack up to 4 stacks of items into a &bParcel&r."
+		""
+		"Then &6right-click the &bMail Drop Box&r, pop your mail in, type the &erecipient's name&r and hit &6Send&r. The farther away they are, the longer the mail takes to arrive. The &bEnder&r versions of &bParcels&r and &bPostcards&r get there &ainstantly&r!"
+		""
+		"&dThe recipient needs a claimed Mailbox, or there's nowhere for the mail to go.&r"
+	]
+	quest.4A2C47014655841B.quest_subtitle: "stamps not included"
+	quest.4A2C47014655841B.title: "Snail Mail"
 	quest.4A605045E159E5BD.quest_desc: ["Use your &bSpyglass&r to research 50 &bPlants&r!"]
 	quest.4A8A373C89D91E51.title: "Scavenger Hunt: Sweet Berries"
 	quest.4ABFB1778565B4B7.quest_desc: [
@@ -2395,11 +2569,16 @@
 	quest.4B09C2508E25AD2B.quest_desc: [
 		"This modpack comes with &aa lot of resourcepacks&r for you to use! However, we offer some profile options for you to easily pick what suits you best."
 		""
-		"Access the Profiles by clicking the hamburger menu:"
+		"&6Pick a profile before you settle in!&r The starting setup doesn't always load everything right, and a profile puts every pack in the right order for you."
 		""
-		"{image:quest_enhance:textures/ftb/clipboard_1788216858374.png width:345 height:204 align:center fit:false}"
+		"&bRecommended&r: everything on, including Fresh Animations' fancy spiders."
+		"&bRecommended, Vanilla Spiders&r: the same, but spiders keep their plain vanilla look. For the arachnophobes."
+		"&bRecommended, Alternative Font&r: vanilla spiders plus a different font, in case the default one is hard to read."
+		"&bPotato PC&r: the lightweight option. No Fresh Animations, 3D plants or heavy retextures. Try this first if your game is chugging."
 		""
-		"and then choose the profile you prefer:"
+		"Close the screen and the packs apply. You can also make your own with &aNew&r."
+		""
+		"Access the Profiles by clicking the hamburger menu, and then choose the profile you prefer:"
 		""
 		"{image:quest_enhance:textures/ftb/clipboard_1788217044359.png width:345 height:272 align:center fit:true click_action:none:}"
 	]
@@ -2424,6 +2603,12 @@
 		""
 		"{image:fabled_wylds:textures/questimages/backpackupgrade.png width:100 height:50 align:1 fit:true}"
 	]
+	quest.4B8CDE5402C84F72.quest_desc: [
+		"A &bSpellbook&r is where your spells live. The recipe needs an &bOwl Feather&r, and &eOwls&r drop those on their own every so often, no harm required."
+		""
+		"&6Place the book on an &bAltar&6 and right click it with a scroll&r to learn the spell. Spells stick to &ayou&r, not the book!"
+	]
+	quest.4B8CDE5402C84F72.title: "Bind a Spellbook"
 	quest.4BB2ED765707EA69.quest_desc: [
 		"The &eFoliaath&r is an herbaceous yet carnivorous monster which lays in wait for its prey, only showing its toothy maw once a victim draws close enough."
 		""
@@ -2448,6 +2633,8 @@
 		"Each animal &atakes up a block of slots based on its health and shape&r, and those slots need to be empty. A &eCow&r fits almost anywhere, but a healthy &eGiraffe&r is so tall that you'll need at least a &bGold Backpack&r!"
 		""
 		"The &bAdvanced Mob Catcher Upgrade&r can hold bigger creatures, and &ahostile mobs&r too. Why you'd want a &eCreeper&r in there is between you and your backpack."
+		""
+		"Some mounts are just too big for the basic upgrade. A &eSky Whale&r, &eMossback Treant&r, &eWarhorn Rhino&r or &eDragon Turtle&r needs the &bAdvanced Mob Catcher Upgrade&r and a roomy backpack - &bCopper&r or bigger, and the beefiest ones won't settle for less than &bDiamond&r. Or just leave them parked and call them over with a &bMount Whistle&r!"
 		""
 		"&dYou can't catch someone else's pet, or anything with a rider.&r"
 	]
@@ -2519,6 +2706,8 @@
 		"- &bRoyal Jelly&r - either bottle or bucket - will fully heal the &eBee&r, age up a Baby one, and gives a 100% chance of &bProtection of the Hive&r."
 	]
 	quest.4DEE27DAF79C58ED.title: "Catch Oasis Fish"
+	quest.4DF621DD951E0AD1.quest_desc: ["Runes power your spells. &6Place a blank &bRune&6 on an &bAltar&6, pick a rune with the arrows, and chisel it three times&r. Each stage uses up one of the listed ingredients."]
+	quest.4DF621DD951E0AD1.title: "Carve Your First Rune"
 	quest.4DFEEDE1DAACD8B7.quest_desc: [
 		"You have met the regal &eQueen Bee&r! What an honor. As it turns out, the &eQueen&r loves &ato trade&r! You can try trading random items with her, and see what you may get in return! Items can be &6dropped in front of her&r or you can &6right click her while holding them&r."
 		""
@@ -2587,13 +2776,18 @@
 	]
 	quest.4FEE0688A44D8421.quest_subtitle: "He even carved the Roast Beast!"
 	quest.4FEE0688A44D8421.title: "Carve the Stuffed Hoglin"
-	quest.504E46F5A1DCF256.title: "quest anchor"
 	quest.505C0E55270CBFBC.quest_desc: [
 		"Looking for something to spend some time on? Why not &aa Scavenger Hunt?&r. Obtain these items for the ability to claim an incredible prize!"
 		""
 		"&6Click the checkbox in this quest to begin.&r. This can be done at any time."
 	]
 	quest.505C0E55270CBFBC.quest_subtitle: "Time to scavenge!"
+	quest.50656F1113434EEB.quest_desc: [
+		"Break &bOak Leaves&r without Shears and you'll sometimes find an &bApple Sapling&r. &eWandering Traders&r sell them too."
+		""
+		"Only &anaturally grown&r leaves set fruit, and about one apple in 250 grows as a &bGolden Apple&r!"
+	]
+	quest.50656F1113434EEB.title: "Windfall"
 	quest.507ACD6D650DECA2.quest_desc: ["&bHoglin Hide&r can be used in cooking recipes, or cleaned on a &bCutting Board&r to create &bLeather&r."]
 	quest.507ACD6D650DECA2.quest_subtitle: "Hoglin, hide!"
 	quest.5085CFDE1E14144D.quest_desc: [
@@ -2603,6 +2797,8 @@
 		""
 		"Who knows what manner of treasures it would drop upon death? Not to mention, you'll get a pretty penny from me, as well. All that creaking it does has really been disturbing my meditation."
 	]
+	quest.509F0B70A54134DC.quest_desc: ["&lRoots&r adds a whole set of mob heads, but they only drop when a &eCharged Creeper&r gets the kill. &eEvokers&r and &eVindicators&r drop a &bPillager Head&r, and an &bEnderman Head&r animates with redstone!"]
+	quest.509F0B70A54134DC.title: "Head Collector"
 	quest.50C0D0CE7E13EE91.title: "Cat Ears"
 	quest.50DA655C90509B80.quest_desc: ["Ah, a familiar sight, yet somehow new! A &cWitch's Hut&r, home to one of your kin and their cat. Perhaps it would be nice to &astop in and say hello&r?"]
 	quest.50DA655C90509B80.title: "Find a Better Witch Hut"
@@ -2700,6 +2896,8 @@
 	]
 	quest.52D7D562012B3B7C.quest_desc: ["To make &bCakes&r, you'll first need to &ainvent the universe&r. Wait, no, that's pies. With cakes you just need &bCake Dough&r."]
 	quest.5327880F57DE21F8.quest_desc: [
+		"&aFound:&r Old-growth taigas and birch forests, Dark Forests and Cherry Groves."
+		""
 		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best food for this is &bGolden Apples&r, then &bGlow Berries&r."
 		""
 		"&aBreed:&r &bGlow Berries&r, &bGolden Carrots&r or &bGolden Apples&r."
@@ -2782,7 +2980,7 @@
 		""
 		"Unlike in vanilla, however, this &bEnchanting Table&r has a chance to &aapply Curses&r to your gear in addition to beneficial enchantments. In order to navigate this new challenge, it's encouraged to check out options such as &6disenchantment&r."
 		""
-		"&bDisenchantment&r can be pursued either through &lCognition's&r &bPrecision Dispeller&r, or &lTombstone's&r &bBook of Disenchantment&r."
+		"&bDisenchantment&r can be pursued through the &bDis-Enchanting Table&r or &lTombstone's&r &bBook of Disenchantment&r."
 	]
 	quest.54F9B41F96399DE6.title: "Challenging Enchanting"
 	quest.552C489AABEC3B81.quest_desc: [
@@ -2840,6 +3038,8 @@
 	quest.57742DD8F99DBAF1.quest_subtitle: "I bet you're a really fun Gus"
 	quest.57742DD8F99DBAF1.title: "Obtain a Nether Fungus Colony"
 	quest.578EECE5427ACA20.quest_desc: [
+		"&aFound:&r Soul Sand Valleys and Basalt Deltas."
+		""
 		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best food for this is &bGolden Apples&r, then &bMagma Cream&r."
 		""
 		"&aBreed:&r &bMagma Cream&r, &bGolden Carrots&r or &bGolden Apples&r."
@@ -2898,7 +3098,11 @@
 	]
 	quest.593B80E42F663D6A.quest_subtitle: "These boots were made for witchin'"
 	quest.59B0992CDA1B5797.quest_desc: ["A &bRogue Eye&r can be found in a &dJungle Temple&r, and is rumored to have given our ancestors Redstone."]
+	quest.59EF6646BD7793EF.quest_desc: ["A &bFurnace Amplifier&r clips onto a &bFurnace&r, &bSmoker&r or &bBlast Furnace&r and &aspends grove power to cook faster&r. Any of your groves can pay for it."]
+	quest.59EF6646BD7793EF.title: "Hurry Up, Oven"
 	quest.59FD460B68190A8A.quest_desc: [
+		"&aFound:&r Snowy Taigas, Frozen Peaks and Ice Spikes."
+		""
 		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best food for this is &bGolden Apples&r, then &bCooked Meat&r."
 		""
 		"&aBreed:&r &bRaw Meat&r, &bGolden Carrots&r or &bGolden Apples&r."
@@ -2986,6 +3190,8 @@
 	]
 	quest.5C5768D4346FD3FE.title: "Multiplayer Bartering"
 	quest.5CC06EBF8D36316A.quest_desc: ["Use your &bSpyglass&r to research 100 &bPlants&r! You madman!"]
+	quest.5CDEB879C7647C83.quest_desc: ["&bJasmine&r grows wild in &cForests&r. &6Harvest it with Shears&r and dry it on a rack. It goes into &bDream Dust&r and a few runes."]
+	quest.5CDEB879C7647C83.title: "Jasmine in the Woods"
 	quest.5D02706F32B44B08.title: "The Simmer Pot"
 	quest.5D1EFA0ECBE9891C.quest_desc: [
 		"The &bEye of Ender&r was once used to find the &cStrongholds&r of old. However, these no longer function the way they once did."
@@ -3041,6 +3247,8 @@
 		"In &dMultiplayer&r, your pets will respawn at the &aclosest Lantern&r, so be careful in other people's areas."
 	]
 	quest.5DF252360B695198.quest_desc: [
+		"&aFound:&r Savannas."
+		""
 		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best foods for this are &bGolden Apples&r and &bHay Bales&r."
 		""
 		"&aBreed:&r &bGolden Carrots&r or &bGolden Apples&r."
@@ -3056,6 +3264,14 @@
 	]
 	quest.5E3D0655F0A08890.quest_subtitle: "I wonder if you could play ball with it."
 	quest.5E3D0655F0A08890.title: "Obtain a Basket"
+	quest.5E875D52A9A1553C.quest_desc: [
+		"Step right up to &zCrazy Joe's Postcard Rack&r! Pick a picture, any picture!"
+		""
+		"&l4 Postcards&r in the style of your choice for only &b4 Spurs&r. Send one to a friend! Send one to a neighbor! Send one to Joe!"
+		""
+		"&8joe would really like a postcard&r"
+	]
+	quest.5E875D52A9A1553C.title: "4 Postcards"
 	quest.5F03012DC9E38D8D.quest_desc: ["Although they may not all be hostile, it would still be pretty cool if you killed one of every type of &eCreeper&r. It's like a world tour, but with murder!"]
 	quest.5F03012DC9E38D8D.quest_subtitle: "Kill one of each Creeper type"
 	quest.5F03012DC9E38D8D.title: "Creeper Collector"
@@ -3063,7 +3279,7 @@
 	quest.5F285F1622FB6635.quest_desc: [
 		"For an elegant and low-impact storage option, you need more than just magic. Introducing &aMagitech&r, an unholy collaboration between computers and the arcane! This system is &acompatible with most storage options&r, but we &dcaution you against&r combining the power of &lSophisticated Storage&r with &lRefined Storage&r as it &dcan cause lag&r."
 		""
-		"To begin, familiarize yourself with the basic crafting ingredients of &lRefined Storage&r: &bRunic Binding&r, &bSmokey Quartz&r, and &bIlluminite&r. You will also be crafting a lot of &bRaw Runes&r - &6heat them in a furnace&r to fuse their Magitech."
+		"To begin, familiarize yourself with the basic crafting ingredients of &lRefined Storage&r: &bIlluminite&r and &bRunic Processors&r. Processors power most Magitech blocks, and are made from &bString&r, an &bAmethyst Shard&r, &bRedstone&r, and iron, gold or a diamond depending on their tier."
 		""
 		"Best of all, a Magitech system &arequires no power at all&r. Just connect your blocks and go!"
 	]
@@ -3112,6 +3328,12 @@
 		""
 		"You can use it to grow &bNether Crops&r more quickly!"
 	]
+	quest.604AD89D9531761B.quest_desc: [
+		"Cast &bGebo&r under the open sky to draw a &aCircle of Gifts&r, then &6toss your ingredients into it&r. &6Look at the circle&r to see what it still needs."
+		""
+		"&dSome transmutations only work by day, and some only by night!&r"
+	]
+	quest.604AD89D9531761B.title: "Circle of Gifts"
 	quest.605D30BFA0C1C6A7.quest_desc: ["The &bEvil Eye&r is a symbol of protection, staring down the foes of its owner. It can be purchase from a &dMaster Cleric&r."]
 	quest.60E911F7FF96F190.quest_desc: ["This &bItem Display&r will allow you to, well, display any &bitems&r, &das long as they don't have a &aBlock form&r. For example, you can display a &bCupcake&r or a &bPickaxe&r, but not a &bCake&r or a &bDiamond Block&r."]
 	quest.61101043D3A5BB43.quest_desc: [
@@ -3125,6 +3347,12 @@
 	]
 	quest.61101043D3A5BB43.quest_subtitle: "a \"sewist,\" not a \"sewer\""
 	quest.61101043D3A5BB43.title: "Learning to Sew"
+	quest.6120D82185A7D8E9.quest_desc: [
+		"Build a &bPerch&r and idle &eCrows&r and &eOwls&r will &aroost on it on their own&r, two to a perch."
+		""
+		"Birds moult a feather every 15 to 30 minutes, so a busy perch is a handy feather supply!"
+	]
+	quest.6120D82185A7D8E9.title: "A Place to Roost"
 	quest.612B4F05F1E3636D.quest_desc: [
 		"Once you have pigments on your &bPalette&r, you can &6mix them together&r on the &aright side of your Palette&r."
 		""
@@ -3149,11 +3377,19 @@
 		"You'll need to first make sure you have exactly &dfour blocks of space&r for the &bHammock&r. Place the &bRope and Nail&r on two blocks, four blocks apart. Then you can &6right click the &bHammock Cloth&r into place."
 	]
 	quest.6138C299ED7CE80C.title: "Daytime Relaxation"
+	quest.61718919E678F45B.quest_desc: [
+		"A &bMandrake Effigy&r becomes a little helper once you &6cast &bIngwaz&6 on it&r. Link it to storage and a station like a cauldron, mortar or courier depot, and it'll run it for you."
+		""
+		"&dThe Ingwaz scroll turns up in &cJungle Temples&d.&r"
+	]
+	quest.61718919E678F45B.title: "Clay Helper"
 	quest.617540753B3AA2DD.quest_desc: ["Look to the &cSubterranean&r to find these fish..."]
 	quest.617540753B3AA2DD.title: "Catch Cave Fish"
 	quest.61FE7F469313BD70.title: "Center Point"
 	quest.621ACA8319D6CB93.quest_desc: ["The &bDrying Rack&r allows you to &6hang your herbs to dry&r. It also makes a lovely decoration."]
 	quest.62220C57C15A7290.quest_desc: [
+		"&aFound:&r Jungles."
+		""
 		"&aTame:&r Feed it &bRaw Cod&r or &bRaw Salmon&r. Each one has a 33% chance to work."
 		""
 		"&aBreed:&r &bRaw Cod&r or &bRaw Salmon&r."
@@ -3164,6 +3400,8 @@
 	quest.6246E8289C638CCE.quest_subtitle: "Indiana Jones' dream"
 	quest.6246E8289C638CCE.title: "Remnants of the Past"
 	quest.628D5F4ACDE2C665.title: "Scavenger Hunt: Feather"
+	quest.6299EAA74842E183.quest_desc: ["For the low, low price of only 1 &bCog&r, you can add &ban additional Charm Slot&r to your &acurios screen&r!"]
+	quest.6299EAA74842E183.title: "New Charm Slot"
 	quest.62A0D663EF2B58C1.quest_desc: [
 		"The &bPeacock Feather Fan&r is an item which sends out a mighty gust of wind when &6right clicked&r."
 		""
@@ -3232,6 +3470,8 @@
 		"Additionally, new &bHoney Compasses&r pointing towards &cSempiternal Sanctums&r will begin showing up in &cBumblezone Loot&r."
 	]
 	quest.6376415230F33A13.quest_desc: [
+		"&aFound:&r Mountains."
+		""
 		"&aTame:&r Feed it &bBones&r."
 		""
 		"&aBreed:&r Any meat, with both parents tamed."
@@ -3324,6 +3564,8 @@
 	]
 	quest.6630D27FC9E3F285.title: "Ship Your Crops"
 	quest.668B8F0172A30797.quest_desc: [
+		"&aFound:&r Snowy Plains, Ice Spikes and Frozen Rivers."
+		""
 		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best food for this is &bRotten Flesh&r."
 		""
 		"&aBreed:&r &bRaw Meat&r, &bRaw Fish&r, &bRotten Flesh&r, &bGolden Carrots&r or &bGolden Apples&r."
@@ -3347,6 +3589,8 @@
 	quest.6819C7C95702C406.quest_desc: [
 		"The &bRiver Dragonfly&r is unfortunately not an actual dragon, but rather a flittering insect with multifaceted eyes - capable of calculating information at record speed, but also dumb as hell. Still, it could make for a fine pet!"
 		""
+		"&aFound:&r Rivers, swamps and lush biomes."
+		""
 		"&aTame:&r Feed it &bSpider Eyes&r. 10% chance each, and the eye is used up every try."
 		""
 		"&aBreed:&r Can't be bred."
@@ -3355,18 +3599,17 @@
 	]
 	quest.68360A5DB4102013.quest_desc: ["The &bWhiff of Magic&r is a very key item, as it is the pathway that leads to &bAttuned Stones&r."]
 	quest.68360A5DB4102013.quest_subtitle: "a wheEEf of magic"
-	quest.684AF61973DB643F.quest_desc: ["&bSalt&r is an important ingredient in &bCheesemaking&r. It can be found in &cMeadow biomes&r, embedded in &bLimestone&r, as well as in &aOases&r and &aunderground&r."]
+	quest.684AF61973DB643F.quest_desc: [
+		"&bSalt&r is an important ingredient in &bCheesemaking and Pickling&r, and there are a few ways to get it."
+		""
+		"The easiest is to &6boil some water&r: a &bWater Bucket&r in a &bCooking Pot&r makes &b8 Salt&r, and a Water Bottle makes 2."
+		""
+		"You can also dig for it. Look for &bAlpine Salt Ore&r in the &bLimestone&r of &aMeadow&r biomes, or for &bSalt Caves&r deep underground (between Y -40 and 30) beneath &adeserts&r, &abadlands&r, &asavannas&r and &abeaches&r."
+		""
+		"&bRitual Salt&r, ground from &bSaltsprout&r, works too."
+	]
 	quest.684AF61973DB643F.quest_subtitle: "getting salty"
 	quest.684AF61973DB643F.title: "Obtain Salt"
-	quest.6863A909FC7B35EB.quest_desc: [
-		"Now you've got your storage, you just need a way to access it! Build yourself a &bRunic Console&r to be able to add and remove items from your &bRepository&r. Make sure it is connected to the storage. Remember: &aeverything must be touching&r another part of your system, or be linked to it with &bCable&r."
-		""
-		"If you'd like to be able to craft within your &bConsole&r, you can &6craft it together&r with a &bDivine Runic Processor&r and a &bCrafting Table&r."
-		""
-		"That's it - that's literally &aall you need to know&r for a basic setup. Everything else is a bonus! If you'd like to &alearn more&r or &aconnect up to your existing storage&r, check out the optional quests!"
-	]
-	quest.6863A909FC7B35EB.quest_subtitle: "portal to the storage dimension"
-	quest.6863A909FC7B35EB.title: "Runic Console"
 	quest.687B89A2582CA029.quest_desc: [
 		"Remember those powerful &bArmors&r I mentioned? The &bWitch's Robe&r and other magical garments are sewn at the &bClothcrafting Station&r too."
 		""
@@ -3406,6 +3649,8 @@
 	]
 	quest.69E3182321452B88.title: "Choose Your Paintings"
 	quest.6A48EF34D163C78E.quest_desc: [
+		"&aFound:&r Forests, jungles, taigas, plains, Snowy Plains and Mushroom Fields."
+		""
 		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best food for this is &bGolden Apples&r, then &bDiamond Carrots&r and &bGolden Carrots&r."
 		""
 		"&aBreed:&r &bDiamond Carrots&r, &bGolden Carrots&r or &bGolden Apples&r."
@@ -3474,6 +3719,8 @@
 	quest.6BBCB6AE4F431230.quest_desc: [
 		"&eSporelings&r are cute little mushroom folk who primarily &alive in &cSwamps&r, and can be fed &bBone Meal&r!"
 		""
+		"&aFound:&r Mushroom Fields, swamps and Lush Caves."
+		""
 		"&aTame:&r Feed it &bBone Meal&r. Only the red and brown Overworld ones can be tamed."
 		""
 		"&aBreed:&r Can't be bred."
@@ -3514,7 +3761,7 @@
 	quest.6C519AFAC9A8866F.quest_desc: [
 		"Although the most basic &bCauldron&r had for years languished in obscurity, recent discoveries have made it an incredibly handy tool for the enterprising witch: &apotion combining&r."
 		""
-		"Now, certainly, we have all been told by our clever parents not to mix multiple potions together, but did you know that the cast iron &atemporarily nullifies any dangerous magical effects&r due to it's anti-fey properties? It's true!"
+		"Now, certainly, we have all been told by our clever parents not to mix multiple potions together, but did you know that the cast iron &atemporarily nullifies any dangerous magical effects&r due to its anti-fey properties? It's true!"
 		""
 		"So you can now &6place up to 4 potions&r in a &bCauldron&r and then &6right click with empty bottles&r to retrieve the mixed result! Note that this dilutes the potions somewhat. And be careful, as certain combinations may still cause unpleasant results..."
 	]
@@ -3530,6 +3777,8 @@
 	quest.6C85D9719B121F4B.quest_desc: [
 		"Despite the name, &eLadybugs&r can be any gender. They are harmless and loving little beetles (unless you're an aphid)."
 		""
+		"&aFound:&r Forests, lush and flowery biomes."
+		""
 		"&aTame:&r Feed it any &bMushroom&r."
 		""
 		"&aBreed:&r Any &bMushroom&r."
@@ -3537,6 +3786,10 @@
 		"&aSpecial:&r Gives Regeneration to nearby hurt tamed animals."
 	]
 	quest.6CB6BC4FBF983C92.quest_desc: [
+		"The &eSlabfish&r is a delightfully angular terrestrial fish who can be found in &cSwamps&r! Should you encounter one, I recommend you befriend it immediately."
+		""
+		"&aFound:&r Swamps."
+		""
 		"&aTame:&r Feed it &bTropical Fish&r."
 		""
 		"&aBreed:&r Any raw fish except Tropical Fish."
@@ -3548,6 +3801,8 @@
 	quest.6CD94FF2310068FE.quest_desc: ["The &bDragon Scale&r is an incredibly valuable item which is obtained after defeating the Ender Dragon &6a second time&r. It can be used to &aduplicate Elytra&r."]
 	quest.6CD94FF2310068FE.quest_subtitle: "the scale of the universe"
 	quest.6CE6482DA888803E.quest_desc: [
+		"&aFound:&r Windswept Hills and savanna plateaus."
+		""
 		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best food for this is &bGolden Apples&r, then &bHay Bales&r."
 		""
 		"&aBreed:&r &bHay Bales&r, &bGolden Carrots&r or &bGolden Apples&r."
@@ -3562,16 +3817,22 @@
 	]
 	quest.6DBD018A4FB32DD8.quest_subtitle: "Make it rain"
 	quest.6DE980DA51F5BA55.quest_desc: [
+		"&eFoxhounds&r are mercurial creatures found in the &cNether&r. They are hostile until tamed, so wear good armor when trying to win one over!"
+		""
+		"&aFound:&r The Nether: Nether Wastes and Basalt Deltas, sometimes Soul Sand Valleys."
+		""
 		"&aTame:&r Feed it &bCoal&r while you have &6Fire Resistance&r. Without it the coal does nothing (and is still used up)."
 		""
 		"&aBreed:&r Any meat."
 		""
-		"&aSpecial:&r Hostile until tamed. Sleeps on furnaces to make them smelt faster."
+		"&aSpecial:&r Sleeps on furnaces to make them smelt faster."
 	]
 	quest.6E1B07BEB8F423BC.quest_desc: ["Every witch should be familiar with &aBrewing&r! The creation of &bPotions&r is a key aspect in magical livelihood, as it can significantly improve how one interacts with the world around them!"]
 	quest.6E1B07BEB8F423BC.quest_subtitle: "bubble bubble"
 	quest.6E1B07BEB8F423BC.title: "Beginner Brewing"
 	quest.6E1C43D3C0967F55.quest_desc: [
+		"&aFound:&r Snowy mountains."
+		""
 		"&aTame:&r Feed a &ebaby&r Yeti &bMelon Slices&r, and it's tamed when it grows up. Melon only calms adults down."
 		""
 		"&aBreed:&r &bSweet Berries&r."
@@ -3590,6 +3851,8 @@
 		""
 		"Well, don't just stand there looking at me. &6Get cooking&r!"
 	]
+	quest.6E5DF222C3C745D1.quest_desc: ["If a &eScarecrow&r gets struck by lightning, it becomes &dhaunted&r. Some scarecrows out in corn mazes already are..."]
+	quest.6E5DF222C3C745D1.title: "Lightning Never Strikes Twice"
 	quest.6E5FC4F24E0EDAFE.quest_desc: [
 		"The &cCastle Tower&r floats high above the ground, and it, well, towers. It looms. And legend has it that there are &auntold treasures&r kept within its coffers."
 		""
@@ -3653,6 +3916,8 @@
 	quest.6EFFB8ED37DC8A47.quest_subtitle: "(psst, it's variety)"
 	quest.6EFFB8ED37DC8A47.title: "The Spice of Life"
 	quest.6F1F88D01FC87B0F.quest_desc: [
+		"&aFound:&r Taigas and Groves, at night."
+		""
 		"&aTame:&r Offer it &bBones&r. Each one has a 25% chance to work."
 		""
 		"&aBreed:&r &bRaw Meat&r, &bGolden Carrots&r or &bGolden Apples&r."
@@ -3660,12 +3925,22 @@
 		"&aSpecial:&r Guards its owner. Abilities: Howl, Pounce, Night Vision, Hunter's Moon."
 	]
 	quest.6F2E3B02F48B8E54.quest_desc: [
+		"&aFound:&r Cold and frozen oceans."
+		""
 		"&aTame:&r Offer it &bRaw Cod&r. Each one has a 25% chance to work."
 		""
 		"&aBreed:&r &bRaw Fish&r, &bGolden Carrots&r or &bGolden Apples&r."
 		""
 		"&aSpecial:&r Swims underwater. Abilities: Tusk Lance, Tide's Gift, Sonar Clicks, Frost Spout."
 	]
+	quest.6FC00231F22FCC16.quest_desc: [
+		"&zCrazy Joe's Paper Emporium&r now does &bEnvelopes&r!"
+		""
+		"&l8 whole Envelopes&r for only &b3 Spurs&r! Folded by hand! By Joe's hand! At night!"
+		""
+		"&8it's just paper folded twice. that's the secret. please don't tell anyone&r"
+	]
+	quest.6FC00231F22FCC16.title: "8 Envelopes"
 	quest.6FEC0D8FFB893FF5.title: "Saddles"
 	quest.702D55B888354F5C.quest_desc: [
 		"The beasts of the wylds are untamed and oftentimes unpredictable...unless you know a thing or two about them. For one thing, they don't trust witches without good reason. If you see one, &6sneak, don't sprint&r, and you'll probably want to lure them in with some &btasty treats&r. Then, &6hop astride&r and hold tight - the same way you'd tame a horse. This doesn't work for all of them, mind..."
@@ -3692,6 +3967,8 @@
 		"{image:fabled_wylds:textures/questimages/villagers.png width:200 height:200 align:1}"
 	]
 	quest.70C4F17973F6492E.title: "The Basis of an Economy"
+	quest.70ED3A6D5F28525F.quest_desc: ["Grove-craft 3 &bRunestone&r and 1 &bObsidian&r into 4 &bWardstone&r, then chisel or stonecut it into bricks, tiles and chiseled blocks."]
+	quest.70ED3A6D5F28525F.title: "Wardstone Masonry"
 	quest.717B733896BBB2AA.quest_desc: [
 		"Step one on your journey to the ultimate burger is this: the humble &bHamburger&r."
 		""
@@ -3764,6 +4041,8 @@
 	quest.732D5D711B04EA36.quest_subtitle: "we can do this the hard way, or..."
 	quest.732D5D711B04EA36.title: "Obtain an Ice Crystal"
 	quest.73707759026D21C8.quest_desc: [
+		"&aFound:&r Meadows, Cherry Groves and Plains, under open sky."
+		""
 		"&aTame:&r Offer it &bGlow Ink Sacs&r. Each one has a 20% chance to work."
 		""
 		"&aBreed:&r &bRaw Fish&r, &bGlow Berries&r, &bGolden Carrots&r or &bGolden Apples&r."
@@ -3788,6 +4067,8 @@
 	quest.73EAABCF703B9DC9.quest_desc: ["You killed the Dragon twice? Well, my goodness."]
 	quest.73EAABCF703B9DC9.quest_subtitle: "Well that's just excessive"
 	quest.73FD6B2B206EF756.quest_desc: [
+		"&aFound:&r Meadows and Cherry Groves, under open sky."
+		""
 		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best foods for this are &bDiamond Carrots&r and &bGolden Apples&r, then &bGolden Carrots&r."
 		""
 		"&aBreed:&r &bDiamond Carrots&r, &bGolden Carrots&r or &bGolden Apples&r."
@@ -3806,6 +4087,8 @@
 	quest.747EC7F313519A0F.quest_subtitle: "dis still is very neat"
 	quest.747EC7F313519A0F.title: "Obtain the Distillery"
 	quest.74A5C07E1CC1BDCB.title: "Scavenger Hunt: Hay Bale"
+	quest.751E3D81C91245FF.quest_desc: ["Transmute a &bNature's Compass&r with &bGebo&r to make a &bSelenite Scrying Necklace&r. &6Right click it&r to follow a ribbon trail to a &cGeode&r within 48 blocks."]
+	quest.751E3D81C91245FF.title: "Selenite Seeker"
 	quest.7527E0A9EF5C3697.quest_desc: [
 		"The &bWarp Scroll&r is a one-time use item which can &awarp to any Waystone from anywhere in the world&r. It does not have a cooldown, but the item is consumed upon use."
 		""
@@ -3842,6 +4125,8 @@
 	quest.75AD4BD901CEA061.quest_desc: ["Can you tame one of each type of cat in the game? There are eleven. Good luck!"]
 	quest.75C0BD3B2F2402E7.quest_desc: ["This shape indicates that the quest is asking you to &ahunt enemies&r."]
 	quest.75D0E9C0B1E771E0.quest_desc: [
+		"&aFound:&r Plains, Sunflower Plains, Snowy Plains and Meadows."
+		""
 		"&aTame:&r Ride it until it stops bucking you off. Feeding it first speeds this up. The best food for this is &bGolden Apples&r, then &bGolden Carrots&r."
 		""
 		"&aBreed:&r &bGolden Carrots&r or &bGolden Apples&r."
@@ -3892,6 +4177,8 @@
 	quest.776205CC9B9B4AE5.quest_subtitle: "no calf, no milk"
 	quest.776205CC9B9B4AE5.title: "Got Milk?"
 	quest.7772726C85289C61.quest_desc: [
+		"&aFound:&r Warm oceans."
+		""
 		"&aTame:&r Offer it &bTropical Fish&r. Each one has a 25% chance to work."
 		""
 		"&aBreed:&r &bRaw Fish&r, &bGolden Carrots&r or &bGolden Apples&r."
@@ -3920,6 +4207,15 @@
 	quest.78A59A17FEDDE305.quest_desc: ["Eat a bunch of cake! It's a delicious treat and you deserve it."]
 	quest.78A818CEEFA49F95.title: "Scavenger Hunt: Chorus Fruit"
 	quest.78FB1E1156B8A23C.title: "Scavenger Hunt: Magma Cream"
+	quest.79039A943775B655.quest_desc: [
+		"&bSalt&r isn't just for cooking! &6Right-click&r a &bDirt&r or &bGrass Block&r with &bSalt&r to salt a small patch of ground around it."
+		""
+		"&bGrass&r won't spread onto salted ground, and &bBone Meal&r won't grow anything there. It's perfect for keeping &abare paths&r and &adirt floors&r tidy."
+		""
+		"Salting is permanent unless undone: To undo it, use a &bSoil Fertility Potion&r on each block, or break the block and put it back."
+	]
+	quest.79039A943775B655.quest_subtitle: "keep off the grass"
+	quest.79039A943775B655.title: "Salting the Earth"
 	quest.794CACBA42AE1AB2.quest_desc: [
 		"The &bAthame&r, conversely to the &bKnife&r, is a ritual dagger, and can be used to &acarve &bRitual Braziers&r, by &6shift right clicking on &bPlanks&r."
 		""
@@ -3933,6 +4229,8 @@
 	quest.7971647B2D4E85D3.quest_desc: [
 		"The &eRoly-Poly&r, otherwise known as a potato bug, pill bug, terrestrial isopod, and many other names, is an armadillo-like creature which loves warm, humid climates such as &cswamps&r and &clush biomes&r."
 		""
+		"&aFound:&r Forests, swamps and lush biomes."
+		""
 		"&aTame:&r Feed it any &bMushroom&r."
 		""
 		"&aBreed:&r &bDead Bushes&r, even when untamed."
@@ -3941,6 +4239,8 @@
 	]
 	quest.7971647B2D4E85D3.quest_subtitle: "potato potato"
 	quest.79774A290B27A51C.quest_desc: [
+		"&aFound:&r Rivers and swamps, near water."
+		""
 		"&aTame:&r Offer it &bLily Pads&r. Each one has a 30% chance to work."
 		""
 		"&aBreed:&r &bGlow Berries&r, &bGolden Carrots&r or &bGolden Apples&r."
@@ -3964,6 +4264,8 @@
 	quest.79E6711262027491.title: "Fragments of Hostility"
 	quest.7A035EB37D919F07.quest_desc: [
 		"The mighty &bWeevil&r is probably the dumbest bug, but it does have &avery fashionable boots&r, and, if you're a sailor in the 1600s, is also an &aimportant source of protein&r. Find them in &cForests&r."
+		""
+		"&aFound:&r Forests and lush biomes."
 		""
 		"&aTame:&r Feed it &bAcorns&r (obtained by breaking &bLeaves&r."
 		""
@@ -4027,6 +4329,15 @@
 	quest.7C3C2D24D60C6C1F.quest_desc: ["Collect one each of every flower in the game to earn rewards!"]
 	quest.7C3C2D24D60C6C1F.quest_subtitle: "Red for passion, love, blood"
 	quest.7C3C2D24D60C6C1F.title: "Flower Picking: Red"
+	quest.7C42A4CA1E5703D7.quest_desc: [
+		"Good wine gets better with age, and the &bCask&r is where the magic happens."
+		""
+		"Put your &bWine&r in a &bCask&r and &6seal it&r. Each trip through the cask ages it one step: &aAged&r, then &aFine&r, then &aReserve&r. Every step makes its effects last longer and makes you less likely to get tipsy."
+		""
+		"Aging goes &afaster in the dark&r, so a cozy cellar is the perfect spot."
+	]
+	quest.7C42A4CA1E5703D7.quest_subtitle: "the older the better. just like witches"
+	quest.7C42A4CA1E5703D7.title: "Fine Vintage"
 	quest.7C44602D8680B3BB.quest_desc: [
 		"To perform miracles of nature, you'll be wanting a &bRitual Table&r. Yes, you may have already made a &bRitual Pedestal&r - we're very big on ritual around here. This is &odifferent&r - one is a &bRitual &lPedestal&r and one is a &bRitual &lTable&r. Totally different things!"
 		""
@@ -4137,6 +4448,8 @@
 	quest.7E9C70F7B0CFD820.quest_subtitle: "Orange for health, warmth, fortune"
 	quest.7E9C70F7B0CFD820.title: "Flower Picking: Orange"
 	quest.7EBA4E74EB3C839A.quest_desc: [
+		"&aFound:&r Lush Caves."
+		""
 		"&aTame:&r Feed it a &bBucket of Tropical Fish&r. Each one has a 33% chance to work."
 		""
 		"&aBreed:&r &bBuckets of Tropical Fish&r."
@@ -4184,6 +4497,8 @@
 		""
 		"There is also the &bHero's Medallion&r, which you can &6right click or shift right click&r to deposit/retrieve experience."
 	]
+	quest.7FD16DAD74E1E3AC.quest_desc: ["For the low, low price of only 4 &bCogs&r, you can add &ban additional Necklace Slot&r to your &acurios screen&r!"]
+	quest.7FD16DAD74E1E3AC.title: "New Necklace Slot"
 	quest.7FDCB7F0C6C8EADA.quest_desc: [
 		"Selling &bDyes&r for only &b3 Spurs&r? Why, to do that would be simply &zcrazy&r!"
 		""
@@ -4192,9 +4507,25 @@
 	quest.7FDCB7F0C6C8EADA.title: "Dyes"
 	quest.7FFDEC31AD094335.title: "Tarot Deck"
 	reward.0984C150FCB14ECD.title: "+1 Heart"
+	reward.0BA894118B4B67FC.title: "Feel Goat Horn"
+	reward.1052F2AE3A50A69A.title: "Admire Goat Horn"
+	reward.1104F41355FA27AB.title: "Postcard: Winter Day"
 	reward.1330BC6E52ECCE55.title: "+1 Heart"
+	reward.1477A6964CAB79FD.title: "Postcard: Moonlit Night"
+	reward.18B04F69523AC89E.title: "Postcard: Summer Night"
+	reward.21C31A3168023DC4.title: "Seek Goat Horn"
+	reward.2FF2294412878E26.title: "Dream Goat Horn"
 	reward.3E9488C221BF6137.title: "+1 Heart"
+	reward.42F457F7FC8B44EB.title: "Postcard: Water Source"
+	reward.4474404D206F2FA4.title: "Ponder Goat Horn"
+	reward.447ED0FE4351805A.title: "Sing Goat Horn"
+	reward.4495BB4164A6A98C.title: "Postcard: Spring Day"
+	reward.45BD7F9A30B27B87.title: "Call Goat Horn"
+	reward.4E51BE41D0D30904.title: "Postcard: Summer Flowers"
+	reward.561DA697B44480DD.title: "Yearn Goat Horn"
+	reward.614C849EAD2BC079.title: "Postcard: Stripes"
 	reward.6625B9C381356357.title: "+1 Heart"
+	reward.69C6BA4F3749DE99.title: "Postcard: Autumn Dusk"
 	reward.7485E9BD24FBAA35.title: "+1 Heart"
 	reward_table.0319AB71DBC9C144.title: "Heads"
 	reward_table.080797145F203F85.title: "Hexerei"
@@ -4206,6 +4537,7 @@
 	reward_table.145580A22A099B54.title: "Super Candles"
 	reward_table.14F5FB461C686385.title: "Goat Horns"
 	reward_table.232BC82EEB69EF30.title: "Special Livestock"
+	reward_table.31333569FD70E1F3.title: "Postcards"
 	reward_table.37071950A2B77FCE.title: "Redstone"
 	reward_table.3CDC3F477C949E04.title: "Mailboxes"
 	reward_table.3F7C3C459521025B.title: "Roots Seeds"
@@ -4323,6 +4655,7 @@
 	task.48389846ACBF5E2F.title: "Baby's First Death"
 	task.487BA7136BD0A933.title: "Any External Storage"
 	task.491F79BB8987D1C2.title: "Begin Witchification!"
+	task.4B147AD8D6FE37D3.title: "Costs 4 Spurs"
 	task.4B1CE4FEE799E300.title: "Enter the Overworld"
 	task.4B25469609B1A60C.title: "Extreme Sound Muffler"
 	task.4BB0AAC51C7912BF.title: "Costs 1 Cog"
@@ -4333,6 +4666,7 @@
 	task.4E1B7A9C3D2F6A51.title: "Got it!"
 	task.4E2FF7B49BA9BA6D.title: "Any #starcatcher:fishable"
 	task.4F0987E03DD1E00D.title: "Costs 1 Cog"
+	task.4F2E5A6A96789F4E.title: "Obtain a Mail Drop Box"
 	task.4F2FBE539DFDE88D.title: "Break a Corn Stalk"
 	task.4F6501A59C2D3B0F.title: "Costs 1 Cog"
 	task.4FA4B92C6339251C.title: "Claim and Load Chunks"
@@ -4364,12 +4698,12 @@
 	task.65F6811A7FA63CCC.title: "Break Wild Potato"
 	task.66F5EEDFD6EF728C.title: "Info Quests"
 	task.6786877EA87F929C.title: "Break Wild Emmer"
-	task.6826FCCF1888C20C.title: "Any Runic Console"
 	task.68E66B63ECD84769.title: "Garden Nourished"
 	task.6AF5ACEBEBD9888F.title: "Any Bait"
 	task.6BBAADAD59610B56.title: "Twilight Traversed"
 	task.6C5BC7D99F986162.title: "Catalogue 10 Plants"
 	task.6C5EEE6B30B2E00F.title: "Become an Artist"
+	task.6C7C443555A0365C.title: "Costs 4 Spurs"
 	task.6CFA8867F65465D2.title: "Catalogue 5 Plants"
 	task.6EC3A1D0F373858B.title: "Costs 1 Cog"
 	task.6F3C9F890655E1C4.title: "Color Formatting Key"
@@ -4378,6 +4712,7 @@
 	task.70BEC1A7AAC7CDF0.title: "Discover the Labyrinth"
 	task.70CF21FB5F2B81C3.title: "Find the Sempirternal Sanctum Green"
 	task.70ED8357EEA2ACA4.title: "Get to know the mods"
+	task.718378D88A238D71.title: "Obtain Salt"
 	task.71D8DB66FFBA29DA.title: "Upgrade Your Backpack"
 	task.727C056A5233BCF8.title: "Costs 1 Cog"
 	task.72B0AB04DADAEDAD.title: "Costs 3 Spurs"
@@ -4389,6 +4724,7 @@
 	task.75D978C04D89D204.title: "Find the Aurora Palace"
 	task.79FA55CD653C94B5.title: "Catalog 100 Plants"
 	task.7A5F74FCC0FF28AD.title: "Skull or Head"
+	task.7A7E2849C964DE78.title: "Costs 3 Spurs"
 	task.7A9C8009F26BDB16.title: "Costs 1 Crown"
 	task.7BBBB183AE9F9D40.title: "Costs 1 Cog"
 	task.7C613D3D7DD3EF30.title: "Begin the Hunt"

@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "enchanted:belladonna"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "enchanted:belladonna",
+  "input": {
+    "item": "enchanted:belladonna_seeds"
+  }
+}

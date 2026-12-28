@@ -6,6 +6,10 @@
 	searchRadius = 6
 	#Opens blinds from the topmost blind on if true
 	opensFromRoot = true
+	#Blinds drop when powered and roll up when unpowered
+	redstone = true
+	#Allows right-clicking blinds while they are powered
+	interactWhenPowered = true
 
 #Settings for the Botanist Villager
 [CATEGORY_GENERATION]

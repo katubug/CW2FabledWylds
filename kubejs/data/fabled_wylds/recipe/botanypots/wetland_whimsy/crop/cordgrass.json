@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "wetland_whimsy:cordgrass"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "wetland_whimsy:cordgrass",
+  "input": {
+    "item": "wetland_whimsy:cordgrass"
+  }
+}

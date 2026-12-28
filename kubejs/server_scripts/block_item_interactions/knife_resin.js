@@ -1,5 +1,4 @@
 
-// sneak so roots knives still do their bark thing on a normal click
 
 const RESIN_KNIVES = [
 	// roots (not wooden/stone)
@@ -23,7 +22,7 @@ const RESIN_STRIPS = {
 
 BlockEvents.rightClicked(event => {
 	const { block, player, hand, level } = event
-	if (String(hand) != 'MAIN_HAND' || !player.crouching) return
+	if (String(hand) != 'MAIN_HAND') return
 	const knife = player.mainHandItem
 	if (!RESIN_KNIVES.includes(String(knife.id))) return
 	if (!block.hasTag('hexalia:resin_logs')) return

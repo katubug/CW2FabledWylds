@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "serene_shrubbery:halloween_foxglove"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "serene_shrubbery:halloween_foxglove",
+  "input": {
+    "item": "serene_shrubbery:halloween_foxglove"
+  }
+}

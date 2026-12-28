@@ -24,7 +24,7 @@ ServerEvents.tags('block', event => {
 
 //Altars for power providing
 event.add('fabled_wylds:altars',
-    'hexerei:book_of_shadows_altar', 
+    'hexerei:mahogany_altar', 
     'hexerei:willow_altar', 
     'hexerei:witch_hazel_altar'
 )
@@ -55,8 +55,8 @@ event.add('fabled_wylds:witchy_blocks',
     'hexerei:willow_courier_depot', 
     'hexerei:mahogany_courier_depot', 
     'hexerei:witch_hazel_courier_depot',
-    'roots:primal_grove_stone',
-    'roots:fairy_grove_stone',
+    'roots:animate_grove_stone',
+    'roots:unity_grove_stone',
     'roots:elemental_grove_stone',
     'roots:twilight_grove_stone',
     'roots:fungal_grove_stone',
@@ -107,7 +107,7 @@ ServerEvents.tags('item', event => {
 		'hexerei:dried_mugwort_leaves',
 		'hexerei:dried_yellow_dock_flowers',
 		'hexerei:dried_yellow_dock_leaves',
-		'hexerei:sage_seed',
+		'hexerei:sage_seeds',
 		'enchanted:water_artichoke',
 		'hexalia:mandrake',
 		'enchanted:wolfsbane_flower',

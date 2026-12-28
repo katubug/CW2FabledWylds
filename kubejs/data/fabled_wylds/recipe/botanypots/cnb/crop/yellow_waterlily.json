@@ -1,0 +1,18 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "cnb:yellow_waterlily_block"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "cnb:yellow_waterlily_block",
+  "soil": {
+    "tag": "botanypots:soil/water"
+  },
+  "input": {
+    "item": "cnb:yellow_waterlily"
+  }
+}

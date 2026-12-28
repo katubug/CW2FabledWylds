@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "dreamwoods:rose_hanging_leaves"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "dreamwoods:rose_hanging_leaves",
+  "input": {
+    "item": "dreamwoods:rose_hanging_leaves"
+  }
+}

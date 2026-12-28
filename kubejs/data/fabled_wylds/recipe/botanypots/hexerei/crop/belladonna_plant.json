@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "hexerei:belladonna_plant"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "hexerei:belladonna_plant",
+  "input": {
+    "item": "hexerei:belladonna_plant"
+  }
+}

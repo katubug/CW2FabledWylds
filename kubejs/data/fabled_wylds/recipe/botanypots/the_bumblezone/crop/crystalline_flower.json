@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "the_bumblezone:crystalline_flower"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "the_bumblezone:crystalline_flower",
+  "input": {
+    "item": "the_bumblezone:crystalline_flower"
+  }
+}

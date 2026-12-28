@@ -69,9 +69,31 @@
     "key.hexerei.broomDown|key.sprint",
     "key.roadweaver.open_map|key.starcatcher.open_star_in_guide",
     "key.jei.showUses|key.justenoughstructures.open",
-    "key.hexerei.book_hovering_uses|key.justenoughstructures.open"
+    "key.hexerei.book_hovering_uses|key.justenoughstructures.open",
+    "key.hexerei.tooltip_interact|key.sprint",
+    "create.keyinfo.ctrl_modifier|key.hexerei.alt_cast",
+    "create.keyinfo.ctrl_modifier|key.hexerei.tooltip_interact",
+    "key.hexerei.alt_cast|key.hexerei.broomDown",
+    "key.hexerei.broomDown|key.hexerei.tooltip_interact",
+    "key.hexerei.alt_cast|key.hexerei.tooltip_interact",
+    "key.hexerei.book_hovering_recipe|key.punchy.triggerable.punchy_sword_inspect_old",
+    "key.hexerei.broomSummon|key.hexerei.tooltip_toggle",
+    "key.hexerei.broomSummon|quark.emote.wave",
+    "key.hexerei.tooltip_toggle|quark.emote.wave",
+    "key.ftbquests.gui.zoom_reset|key.spyglass-improvements.use",
+    "key.inventoryessentials.sort_inventory|key.inventorysorter.sort",
+    "key.buildinggadgets2.settings_menu|key.fantasy.ability_3",
+    "key.craftingtweaks.compress_stack|key.fantasy.ability_3",
+    "key.ftbquests.gui.extended_info|key.scholar.toggle_book_tools",
+    "key.hexerei.broomDismount|key.relics.research_relic",
+    "key.jei.pauseRecipeCycling|key.relics.research_relic",
+    "key.advancements|key.fantasy.mount_attack",
+    "key.fantasy.gunner|key.hexerei.broomSummon",
+    "key.fantasy.ability_1|key.hexerei.cast_spell"
   ],
-  "real": [],
+  "real": [
+    "key.hexerei.spell_wheel|key.personality.crawl"
+  ],
   "userSet": [
     "key.hexerei.glasses_zoom",
     "key.yukamibackpacktab.toggle_offset_editor",
@@ -105,7 +127,9 @@
     "key.punchy_moves.emote.hello",
     "key.punchy_moves.emote.hello_b",
     "key.punchy_moves.emote.cool_emote",
-    "key.punchy_moves.emote.shuuba_dance"
+    "key.punchy_moves.emote.shuuba_dance",
+    "key.personality.crawl",
+    "key.hexerei.spell_wheel"
   ],
   "known": [
     "key.personality.crawl",
@@ -612,22 +636,30 @@
     "ftbultimine.shape.ftbultimine.mining_tunnel",
     "ftbultimine.shape.ftbultimine.shapeless",
     "ftbultimine.shape.ftbultimine.small_square",
-    "ftbultimine.shape.ftbultimine.small_tunnel"
+    "ftbultimine.shape.ftbultimine.small_tunnel",
+    "key.hexerei.broomSummon",
+    "key.hexerei.alt_cast",
+    "key.hexerei.cast_spell",
+    "key.hexerei.spell_wheel",
+    "key.hexerei.tooltip_toggle",
+    "key.hexerei.tooltip_interact",
+    "key.hexerei.crow_caw",
+    "key.hexerei.crow_tail_action",
+    "key.autoquesthud.config",
+    "key.blockpilot.toggle",
+    "key.guideme.guide",
+    "key.aspectalchemy.place_bottle",
+    "key.contactquests.mail_log",
+    "key.tips_reborn.next_tip",
+    "key.tips_reborn.open_browser",
+    "key.tips_reborn.previous_tip"
   ],
   "new": [
-    "key.blockfinder.cycle_hologram_layer_mode",
-    "talking_huds.keybinding.config",
-    "weaversparadise.minigame.down",
-    "weaversparadise.minigame.left",
-    "weaversparadise.minigame.right",
-    "weaversparadise.minigame.up",
-    "key.kubejs.wheel_overlay",
-    "ftbultimine.shape.ftbultimine.escape_tunnel",
-    "ftbultimine.shape.ftbultimine.large_tunnel",
-    "ftbultimine.shape.ftbultimine.mining_tunnel",
-    "ftbultimine.shape.ftbultimine.shapeless",
-    "ftbultimine.shape.ftbultimine.small_square",
-    "ftbultimine.shape.ftbultimine.small_tunnel"
+    "key.aspectalchemy.place_bottle",
+    "key.contactquests.mail_log",
+    "key.tips_reborn.next_tip",
+    "key.tips_reborn.open_browser",
+    "key.tips_reborn.previous_tip"
   ],
   "open": [
     "pinned",
@@ -644,10 +676,7 @@
     "key.punchy_moves.emote.cool_emote": "none",
     "key.punchy_moves.emote.shuuba_dance": "none",
     "key.punchy.triggerable.punchy_sword_inspect_old": "none",
-    "key.punchy.triggerable.punchy_sword_inspect_rework": "none",
-    "key.control_freak.wheel.7": "1:44",
-    "key.hexerei.book_hovering_recipe": "1:79",
-    "key.relics.active_abilities_list": "1:346"
+    "key.punchy.triggerable.punchy_sword_inspect_rework": "none"
   },
   "appliedPersonal": {
     "key.control_freak.wheel.1": "1:82",
@@ -1019,6 +1048,12 @@
             "name": "",
             "binds": [
               "key.hexerei.broomActivate"
+            ]
+          },
+          {
+            "name": "",
+            "binds": [
+              "key.hexerei.spell_wheel"
             ]
           }
         ]

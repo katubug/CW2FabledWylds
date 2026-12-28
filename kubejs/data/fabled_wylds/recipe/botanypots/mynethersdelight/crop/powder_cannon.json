@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "mynethersdelight:powdery_cannon"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "mynethersdelight:powdery_cannon",
+  "input": {
+    "item": "mynethersdelight:powder_cannon"
+  }
+}

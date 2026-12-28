@@ -1,0 +1,18 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "roots:dewgonia_crop"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "roots:dewgonia_crop",
+  "soil": {
+    "item": "roots:aqueous_soil"
+  },
+  "input": {
+    "item": "roots:dewgonia"
+  }
+}

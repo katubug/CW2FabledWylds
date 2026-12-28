@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "quark:chorus_twist"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "quark:chorus_twist",
+  "input": {
+    "item": "quark:chorus_twist"
+  }
+}

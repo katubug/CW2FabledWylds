@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "environmental:magenta_hibiscus"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "environmental:magenta_hibiscus",
+  "input": {
+    "item": "environmental:magenta_hibiscus"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "betternether:ceiling_mushrooms",
+      "required": false
+    },
+    {
+      "id": "betternether:jungle_grass",
+      "required": false
+    },
+    {
+      "id": "betternether:mushroom_grass",
+      "required": false
+    },
+    {
+      "id": "betternether:nether_mycelium",
+      "required": false
+    },
+    {
+      "id": "betternether:netherrack_moss",
+      "required": false
+    },
+    {
+      "id": "betternether:sepia_mushroom_grass",
+      "required": false
+    },
+    {
+      "id": "betternether:swampland_grass",
+      "required": false
+    },
+    {
+      "id": "betternether:veined_gloomsculk",
+      "required": false
+    },
+    {
+      "id": "betternether:bleached_gloomsculk",
+      "required": false
+    },
+    {
+      "id": "betternether:molten_gloomsculk",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:mycotoxic_nylium",
+      "required": false
+    }
+  ]
+}

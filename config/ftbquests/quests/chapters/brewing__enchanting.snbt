@@ -69,12 +69,18 @@
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 3
+				exclude_from_claim_all: true
+				hide_contents: false
 				id: "3855496E7A2AB629"
+				is_ender: false
+				is_team_reward: false
 				item: {
 					count: 1
 					id: "minecraft:blaze_powder"
 				}
-				type: "item"
+				target_addressee: "Katu Starshine"
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel"
 			}]
 			tasks: [{
 				extraquests_options: {
@@ -166,9 +172,14 @@
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				exclude_from_claim_all: true
+				hide_contents: false
 				id: "4A4D80D18DA14DBD"
+				is_ender: false
+				is_team_reward: false
 				table_id: 5770973074849872376L
-				type: "random"
+				target_addressee: "Katu Starshine"
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel_random"
 			}]
 			shape: "rsquare"
 			size: 2.0d
@@ -225,18 +236,29 @@
 			rewards: [
 				{
 					count: 5
+					exclude_from_claim_all: true
+					hide_contents: false
 					id: "6AF636AAA06B0445"
+					is_ender: false
+					is_team_reward: false
 					item: {
 						count: 1
 						id: "minecraft:book"
 					}
-					type: "item"
+					target_addressee: "Katu Starshine"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel"
 				}
 				{
 					exclude_from_claim_all: true
+					hide_contents: false
 					id: "7C7BE12DA2090E5A"
+					is_ender: false
+					is_team_reward: false
 					table_id: 7328857662613080212L
-					type: "random"
+					target_addressee: "Katu Starshine"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel_random"
 				}
 			]
 			shape: "hexagon"
@@ -307,9 +329,14 @@
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				exclude_from_claim_all: true
+				hide_contents: false
 				id: "3725CEF497016799"
+				is_ender: false
+				is_team_reward: false
 				table_id: 5770973074849872376L
-				type: "random"
+				target_addressee: "Katu Starshine"
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel_random"
 			}]
 			tasks: [{
 				extraquests_options: {

@@ -50,11 +50,6 @@
     "result": "deny"
   },
   {
-    "when": "onjoin",
-    "mob": "hearthandharvest:crow",
-    "result": "deny"
-  },
-  {
     "when": "position",
     "mod": "fintastic",
     "mincount": {

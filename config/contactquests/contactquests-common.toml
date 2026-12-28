@@ -22,3 +22,9 @@
 	# Default: 100
 	# Range: 0 ~ 100
 	mail_history_limit = 100
+	#是否允许取件台和寄件台工作 (Allow the Mail Collector and Mail Dispatcher to work)
+	#关闭后方块和里面的物品都保留，只是不再收寄。(When off, they keep their items but stop working.)
+	mail_automation = true
+	#寄件台打包散装货物和机械动力包裹时，是否像手动寄件一样消耗信封或包装纸
+	#(Whether the Mail Dispatcher uses up envelopes or wrapping paper, as mailing by hand does)
+	automation_needs_wrapping = true

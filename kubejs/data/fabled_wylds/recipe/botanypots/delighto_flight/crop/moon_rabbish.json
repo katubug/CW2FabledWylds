@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "delighto_flight:moon_rabbish"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "delighto_flight:moon_rabbish",
+  "input": {
+    "item": "delighto_flight:moon_rabbish"
+  }
+}

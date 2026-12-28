@@ -1,0 +1,28 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "mushroomquest:shrump"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "mushroomquest:shrump",
+  "input": {
+    "item": "mushroomquest:shrump"
+  },
+  "drops": [
+    {
+      "type": "botanypots:items",
+      "items": [
+        {
+          "result": {
+            "id": "mushroomquest:shrump",
+            "count": 1
+          }
+        }
+      ]
+    }
+  ]
+}

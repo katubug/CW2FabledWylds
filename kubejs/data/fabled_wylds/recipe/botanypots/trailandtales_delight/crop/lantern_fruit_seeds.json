@@ -1,0 +1,35 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "trailandtales_delight:budding_lantern_fruit"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "trailandtales_delight:budding_lantern_fruit",
+  "input": {
+    "item": "trailandtales_delight:lantern_fruit_seeds"
+  },
+  "drops": [
+    {
+      "type": "botanypots:items",
+      "items": [
+        {
+          "result": {
+            "id": "trailandtales_delight:lantern_fruit",
+            "count": 2
+          }
+        },
+        {
+          "result": {
+            "id": "trailandtales_delight:golden_lantern_fruit",
+            "count": 1
+          },
+          "chance": 0.05
+        }
+      ]
+    }
+  ]
+}

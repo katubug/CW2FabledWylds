@@ -1,0 +1,14 @@
+#How often the cuckoo clock chimes.
+#NONE = Never
+#DAILY = Once per day at noon
+#SUNRISE_SUNSET = Twice per day, at dusk and dawn
+#HOURLY = Every Minecraft hour
+#Allowed Values: NONE, DAILY, SUNRISE_SUNSET, HOURLY
+c_chime_mode = "SUNRISE_SUNSET"
+#How often the grandfather clock chimes.
+#NONE = Never
+#DAILY = Once per day at noon
+#SUNRISE_SUNSET = Twice per day, at dusk and dawn
+#HOURLY = Every Minecraft hour
+#Allowed Values: NONE, DAILY, SUNRISE_SUNSET, HOURLY
+g_chime_mode = "SUNRISE_SUNSET"

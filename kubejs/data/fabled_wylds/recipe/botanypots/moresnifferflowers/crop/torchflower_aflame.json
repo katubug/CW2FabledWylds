@@ -1,0 +1,28 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "moresnifferflowers:torchflower_aflame"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "moresnifferflowers:torchflower_aflame",
+  "input": {
+    "item": "moresnifferflowers:torchflower_aflame"
+  },
+  "drops": [
+    {
+      "type": "botanypots:items",
+      "items": [
+        {
+          "result": {
+            "id": "moresnifferflowers:fiery_spice",
+            "count": 1
+          }
+        }
+      ]
+    }
+  ]
+}

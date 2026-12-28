@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "enchanted:wolfsbane"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "enchanted:wolfsbane",
+  "input": {
+    "item": "enchanted:wolfsbane_seeds"
+  }
+}

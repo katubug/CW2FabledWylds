@@ -1,0 +1,41 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "hexerei:mandrake_plant"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "hexerei:mandrake_plant",
+  "input": {
+    "item": "hexerei:mandrake_plant"
+  },
+  "drops": [
+    {
+      "type": "botanypots:items",
+      "items": [
+        {
+          "result": {
+            "id": "hexerei:mandrake_flowers",
+            "count": 1
+          }
+        },
+        {
+          "result": {
+            "id": "hexalia:mandrake",
+            "count": 1
+          }
+        },
+        {
+          "result": {
+            "id": "hexalia:mandrake_seeds",
+            "count": 1
+          },
+          "chance": 0.5
+        }
+      ]
+    }
+  ]
+}

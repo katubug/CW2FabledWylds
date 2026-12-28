@@ -1,5 +1,5 @@
 {
-	autofocus_id: "504E46F5A1DCF256"
+	autofocus_id: "26D8EAD9D892805E"
 	default_hide_dependency_lines: false
 	default_min_width: 350
 	default_quest_shape: ""
@@ -67,12 +67,12 @@
 		}
 		{
 			click_action: "none:"
-			height: 7.0d
+			height: 9.0d
 			id: "2F33F2564A98C14A"
-			image: "gabrielequests-mannequin:head=hexerei:witch_helmet,chest=hexerei:witch_chestplate,legs=fantasy_armor:malenia_leggings,feet=hexerei:witch_boots,main=roots:staff,off=,rot=332x-2"
+			image: "entity:minecraft:armor_stand[nbt={ShowArms:1b,NoBasePlate:1b,Rotation:[332.0f,0.0f],ArmorItems:[{id:\"hexerei:witch_boots\",count:1},{id:\"fantasy_armor:malenia_leggings\",count:1},{id:\"hexerei:witch_chestplate\",count:1},{id:\"hexerei:witch_helmet\",count:1}],HandItems:[{id:\"roots:staff\",count:1},{}]}]"
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
-			width: 1.0d
+			width: 9.0d
 			x: 9.5d
 			y: -10.0d
 		}
@@ -329,7 +329,7 @@
 				id: "70ED8357EEA2ACA4"
 				type: "checkmark"
 			}]
-			x: 5.5d
+			x: 6.5d
 			y: -7.5d
 		}
 		{
@@ -376,7 +376,7 @@
 				id: "4B25469609B1A60C"
 				type: "checkmark"
 			}]
-			x: 3.5d
+			x: 4.5d
 			y: -7.5d
 		}
 		{
@@ -425,7 +425,7 @@
 				id: "4FA4B92C6339251C"
 				type: "checkmark"
 			}]
-			x: -3.0d
+			x: -0.5d
 			y: -7.5d
 		}
 		{
@@ -473,7 +473,7 @@
 				id: "5D2FC3F7E82A27A3"
 				type: "checkmark"
 			}]
-			x: -2.0d
+			x: 0.5d
 			y: -7.5d
 		}
 		{
@@ -522,7 +522,7 @@
 				id: "11A03582B84195D4"
 				type: "checkmark"
 			}]
-			x: 0.5d
+			x: 2.5d
 			y: -7.5d
 		}
 		{
@@ -570,42 +570,8 @@
 				id: "65C18F6415665884"
 				type: "checkmark"
 			}]
-			x: 2.0d
+			x: 3.5d
 			y: -7.5d
-		}
-		{
-			disable_toast: true
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				hide_inactive: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			id: "504E46F5A1DCF256"
-			invisible: true
-			optional: true
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "35529B023E3B5FE4"
-				type: "custom"
-			}]
-			x: 0.0d
-			y: -9.5d
 		}
 		{
 			extraquests_calendar: {
@@ -652,7 +618,7 @@
 				id: "4D969F11A701F8AA"
 				type: "checkmark"
 			}]
-			x: 4.5d
+			x: 5.5d
 			y: -7.5d
 		}
 		{
@@ -699,7 +665,7 @@
 				id: "2E65F74FAED6B7CD"
 				type: "checkmark"
 			}]
-			x: -5.5d
+			x: -3.5d
 			y: -7.5d
 		}
 		{
@@ -793,7 +759,7 @@
 				id: "28D62F7E33FDE4A3"
 				type: "checkmark"
 			}]
-			x: -1.0d
+			x: 1.5d
 			y: -7.5d
 		}
 		{
@@ -1277,6 +1243,52 @@
 			}]
 			x: -10.0d
 			y: -12.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "229F4AE67E3407A5"
+			preset: "info"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				hide_contents: false
+				id: "337C9C2DE9E5DEC3"
+				is_ender: false
+				is_team_reward: false
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				target_addressee: "Katu Starshine"
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel"
+			}]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "4245010AC4853800"
+				type: "checkmark"
+			}]
+			x: -5.5d
+			y: -7.5d
 		}
 	]
 }

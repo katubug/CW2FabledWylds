@@ -1,0 +1,28 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "mysticsbiomes:wildflower"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "mysticsbiomes:wildflower",
+  "input": {
+    "item": "mysticsbiomes:wildflower"
+  },
+  "drops": [
+    {
+      "type": "botanypots:items",
+      "items": [
+        {
+          "result": {
+            "id": "mysticsbiomes:wildflower",
+            "count": 1
+          }
+        }
+      ]
+    }
+  ]
+}

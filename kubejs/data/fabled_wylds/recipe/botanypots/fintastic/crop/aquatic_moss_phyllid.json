@@ -1,0 +1,18 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "fintastic:aquatic_moss_phyllid"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "fintastic:aquatic_moss_phyllid",
+  "soil": {
+    "tag": "botanypots:soil/water"
+  },
+  "input": {
+    "item": "fintastic:aquatic_moss_phyllid"
+  }
+}

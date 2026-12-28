@@ -123,6 +123,17 @@ ClientEvents.lang("en_us", event => {
 	event.renameItem('trailandtales_delight:cheese_slice', 'Sweet Cheese Slice')
 	event.renameItem('mgn_witch_hat:witch_hat', "Grand Witch's Hat")
 
+	// mb cherry pie is made from sweet cherries now
+	event.renameItem('mysticsbiomes:cherry_pie', 'Sweet Cherry Pie')
+
+	// promenade capybara, reanimal's keeps plain Capybara
+	event.add('promenade', 'entity.promenade.capybara', 'River Capybara')
+	event.add('promenade', 'item.promenade.capybara_spawn_egg', 'River Capybara Spawn Egg')
+	event.add('promenade', 'subtitles.promenade.entity.capybara.ambient', 'River Capybara squeaks')
+	event.add('promenade', 'subtitles.promenade.entity.capybara.death', 'River Capybara dies')
+	event.add('promenade', 'subtitles.promenade.entity.capybara.fart', 'River Capybara farts')
+	event.add('promenade', 'subtitles.promenade.entity.capybara.hurt', 'River Capybara hurts')
+
 	// fantasy mounts bear, so it doesnt clash with vanilla's
 	event.add('fantasy', 'entity.fantasy.polar_bear', 'Dire Polar Bear')
 	event.add('fantasy', 'item.fantasy.polar_bear_spawn_egg', 'Dire Polar Bear Spawn Egg')
@@ -130,4 +141,17 @@ ClientEvents.lang("en_us", event => {
 	event.add('fantasy', 'advancements.fantasy.encyclopedia.polar_bear.title', 'Discovered: Dire Polar Bear')
 	event.add('fantasy', 'advancements.fantasy.encyclopedia.polar_bear.description', 'Fill in the Dire Polar Bear page of the Riders Encyclopedia')
 
+	// create's postboxes share names with these
+	event.renameItem('contact:red_postbox', 'Red Mail Drop Box')
+	event.renameItem('contact:green_postbox', 'Green Mail Drop Box')
+
+	// too many glow shrooms
+	event.renameItem('dreamwoods:glow_shroom_sapling', 'Luminshroom Sapling')
+	event.renameBlock('dreamwoods:potted_glow_shroom_sapling', 'Potted Luminshroom Sapling')
+	event.renameItem('mushroomquest:blue_glowshroom_item', 'Blue Brightshroom')
+	event.renameItem('mushroomquest:green_glowshroom_item', 'Green Brightshroom')
+	event.renameItem('mushroomquest:pink_glowshroom_item', 'Pink Brightshroom')
+	event.renameBlock('mushroomquest:blue_glowshroom', 'Blue Brightshroom')
+	event.renameBlock('mushroomquest:green_glowshroom', 'Green Brightshroom')
+	event.renameBlock('mushroomquest:magenta_glowshroom', 'Pink Brightshroom')
 })

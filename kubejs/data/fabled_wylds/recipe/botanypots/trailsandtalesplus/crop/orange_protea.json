@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "trailsandtalesplus:orange_protea"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "trailsandtalesplus:orange_protea",
+  "input": {
+    "item": "trailsandtalesplus:orange_protea"
+  }
+}

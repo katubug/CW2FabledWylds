@@ -1,0 +1,28 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "delighto_flight:astral_berry_vines"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "delighto_flight:astral_berry_vines",
+  "input": {
+    "item": "delighto_flight:astral_berries"
+  },
+  "drops": [
+    {
+      "type": "botanypots:items",
+      "items": [
+        {
+          "result": {
+            "id": "delighto_flight:astral_berries",
+            "count": 1
+          }
+        }
+      ]
+    }
+  ]
+}

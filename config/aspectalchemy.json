@@ -1,0 +1,19 @@
+{
+  "boilTicks": 200,
+  "arrowsPerLevel": 32,
+  "baseEffectDuration": 3600,
+  "shortenedSideEffectDuration": 600,
+  "instantEffectCooldown": 20,
+  "boilDamage": 1.0,
+  "bathRegularDrainChance": 0.05,
+  "bathInstantDrainChance": 1.0,
+  "maxBathEffectDurationTicks": 3600,
+  "maxRegularAmplifier": 1,
+  "maxRareAmplifier": 2,
+  "enableArmorInfusion": true,
+  "cauldronDyeingMode": "AUTO",
+  "overrideAmendments": true,
+  "hideUndiscoveredInRecipeViewers": true,
+  "renderGuidePagesOnLectern": true,
+  "renderGuidePagesInHand": true
+}

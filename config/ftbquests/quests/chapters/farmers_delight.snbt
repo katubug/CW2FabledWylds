@@ -1511,7 +1511,7 @@
 						timer_start: "FIRST_PROGRESS"
 					}
 					id: "402F3A8BBCF17FE1"
-					item: { count: 1, id: "mysticsbiomes:cherries" }
+					item: { count: 1, id: "hearthandharvest:cherry" }
 					type: "item"
 				}
 			]
@@ -2311,7 +2311,7 @@
 					timer_start: "FIRST_PROGRESS"
 				}
 				id: "4EFCAF84817FCF62"
-				item: { components: { "hearthandharvest:bonemeal_level": 16, "hearthandharvest:fertilizer_item": "farm_and_charm:fertilizer", "hearthandharvest:water_level": 16 }, count: 1, id: "hearthandharvest:watering_can" }
+				item: { components: { "ftbfiltersystem:filter": "or(item(hearthandharvest:watering_can)item(hearthandharvest:exposed_watering_can)item(hearthandharvest:weathered_watering_can)item(hearthandharvest:oxidized_watering_can)item(hearthandharvest:waxed_watering_can)item(hearthandharvest:waxed_exposed_watering_can)item(hearthandharvest:waxed_weathered_watering_can)item(hearthandharvest:waxed_oxidized_watering_can))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: -1.5d
@@ -2776,6 +2776,51 @@
 			}]
 			x: 2.5d
 			y: 0.0d
+		}
+		{
+			dependencies: ["684AF61973DB643F"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "79039A943775B655"
+			preset: "item"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				hide_contents: false
+				id: "2FE07710AC455744"
+				is_ender: false
+				is_team_reward: false
+				table_id: 5770973074849872376L
+				target_addressee: "Katu Starshine"
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel_random"
+			}]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "718378D88A238D71"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(c:salt)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 8.0d
 		}
 	]
 }

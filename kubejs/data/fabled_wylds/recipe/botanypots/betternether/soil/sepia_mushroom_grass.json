@@ -1,0 +1,12 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "betternether:sepia_mushroom_grass"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_soil",
+  "block": "betternether:sepia_mushroom_grass"
+}

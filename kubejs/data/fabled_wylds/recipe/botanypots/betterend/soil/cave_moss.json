@@ -1,0 +1,12 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "betterend:cave_moss"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_soil",
+  "block": "betterend:cave_moss"
+}

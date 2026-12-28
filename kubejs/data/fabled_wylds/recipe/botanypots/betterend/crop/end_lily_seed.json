@@ -1,0 +1,45 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "betterend:end_lily_seed"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "betterend:end_lily_seed",
+  "soil": {
+    "tag": "botanypots:soil/water"
+  },
+  "input": {
+    "item": "betterend:end_lily_seed"
+  },
+  "drops": [
+    {
+      "type": "botanypots:items",
+      "items": [
+        {
+          "result": {
+            "id": "betterend:end_lily_leaf",
+            "count": 1
+          }
+        },
+        {
+          "result": {
+            "id": "betterend:end_lily_leaf",
+            "count": 1
+          },
+          "chance": 0.5
+        },
+        {
+          "result": {
+            "id": "betterend:end_lily_seed",
+            "count": 1
+          },
+          "chance": 0.5
+        }
+      ]
+    }
+  ]
+}

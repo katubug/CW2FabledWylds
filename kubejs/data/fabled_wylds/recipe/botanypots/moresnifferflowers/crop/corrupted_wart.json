@@ -1,0 +1,18 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "moresnifferflowers:corrupted_wart"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "moresnifferflowers:corrupted_wart",
+  "soil": {
+    "tag": "botanypots:soil/soul_sand"
+  },
+  "input": {
+    "item": "moresnifferflowers:corrupted_wart"
+  }
+}

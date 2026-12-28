@@ -47,3 +47,15 @@
 	# Default: 2
 	# Range: > 0
 	willow_swamp_rarity = 2
+
+["Spell Settings"]
+	#Master toggle for the Hexerei spell system
+	spells_enabled = true
+	#Whether players can unlock new spells via spell scrolls
+	spell_unlocking_enabled = true
+	#Whether spell scrolls can be used and given as starter scrolls
+	spell_scrolls_enabled = true
+	#Whether to give new players starter spell scrolls defined in data/*/starter_spells/*.json on their first join
+	give_starter_spell_scrolls = true
+	#List of spell IDs to disable (e.g. "hexerei:gebo")
+	disabled_spells = []

@@ -1,0 +1,28 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "mysticsbiomes:vanilla_orchid"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "mysticsbiomes:vanilla_orchid",
+  "input": {
+    "item": "mysticsbiomes:vanilla_beans"
+  },
+  "drops": [
+    {
+      "type": "botanypots:items",
+      "items": [
+        {
+          "result": {
+            "id": "mysticsbiomes:vanilla_beans",
+            "count": 1
+          }
+        }
+      ]
+    }
+  ]
+}

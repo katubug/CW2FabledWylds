@@ -1,0 +1,38 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "betternether:agave"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "betternether:agave",
+  "soil": {
+    "item": "minecraft:gravel"
+  },
+  "input": {
+    "item": "betternether:agave"
+  },
+  "drops": [
+    {
+      "type": "botanypots:items",
+      "items": [
+        {
+          "result": {
+            "id": "betternether:agave_leaf",
+            "count": 3
+          }
+        },
+        {
+          "result": {
+            "id": "betternether:agave",
+            "count": 1
+          },
+          "chance": 0.5
+        }
+      ]
+    }
+  ]
+}

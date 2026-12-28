@@ -1,0 +1,95 @@
+{
+	id: "31333569FD70E1F3"
+	loot_size: 1
+	order_index: 34
+	rewards: [
+		{
+			count: 4
+			id: "4495BB4164A6A98C"
+			item: {
+				components: {
+					"contact:postcard_style_id": "contact:spring_day"
+				}
+				count: 1
+				id: "contact:postcard"
+			}
+		}
+		{
+			count: 4
+			id: "18B04F69523AC89E"
+			item: {
+				components: {
+					"contact:postcard_style_id": "contact:summer_night"
+				}
+				count: 1
+				id: "contact:postcard"
+			}
+		}
+		{
+			count: 4
+			id: "69C6BA4F3749DE99"
+			item: {
+				components: {
+					"contact:postcard_style_id": "contact:autumn_dusk"
+				}
+				count: 1
+				id: "contact:postcard"
+			}
+		}
+		{
+			count: 4
+			id: "1104F41355FA27AB"
+			item: {
+				components: {
+					"contact:postcard_style_id": "contact:winter_day"
+				}
+				count: 1
+				id: "contact:postcard"
+			}
+		}
+		{
+			count: 4
+			id: "1477A6964CAB79FD"
+			item: {
+				components: {
+					"contact:postcard_style_id": "contact:moonlit_night"
+				}
+				count: 1
+				id: "contact:postcard"
+			}
+		}
+		{
+			count: 4
+			id: "4E51BE41D0D30904"
+			item: {
+				components: {
+					"contact:postcard_style_id": "contact:summer_flower"
+				}
+				count: 1
+				id: "contact:postcard"
+			}
+		}
+		{
+			count: 4
+			id: "42F457F7FC8B44EB"
+			item: {
+				components: {
+					"contact:postcard_style_id": "contact:water_source"
+				}
+				count: 1
+				id: "contact:postcard"
+			}
+		}
+		{
+			count: 4
+			id: "614C849EAD2BC079"
+			item: {
+				components: {
+					"contact:postcard_style_id": "contact:stripes"
+				}
+				count: 1
+				id: "contact:postcard"
+			}
+		}
+	]
+}

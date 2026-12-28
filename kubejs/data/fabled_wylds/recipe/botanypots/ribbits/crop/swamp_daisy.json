@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "ribbits:swamp_daisy"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "ribbits:swamp_daisy",
+  "input": {
+    "item": "ribbits:swamp_daisy"
+  }
+}

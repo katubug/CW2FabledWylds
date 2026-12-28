@@ -1,7 +1,7 @@
 // livestock quality eggs/milk back to plain so they stack and work in recipes
-// exact custom_data match, so fertilized eggs don't get caught
+// any egg works, fertilized ones too (parrot eggs are their own item so they're left alone)
 ServerEvents.recipes(event => {
-	event.shapeless('minecraft:egg', ['minecraft:egg[custom_data={livestockProductQuality:1}]'])
+	event.shapeless('minecraft:egg', ['minecraft:egg'])
 		.id('fabled_wylds:livestock/plain_egg')
 
 	// milk bucket leaves a bucket behind by default, that'd be a free bucket

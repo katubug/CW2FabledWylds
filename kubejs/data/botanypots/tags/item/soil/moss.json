@@ -1,0 +1,45 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minecraft:pale_moss_block",
+      "required": false
+    },
+    {
+      "id": "fintastic:aquatic_moss_block",
+      "required": false
+    },
+    {
+      "id": "fintastic:green_algae_block",
+      "required": false
+    },
+    {
+      "id": "fintastic:red_algae_block",
+      "required": false
+    },
+    {
+      "id": "fintastic:live_rock",
+      "required": false
+    },
+    {
+      "id": "fintastic:green_algae_live_rock",
+      "required": false
+    },
+    {
+      "id": "fintastic:red_algae_live_rock",
+      "required": false
+    },
+    {
+      "id": "fintastic:porous_live_rock",
+      "required": false
+    },
+    {
+      "id": "fintastic:stromatolite",
+      "required": false
+    },
+    {
+      "id": "fintastic:fossil_stromatolite",
+      "required": false
+    }
+  ]
+}

@@ -2,7 +2,11 @@
 // add more pairs here. unmapped nuked items are left alone
 const NUKED_SWAPS = {
 	'hexerei:mandrake_root': 'hexalia:mandrake',
-	'enchanted:mandrake_root': 'hexalia:mandrake'
+	'hexerei:mandrake_seeds': 'hexalia:mandrake_seeds',
+	'mysticsbiomes:cherries': 'hearthandharvest:cherry',
+	'hearthandharvest:apple_crate': 'quark:apple_crate',
+	'enchanted:mandrake_root': 'hexalia:mandrake',
+	'autumnity:syrup_bottle': 'hearthandharvest:syrup_bottle'
 }
 
 PlayerEvents.inventoryChanged(event => {

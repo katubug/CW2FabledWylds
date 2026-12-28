@@ -1,7 +1,4 @@
 {
-  "type": "iteminteractions:bundle",
-  "background_color": "light_blue",
-  "capacity_multiplier": 1,
-  "disallowed_item_contents": "#fabled_wylds:not_in_bundles",
+  "type": "iteminteractions:empty",
   "supported_items": "minecraft:light_blue_bundle"
 }

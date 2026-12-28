@@ -8,6 +8,15 @@ ServerEvents.recipes(event => {
 		'refinedstorage:storage_housing',
 		'refinedstorage:upgrade',
 		'refinedstorage:1k_storage_part',
+		'refinedstorage:raw_basic_processor',
+		'refinedstorage:raw_improved_processor',
+		'refinedstorage:raw_advanced_processor',
+		'refinedstorage:basic_processor',
+		'refinedstorage:improved_processor',
+		'refinedstorage:advanced_processor',
+		'refinedstorage:grid',
+		'refinedstorage:processor_binding',
+		'refinedstorage:silicon',
 		'refinedstorage:1k_storage_disk',
 		'refinedstorage:4k_storage_disk',
 		'refinedstorage:16k_storage_disk',
@@ -68,15 +77,43 @@ ServerEvents.recipes(event => {
 		C: 'refinedstorage:improved_processor'
 	}).id('fabled_wylds:refinedstorage/upgrade')
 
-	// Primal Storage Glyph
+	// runes skip the raw step + furnace now. string + amethyst replace binding + silicon
+	;[
+		['basic', '#c:ingots/iron'],
+		['improved', '#c:ingots/gold'],
+		['advanced', '#c:gems/diamond']
+	].forEach(r => {
+		event.shapeless(`refinedstorage:${r[0]}_processor`, [
+			'#c:strings',
+			r[1],
+			'#c:gems/amethyst',
+			'#c:dusts/redstone'
+		]).id(`fabled_wylds:refinedstorage/${r[0]}_processor`)
+	})
+
+	// Primal Storage Glyph, just the one processor
 	event.shaped('refinedstorage:1k_storage_part', [
-		' C ',
-		'CAC',
-		' C '
+		' A ',
+		'ACA',
+		' A '
 	], {
 		A: 'refinedstorage:quartz_enriched_iron',
 		C: 'refinedstorage:basic_processor'
 	}).id('fabled_wylds:refinedstorage/1k_storage_part')
+
+	// Runic Console, no cores. glowstone + quartz + a primal processor instead
+	event.shaped('refinedstorage:grid', [
+		'PCG',
+		'BMG',
+		'PDG'
+	], {
+		P: 'refinedstorage:improved_processor',
+		B: 'refinedstorage:basic_processor',
+		C: '#c:dusts/glowstone',
+		D: '#c:gems/quartz',
+		G: '#c:glass_blocks',
+		M: 'refinedstorage:machine_casing'
+	}).id('fabled_wylds:refinedstorage/grid')
 
 	// Glyphstones, housing versions are still stock
 	;['1k', '4k', '16k', '64k'].forEach(tier => {

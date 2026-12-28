@@ -28,6 +28,23 @@ ServerEvents.tags('item', event => {
 		'hexalia:salt'
 	)
 
+	// dawn of time carpets, for the altar
+	event.add('minecraft:wool_carpets', '#minecraft:carpets')
+
+	// any glowshroom, for the cluttered terrariums
+	event.add('fabled_wylds:glowshrooms',
+		'quark:glow_shroom',
+		'betterend:mossy_glowshroom_sapling',
+		'mushroomquest:blue_glowshroom_item',
+		'mushroomquest:green_glowshroom_item',
+		'mushroomquest:pink_glowshroom_item'
+	)
+
+	// livestock land salting
+	event.add('c:salt',
+		'hearthandharvest:salt'
+	)
+
 	// only thing in here was nuked
 	event.add('c:flour',
 		'hearthandharvest:flour'
@@ -54,7 +71,8 @@ ServerEvents.tags('item', event => {
 		'endrem:fishing_eye',
 		'endrem:potato_eye',
 		'endrem:trial_eye',
-		'endrem:sculk_eye'
+		'endrem:sculk_eye',
+		'endrem:ominous_eye'
 	)
 
 	//Strawberry tagging for Bakery Recipes
@@ -311,6 +329,30 @@ ServerEvents.tags('item', event => {
 		'reanimal:cooked_seal_meat'
 	)
 
+	//strawberry cow meat works as beef
+	event.add('c:foods/raw_beef', 'kubejs:strawberry_beef')
+	event.add('c:foods/raw_meat', 'kubejs:strawberry_beef')
+	event.add('c:raw_beef', 'kubejs:strawberry_beef')
+	event.add('c:foods/cooked_beef', 'kubejs:strawberry_steak')
+	event.add('c:foods/cooked_meat', 'kubejs:strawberry_steak')
+	event.add('c:cooked_beef', 'kubejs:strawberry_steak')
+
+	//pikafishing + fintastic bits count as fish (fintastic's own tags are in the old path)
+	event.add('c:foods/raw_fish',
+		'pikafishing:raw_fish_fillet',
+		'pikafishing:raw_crab_meat',
+		'pikafishing:raw_crustacean_tail',
+		'pikafishing:raw_tentacle',
+		'fintastic:raw_fish'
+	)
+	event.add('c:foods/cooked_fish',
+		'pikafishing:cooked_fish_fillet',
+		'pikafishing:cooked_crab_meat',
+		'pikafishing:cooked_crustacean_tail',
+		'pikafishing:cooked_tentacle',
+		'fintastic:cooked_fish'
+	)
+
 	//Clovers
 	event.add('c:clover',
 		'regions_unexplored:clover', 
@@ -368,6 +410,9 @@ ServerEvents.tags('item', event => {
     event.add('fabled_wylds:magical_logs', '#enchanted:rowan_logs', 'hexerei:stripped_willow_log', 'hexerei:willow_log', 'hexerei:witch_hazel_log', 'hexerei:stripped_witch_hazel_log', 'hexerei:mahogany_log', 'hexerei:stripped_mahogany_log')
 
     event.add('fabled_wylds:roots_spells', 'roots:acid_cloud', 'roots:aqua_bubble', 'roots:dandelion_winds', 'roots:decay', 'roots:desaturate', 'roots:disarm', 'roots:extension', 'roots:sylvan_light', 'roots:geas', 'roots:rose_thorns', 'roots:petal_shell', 'roots:nondetection', 'roots:magnetism', 'roots:light_drifter', 'roots:life_drain', 'roots:jaunt', 'roots:harvest', 'roots:growth_infusion', 'roots:saturate', 'roots:shatter', 'roots:sky_soarer')
+
+    // root beer
+    event.add('fabled_wylds:roots', 'minecraft:hanging_roots', 'twilightforest:liveroot', 'twilightforest:root_strand', 'moresnifferflowers:flavorful_roots', 'betterend:amber_root_raw')
 
     event.add('fabled_wylds:bone_needles', 'tombstone:bone_needle', 'enchanted:bone_needle', 'enchanted:icy_needle')
 })

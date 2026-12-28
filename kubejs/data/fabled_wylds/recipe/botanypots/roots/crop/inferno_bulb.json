@@ -1,0 +1,18 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "roots:inferno_bulb_crop"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "roots:inferno_bulb_crop",
+  "soil": {
+    "item": "roots:magmatic_soil"
+  },
+  "input": {
+    "item": "roots:inferno_bulb"
+  }
+}

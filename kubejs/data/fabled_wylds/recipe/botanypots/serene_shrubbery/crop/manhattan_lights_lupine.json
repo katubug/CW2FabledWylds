@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "serene_shrubbery:manhattan_lights_lupine"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "serene_shrubbery:manhattan_lights_lupine",
+  "input": {
+    "item": "serene_shrubbery:manhattan_lights_lupine"
+  }
+}

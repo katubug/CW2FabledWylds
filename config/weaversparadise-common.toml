@@ -8,3 +8,5 @@ armorLootboxChance = 0.05
 # Default: 0.05
 # Range: 0.0 ~ 1.0
 plushieChance = 0.05
+#Whether players receive the Weavers Manual when joining a world for the first time
+giveGuidebookOnFirstJoin = false

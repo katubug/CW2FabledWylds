@@ -1,0 +1,45 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "betterend:lumecorn_seed"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "betterend:lumecorn_seed",
+  "soil": {
+    "tag": "botanypots:soil/end"
+  },
+  "input": {
+    "item": "betterend:lumecorn_seed"
+  },
+  "drops": [
+    {
+      "type": "botanypots:items",
+      "items": [
+        {
+          "result": {
+            "id": "betterend:lumecorn_rod",
+            "count": 1
+          }
+        },
+        {
+          "result": {
+            "id": "betterend:lumecorn_rod",
+            "count": 1
+          },
+          "chance": 0.5
+        },
+        {
+          "result": {
+            "id": "betterend:lumecorn_seed",
+            "count": 1
+          },
+          "chance": 0.5
+        }
+      ]
+    }
+  ]
+}

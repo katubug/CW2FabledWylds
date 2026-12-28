@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "wetland_whimsy:aria_spores"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "wetland_whimsy:aria_spores",
+  "input": {
+    "item": "wetland_whimsy:aria_spores"
+  }
+}

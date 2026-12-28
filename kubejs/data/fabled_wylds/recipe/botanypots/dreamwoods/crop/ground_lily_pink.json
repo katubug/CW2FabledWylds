@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "dreamwoods:ground_lily_pink"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "dreamwoods:ground_lily_pink",
+  "input": {
+    "item": "dreamwoods:ground_lily_pink"
+  }
+}

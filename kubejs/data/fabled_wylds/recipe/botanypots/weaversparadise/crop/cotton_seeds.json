@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "weaversparadise:cotton_bush"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "weaversparadise:cotton_bush",
+  "input": {
+    "item": "weaversparadise:cotton_seeds"
+  }
+}

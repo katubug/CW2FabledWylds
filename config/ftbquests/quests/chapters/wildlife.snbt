@@ -157,7 +157,7 @@
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
-					count: 5
+					count: 7
 					id: "17B298443F339A99"
 					item: {
 						count: 1
@@ -269,12 +269,18 @@
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
+					exclude_from_claim_all: true
+					hide_contents: false
 					id: "65E313A1D617E96C"
+					is_ender: false
+					is_team_reward: false
 					item: {
 						count: 1
 						id: "supplementaries:cage"
 					}
-					type: "item"
+					target_addressee: "Katu Starshine"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel"
 				}
 				{
 					exclude_from_claim_all: true
@@ -3235,7 +3241,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "3E2B8C25E3893F2C"
 				item: {
 					count: 1
@@ -3287,7 +3293,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "6BA450CBBF0F7A9A"
 				item: {
 					count: 1
@@ -3339,7 +3345,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "7692448A490C693C"
 				item: {
 					count: 1
@@ -3391,7 +3397,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "598D008B2767D96F"
 				item: {
 					count: 1
@@ -3443,7 +3449,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "258ADCF44625BB1C"
 				item: {
 					count: 1
@@ -3498,7 +3504,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "21738B97FB30DB4F"
 				item: {
 					count: 1
@@ -3553,7 +3559,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "6AD7F85610FDBAA4"
 				item: {
 					count: 1
@@ -3608,7 +3614,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "40557B1F5F59C02F"
 				item: {
 					count: 1
@@ -3663,7 +3669,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "3767BED045EE6E62"
 				item: {
 					count: 1
@@ -3718,7 +3724,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "64358A4098947E02"
 				item: {
 					count: 1
@@ -3773,7 +3779,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "39F8058FE8567415"
 				item: {
 					count: 1
@@ -3828,7 +3834,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "11A298E5AC15BF5B"
 				item: {
 					count: 1
@@ -3857,8 +3863,8 @@
 				target_radius_blocks: 5
 				type: "find_entity"
 			}]
-			x: -13.5d
-			y: 12.5d
+			x: -1.5d
+			y: 14.5d
 		}
 		{
 			extraquests_calendar: {
@@ -3883,7 +3889,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "6E8A8D06990991B9"
 				item: {
 					count: 1
@@ -3938,7 +3944,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "6D6FCF42DE43F518"
 				item: {
 					count: 1
@@ -3993,7 +3999,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "317FC933AF00B8BB"
 				item: {
 					count: 1
@@ -4048,7 +4054,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "1D0EBB44DCBBFB14"
 				item: {
 					count: 1
@@ -4103,7 +4109,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "4D4CA7A70B22A259"
 				item: {
 					count: 1
@@ -4158,7 +4164,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "3826C995CD44B80C"
 				item: {
 					count: 1
@@ -4213,7 +4219,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "6A58385B230CFB6B"
 				item: {
 					count: 1
@@ -4242,8 +4248,8 @@
 				target_radius_blocks: 5
 				type: "find_entity"
 			}]
-			x: -11.5d
-			y: 14.0d
+			x: -7.5d
+			y: 16.0d
 		}
 		{
 			extraquests_calendar: {
@@ -4268,7 +4274,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "4FACD83587A187F2"
 				item: {
 					count: 1
@@ -4323,7 +4329,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "5EC217D2DE4AA7DD"
 				item: {
 					count: 1
@@ -4378,7 +4384,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "6AAA9310A6754E15"
 				item: {
 					count: 1
@@ -4433,7 +4439,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "2F9BCD80F3D5E003"
 				item: {
 					count: 1
@@ -4488,7 +4494,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "5ACF0DA4691FF011"
 				item: {
 					count: 1
@@ -4543,7 +4549,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "11D61DF2461AE088"
 				item: {
 					count: 1
@@ -4598,7 +4604,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "134D5837CE222320"
 				item: {
 					count: 1
@@ -4706,7 +4712,7 @@
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
-					count: 5
+					count: 7
 					id: "592CD0141A1064BC"
 					item: {
 						count: 1
@@ -4715,7 +4721,7 @@
 					type: "item"
 				}
 				{
-					count: 5
+					count: 7
 					id: "418E24F9B8F4608B"
 					item: {
 						count: 1
@@ -4772,7 +4778,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "38202EA8BA4B9DD4"
 				item: {
 					count: 1
@@ -4827,7 +4833,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "5FB85B7A6BA6DA5B"
 				item: {
 					count: 1
@@ -4882,7 +4888,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "6BB476EA7E57577B"
 				item: {
 					count: 1
@@ -4937,7 +4943,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "7BC2A28F0334F521"
 				item: {
 					count: 1
@@ -4992,7 +4998,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "619093F4F67C7298"
 				item: {
 					count: 1
@@ -5047,7 +5053,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "725BBC3BC8E879D7"
 				item: {
 					count: 1
@@ -5102,7 +5108,7 @@
 			preset: "animal"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 5
+				count: 7
 				id: "3651AE1B31733835"
 				item: {
 					count: 1
@@ -5262,6 +5268,1795 @@
 			}]
 			x: 3.0d
 			y: 12.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						quest_enhance_entity_model: "fantasy:bog_toad"
+					}
+				}
+				id: "fantasy:bog_toad_spawn_egg"
+			}
+			id: "4588533548E43907"
+			preset: "animal"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 7
+					id: "4F54D151DC1E4B91"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 7
+					id: "7E6E5BFFF5682EA7"
+					item: {
+						count: 1
+						id: "minecraft:slime_ball"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "fantasy:bog_toad"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "fantasy:bog_toad_spawn_egg"
+				}
+				id: "52ED286E3C95C6C2"
+				search_radius_blocks: 64
+				target_radius_blocks: 5
+				type: "find_entity"
+			}]
+			x: 5.0d
+			y: 12.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						quest_enhance_entity_model: "fantasy:crystal_stag"
+					}
+				}
+				id: "fantasy:crystal_stag_spawn_egg"
+			}
+			id: "18C5A10B8C25EA5A"
+			preset: "animal"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 7
+				id: "7D107186DDF5C98D"
+				item: {
+					count: 1
+					id: "minecraft:amethyst_shard"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				entity: "fantasy:crystal_stag"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "fantasy:crystal_stag_spawn_egg"
+				}
+				id: "21DC655FBF1C1809"
+				search_radius_blocks: 64
+				target_radius_blocks: 5
+				type: "find_entity"
+			}]
+			x: 6.5d
+			y: 12.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						quest_enhance_entity_model: "fantasy:doom_horse"
+					}
+				}
+				id: "fantasy:doom_horse_spawn_egg"
+			}
+			id: "578EECE5427ACA20"
+			preset: "animal"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 7
+					id: "247B0F398E68C13A"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 7
+					id: "29E99D493261FF95"
+					item: {
+						count: 1
+						id: "minecraft:magma_cream"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "fantasy:doom_horse"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "fantasy:doom_horse_spawn_egg"
+				}
+				id: "5A24CDA7F9C1E710"
+				search_radius_blocks: 64
+				target_radius_blocks: 5
+				type: "find_entity"
+			}]
+			x: 8.0d
+			y: 12.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						quest_enhance_entity_model: "fantasy:dragon_turtle"
+					}
+				}
+				id: "fantasy:dragon_turtle_spawn_egg"
+			}
+			id: "2D3C06943B1BEAC9"
+			preset: "animal"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 7
+					id: "59949FB3DF758D69"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 7
+					id: "5930D08A8F681A73"
+					item: {
+						count: 1
+						id: "minecraft:sea_pickle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "fantasy:dragon_turtle"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "fantasy:dragon_turtle_spawn_egg"
+				}
+				id: "39FCFE7B0A877A59"
+				search_radius_blocks: 64
+				target_radius_blocks: 5
+				type: "find_entity"
+			}]
+			x: 5.0d
+			y: 13.5d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						quest_enhance_entity_model: "fantasy:emerald_dragonfly"
+					}
+				}
+				id: "fantasy:emerald_dragonfly_spawn_egg"
+			}
+			id: "79774A290B27A51C"
+			preset: "animal"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 7
+				id: "7B6C6F1C84654468"
+				item: {
+					count: 1
+					id: "minecraft:lily_pad"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				entity: "fantasy:emerald_dragonfly"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "fantasy:emerald_dragonfly_spawn_egg"
+				}
+				id: "2252427B97DDF4DE"
+				search_radius_blocks: 64
+				target_radius_blocks: 5
+				type: "find_entity"
+			}]
+			x: 5.0d
+			y: 19.5d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						quest_enhance_entity_model: "fantasy:frost_drake"
+					}
+				}
+				id: "fantasy:frost_drake_spawn_egg"
+			}
+			id: "3FA9AFFBB60DBC50"
+			preset: "animal"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 7
+				id: "53C7508D830AD271"
+				item: {
+					count: 1
+					id: "minecraft:blue_ice"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				entity: "fantasy:frost_drake"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "fantasy:frost_drake_spawn_egg"
+				}
+				id: "12845D3E49DCCC9E"
+				search_radius_blocks: 64
+				target_radius_blocks: 5
+				type: "find_entity"
+			}]
+			x: 8.0d
+			y: 19.5d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						quest_enhance_entity_model: "fantasy:frost_sabrecat"
+					}
+				}
+				id: "fantasy:frost_sabrecat_spawn_egg"
+			}
+			id: "59FD460B68190A8A"
+			preset: "animal"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 7
+					id: "12AB0DC4F4F9CE4E"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 7
+					id: "7EA4D2C4683CD9FB"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "fantasy:frost_sabrecat"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "fantasy:frost_sabrecat_spawn_egg"
+				}
+				id: "2F16717ED09EE534"
+				search_radius_blocks: 64
+				target_radius_blocks: 5
+				type: "find_entity"
+			}]
+			x: 6.5d
+			y: 13.5d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						quest_enhance_entity_model: "fantasy:giant_spider"
+					}
+				}
+				id: "fantasy:giant_spider_spawn_egg"
+			}
+			id: "388AC30BCA13A7EE"
+			preset: "animal"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 7
+				id: "240F3FC5B77A1ACC"
+				item: {
+					count: 1
+					id: "minecraft:spider_eye"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				entity: "fantasy:giant_spider"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "fantasy:giant_spider_spawn_egg"
+				}
+				id: "3090B99CAA63AA1F"
+				search_radius_blocks: 64
+				target_radius_blocks: 5
+				type: "find_entity"
+			}]
+			x: 8.0d
+			y: 13.5d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						quest_enhance_entity_model: "fantasy:griffin"
+					}
+				}
+				id: "fantasy:griffin_spawn_egg"
+			}
+			id: "37D8B2E4B88D2A82"
+			preset: "animal"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 7
+					id: "2A61049BF2C9D6BC"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 7
+					id: "5AEC1584B986080E"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "fantasy:griffin"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "fantasy:griffin_spawn_egg"
+				}
+				id: "456DD464B2AA346E"
+				search_radius_blocks: 64
+				target_radius_blocks: 5
+				type: "find_entity"
+			}]
+			x: 3.5d
+			y: 13.5d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						quest_enhance_entity_model: "fantasy:hearthshell_snail"
+					}
+				}
+				id: "fantasy:hearthshell_snail_spawn_egg"
+			}
+			id: "1EB356C76B9C0AB2"
+			preset: "animal"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 7
+					id: "51281A3466105212"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 7
+					id: "55AD50192096C4D7"
+					item: {
+						count: 1
+						id: "minecraft:moss_block"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "fantasy:hearthshell_snail"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "fantasy:hearthshell_snail_spawn_egg"
+				}
+				id: "5BE6B02300AFCB51"
+				search_radius_blocks: 64
+				target_radius_blocks: 5
+				type: "find_entity"
+			}]
+			x: 3.5d
+			y: 19.5d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						quest_enhance_entity_model: "fantasy:jackalope"
+					}
+				}
+				id: "fantasy:jackalope_spawn_egg"
+			}
+			id: "75D0E9C0B1E771E0"
+			preset: "animal"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 7
+					id: "55E76E50D980BE64"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 7
+					id: "1DF9572A15B77612"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "fantasy:jackalope"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "fantasy:jackalope_spawn_egg"
+				}
+				id: "10B3010AD7B603A1"
+				search_radius_blocks: 64
+				target_radius_blocks: 5
+				type: "find_entity"
+			}]
+			x: 6.5d
+			y: 19.5d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						quest_enhance_entity_model: "fantasy:kitsune"
+					}
+				}
+				id: "fantasy:kitsune_spawn_egg"
+			}
+			id: "25C521A4BFCBEA8E"
+			preset: "animal"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 7
+				id: "26B5054D7453B5C8"
+				item: {
+					count: 1
+					id: "minecraft:sweet_berries"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				entity: "fantasy:kitsune"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "fantasy:kitsune_spawn_egg"
+				}
+				id: "2B5DF13DE34A64D4"
+				search_radius_blocks: 64
+				target_radius_blocks: 5
+				type: "find_entity"
+			}]
+			x: 3.5d
+			y: 21.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						quest_enhance_entity_model: "fantasy:luna_moth"
+					}
+				}
+				id: "fantasy:luna_moth_spawn_egg"
+			}
+			id: "12DD1B7077C9973F"
+			preset: "animal"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 7
+				id: "12CA6A7C3F1E01C4"
+				item: {
+					count: 1
+					id: "minecraft:glow_berries"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				entity: "fantasy:luna_moth"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "fantasy:luna_moth_spawn_egg"
+				}
+				id: "1D10BCEE34735A63"
+				search_radius_blocks: 64
+				target_radius_blocks: 5
+				type: "find_entity"
+			}]
+			x: 3.5d
+			y: 15.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						quest_enhance_entity_model: "fantasy:moonwolf"
+					}
+				}
+				id: "fantasy:moonwolf_spawn_egg"
+			}
+			id: "6F1F88D01FC87B0F"
+			preset: "animal"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 7
+				id: "41D68ACCE54B8E64"
+				item: {
+					count: 1
+					id: "minecraft:bone"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				entity: "fantasy:moonwolf"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "fantasy:moonwolf_spawn_egg"
+				}
+				id: "190B7264DB915F63"
+				search_radius_blocks: 64
+				target_radius_blocks: 5
+				type: "find_entity"
+			}]
+			x: 5.0d
+			y: 15.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						quest_enhance_entity_model: "fantasy:mossback_treant"
+					}
+				}
+				id: "fantasy:mossback_treant_spawn_egg"
+			}
+			id: "5327880F57DE21F8"
+			preset: "animal"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 7
+					id: "33A1633C445BAF38"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 7
+					id: "3FF425CA05E02493"
+					item: {
+						count: 1
+						id: "minecraft:glow_berries"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "fantasy:mossback_treant"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "fantasy:mossback_treant_spawn_egg"
+				}
+				id: "47B8C2150727AD3D"
+				search_radius_blocks: 64
+				target_radius_blocks: 5
+				type: "find_entity"
+			}]
+			x: 6.5d
+			y: 16.5d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						quest_enhance_entity_model: "fantasy:nimbus_ram"
+					}
+				}
+				id: "fantasy:nimbus_ram_spawn_egg"
+			}
+			id: "180550A6A05F3D22"
+			preset: "animal"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 7
+					id: "5EAD3FA39D5BCE46"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 7
+					id: "17BFB911B019F504"
+					item: {
+						count: 1
+						id: "minecraft:hay_block"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "fantasy:nimbus_ram"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "fantasy:nimbus_ram_spawn_egg"
+				}
+				id: "741B4E008DA9A0BB"
+				search_radius_blocks: 64
+				target_radius_blocks: 5
+				type: "find_entity"
+			}]
+			x: 8.0d
+			y: 18.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						quest_enhance_entity_model: "fantasy:pack_llama"
+					}
+				}
+				id: "fantasy:pack_llama_spawn_egg"
+			}
+			id: "6CE6482DA888803E"
+			preset: "animal"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 7
+					id: "394F879E7B58E58C"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 7
+					id: "35A8E1BA2759BDC0"
+					item: {
+						count: 1
+						id: "minecraft:hay_block"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "fantasy:pack_llama"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "fantasy:pack_llama_spawn_egg"
+				}
+				id: "6D8297C9824D0973"
+				search_radius_blocks: 64
+				target_radius_blocks: 5
+				type: "find_entity"
+			}]
+			x: 6.5d
+			y: 21.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						quest_enhance_entity_model: "fantasy:pegasus"
+					}
+				}
+				id: "fantasy:pegasus_spawn_egg"
+			}
+			id: "73FD6B2B206EF756"
+			preset: "animal"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 7
+					id: "784022FAA6C4C344"
+					item: {
+						count: 1
+						id: "fantasy:diamond_carrot"
+					}
+					type: "item"
+				}
+				{
+					count: 7
+					id: "78B5B64616475926"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 7
+					id: "28DB56CC8DF1DDBA"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "fantasy:pegasus"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "fantasy:pegasus_spawn_egg"
+				}
+				id: "526232193277C88A"
+				search_radius_blocks: 64
+				target_radius_blocks: 5
+				type: "find_entity"
+			}]
+			x: 5.0d
+			y: 21.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						quest_enhance_entity_model: "fantasy:phoenix"
+					}
+				}
+				id: "fantasy:phoenix_spawn_egg"
+			}
+			id: "18FBD583057D165F"
+			preset: "animal"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 7
+				id: "1C6D1ADEEFF955D5"
+				item: {
+					count: 1
+					id: "minecraft:blaze_rod"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				entity: "fantasy:phoenix"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "fantasy:phoenix_spawn_egg"
+				}
+				id: "753373A90FA5E223"
+				search_radius_blocks: 64
+				target_radius_blocks: 5
+				type: "find_entity"
+			}]
+			x: 8.0d
+			y: 15.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						quest_enhance_entity_model: "fantasy:polar_bear"
+					}
+				}
+				id: "fantasy:polar_bear_spawn_egg"
+			}
+			id: "668B8F0172A30797"
+			preset: "animal"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 7
+				id: "6FD0D54E068C9296"
+				item: {
+					count: 1
+					id: "minecraft:rotten_flesh"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				entity: "fantasy:polar_bear"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "fantasy:polar_bear_spawn_egg"
+				}
+				id: "75AFC33453F3B6DB"
+				search_radius_blocks: 64
+				target_radius_blocks: 5
+				type: "find_entity"
+			}]
+			x: 6.5d
+			y: 15.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						quest_enhance_entity_model: "fantasy:qilin"
+					}
+				}
+				id: "fantasy:qilin_spawn_egg"
+			}
+			id: "3C2954049C653F39"
+			preset: "animal"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 7
+					id: "2D5CA468D136C143"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 7
+					id: "337665217CB4C5B6"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "fantasy:qilin"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "fantasy:qilin_spawn_egg"
+				}
+				id: "36F5F5E3932BAA2C"
+				search_radius_blocks: 64
+				target_radius_blocks: 5
+				type: "find_entity"
+			}]
+			x: 8.0d
+			y: 16.5d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						quest_enhance_entity_model: "fantasy:reef_kraken"
+					}
+				}
+				id: "fantasy:reef_kraken_spawn_egg"
+			}
+			id: "7772726C85289C61"
+			preset: "animal"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 7
+				id: "6BFCA40D59BB09B5"
+				item: {
+					count: 1
+					id: "minecraft:tropical_fish"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				entity: "fantasy:reef_kraken"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "fantasy:reef_kraken_spawn_egg"
+				}
+				id: "1CD7D0948DC89EAB"
+				search_radius_blocks: 64
+				target_radius_blocks: 5
+				type: "find_entity"
+			}]
+			x: 6.5d
+			y: 18.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						quest_enhance_entity_model: "environmental:reindeer"
+					}
+				}
+				id: "environmental:reindeer_spawn_egg"
+			}
+			id: "2CBAE768BB413915"
+			preset: "animal"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 7
+					id: "2E3756C02EF88498"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 7
+					id: "6AF966C30EC46CBD"
+					item: {
+						count: 1
+						id: "minecraft:glow_berries"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "fantasy:reindeer"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "fantasy:reindeer_spawn_egg"
+				}
+				id: "56F17E4C2BB39A68"
+				search_radius_blocks: 64
+				target_radius_blocks: 5
+				type: "find_entity"
+			}]
+			x: 8.0d
+			y: 21.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						quest_enhance_entity_model: "fantasy:sky_whale"
+					}
+				}
+				id: "fantasy:sky_whale_spawn_egg"
+			}
+			id: "73707759026D21C8"
+			preset: "animal"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 7
+				id: "1A1AA74AB696D9D8"
+				item: {
+					count: 1
+					id: "minecraft:glow_ink_sac"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				entity: "fantasy:sky_whale"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "fantasy:sky_whale_spawn_egg"
+				}
+				id: "1171DE402CE9D117"
+				search_radius_blocks: 64
+				target_radius_blocks: 5
+				type: "find_entity"
+			}]
+			x: 2.0d
+			y: 15.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						quest_enhance_entity_model: "fantasy:thunderbird"
+					}
+				}
+				id: "fantasy:thunderbird_spawn_egg"
+			}
+			id: "2CD42793021D09DF"
+			preset: "animal"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 7
+				id: "6414D701E8335231"
+				item: {
+					count: 1
+					id: "minecraft:lightning_rod"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				entity: "fantasy:thunderbird"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "fantasy:thunderbird_spawn_egg"
+				}
+				id: "194AFD801B1DCA47"
+				search_radius_blocks: 64
+				target_radius_blocks: 5
+				type: "find_entity"
+			}]
+			x: 3.5d
+			y: 16.5d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						quest_enhance_entity_model: "fantasy:tide_narwhal"
+					}
+				}
+				id: "fantasy:tide_narwhal_spawn_egg"
+			}
+			id: "6F2E3B02F48B8E54"
+			preset: "animal"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 7
+				id: "5D242C2B38ABC63D"
+				item: {
+					count: 1
+					id: "minecraft:cod"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				entity: "fantasy:tide_narwhal"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "fantasy:tide_narwhal_spawn_egg"
+				}
+				id: "7C2E14C39FEEC8B4"
+				search_radius_blocks: 64
+				target_radius_blocks: 5
+				type: "find_entity"
+			}]
+			x: 5.0d
+			y: 16.5d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						quest_enhance_entity_model: "fantasy:unicorn"
+					}
+				}
+				id: "fantasy:unicorn_spawn_egg"
+			}
+			id: "6A48EF34D163C78E"
+			preset: "animal"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 7
+					id: "352EF8DBE5873A29"
+					item: {
+						count: 1
+						id: "fantasy:diamond_carrot"
+					}
+					type: "item"
+				}
+				{
+					count: 7
+					id: "3D2E9CB6C2F1A8F1"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 7
+					id: "252AD675234AFF4B"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "fantasy:unicorn"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "fantasy:unicorn_spawn_egg"
+				}
+				id: "29B4F5DBF6192762"
+				search_radius_blocks: 64
+				target_radius_blocks: 5
+				type: "find_entity"
+			}]
+			x: 3.5d
+			y: 18.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						quest_enhance_entity_model: "fantasy:war_mammoth"
+					}
+				}
+				id: "fantasy:war_mammoth_spawn_egg"
+			}
+			id: "2E23254C37B8D0AA"
+			preset: "animal"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 7
+					id: "5F4DE447CF5F2B1A"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 7
+					id: "6333D879871DC082"
+					item: {
+						count: 1
+						id: "minecraft:hay_block"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "fantasy:war_mammoth"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "fantasy:war_mammoth_spawn_egg"
+				}
+				id: "56BAC2A6FA9B4F48"
+				search_radius_blocks: 64
+				target_radius_blocks: 5
+				type: "find_entity"
+			}]
+			x: 5.0d
+			y: 18.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						quest_enhance_entity_model: "fantasy:warhorn_rhino"
+					}
+				}
+				id: "fantasy:warhorn_rhino_spawn_egg"
+			}
+			id: "5DF252360B695198"
+			preset: "animal"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 7
+					id: "71E5896D8AF1B532"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 7
+					id: "3670377C44AFF8CA"
+					item: {
+						count: 1
+						id: "minecraft:hay_block"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "fantasy:warhorn_rhino"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "fantasy:warhorn_rhino_spawn_egg"
+				}
+				id: "784DF110CA9F9BDC"
+				search_radius_blocks: 64
+				target_radius_blocks: 5
+				type: "find_entity"
+			}]
+			x: 2.0d
+			y: 13.5d
 		}
 	]
 }

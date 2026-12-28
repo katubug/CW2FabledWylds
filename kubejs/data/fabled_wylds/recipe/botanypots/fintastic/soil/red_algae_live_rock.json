@@ -1,0 +1,12 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "fintastic:red_algae_live_rock"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_soil",
+  "block": "fintastic:red_algae_live_rock"
+}

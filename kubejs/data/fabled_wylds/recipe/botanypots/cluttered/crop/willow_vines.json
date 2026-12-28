@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "cluttered:willow_vines"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "cluttered:willow_vines",
+  "input": {
+    "item": "cluttered:willow_vines"
+  }
+}

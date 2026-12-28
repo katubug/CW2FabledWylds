@@ -397,21 +397,36 @@
 			id: "78311C38AC02A32C"
 			preset: "item"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 3
-				exclude_from_claim_all: true
-				hide_contents: false
-				id: "387FE6C67C530728"
-				is_ender: false
-				is_team_reward: false
-				item: {
-					count: 1
-					id: "minecraft:diamond"
+			rewards: [
+				{
+					count: 3
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "387FE6C67C530728"
+					is_ender: false
+					is_team_reward: false
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					target_addressee: "Katu Starshine"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel"
 				}
-				target_addressee: "Katu Starshine"
-				team_reward_multiplier: 1.0f
-				type: "contactquests:parcel"
-			}]
+				{
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "7FD2F7FFCDFC75BC"
+					is_ender: false
+					is_team_reward: false
+					option_labels: [ ]
+					table_id: 5292480009438044012L
+					target_addressee: "Katu Starshine"
+					team_reward_multiplier: 1.0f
+					template_group: "default"
+					type: "contactquests:parcel_choice"
+				}
+			]
 			shape: "hexagon"
 			tasks: [
 				{
@@ -1502,7 +1517,6 @@
 			y: -4.0d
 		}
 		{
-			dependencies: ["61101043D3A5BB43"]
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
@@ -1635,7 +1649,7 @@
 					timer_start: "FIRST_PROGRESS"
 				}
 				id: "4095A71736E96F3F"
-				item: { components: { "ftbfiltersystem:filter": "or(item(weaversparadise:cotton_spool)item(weaversparadise:silk_spool)item(weaversparadise:jeans_spool)item(weaversparadise:wool_spool))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { components: { "ftbfiltersystem:filter": "or(item(weaversparadise:cotton_spool)item(weaversparadise:silk_spool)item(weaversparadise:denim_spool)item(weaversparadise:wool_spool))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: 17.5d
@@ -1762,6 +1776,50 @@
 				}
 			]
 			x: 17.5d
+			y: -7.5d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "2F7FDAB58494A665"
+			preset: "item"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				hide_contents: false
+				id: "0405C81DAC1C752A"
+				is_ender: false
+				is_team_reward: false
+				table_id: 6895470215093009548L
+				target_addressee: "Katu Starshine"
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel_random"
+			}]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "193FFBA40837FDB4"
+				item: { count: 1, id: "travelertoolbelt:belt" }
+				type: "item"
+			}]
+			x: 3.5d
 			y: -7.5d
 		}
 	]

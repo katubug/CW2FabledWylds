@@ -511,6 +511,16 @@
       "isVanilla": false
     },
     {
+      "id": "fabled_wylds:seabed_dig_cold",
+      "displayName": "Seabed Dig Cold",
+      "isVanilla": false
+    },
+    {
+      "id": "fabled_wylds:seabed_dig_warm",
+      "displayName": "Seabed Dig Warm",
+      "isVanilla": false
+    },
+    {
       "id": "hearthandharvest:corn_maze",
       "displayName": "Corn Maze",
       "isVanilla": false
@@ -523,6 +533,11 @@
     {
       "id": "hexalia:herbalist_hut",
       "displayName": "Herbalist Hut",
+      "isVanilla": false
+    },
+    {
+      "id": "hexerei:art_gallery",
+      "displayName": "Art Gallery",
       "isVanilla": false
     },
     {
@@ -543,6 +558,11 @@
     {
       "id": "hexerei:owl_post_office",
       "displayName": "Owl Post Office",
+      "isVanilla": false
+    },
+    {
+      "id": "hexerei:spirit_library",
+      "displayName": "Spirit Library",
       "isVanilla": false
     },
     {
@@ -1083,6 +1103,11 @@
     {
       "id": "mtr:stronghold",
       "displayName": "Stronghold",
+      "isVanilla": false
+    },
+    {
+      "id": "mushroomquest:witch_cottage_redone",
+      "displayName": "Witch Cottage Redone",
       "isVanilla": false
     },
     {
@@ -3727,6 +3752,27 @@
         "minecraft:village_savanna",
         "minecraft:village_snowy",
         "minecraft:village_taiga"
+      ]
+    },
+    {
+      "tagId": "broom_closet:wayfarers_compass_ignored",
+      "displayName": "#Wayfarers Compass Ignored",
+      "structureIds": [
+        "minecraft:mineshaft",
+        "minecraft:mineshaft_mesa",
+        "bettermineshafts:mineshaft_acacia",
+        "bettermineshafts:mineshaft_desert",
+        "bettermineshafts:mineshaft_dripstone",
+        "bettermineshafts:mineshaft_ice",
+        "bettermineshafts:mineshaft_jungle",
+        "bettermineshafts:mineshaft_lush",
+        "bettermineshafts:mineshaft_mesa",
+        "bettermineshafts:mineshaft_mushroom",
+        "bettermineshafts:mineshaft_oak",
+        "bettermineshafts:mineshaft_overgrown",
+        "bettermineshafts:mineshaft_red_desert",
+        "bettermineshafts:mineshaft_spruce",
+        "bettermineshafts:mineshaft_spruce_snowy"
       ]
     },
     {

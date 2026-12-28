@@ -1,0 +1,12 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "delighto_flight:rooted_mud"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_soil",
+  "block": "delighto_flight:rooted_mud"
+}

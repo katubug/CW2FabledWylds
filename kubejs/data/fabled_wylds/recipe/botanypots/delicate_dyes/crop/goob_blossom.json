@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "delicate_dyes:goob_blossom"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "delicate_dyes:goob_blossom",
+  "input": {
+    "item": "delicate_dyes:goob_blossom"
+  }
+}

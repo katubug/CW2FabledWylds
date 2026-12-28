@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "quark:chorus_weeds"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "quark:chorus_weeds",
+  "input": {
+    "item": "quark:chorus_weeds"
+  }
+}

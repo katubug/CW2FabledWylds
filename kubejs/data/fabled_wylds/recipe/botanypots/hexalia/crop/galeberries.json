@@ -1,0 +1,28 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "hexalia:galeberries_vine"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "hexalia:galeberries_vine",
+  "input": {
+    "item": "hexalia:galeberries"
+  },
+  "drops": [
+    {
+      "type": "botanypots:items",
+      "items": [
+        {
+          "result": {
+            "id": "hexalia:galeberries",
+            "count": 1
+          }
+        }
+      ]
+    }
+  ]
+}

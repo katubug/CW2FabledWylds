@@ -6,5 +6,9 @@
     "numismatics:sprocket": 160,
     "numismatics:spur": 10,
     "numismatics:sun": 40960
-  }
+  },
+  "remove": [
+    "minecraft:emerald",
+    "minecraft:emerald_block"
+  ]
 }

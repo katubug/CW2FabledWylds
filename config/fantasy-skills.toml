@@ -2007,3 +2007,125 @@ configVersion = 4
 	pincerGripHoldSeconds = 1.5
 	#Shearing Mandibles: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
 	pincerGripHoldsPlayers = true
+
+#The Basilisk's skills (skill tree fantasy:basilisk). These only grant or reshape an ability, so they have no dial: Petrifying Glare, Sun-Baked Hide, Wall-Climber's Crown.
+[basilisk]
+	#Every Basilisk skill.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	allSkills = 1.0
+	#Cockerel's Egg: +4% Damage, +1 Armour (1 point)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	cockerels_egg = 1.0
+	#Cold Stare: Stone Gaze range +12% per rank (3 ranks, 1 point each)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	cold_stare = 1.0
+	#Widening Eyes: Stone Gaze half angle +15%, duration ticks +15% per rank (2 ranks, 1 point each)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	widening_eyes = 1.0
+	#King of Serpents: +6% Ability power, +4% Damage per rank (2 ranks, 1 point each, from level 14)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	king_of_serpents = 1.0
+	#Crowned Head: +8% Health, +8% Ability haste (2 points, from level 16)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	crowned_head = 1.0
+	#Bitter Blood: +5% Damage per rank (2 ranks, 1 point each)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	bitter_blood = 1.0
+	#Venom Glands: Venom Spit damage +15%, speed +10% per rank (2 ranks, 1 point each, from level 10)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	venom_glands = 1.0
+	#Choking Fumes: Spore Cloud radius +15%, cooldown -10% per rank (2 ranks, 1 point each, from level 16)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	choking_fumes = 1.0
+	#Hard Scales: +1 Armour per rank (2 ranks, 1 point each)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	hard_scales = 1.0
+	#Basking: +6% Health per rank (3 ranks, 1 point each, from level 12)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	basking = 1.0
+	#Gorgon's Crown: Stone Gaze cooldown -20%, reshaped (not scaled) (5 points, from level 22)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	gorgons_crown = 1.0
+	#Venom King's Crown: Venom Spit reshaped (not scaled), Spore Cloud cooldown -25%, reshaped (not scaled) (5 points, from level 22)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	venom_kings_crown = 1.0
+	#Stone Gaze: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 4). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 4.0
+	# Range: 0.05 ~ 60.0
+	stoneGazeHoldSeconds = 4.0
+	#Stone Gaze: how long its crowd control lasts on a creature, in seconds, with every skill that lengthens it (as shipped: 7). A mount part-way through those skills holds part-way between.
+	# Default: 7.0
+	# Range: 0.05 ~ 60.0
+	stoneGazeMaxHoldSeconds = 7.0
+	#Stone Gaze: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	stoneGazeHoldsPlayers = true
+	#Withering Breath: how long its crowd control lasts on a creature, in seconds, with none of the skills that lengthen it (as shipped: 10). Players are held for less (fantasy-balance.toml abilities.pvpHoldReductionPercent and pvpSlowReductionPercent).
+	# Default: 10.0
+	# Range: 0.05 ~ 60.0
+	sporeCloudHoldSeconds = 10.0
+	#Withering Breath: whether its crowd control holds, slows or shoves other players (and what they ride or own), as the server's PvP rule and teams allow. Off: this ability never does, even while crowd control lands on players (fantasy-server.toml abilities.disableCrowdControlPvP keeps it off them for every ability).
+	sporeCloudHoldsPlayers = true
+
+#The Crag Ram's skills (skill tree fantasy:crag_ram). These only grant or reshape an ability, so they have no dial: Spring Hooves, Sky Step, Long Rush.
+[crag_ram]
+	#Every Crag Ram skill.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	allSkills = 1.0
+	#Mountain-Born: +4% Jump per rank (2 ranks, 1 point each)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	mountain_born = 1.0
+	#Thick Fleece: +5% Health per rank (3 ranks, 1 point each)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	thick_fleece = 1.0
+	#Thin Air: +4% Speed, +3% Jump per rank (3 ranks, 1 point each, from level 10)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	thin_air = 1.0
+	#High Bound: Pounce forward +15%, up +15% per rank (2 ranks, 1 point each, from level 10)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	high_bound = 1.0
+	#Summit Strider: changes how it moves (not scaled), +5% Jump (5 points, from level 22)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	summit_strider = 1.0
+	#Mountain Heart: +4% Health, +1 Armour per rank (3 ranks, 1 point each, from level 12)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	mountain_heart = 1.0
+	#Thick Skull: Charge damage +15%, knockback +10% per rank (3 ranks, 1 point each)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	thick_skull = 1.0
+	#Rockslide: Pounce damage +20%, radius +15% per rank (2 ranks, 1 point each, from level 10)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	rockslide = 1.0
+	#Head Down: Charge cooldown -12% per rank (2 ranks, 1 point each, from level 10)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	head_down = 1.0
+	#Granite Brow: +5% Damage per rank (3 ranks, 1 point each, from level 14)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	granite_brow = 1.0
+	#Siege Breaker: Charge reshaped (not scaled), +0.2 Steadiness (5 points, from level 22)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	battering_ram = 1.0

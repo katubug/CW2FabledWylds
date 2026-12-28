@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "serene_shrubbery:sky_blue_lupine"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "serene_shrubbery:sky_blue_lupine",
+  "input": {
+    "item": "serene_shrubbery:sky_blue_lupine"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "dreamwoods:yellow_wildflowers"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "dreamwoods:yellow_wildflowers",
+  "input": {
+    "item": "dreamwoods:yellow_wildflowers"
+  }
+}
