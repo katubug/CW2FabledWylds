@@ -8,7 +8,44 @@
     "global_spacing_and_separation_modifier": 1.5
   },
   "structure_namespaces": [],
-  "structures": [],
+  "structures": [
+    {
+      "name": "trek:monster_room/lower/deep_dark",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "trek:monster_room/lower/default",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "trek:monster_room/lower/dripstone",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "trek:monster_room/lower/lush",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "trek:monster_room/upper/default",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "trek:monster_room/upper/dripstone",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "trek:monster_room/upper/lush",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "trek:monster_room/upper/oak",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "minecraft:stronghold",
+      "exclude_from_overlap_prevention": true
+    }
+  ],
   "structure_sets": [],
   "structure_template_pools": []
 }

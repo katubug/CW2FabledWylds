@@ -6,7 +6,11 @@ const NUKED_SWAPS = {
 	'mysticsbiomes:cherries': 'hearthandharvest:cherry',
 	'hearthandharvest:apple_crate': 'quark:apple_crate',
 	'enchanted:mandrake_root': 'hexalia:mandrake',
-	'autumnity:syrup_bottle': 'hearthandharvest:syrup_bottle'
+	'autumnity:syrup_bottle': 'hearthandharvest:syrup_bottle',
+	'enchanted:belladonna_seeds': 'hexerei:belladonna_seeds',
+	'hexalia:mutavis': 'enchanted:mutandis',
+	'farm_and_charm:chicken_nest': 'livestock:farm_nest',
+	'farm_and_charm:chicken_coop': 'livestock:chicken_house'
 }
 
 PlayerEvents.inventoryChanged(event => {

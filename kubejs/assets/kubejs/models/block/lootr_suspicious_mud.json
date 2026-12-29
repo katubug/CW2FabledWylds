@@ -1,0 +1,22 @@
+{
+  "parent": "block/block",
+  "loader": "lootr:brushable",
+  "textures": {
+    "particle": "wetland_whimsy:block/suspicious_mud_0"
+  },
+  "opened": {
+    "parent": "kubejs:block/lootr_suspicious_mud_open"
+  },
+  "stage_0": {
+    "parent": "wetland_whimsy:block/suspicious_mud_0"
+  },
+  "stage_1": {
+    "parent": "wetland_whimsy:block/suspicious_mud_1"
+  },
+  "stage_2": {
+    "parent": "wetland_whimsy:block/suspicious_mud_2"
+  },
+  "stage_3": {
+    "parent": "wetland_whimsy:block/suspicious_mud_3"
+  }
+}

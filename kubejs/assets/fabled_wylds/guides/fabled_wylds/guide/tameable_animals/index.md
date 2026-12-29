@@ -8,7 +8,7 @@ navigation:
 
 # Tameable Animals
 
-Reference for all tameable entities in the pack. Last updated 2026-12-09.
+Reference for all tameable entities in the pack. Last updated 2026-12-29.
 
 > **"Tameable"** = the entity forms a persistent owner bond (tamed state, follows/sit commands, won't despawn). Does not include purely breedable animals like Otters, Snails, or Turkeys.
 

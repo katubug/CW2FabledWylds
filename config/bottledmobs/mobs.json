@@ -1,0 +1,24 @@
+{
+  "_readme": [
+    "Per-mob settings for Bottled Mobs. Each key is an entity id (vanilla or from any mod).",
+    "Everything is optional:",
+    "  resistance    - number, wins over the categories of bottledmobs-common.toml",
+    "  liquid        - \"none\", \"water\" or \"lava\": the jar the mob needs",
+    "  light         - 0-15, light given by the jar with this mob inside",
+    "  scale         - size of the mob inside the jar (1 = automatic size, 0.5 = half of it)",
+    "  offset        - moves the mob up (or down, if negative) inside the jar, in blocks: 0.1 = a tenth of a block",
+    "  lines         - what the mob says when you tap its sealed jar",
+    "  replace_lines - true to use only your lines, false (default) to add them to the built-in ones",
+    "Keys starting with _ are ignored: rename _example to a real id to use it.",
+    "Reload with /bottledmobs reload or by restarting the server."
+  ],
+  "_example": {
+    "resistance": 10,
+    "liquid": "none",
+    "light": 0,
+    "scale": 1.0,
+    "offset": 0.0,
+    "lines": ["Hello there!", "Is it lunch time yet?"],
+    "replace_lines": false
+  }
+}

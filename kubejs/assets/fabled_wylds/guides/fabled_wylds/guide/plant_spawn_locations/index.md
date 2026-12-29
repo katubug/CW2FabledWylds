@@ -24,7 +24,7 @@ Where every sapling, seed, flower, plant and mushroom in the pack comes from: th
 > - **"unknown"** means no source turned up in worldgen, loot, structures or recipes. Worth checking in game with JEI.
 > - Vanilla-plant biome counts cover vanilla + Dreamwoods biomes. Other biome mods (Regions Unexplored, Mystic's Biomes, Better End/Nether, etc.) also place vanilla flowers and grass in their own biomes.
 
-> **Note:** Mutandis / Mutavis in this pack
+> **Note:** Mutandis in this pack
 >
 > Enchanted's Mutandis is **not** a random swap within the sapling/flower tags. The `enchanted:mutandis` tags exist but the mod's code never reads them. A block only mutates if it has an entry in Enchanted's mutagen data, and the result depends on which catalyst blocks are nearby. Mutation also waits for a vanilla random tick, so only random-ticking blocks (saplings, mushrooms, vines, crops) ever change.
 

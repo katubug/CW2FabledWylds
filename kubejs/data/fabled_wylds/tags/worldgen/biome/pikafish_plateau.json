@@ -1,0 +1,66 @@
+{
+  "values": [
+    {
+      "id": "#c:is_plateau",
+      "required": false
+    }
+  ],
+  "remove": [
+    {
+      "id": "#minecraft:is_end",
+      "required": false
+    },
+    {
+      "id": "#c:is_mushroom",
+      "required": false
+    },
+    {
+      "id": "#c:is_cherry",
+      "required": false
+    },
+    {
+      "id": "#c:is_spooky",
+      "required": false
+    },
+    {
+      "id": "#minecraft:allows_surface_slime_spawns",
+      "required": false
+    },
+    {
+      "id": "#c:is_magical",
+      "required": false
+    },
+    {
+      "id": "#c:is_warm_ocean",
+      "required": false
+    },
+    {
+      "id": "#c:is_frozen_ocean",
+      "required": false
+    },
+    {
+      "id": "#c:is_cold_ocean",
+      "required": false
+    },
+    {
+      "id": "#minecraft:is_deep_ocean",
+      "required": false
+    },
+    {
+      "id": "#minecraft:is_river",
+      "required": false
+    },
+    {
+      "id": "#minecraft:is_beach",
+      "required": false
+    },
+    {
+      "id": "#c:is_mountain/peak",
+      "required": false
+    },
+    {
+      "id": "#c:is_mountain/slope",
+      "required": false
+    }
+  ]
+}

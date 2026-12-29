@@ -78,7 +78,7 @@
 					count: 1
 					id: "minecraft:blaze_powder"
 				}
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel"
 			}]
@@ -125,7 +125,7 @@
 					count: 1
 					id: "minecraft:lapis_lazuli"
 				}
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel"
 			}]
@@ -177,7 +177,7 @@
 				is_ender: false
 				is_team_reward: false
 				table_id: 5770973074849872376L
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel_random"
 			}]
@@ -245,7 +245,7 @@
 						count: 1
 						id: "minecraft:book"
 					}
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel"
 				}
@@ -256,7 +256,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 7328857662613080212L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -334,7 +334,7 @@
 				is_ender: false
 				is_team_reward: false
 				table_id: 5770973074849872376L
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel_random"
 			}]
@@ -356,6 +356,222 @@
 			}]
 			x: 3.5d
 			y: -8.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:nether_wart"
+			}
+			id: "26481B3D17537EFC"
+			preset: "start"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "3020E81E67883137"
+					is_ender: false
+					is_team_reward: false
+					table_id: 5770973074849872376L
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel_random"
+				}
+				{
+					count: 3
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "2596336A02D5AEC5"
+					is_ender: false
+					is_team_reward: false
+					item: {
+						count: 1
+						id: "minecraft:sweet_berries"
+					}
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel"
+				}
+				{
+					count: 3
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "666959F641097583"
+					is_ender: false
+					is_team_reward: false
+					item: {
+						count: 1
+						id: "minecraft:red_mushroom"
+					}
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel"
+				}
+			]
+			tasks: [{
+				advancement: "aspectalchemy:guide/picked_ingredient"
+				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "31D047B19D674F74"
+				type: "advancement"
+			}]
+			x: 9.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["26481B3D17537EFC"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "aspectalchemy:potion_small"
+			}
+			id: "5CE2CF8305087901"
+			preset: "progression"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "6D364EE0BD68C85D"
+					is_ender: false
+					is_team_reward: false
+					table_id: 7328857662613080212L
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel_random"
+				}
+				{
+					count: 4
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "28EE9ECDD4380D3F"
+					is_ender: false
+					is_team_reward: false
+					item: {
+						count: 1
+						id: "aspectalchemy:glass_bottle_small"
+					}
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel"
+				}
+			]
+			tasks: [{
+				advancement: "aspectalchemy:guide/brewed_potion"
+				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "10AE2F550B0B23B3"
+				type: "advancement"
+			}]
+			x: 12.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["26481B3D17537EFC"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:brewing_stand"
+			}
+			id: "64759333B20D6CCF"
+			preset: "progression"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "7655138AF51EDC9C"
+					is_ender: false
+					is_team_reward: false
+					table_id: 5770973074849872376L
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel_random"
+				}
+				{
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "3F75E9076C1B9994"
+					is_ender: false
+					is_team_reward: false
+					item: {
+						components: {
+							"minecraft:potion_contents": {
+								potion: "minecraft:regeneration"
+							}
+						}
+						count: 1
+						id: "minecraft:potion"
+					}
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel"
+				}
+			]
+			tasks: [{
+				advancement: "aspectalchemy:guide/found_neutralizer"
+				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "64845C082A8A3C4B"
+				type: "advancement"
+			}]
+			x: 9.5d
+			y: -8.5d
 		}
 	]
 }

@@ -1,0 +1,20 @@
+{
+  "values": [
+    "minecraft:bamboo_jungle",
+    "minecraft:jungle",
+    "minecraft:mangrove_swamp",
+    "minecraft:sparse_jungle",
+    {
+      "id": "#c:is_jungle",
+      "required": false
+    },
+    {
+      "id": "#c:is_tree/jungle",
+      "required": false
+    },
+    {
+      "id": "mysticsbiomes:tropics",
+      "required": false
+    }
+  ]
+}

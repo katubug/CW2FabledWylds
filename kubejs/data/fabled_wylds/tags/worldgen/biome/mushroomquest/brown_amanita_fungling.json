@@ -1,0 +1,14 @@
+{
+  "values": [
+    "minecraft:dark_forest",
+    "minecraft:mushroom_fields",
+    {
+      "id": "#c:is_dark_forest",
+      "required": false
+    },
+    {
+      "id": "#c:is_mushroom",
+      "required": false
+    }
+  ]
+}

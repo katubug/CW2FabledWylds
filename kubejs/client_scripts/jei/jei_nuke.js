@@ -8,5 +8,6 @@ RecipeViewerEvents.removeEntriesCompletely('item', event => {
         else console.warn(`jei_nuke: ${id} doesn't exist, skipping`)
     }
     global.NUKED_ITEMS.forEach(hide)
-    global.HIDDEN_VARIANTS.forEach(hide)
+    // Item.exists chokes on the [component] ids
+    global.HIDDEN_VARIANTS.forEach(id => event.remove(id))
 })

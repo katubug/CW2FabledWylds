@@ -184,6 +184,14 @@ ServerEvents.recipes(event => {
 		'#c:fruits/strawberries' 
 	)
 
+	//belladonna seeds
+	event.replaceInput({
+			input: 'enchanted:belladonna_seeds'
+		},
+		{ match: 'enchanted:belladonna_seeds', exact: true },
+		'hexerei:belladonna_seeds'
+	)
+
 	//Belladonna Flowers
 	event.replaceInput({
 			input: 'enchanted:belladonna_flower'

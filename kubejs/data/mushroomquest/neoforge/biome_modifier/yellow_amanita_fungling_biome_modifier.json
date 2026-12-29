@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#fabled_wylds:mushroomquest/yellow_amanita_fungling",
+  "spawners": {
+    "type": "mushroomquest:yellow_amanita_fungling",
+    "weight": 3,
+    "minCount": 1,
+    "maxCount": 2
+  }
+}

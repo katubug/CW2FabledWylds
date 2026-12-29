@@ -1,0 +1,41 @@
+{
+  "parent": "minecraft:item/generated",
+  "loader": "neoforge:separate_transforms",
+  "base": {
+    "parent": "kubejs:block/pickled_aubergine_jar"
+  },
+  "perspectives": {
+    "fixed": {
+      "parent": "kubejs:item/2d_pickled_aubergine"
+    },
+    "ground": {
+      "parent": "kubejs:item/2d_pickled_aubergine"
+    },
+    "gui": {
+      "parent": "kubejs:item/2d_pickled_aubergine"
+    }
+  },
+  "textures": {
+    "particle": "kubejs:item/pickled_aubergine"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "hearthandharvest:vintage": 1
+      },
+      "model": "kubejs:item/vintage/pickled_aubergine_aged"
+    },
+    {
+      "predicate": {
+        "hearthandharvest:vintage": 2
+      },
+      "model": "kubejs:item/vintage/pickled_aubergine_fine"
+    },
+    {
+      "predicate": {
+        "hearthandharvest:vintage": 3
+      },
+      "model": "kubejs:item/vintage/pickled_aubergine_reserve"
+    }
+  ]
+}

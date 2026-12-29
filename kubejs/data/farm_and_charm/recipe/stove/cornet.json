@@ -2,7 +2,7 @@
   "type": "farm_and_charm:stove",
   "ingredients": [
     {
-      "item": "minecraft:milk_bucket"
+      "tag": "c:milk"
     },
     {
       "item": "bakery:sweet_dough"

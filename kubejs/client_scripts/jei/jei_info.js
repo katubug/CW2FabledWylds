@@ -46,4 +46,146 @@ RecipeViewerEvents.addInformation('item', event => {
         event.add('framedblocks:framed_screwdriver', [
                 "Cycles through a Framed Block's extra looks. No other tool can do this one!"
         ])
+
+        event.add('hexalia:tree_resin', [
+                "Right click a resin-bearing log with an Athame or a metal knife. Wood, stone and flint knives won't work.",
+                "This strips the log, so you'll only get resin from it once."
+        ])
+
+        event.add('delighto_flight:cloud', [
+                "Clouds form on top of cauldrons, if you go high enough! Put a cauldron of water or powder snow at Y 193 or above, with open sky and an empty space over it, then wait a minute or so.",
+                "Collect the cloud to make room for the next one. The cauldron slowly runs dry, so top it up now and then.",
+                "You can also find them on Cloud Islands."
+        ])
+
+        event.add('cluttered:hand_drill', [
+                "Right click a placed Cluttered block to change its look! It works on wallpapers, tiles, pillars, brackets, bookshelves and more. Keep clicking to see every style.",
+                "Sneak + right click to rotate a block instead."
+        ])
+
+        // only come from the hand drill, no recipes
+        const drillOnly = {
+                "Reclaimed Bricks": [
+                        'antique_bricks_border'
+                ],
+                "Blue Rose Wallpaper": [
+                        'blue_rose_striped_wallpaper_bottom', 'blue_rose_striped_wallpaper_top'
+                ],
+                "Checkered Green Wallpaper": [
+                        'checkered_green_strawberry_wallpaper'
+                ],
+                "Checkered Pink Wallpaper": [
+                        'checkered_pink_strawberry_wallpaper'
+                ],
+                "Chic Wallpaper": [
+                        'chic_wallpaper_lower_trim', 'chic_wallpaper_upper_trim'
+                ],
+                "Confectionary Wallpaper": [
+                        'confectionary_wallpaper_bottom', 'confectionary_wallpaper_top'
+                ],
+                "Dark Starry Wallpaper": [
+                        'dark_starry_wallpaper_lower_trim', 'dark_starry_wallpaper_upper_trim'
+                ],
+                "Anchor Motif Wallpaper": [
+                        'diamond_wallpaper_anchor_bottom_brown', 'diamond_wallpaper_anchor_bottom_white', 'diamond_wallpaper_anchor_top_brown',
+                        'diamond_wallpaper_anchor_top_white'
+                ],
+                "Apple Motif Wallpaper": [
+                        'diamond_wallpaper_apple_bottom_brown', 'diamond_wallpaper_apple_bottom_color', 'diamond_wallpaper_apple_bottom_white',
+                        'diamond_wallpaper_apple_top_brown', 'diamond_wallpaper_apple_top_color', 'diamond_wallpaper_apple_top_white'
+                ],
+                "Blackberry Motif Wallpaper": [
+                        'diamond_wallpaper_blackberry_bottom_brown', 'diamond_wallpaper_blackberry_bottom_color', 'diamond_wallpaper_blackberry_bottom_white',
+                        'diamond_wallpaper_blackberry_top_brown', 'diamond_wallpaper_blackberry_top_color', 'diamond_wallpaper_blackberry_top_white'
+                ],
+                "Blueberry Motif Wallpaper": [
+                        'diamond_wallpaper_blueberry_bottom_brown', 'diamond_wallpaper_blueberry_bottom_color', 'diamond_wallpaper_blueberry_bottom_white',
+                        'diamond_wallpaper_blueberry_top_brown', 'diamond_wallpaper_blueberry_top_color', 'diamond_wallpaper_blueberry_top_white'
+                ],
+                "Bone Motif Wallpaper": [
+                        'diamond_wallpaper_bones_bottom_brown', 'diamond_wallpaper_bones_bottom_white', 'diamond_wallpaper_bones_top_brown',
+                        'diamond_wallpaper_bones_top_white'
+                ],
+                "Bouquet Motif Wallpaper": [
+                        'diamond_wallpaper_bouquet_bottom_brown', 'diamond_wallpaper_bouquet_bottom_color', 'diamond_wallpaper_bouquet_bottom_white',
+                        'diamond_wallpaper_bouquet_top_brown', 'diamond_wallpaper_bouquet_top_color', 'diamond_wallpaper_bouquet_top_white'
+                ],
+                "Brown Mushroom Motif Wallpaper": [
+                        'diamond_wallpaper_brown_mushroom_bottom_brown', 'diamond_wallpaper_brown_mushroom_bottom_color', 'diamond_wallpaper_brown_mushroom_bottom_white',
+                        'diamond_wallpaper_brown_mushroom_top_brown', 'diamond_wallpaper_brown_mushroom_top_color', 'diamond_wallpaper_brown_mushroom_top_white'
+                ],
+                "Green Grape Motif Wallpaper": [
+                        'diamond_wallpaper_green_grapes_bottom_brown', 'diamond_wallpaper_green_grapes_bottom_color', 'diamond_wallpaper_green_grapes_bottom_white',
+                        'diamond_wallpaper_green_grapes_top_brown', 'diamond_wallpaper_green_grapes_top_color', 'diamond_wallpaper_green_grapes_top_white'
+                ],
+                "Lemon Motif Wallpaper": [
+                        'diamond_wallpaper_lemon_bottom_brown', 'diamond_wallpaper_lemon_bottom_color', 'diamond_wallpaper_lemon_bottom_white',
+                        'diamond_wallpaper_lemon_top_brown', 'diamond_wallpaper_lemon_top_color', 'diamond_wallpaper_lemon_top_white'
+                ],
+                "Orange Motif Wallpaper": [
+                        'diamond_wallpaper_orange_bottom_brown', 'diamond_wallpaper_orange_bottom_color', 'diamond_wallpaper_orange_bottom_white',
+                        'diamond_wallpaper_orange_top_brown', 'diamond_wallpaper_orange_top_color', 'diamond_wallpaper_orange_top_white'
+                ],
+                "Pear Motif Wallpaper": [
+                        'diamond_wallpaper_pear_bottom_brown', 'diamond_wallpaper_pear_bottom_color', 'diamond_wallpaper_pear_bottom_white',
+                        'diamond_wallpaper_pear_top_brown', 'diamond_wallpaper_pear_top_color', 'diamond_wallpaper_pear_top_white'
+                ],
+                "Plum Motif Wallpaper": [
+                        'diamond_wallpaper_plum_bottom_brown', 'diamond_wallpaper_plum_bottom_color', 'diamond_wallpaper_plum_bottom_white',
+                        'diamond_wallpaper_plum_top_brown', 'diamond_wallpaper_plum_top_color', 'diamond_wallpaper_plum_top_white'
+                ],
+                "Purple Grape Motif Wallpaper": [
+                        'diamond_wallpaper_purple_grapes_bottom_brown', 'diamond_wallpaper_purple_grapes_bottom_color', 'diamond_wallpaper_purple_grapes_bottom_white',
+                        'diamond_wallpaper_purple_grapes_top_brown', 'diamond_wallpaper_purple_grapes_top_color', 'diamond_wallpaper_purple_grapes_top_white'
+                ],
+                "Red Mushroom Motif Wallpaper": [
+                        'diamond_wallpaper_red_mushroom_bottom_brown', 'diamond_wallpaper_red_mushroom_bottom_color', 'diamond_wallpaper_red_mushroom_bottom_white',
+                        'diamond_wallpaper_red_mushroom_top_brown', 'diamond_wallpaper_red_mushroom_top_color', 'diamond_wallpaper_red_mushroom_top_white'
+                ],
+                "Strawberry Motif Wallpaper": [
+                        'diamond_wallpaper_strawberry_bottom_brown', 'diamond_wallpaper_strawberry_bottom_color', 'diamond_wallpaper_strawberry_bottom_white',
+                        'diamond_wallpaper_strawberry_top_brown', 'diamond_wallpaper_strawberry_top_color', 'diamond_wallpaper_strawberry_top_white'
+                ],
+                "Floral Berry Wallpaper": [
+                        'floral_berry_wallpaper_bottom', 'floral_berry_wallpaper_top'
+                ],
+                "Ghost Wallpaper": [
+                        'ghost_wallpaper_bottom', 'ghost_wallpaper_top', 'ghost_wallpaper_trim'
+                ],
+                "Gingerbread Bricks": [
+                        'gingerbread_bricks_corner', 'gingerbread_bricks_top', 'gingerbread_bricks_top_corner'
+                ],
+                "Halloween Wallpaper": [
+                        'halloween_wallpaper_bottom', 'halloween_wallpaper_top'
+                ],
+                "Marigold Wallpaper": [
+                        'marigold_wallpaper_bottom', 'marigold_wallpaper_top'
+                ],
+                "Mint Wallpaper": [
+                        'mint_wallpaper_bottom', 'mint_wallpaper_top'
+                ],
+                "Pink Stripe Wallpaper": [
+                        'pink_striped_wallpaper_lower_trim', 'pink_striped_wallpaper_upper_trim'
+                ],
+                "Rialto Gold Wallpaper": [
+                        'rialto_wallpaper_lower_trim', 'rialto_wallpaper_upper_trim'
+                ],
+                "Starry Wallpaper": [
+                        'starry_wallpaper_lower_trim', 'starry_wallpaper_upper_trim'
+                ],
+                "Striped Floral Wallpaper": [
+                        'striped_floral_wallpaper_bottom', 'striped_floral_wallpaper_top'
+                ],
+                "a Wood Victorian Bracket": [
+                        'wooden_victorian_bracket_bow', 'wooden_victorian_bracket_bow_scroll', 'wooden_victorian_bracket_scroll',
+                        'wooden_victorian_bracket_scroll_shelf', 'wooden_victorian_bracket_star', 'wooden_victorian_bracket_star_scroll'
+                ]
+        }
+        Object.keys(drillOnly).forEach(base => {
+                drillOnly[base].forEach(id => {
+                        event.add('cluttered:' + id, [
+                                "Place " + base + ", then right click the block with a Hand Drill. Keep clicking until you get the style you want."
+                        ])
+                })
+        })
 })

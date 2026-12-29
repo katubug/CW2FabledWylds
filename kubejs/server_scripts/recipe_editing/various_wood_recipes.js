@@ -317,8 +317,8 @@ ServerEvents.recipes((e) => {
 			}
 		}
 
-		// fixing betternether: uses <type>_stripped_log and _bark instead of stripped_<type>_log and _wood
-		else if (modID == "betternether:") {
+		// fixing betternether and betterend: they use <type>_stripped_log and _bark instead of stripped_<type>_log and _wood
+		else if (modID == "betternether:" || modID == "betterend:") {
 			stripped_log = modID + type + "_stripped_log";
 			wood = modID + type + "_bark";
 			stripped_wood = modID + type + "_stripped_bark";
@@ -437,6 +437,17 @@ ServerEvents.recipes((e) => {
 
 	// manually doing recipes which get skipped by the above function:
 	hexCut("tflostblocks:thorn_planks", 5, "tflostblocks:stripped_thorn_block", 1);
+
+	// skipped above but still need bark
+	["hexerei:mahogany", "hexerei:willow", "hexerei:witch_hazel", "minecraft:pale_oak", "minecraft:poplar"].forEach((id) => {
+		const stripped = id.replace(":", ":stripped_");
+		boardStrip(stripped + "_log", id + "_log");
+		boardStrip(stripped + "_wood", id + "_wood");
+	});
+	["blue", "green", "pink", "yellow"].forEach((color) => {
+		boardStrip("regions_unexplored:stripped_" + color + "_bioshroom_stem", "regions_unexplored:" + color + "_bioshroom_stem");
+		boardStrip("regions_unexplored:stripped_" + color + "_bioshroom_hyphae", "regions_unexplored:" + color + "_bioshroom_hyphae");
+	});
 
 
 	// embur has sign but no post, archwood has post but no sign, thorn and dark have sign but no post, cinnamon has post but no sign

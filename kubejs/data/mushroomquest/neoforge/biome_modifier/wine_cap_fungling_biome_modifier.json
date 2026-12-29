@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#fabled_wylds:mushroomquest/wine_cap_fungling",
+  "spawners": {
+    "type": "mushroomquest:wine_cap_fungling",
+    "weight": 3,
+    "minCount": 1,
+    "maxCount": 3
+  }
+}

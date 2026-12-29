@@ -1,0 +1,24 @@
+{
+  "values": [
+    {
+      "id": "kubejs:lootr_suspicious_dirt",
+      "required": false
+    },
+    {
+      "id": "kubejs:lootr_suspicious_red_sand",
+      "required": false
+    },
+    {
+      "id": "kubejs:lootr_fossiliferous_dirt",
+      "required": false
+    },
+    {
+      "id": "kubejs:lootr_suspicious_mud",
+      "required": false
+    },
+    {
+      "id": "kubejs:lootr_digsite_dirt",
+      "required": false
+    }
+  ]
+}

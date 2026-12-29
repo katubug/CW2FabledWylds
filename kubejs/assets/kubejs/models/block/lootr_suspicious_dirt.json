@@ -1,0 +1,22 @@
+{
+  "parent": "block/block",
+  "loader": "lootr:brushable",
+  "textures": {
+    "particle": "betterarcheology:block/suspicious_dirt/suspicious_dirt_0"
+  },
+  "opened": {
+    "parent": "kubejs:block/lootr_suspicious_dirt_open"
+  },
+  "stage_0": {
+    "parent": "betterarcheology:block/suspicious/suspicious_dirt_0"
+  },
+  "stage_1": {
+    "parent": "betterarcheology:block/suspicious/suspicious_dirt_1"
+  },
+  "stage_2": {
+    "parent": "betterarcheology:block/suspicious/suspicious_dirt_2"
+  },
+  "stage_3": {
+    "parent": "betterarcheology:block/suspicious/suspicious_dirt_3"
+  }
+}

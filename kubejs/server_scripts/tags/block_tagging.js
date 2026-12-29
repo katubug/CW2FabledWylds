@@ -93,4 +93,14 @@ ServerEvents.tags('block', event => {
 
 	// raked gravel counts as road for via romana
 	event.add('via_romana:path_block', 'supplementaries:raked_gravel', 'dawnoftimebuilder:straight_raked_gravel', 'dawnoftimebuilder:curved_raked_gravel')
+
+	// more path-ish blocks for via romana
+	event.add('via_romana:path_block', [
+		'dawnoftimebuilder:stepping_stones',
+		'dawnoftimebuilder:rammed_dirt',
+		'farm_and_charm:packed_dirt',
+		'farm_and_charm:trampled_packed_dirt',
+		'mowziesmobs:raked_sand',
+		'mowziesmobs:red_raked_sand'
+	])
 })

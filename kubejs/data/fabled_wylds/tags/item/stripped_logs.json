@@ -1,0 +1,608 @@
+{
+  "values": [
+    {
+      "id": "#c:stripped_logs",
+      "required": false
+    },
+    {
+      "id": "architects_palette:stripped_twisted_log",
+      "required": false
+    },
+    {
+      "id": "arts_and_crafts:stripped_cork_log",
+      "required": false
+    },
+    {
+      "id": "autumnity:stripped_maple_log",
+      "required": false
+    },
+    {
+      "id": "betterend:dragon_tree_stripped_log",
+      "required": false
+    },
+    {
+      "id": "betterend:end_lotus_stripped_log",
+      "required": false
+    },
+    {
+      "id": "betterend:helix_tree_stripped_log",
+      "required": false
+    },
+    {
+      "id": "betterend:jellyshroom_stripped_log",
+      "required": false
+    },
+    {
+      "id": "betterend:lacugrove_stripped_log",
+      "required": false
+    },
+    {
+      "id": "betterend:lucernia_stripped_log",
+      "required": false
+    },
+    {
+      "id": "betterend:mossy_glowshroom_stripped_log",
+      "required": false
+    },
+    {
+      "id": "betterend:pythadendron_stripped_log",
+      "required": false
+    },
+    {
+      "id": "betterend:tenanea_stripped_log",
+      "required": false
+    },
+    {
+      "id": "betterend:umbrella_tree_stripped_log",
+      "required": false
+    },
+    {
+      "id": "betternether:anchor_tree_stripped_log",
+      "required": false
+    },
+    {
+      "id": "betternether:gloomwood_dark_stripped_log",
+      "required": false
+    },
+    {
+      "id": "betternether:gloomwood_stripped_log",
+      "required": false
+    },
+    {
+      "id": "betternether:gloomwood_transition_stripped_log",
+      "required": false
+    },
+    {
+      "id": "betternether:mushroom_fir_stripped_log",
+      "required": false
+    },
+    {
+      "id": "betternether:nether_sakura_stripped_log",
+      "required": false
+    },
+    {
+      "id": "betternether:rubeus_stripped_log",
+      "required": false
+    },
+    {
+      "id": "betternether:stalagnate_stripped_log",
+      "required": false
+    },
+    {
+      "id": "betternether:wart_stripped_log",
+      "required": false
+    },
+    {
+      "id": "betternether:willow_stripped_log",
+      "required": false
+    },
+    {
+      "id": "cluttered:stripped_crabapple_log",
+      "required": false
+    },
+    {
+      "id": "cluttered:stripped_flowering_crabapple_log",
+      "required": false
+    },
+    {
+      "id": "cluttered:stripped_flowering_poplar_log",
+      "required": false
+    },
+    {
+      "id": "cluttered:stripped_flowering_willow_log",
+      "required": false
+    },
+    {
+      "id": "cluttered:stripped_fluorescent_maple_log",
+      "required": false
+    },
+    {
+      "id": "cluttered:stripped_poplar_log",
+      "required": false
+    },
+    {
+      "id": "cluttered:stripped_sycamore_log",
+      "required": false
+    },
+    {
+      "id": "cluttered:stripped_willow_log",
+      "required": false
+    },
+    {
+      "id": "colorfulazaleas:stripped_azule_azalea_log",
+      "required": false
+    },
+    {
+      "id": "colorfulazaleas:stripped_bright_azalea_log",
+      "required": false
+    },
+    {
+      "id": "colorfulazaleas:stripped_bromelia_azalea_log",
+      "required": false
+    },
+    {
+      "id": "colorfulazaleas:stripped_cerulean_azalea_log",
+      "required": false
+    },
+    {
+      "id": "colorfulazaleas:stripped_dusk_azalea_log",
+      "required": false
+    },
+    {
+      "id": "colorfulazaleas:stripped_earthen_azalea_log",
+      "required": false
+    },
+    {
+      "id": "colorfulazaleas:stripped_fiss_azalea_log",
+      "required": false
+    },
+    {
+      "id": "colorfulazaleas:stripped_lethe_azalea_log",
+      "required": false
+    },
+    {
+      "id": "colorfulazaleas:stripped_pastoral_azalea_log",
+      "required": false
+    },
+    {
+      "id": "colorfulazaleas:stripped_pitch_azalea_log",
+      "required": false
+    },
+    {
+      "id": "colorfulazaleas:stripped_pluvial_azalea_log",
+      "required": false
+    },
+    {
+      "id": "colorfulazaleas:stripped_roze_azalea_log",
+      "required": false
+    },
+    {
+      "id": "colorfulazaleas:stripped_tecal_azalea_log",
+      "required": false
+    },
+    {
+      "id": "colorfulazaleas:stripped_titanium_azalea_log",
+      "required": false
+    },
+    {
+      "id": "colorfulazaleas:stripped_verdant_azalea_log",
+      "required": false
+    },
+    {
+      "id": "colorfulazaleas:stripped_walnut_azalea_log",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:stripped_aspen_log",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:stripped_bald_cypress_log",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:stripped_baobab_log",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:stripped_bayou_log",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:stripped_bloodwood_log",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:stripped_blueveila_log",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:stripped_fir_log",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:stripped_great_oak_log",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:stripped_great_willow_log",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:stripped_grimholt_log",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:stripped_hemlock_log",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:stripped_hydroom_log",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:stripped_ice_log",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:stripped_mahogany_log",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:stripped_old_oak_log",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:stripped_palm_log",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:stripped_pine_log",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:stripped_poplar_log",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:stripped_purpleheart_log",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:stripped_redheart_log",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:stripped_redwood_log",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:stripped_ruby_maple_log",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:stripped_swamp_log",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:stripped_swamp_willow_log",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:stripped_twilight_log",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:stripped_twisted_vines_log",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:stripped_willow_log",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:stripped_yellow_acacia_log",
+      "required": false
+    },
+    {
+      "id": "enchanted:stripped_alder_log",
+      "required": false
+    },
+    {
+      "id": "enchanted:stripped_hawthorn_log",
+      "required": false
+    },
+    {
+      "id": "enchanted:stripped_rowan_log",
+      "required": false
+    },
+    {
+      "id": "environmental:stripped_pine_log",
+      "required": false
+    },
+    {
+      "id": "environmental:stripped_plum_log",
+      "required": false
+    },
+    {
+      "id": "environmental:stripped_willow_log",
+      "required": false
+    },
+    {
+      "id": "environmental:stripped_wisteria_log",
+      "required": false
+    },
+    {
+      "id": "ghosts:stripped_haunted_log",
+      "required": false
+    },
+    {
+      "id": "hexalia:stripped_cottonwood_log",
+      "required": false
+    },
+    {
+      "id": "hexalia:stripped_willow_log",
+      "required": false
+    },
+    {
+      "id": "hexerei:stripped_mahogany_log",
+      "required": false
+    },
+    {
+      "id": "hexerei:stripped_willow_log",
+      "required": false
+    },
+    {
+      "id": "hexerei:stripped_witch_hazel_log",
+      "required": false
+    },
+    {
+      "id": "meadow:stripped_pine_log",
+      "required": false
+    },
+    {
+      "id": "minecraft:stripped_acacia_log",
+      "required": false
+    },
+    {
+      "id": "minecraft:stripped_birch_log",
+      "required": false
+    },
+    {
+      "id": "minecraft:stripped_cherry_log",
+      "required": false
+    },
+    {
+      "id": "minecraft:stripped_crimson_stem",
+      "required": false
+    },
+    {
+      "id": "minecraft:stripped_dark_oak_log",
+      "required": false
+    },
+    {
+      "id": "minecraft:stripped_jungle_log",
+      "required": false
+    },
+    {
+      "id": "minecraft:stripped_mangrove_log",
+      "required": false
+    },
+    {
+      "id": "minecraft:stripped_oak_log",
+      "required": false
+    },
+    {
+      "id": "minecraft:stripped_pale_oak_log",
+      "required": false
+    },
+    {
+      "id": "minecraft:stripped_poplar_log",
+      "required": false
+    },
+    {
+      "id": "minecraft:stripped_spruce_log",
+      "required": false
+    },
+    {
+      "id": "minecraft:stripped_warped_stem",
+      "required": false
+    },
+    {
+      "id": "moresnifferflowers:stripped_corrupted_log",
+      "required": false
+    },
+    {
+      "id": "moresnifferflowers:stripped_vivicus_log",
+      "required": false
+    },
+    {
+      "id": "mysticsbiomes:stripped_black_cherry_log",
+      "required": false
+    },
+    {
+      "id": "mysticsbiomes:stripped_lavender_log",
+      "required": false
+    },
+    {
+      "id": "mysticsbiomes:stripped_maple_log",
+      "required": false
+    },
+    {
+      "id": "mysticsbiomes:stripped_peach_log",
+      "required": false
+    },
+    {
+      "id": "mysticsbiomes:stripped_sea_foam_log",
+      "required": false
+    },
+    {
+      "id": "mysticsbiomes:stripped_strawberry_log",
+      "required": false
+    },
+    {
+      "id": "mysticsbiomes:stripped_tropical_log",
+      "required": false
+    },
+    {
+      "id": "mysticsbiomes:stripped_vanilla_log",
+      "required": false
+    },
+    {
+      "id": "quark:stripped_ancient_log",
+      "required": false
+    },
+    {
+      "id": "quark:stripped_azalea_log",
+      "required": false
+    },
+    {
+      "id": "quark:stripped_blossom_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_bamboo_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_baobab_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_blackwood_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_blue_bioshroom_stem",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_brimwood_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_cobalt_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_cypress_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_dead_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_eucalyptus_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_green_bioshroom_stem",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_joshua_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_kapok_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_larch_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_magnolia_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_maple_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_palm_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_pine_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_pink_bioshroom_stem",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_redwood_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_small_oak_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_socotra_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_willow_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_wisteria_log",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:stripped_yellow_bioshroom_stem",
+      "required": false
+    },
+    {
+      "id": "roots:stripped_wildwood_log",
+      "required": false
+    },
+    {
+      "id": "trailandtales_delight:stripped_crystal_wood_log",
+      "required": false
+    },
+    {
+      "id": "twilightforest:stripped_canopy_log",
+      "required": false
+    },
+    {
+      "id": "twilightforest:stripped_dark_log",
+      "required": false
+    },
+    {
+      "id": "twilightforest:stripped_mangrove_log",
+      "required": false
+    },
+    {
+      "id": "twilightforest:stripped_mining_log",
+      "required": false
+    },
+    {
+      "id": "twilightforest:stripped_sorting_log",
+      "required": false
+    },
+    {
+      "id": "twilightforest:stripped_time_log",
+      "required": false
+    },
+    {
+      "id": "twilightforest:stripped_transformation_log",
+      "required": false
+    },
+    {
+      "id": "twilightforest:stripped_twilight_oak_log",
+      "required": false
+    },
+    {
+      "id": "wetland_whimsy:stripped_bald_cypress_log",
+      "required": false
+    },
+    {
+      "id": "tflostblocks:stripped_thorn_block",
+      "required": false
+    }
+  ]
+}

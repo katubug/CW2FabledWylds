@@ -5,5 +5,13 @@
     "rei.farm_and_charm.stove_category": "Oven",
     "sound.farm_and_charm.stove_crackling": "Crackling Oven",
   "advancement.farm_and_charm.place_cooking_pot.desc": "Craft and Place a Simmer Pot",
-  "block.farm_and_charm.cooking_pot": "Simmer Pot"
+  "block.farm_and_charm.cooking_pot": "Simmer Pot",
+  "block.farm_and_charm.cutting_board": "Snack Assembly Board",
+  "category.farm_and_charm.assembly": "Snack Assembly",
+  "advancement.farm_and_charm.use_cutting_board.desc": "Use a Snack Assembly Board",
+  "tooltip.farm_and_charm.cutting_board.info_0": "For putting snacks together! Chopping happens on a regular Cutting Board.",
+  "tooltip.farm_and_charm.cutting_board.info_1": "Stack 2 to 5 ingredients on it.",
+  "tooltip.farm_and_charm.cutting_board.info_2": "Then \u00a7e[Right-Click]\u00a7r with an empty hand to assemble.",
+  "advancement.farm_and_charm.place_chicken_nest.desc": "Place a Hay Nest",
+  "advancement.farm_and_charm.place_chicken_coop.desc": "Place a Chicken House"
 }

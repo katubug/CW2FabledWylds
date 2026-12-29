@@ -1,0 +1,16 @@
+{
+  "mod_id": "pikafishing",
+  "categories": [
+    {
+      "id": "fishing_made_better",
+      "advancement_root": "pikafishing:fishing_made_better",
+      "title": "advancements.pikafishing.fishing_made_better.title",
+      "description": "advancements.pikafishing.fishing_made_better.description",
+      "icon": {
+        "type": "item",
+        "value": "pikafishing:bamboo_shoot_fishing_rod"
+      },
+      "enabled": true
+    }
+  ]
+}

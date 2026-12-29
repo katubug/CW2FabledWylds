@@ -2,6 +2,13 @@ ServerEvents.recipes(event => {
 
 	event.smelting('supplementaries:ash', 'minecraft:cooked_beef')
 
+	//bucket only recipes that should take milk bottles too
+	event.replaceInput([
+		{ id: /^trailandtales_delight:.*ice_cream_mix$/ },
+		{ id: 'cluttered:berry_cake' },
+		{ id: 'cluttered:heart_cake' }
+	], '#c:buckets/milk', '#c:milk')
+
 	//Cookpot Needed for Cooking Frame
 	event.shaped('meadow:cooking_frame', [
 		'SSS',
@@ -37,16 +44,19 @@ ServerEvents.recipes(event => {
 		]
 	)
 
-	//Dough
+	//Dough is in the crafting bowl now (bowl_recipes.js)
+
+	//Goat milk bottles back into a bucket (fd already does cow milk)
 	event.shapeless(
-		Item.of('farmersdelight:wheat_dough', 3),
+		Item.of('hearthandharvest:goat_milk_bucket'),
 		[
-			'#c:flours/wheat',
-			'#c:flours/wheat',
-			'minecraft:water_bucket',
-			'farm_and_charm:yeast'
+			'minecraft:bucket',
+			'hearthandharvest:goat_milk_bottle',
+			'hearthandharvest:goat_milk_bottle',
+			'hearthandharvest:goat_milk_bottle',
+			'hearthandharvest:goat_milk_bottle'
 		]
-	)
+	).id('kubejs:goat_milk_bucket_from_bottles')
 
 	// drying recipes
 	event.custom({

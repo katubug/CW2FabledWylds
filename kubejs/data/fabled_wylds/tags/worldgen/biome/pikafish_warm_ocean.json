@@ -1,0 +1,34 @@
+{
+  "values": [
+    {
+      "id": "#c:is_warm_ocean",
+      "required": false
+    }
+  ],
+  "remove": [
+    {
+      "id": "#minecraft:is_end",
+      "required": false
+    },
+    {
+      "id": "#c:is_mushroom",
+      "required": false
+    },
+    {
+      "id": "#c:is_cherry",
+      "required": false
+    },
+    {
+      "id": "#c:is_spooky",
+      "required": false
+    },
+    {
+      "id": "#minecraft:allows_surface_slime_spawns",
+      "required": false
+    },
+    {
+      "id": "#c:is_magical",
+      "required": false
+    }
+  ]
+}

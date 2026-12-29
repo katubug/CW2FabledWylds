@@ -49,7 +49,8 @@
     "twilightforest:magic_map",
     "artifacts:umbrella",
     "minecraft:lantern",
-    "minecraft:soul_lantern"
+    "minecraft:soul_lantern",
+    "aspectalchemy:alchemists_guide"
   ],
   "blacklistApplyDualHanded": {
     "supplementaries:slice_map": true,
@@ -63,7 +64,8 @@
     "twilightforest:magic_map": true,
     "artifacts:umbrella": false,
     "minecraft:lantern": false,
-    "minecraft:soul_lantern": false
+    "minecraft:soul_lantern": false,
+    "aspectalchemy:alchemists_guide": false
   },
   "animationPackSelections": {},
   "animationPackTypeSelections": {},

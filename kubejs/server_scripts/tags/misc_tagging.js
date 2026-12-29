@@ -34,6 +34,8 @@ ServerEvents.tags('item', event => {
 	// livestock's own lists are cod/salmon only
 	event.add('livestock:cat_food', '#minecraft:cat_food')
 	event.add('livestock:ocelot_food', '#minecraft:ocelot_food')
+	// troughs have no pig list, camel one gets it in
+	event.add('livestock:camel_food', 'hearthandharvest:corn')
 
 	event.add('minecraft:rabbit_food', ['delighto_flight:moon_rabbish', 'hexalia:rabbage', 'farm_and_charm:lettuce', 'farmersdelight:cabbage_leaf'])
 	event.add('minecraft:pig_food', ['hexalia:rabbage', 'hexalia:sunfire_tomato', 'delighto_flight:moon_rabbish', 'farm_and_charm:lettuce'])
@@ -146,7 +148,7 @@ ServerEvents.tags('item', event => {
 
 	// Golden Things for Tarot
 	// the magician card actually checks piglin_loved
-	event.add('minecraft:piglin_loved', 'enchanted:golden_chalk')
+	event.add('minecraft:piglin_loved', ['enchanted:golden_chalk', 'minecraft:golden_spear', 'betterend:golden_hammer'])
 
 
 	//Creeper Drop Music Discs
@@ -204,6 +206,22 @@ ServerEvents.tags('item', event => {
 		'minecraft:copper_horse_armor',
 		'minecraft:netherite_horse_armor'
 	)
+
+	// weavers clothes lost mending and unbreaking in 1.7. their own tag misses some
+	event.add('minecraft:enchantable/durability', [
+		'#weaversparadise:enchantable_clothing',
+		'weaversparadise:pompon_hat',
+		'weaversparadise:cap',
+		'weaversparadise:ushanka',
+		'weaversparadise:cotton_skirt',
+		'weaversparadise:wool_t_shirt',
+		'weaversparadise:sweater',
+		'weaversparadise:wool_crop_top_long_sleeved',
+		'weaversparadise:wool_crop_top_short_sleeved',
+		'weaversparadise:wool_cold_shoulder_top',
+		'weaversparadise:wool_hoodie',
+		'weaversparadise:wool_vest'
+	])
 
 	// #money in jei / rs search
 	event.add('fabled_wylds:money', '#numismatics:coins', '#numismatics:cards', '#numismatics:id_cards')

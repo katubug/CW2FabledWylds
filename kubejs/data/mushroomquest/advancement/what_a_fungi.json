@@ -1,0 +1,45 @@
+{
+  "display": {
+    "icon": {
+      "id": "mushroomquest:fungling_plush"
+    },
+    "title": {
+      "translate": "advancements.what_a_fungi.title"
+    },
+    "description": {
+      "translate": "advancements.what_a_fungi.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "what_a_fungi_0": {
+      "trigger": "minecraft:tame_animal",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": [
+                "mushroomquest:brown_amanita_fungling",
+                "mushroomquest:crimson_fungling",
+                "mushroomquest:morel_fungling",
+                "mushroomquest:red_amanita_fungling",
+                "mushroomquest:warped_fungling",
+                "mushroomquest:wine_cap_fungling",
+                "mushroomquest:yellow_amanita_fungling"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 5
+  },
+  "parent": "mushroomquest:novice_forager"
+}

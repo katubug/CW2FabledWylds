@@ -583,10 +583,10 @@ element {
   advanced_horizontal_tilt_mode = false
   should_be_affected_by_decoration_overlays = false
   in_editor_color = #FFC800FF
-  advanced_posx = -2147483648
-  advanced_posy = -2147483648
-  advanced_width = -2147483648
-  advanced_height = -2147483648
+  advanced_posx = {"placeholder":"calc","values":{"expression":"floor(({"placeholder":"guiwidth"}-{"placeholder":"elementwidth","values":{"id":"8ffc16cd-0033-4f4b-9358-2d0e569758c3-1792612840926"}})/2)","decimal":"false"}}
+  advanced_posy = {"placeholder":"calc","values":{"expression":"{"placeholder":"guiheight"}-{"placeholder":"minnum","values":{"first":"40","second":"{"placeholder":"calc","values":{"expression":"floor({"placeholder":"guiheight"}/20)","decimal":"false"}}"}}-{"placeholder":"elementheight","values":{"id":"8ffc16cd-0033-4f4b-9358-2d0e569758c3-1792612840926"}}","decimal":"false"}}
+  advanced_width = {"placeholder":"minnum","values":{"first":"336","second":"{"placeholder":"minnum","values":{"first":"{"placeholder":"calc","values":{"expression":"{"placeholder":"guiwidth"}-64","decimal":"false"}}","second":"{"placeholder":"guiheight"}"}}"}}
+  advanced_height = {"placeholder":"calc","values":{"expression":"floor({"placeholder":"minnum","values":{"first":"336","second":"{"placeholder":"minnum","values":{"first":"{"placeholder":"calc","values":{"expression":"{"placeholder":"guiwidth"}-64","decimal":"false"}}","second":"{"placeholder":"guiheight"}"}}"}}*51/336)","decimal":"false"}}
   stretch_x = false
   stretch_y = false
   appearance_delay_seconds = 1.0
@@ -821,8 +821,8 @@ vanilla_button {
   advanced_horizontal_tilt_mode = false
   should_be_affected_by_decoration_overlays = true
   in_editor_color = #FFC800FF
-  advanced_posx = -2147483648
-  advanced_posy = -2147483648
+  advanced_posx = {"placeholder":"calc","values":{"expression":"floor(({"placeholder":"guiwidth"}-200)/2)","decimal":"false"}}
+  advanced_posy = {"placeholder":"calc","values":{"expression":"{"placeholder":"elementposy","values":{"id":"8ffc16cd-0033-4f4b-9358-2d0e569758c3-1792612840926"}}-53","decimal":"false"}}
   advanced_width = -2147483648
   advanced_height = -2147483648
   stretch_x = false

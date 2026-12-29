@@ -3,15 +3,15 @@ type = fancymenu_layout
 layout-meta {
   identifier = %fancymenu:universal_layout%
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1798423925779
+  last_edited_time = 1798477912916
   is_enabled = true
   widget_identifier_revision = 2
   randommode = false
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  universal_layout_blacklist = title_screen;select_world_screen;
-  [loading_requirement_container_meta:4be28bfb-2da8-4012-8777-7f4caf46fd97-1798423832153] = [groups:][instances:]
+  universal_layout_blacklist = title_screen;select_world_screen;join_multiplayer_screen;
+  [loading_requirement_container_meta:993e46ad-9d9b-42d7-bd53-e74114d35ff0-1798477895140] = [groups:][instances:]
 }
 
 menu_background {
@@ -587,8 +587,8 @@ element {
   advanced_horizontal_tilt_mode = false
   should_be_affected_by_decoration_overlays = false
   in_editor_color = #FFC800FF
-  advanced_posx = -2147483648
-  advanced_posy = -2147483648
+  advanced_posx = {"placeholder":"calc","values":{"expression":"{"placeholder":"elementposx","values":{"id":"3e39e0be-2f4f-4bec-9abc-c2a2bb4050aa-1792612567049"}}-222","decimal":"false"}}
+  advanced_posy = {"placeholder":"calc","values":{"expression":"61+{"placeholder":"maxnum","values":{"first":"{"placeholder":"calc","values":{"expression":"{"placeholder":"elementheight","values":{"id":"3e39e0be-2f4f-4bec-9abc-c2a2bb4050aa-1792612567049"}}-66","decimal":"false"}}","second":"0"}}","decimal":"false"}}
   advanced_width = -2147483648
   advanced_height = -2147483648
   stretch_x = false
@@ -851,10 +851,10 @@ element {
   advanced_horizontal_tilt_mode = false
   should_be_affected_by_decoration_overlays = false
   in_editor_color = #FFC800FF
-  advanced_posx = -2147483648
-  advanced_posy = -2147483648
-  advanced_width = -2147483648
-  advanced_height = -2147483648
+  advanced_posx = {"placeholder":"maxnum","values":{"first":"{"placeholder":"calc","values":{"expression":"floor(({"placeholder":"guiwidth"}-{"placeholder":"elementwidth","values":{"id":"3e39e0be-2f4f-4bec-9abc-c2a2bb4050aa-1792612567049"}})/2)","decimal":"false"}}","second":"232"}}
+  advanced_posy = 55
+  advanced_width = {"placeholder":"calc","values":{"expression":"floor({"placeholder":"minnum","values":{"first":"{"placeholder":"minnum","values":{"first":"{"placeholder":"calc","values":{"expression":"274*{"placeholder":"guiwidth"}/700","decimal":"false"}}","second":"{"placeholder":"calc","values":{"expression":"274*{"placeholder":"guiheight"}/450","decimal":"false"}}"}}","second":"{"placeholder":"minnum","values":{"first":"{"placeholder":"calc","values":{"expression":"{"placeholder":"guiwidth"}-236","decimal":"false"}}","second":"{"placeholder":"calc","values":{"expression":"({"placeholder":"guiheight"}-{"placeholder":"calc","values":{"expression":"{"placeholder":"minnum","values":{"first":"40","second":"{"placeholder":"calc","values":{"expression":"floor({"placeholder":"guiheight"}/20)","decimal":"false"}}"}}+{"placeholder":"calc","values":{"expression":"floor({"placeholder":"minnum","values":{"first":"336","second":"{"placeholder":"minnum","values":{"first":"{"placeholder":"calc","values":{"expression":"{"placeholder":"guiwidth"}-64","decimal":"false"}}","second":"{"placeholder":"guiheight"}"}}"}}*51/336)","decimal":"false"}}+53","decimal":"false"}}-59)*274/159","decimal":"false"}}"}}"}})","decimal":"false"}}
+  advanced_height = {"placeholder":"calc","values":{"expression":"floor({"placeholder":"elementwidth","values":{"id":"3e39e0be-2f4f-4bec-9abc-c2a2bb4050aa-1792612567049"}}*159/274)","decimal":"false"}}
   stretch_x = false
   stretch_y = false
   appearance_delay_seconds = 1.0
@@ -903,9 +903,9 @@ element {
   auto_sizing_base_gui_height = 450
   sticky_anchor = false
   anchor_point = element
-  anchor_point_element = 3e39e0be-2f4f-4bec-9abc-c2a2bb4050aa-1792612567049
-  x = -113
-  y = 120
+  anchor_point_element = 2c08e89b-33ed-4935-aee2-dd9c52322f76-1798423869950
+  x = 85
+  y = 25
   width = 160
   height = 16
   stay_on_screen = true

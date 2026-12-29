@@ -19,7 +19,7 @@ navigation:
 | Carminite Ghastguard<br />`twilightforest:carminite_ghastguard` | Twilight Forest: Dark Tower roof area | Spawn list index 1 | 1–2 (wt 10) | dark_tower controlled_spawns |
 | Carminite Ghastling<br />`twilightforest:carminite_ghastling` | Twilight Forest: Dark Tower | Dark enough; spawners near Ur-Ghast | 1–2 (wt 10) | Also spawned by an active Carminite Reactor (any dimension) |
 | Carminite Golem<br />`twilightforest:carminite_golem` | Twilight Forest: Dark Tower | Monster rules; spawners | 1–2 (wt 10) | dark_tower list + wing spawners |
-| Death Tome<br />`twilightforest:death_tome` | Twilight Forest: Lich Tower interior | Monster rules; bookshelf spawners; placed mimic tomes | 2–3 (wt 10) | lich_tower list index 1 + LichTowerWingRoom canopy-shelf spawners |
+| Death Tome<br />`twilightforest:death_tome` | **Disabled in pack (InControl)** | — | — | Would spawn in the Lich Tower, on lecterns and from bookshelves, but every one is denied on join, including summoned ones |
 | Deer<br />`twilightforest:deer` | Twilight Forest: forest-type biomes | Animal rules | 4–5 (wt 15) | TF biome JSONs |
 | Dwarf Rabbit<br />`twilightforest:dwarf_rabbit` | Twilight Forest: forest-type biomes | Animal rules | 4–5 (wt 10) | TF biome JSONs |
 | Fire Beetle<br />`twilightforest:fire_beetle` | Twilight Forest: Hollow Hills (medium/large), Labyrinth (Swamp) | Monster rules; hill spawners | 1–2 (wt 5–10) | Structure lists + HollowHill level-3 spawners |

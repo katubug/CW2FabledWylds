@@ -240,7 +240,7 @@
 		[animals.chickens.feathers]
 			#Allow quality adult chickens to shed feathers and be sheared.
 			enableFeathers = true
-			allowGroundFeatherDrops = true
+			allowGroundFeatherDrops = false
 			# Default: 12000
 			# Range: 200 ~ 240000
 			featherInterval = 12000

@@ -13,12 +13,12 @@
 		{
 			height: 10.0d
 			id: "5ADF9EC3388CF0FD"
-			image: "fabled_wylds:textures/questui/bgnetherdelight.png"
+			image: "fabled_wylds:textures/questui/bookbgs/red_book.png"
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
-			width: 10.0d
-			x: 0.0d
-			y: 48.5d
+			width: 12.8d
+			x: -16.0d
+			y: 12.5d
 		}
 		{
 			height: 20.0d
@@ -130,6 +130,30 @@
 			x: -5.0d
 			y: -3.0d
 		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.5:20:fabled_wylds:alagardKegs & Casks"
+			color: 9921281
+			height: 0.47191110164097866d
+			id: "5AD3B977CFF092BC"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 3.3033777114868506d
+			x: 5.0d
+			y: 1.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:20:fabled_wylds:alagardNether Delights"
+			color: 11141120
+			height: 0.587912356208034d
+			id: "14F1CAFAC35D6BEE"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 4.382619382641708d
+			x: -18.5d
+			y: 9.5d
+		}
 	]
 	order_index: 1
 	quest_enhance_decorative_lines: [{
@@ -166,7 +190,7 @@
 					count: 1
 					id: "minecraft:iron_ingot"
 				}
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel"
 			}]
@@ -215,7 +239,7 @@
 					count: 1
 					id: "minecraft:glass_bottle"
 				}
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel"
 			}]
@@ -261,7 +285,7 @@
 				is_ender: false
 				is_team_reward: false
 				table_id: 5770973074849872376L
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel_random"
 			}]
@@ -281,8 +305,8 @@
 				item: { components: { "ftbfiltersystem:filter": "or(item(mynethersdelight:crimson_fungus_colony)item(mynethersdelight:warped_fungus_colony))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: -2.5d
-			y: 47.0d
+			x: -19.5d
+			y: 10.5d
 		}
 		{
 			extraquests_calendar: {
@@ -304,7 +328,7 @@
 				is_ender: false
 				is_team_reward: false
 				table_id: 5770973074849872376L
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel_random"
 			}]
@@ -324,8 +348,8 @@
 				item: { count: 1, id: "mynethersdelight:letios_compost" }
 				type: "item"
 			}]
-			x: -0.5d
-			y: 46.5d
+			x: -17.5d
+			y: 10.5d
 		}
 		{
 			dependencies: ["773834D44C436587"]
@@ -352,7 +376,7 @@
 					count: 1
 					id: "farmersdelight:ham"
 				}
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel"
 			}]
@@ -372,8 +396,8 @@
 				item: { count: 1, id: "mynethersdelight:hoglin_hide" }
 				type: "item"
 			}]
-			x: -0.5d
-			y: 48.5d
+			x: -17.5d
+			y: 12.0d
 		}
 		{
 			extraquests_calendar: {
@@ -413,8 +437,8 @@
 				item: { count: 1, id: "mynethersdelight:hoglin_loin" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 50.75d
+			x: -17.5d
+			y: 13.5d
 		}
 		{
 			dependencies: ["773834D44C436587"]
@@ -456,8 +480,8 @@
 				item: { count: 1, id: "mynethersdelight:strider_slice" }
 				type: "item"
 			}]
-			x: -2.5d
-			y: 51.5d
+			x: -14.5d
+			y: 10.5d
 		}
 		{
 			dependencies: ["773834D44C436587"]
@@ -480,7 +504,7 @@
 				is_ender: false
 				is_team_reward: false
 				table_id: 7328857662613080212L
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel_random"
 			}]
@@ -500,8 +524,8 @@
 				item: { count: 1, id: "mynethersdelight:roast_stuffed_hoglin" }
 				type: "item"
 			}]
-			x: -2.5d
-			y: 50.0d
+			x: -19.5d
+			y: 13.5d
 		}
 		{
 			dependencies: ["236484A484723F55"]
@@ -528,7 +552,7 @@
 					count: 1
 					id: "minecraft:bowl"
 				}
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel"
 			}]
@@ -582,8 +606,8 @@
 					type: "item"
 				}
 			]
-			x: -2.5d
-			y: 48.5d
+			x: -19.5d
+			y: 12.0d
 		}
 		{
 			dependencies: ["2615CD06E32EC741"]
@@ -666,7 +690,7 @@
 						count: 1
 						id: "minecraft:bowl"
 					}
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel"
 				}
@@ -681,7 +705,7 @@
 						count: 1
 						id: "minecraft:pumpkin"
 					}
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel"
 				}
@@ -695,7 +719,7 @@
 						count: 1
 						id: "minecraft:campfire"
 					}
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel"
 				}
@@ -790,7 +814,7 @@
 					count: 1
 					id: "minecraft:porkchop"
 				}
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel"
 			}]
@@ -835,7 +859,7 @@
 				is_ender: false
 				is_team_reward: false
 				table_id: 5770973074849872376L
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel_random"
 			}]
@@ -1087,12 +1111,18 @@
 			preset: "item"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				id: "2B1743C30515E8AF"
+				exclude_from_claim_all: true
+				hide_contents: false
+				id: "2642537890EBB98F"
+				is_ender: false
+				is_team_reward: false
 				item: {
 					count: 1
 					id: "minecraft:cow_spawn_egg"
 				}
-				type: "item"
+				target_addressee: "Starshine Post"
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel"
 			}]
 			shape: "hexagon"
 			tasks: [{
@@ -1136,7 +1166,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 5167086515396975209L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -1150,7 +1180,7 @@
 						count: 1
 						id: "minecraft:cake"
 					}
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel"
 				}
@@ -1274,7 +1304,7 @@
 					count: 1
 					id: "minecraft:egg"
 				}
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel"
 			}]
@@ -1459,7 +1489,7 @@
 				is_ender: false
 				is_team_reward: false
 				table_id: 7328857662613080212L
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel_random"
 			}]
@@ -1586,7 +1616,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 5167086515396975209L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -1600,7 +1630,7 @@
 						count: 1
 						id: "relics:golden_tooth"
 					}
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel"
 				}
@@ -1857,7 +1887,7 @@
 				is_ender: false
 				is_team_reward: false
 				table_id: 7328857662613080212L
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel_random"
 			}]
@@ -2070,7 +2100,7 @@
 					count: 1
 					id: "meadow:wooden_milk_bucket"
 				}
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel"
 			}]
@@ -2201,7 +2231,7 @@
 				is_ender: false
 				is_team_reward: false
 				table_id: 7328857662613080212L
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel_random"
 			}]
@@ -2246,7 +2276,7 @@
 				is_ender: false
 				is_team_reward: false
 				table_id: 6895470215093009548L
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel_random"
 			}]
@@ -2435,7 +2465,7 @@
 						count: 1
 						id: "herbalbrews:dried_green_tea"
 					}
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel"
 				}
@@ -2450,7 +2480,7 @@
 						count: 1
 						id: "herbalbrews:dried_black_tea"
 					}
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel"
 				}
@@ -2465,7 +2495,7 @@
 						count: 1
 						id: "herbalbrews:dried_oolong_tea"
 					}
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel"
 				}
@@ -2545,7 +2575,7 @@
 				is_ender: false
 				is_team_reward: false
 				table_id: 7328857662613080212L
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel_random"
 			}]
@@ -2625,7 +2655,7 @@
 				is_ender: false
 				is_team_reward: false
 				table_id: 7328857662613080212L
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel_random"
 			}]
@@ -2769,7 +2799,7 @@
 				is_ender: false
 				is_team_reward: false
 				table_id: 5167086515396975209L
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel_random"
 			}]
@@ -2932,8 +2962,8 @@
 					timer_enabled: 0b
 					timer_start: "FIRST_PROGRESS"
 				}
-				id: "1F66EFFC2704E4F8"
-				item: { components: { "ftbfiltersystem:filter": "or(item(luckyswardrobe:chef_hat)item(delighto_flight:magic_chef_hat))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				id: "4CF3D29A4F7E36C5"
+				item: { components: { "ftbfiltersystem:filter": "or(item(luckyswardrobe:chef_hat)item(delighto_flight:magic_chef_hat)item(relics:chef_hat))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: -8.0d
@@ -2961,7 +2991,7 @@
 				is_ender: false
 				is_team_reward: false
 				table_id: 6895470215093009548L
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel_random"
 			}]
@@ -3005,7 +3035,7 @@
 				is_ender: false
 				is_team_reward: false
 				table_id: 5770973074849872376L
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel_random"
 			}]
@@ -3554,7 +3584,7 @@
 				is_ender: false
 				is_team_reward: false
 				table_id: 5770973074849872376L
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel_random"
 			}]
@@ -3633,7 +3663,7 @@
 				is_ender: false
 				is_team_reward: false
 				table_id: 6895470215093009548L
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel_random"
 			}]
@@ -3676,7 +3706,7 @@
 				is_ender: false
 				is_team_reward: false
 				table_id: 6895470215093009548L
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel_random"
 			}]
@@ -3720,7 +3750,7 @@
 				is_ender: false
 				is_team_reward: false
 				table_id: 6895470215093009548L
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel_random"
 			}]
@@ -3763,7 +3793,7 @@
 				is_ender: false
 				is_team_reward: false
 				table_id: 6895470215093009548L
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel_random"
 			}]
@@ -3920,7 +3950,7 @@
 						count: 1
 						id: "cluttered:picnic_basket_prepared"
 					}
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel"
 				}
@@ -3931,7 +3961,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 5770973074849872376L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -3978,7 +4008,7 @@
 				is_ender: false
 				is_team_reward: false
 				table_id: 6895470215093009548L
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel_random"
 			}]
@@ -4023,7 +4053,7 @@
 				is_ender: false
 				is_team_reward: false
 				table_id: 7328857662613080212L
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel_random"
 			}]
@@ -4117,7 +4147,7 @@
 				is_ender: false
 				is_team_reward: false
 				table_id: 5770973074849872376L
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel_random"
 			}]
@@ -4139,6 +4169,283 @@
 			}]
 			x: -11.0d
 			y: 1.5d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "45FAB5C67F4D1847"
+			preset: "start"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "1E3B02F327BC9A1E"
+					is_ender: false
+					is_team_reward: false
+					item: {
+						count: 1
+						id: "hearthandharvest:green_grapes"
+					}
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel"
+				}
+				{
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "288BC01E6E224879"
+					is_ender: false
+					is_team_reward: false
+					table_id: 5770973074849872376L
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel_random"
+				}
+			]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "293FF9C9796128BB"
+				item: { count: 1, id: "hearthandharvest:stomping_basin" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["45FAB5C67F4D1847"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "3722FECDA042AA87"
+			preset: "progression"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "5A3C7A162F85BAFD"
+					is_ender: false
+					is_team_reward: false
+					item: {
+						count: 1
+						id: "minecraft:glass_bottle"
+					}
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel"
+				}
+				{
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "6E92B5DDACC1F6A1"
+					is_ender: false
+					is_team_reward: false
+					table_id: 5770973074849872376L
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel_random"
+				}
+			]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "14537EAA9506C6CC"
+				item: { count: 1, id: "hearthandharvest:keg" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3722FECDA042AA87"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "7C42A4CA1E5703D7"
+			preset: "progression"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "4C20AB1EF4CDB938"
+					is_ender: false
+					is_team_reward: false
+					table_id: 5770973074849872376L
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel_random"
+				}
+				{
+					count: 8
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "1997E9FFEEB60A91"
+					is_ender: false
+					is_team_reward: false
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel"
+				}
+			]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "6B1D484F8C589F94"
+				item: { count: 1, id: "hearthandharvest:cask" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3FC4C1CF960658BB"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "47D3C476999959D4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				hide_contents: false
+				id: "6B648BF5D8BE89DD"
+				is_ender: false
+				is_team_reward: false
+				table_id: 5770973074849872376L
+				target_addressee: "Starshine Post"
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel_random"
+			}]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "109E3EE620764572"
+				item: { components: { "ftbfiltersystem:filter": "or(item(hearthandharvest:eggnog)item(hearthandharvest:mulled_cider)item(hearthandharvest:mulled_wine))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4388413B656A4336"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "farm_and_charm:cutting_board"
+			}
+			id: "61D8F03BC7A9254E"
+			preset: "item"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				hide_contents: false
+				id: "49E2C6A817D3F0B5"
+				is_ender: false
+				is_team_reward: false
+				table_id: 5770973074849872376L
+				target_addressee: "Starshine Post"
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel_random"
+			}]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "2F7B94E1D05C8A36"
+				item: { count: 1, id: "farm_and_charm:cutting_board" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -0.5d
 		}
 	]
 }

@@ -12,8 +12,111 @@
     },
 
 
+    "#fabled_wylds:bin_fish_common": {
+      "base_value": 25,
+      "processors": [
+        {
+          "type": "starcatcher:fishes_processor",
+          "golden_multiplier": 10.0,
+          "percentile_increase": 2.0,
+          "fish_of_the_day_multiplier": 10.0
+        },
+        {
+          "type": "selling_bin:quality_foods_processor",
+          "quality_type": {
+            "quality_food:diamond": 2.0,
+            "quality_food:gold": 1.5,
+            "quality_food:iron": 1.25
+          }
+        }
+      ]
+    },
+    "#fabled_wylds:bin_fish_uncommon": {
+      "base_value": 50,
+      "processors": [
+        {
+          "type": "starcatcher:fishes_processor",
+          "golden_multiplier": 10.0,
+          "percentile_increase": 2.0,
+          "fish_of_the_day_multiplier": 10.0
+        },
+        {
+          "type": "selling_bin:quality_foods_processor",
+          "quality_type": {
+            "quality_food:diamond": 2.0,
+            "quality_food:gold": 1.5,
+            "quality_food:iron": 1.25
+          }
+        }
+      ]
+    },
+    "#fabled_wylds:bin_fish_rare": {
+      "base_value": 100,
+      "processors": [
+        {
+          "type": "starcatcher:fishes_processor",
+          "golden_multiplier": 10.0,
+          "percentile_increase": 2.0,
+          "fish_of_the_day_multiplier": 10.0
+        },
+        {
+          "type": "selling_bin:quality_foods_processor",
+          "quality_type": {
+            "quality_food:diamond": 2.0,
+            "quality_food:gold": 1.5,
+            "quality_food:iron": 1.25
+          }
+        }
+      ]
+    },
+    "#fabled_wylds:bin_fish_epic": {
+      "base_value": 150,
+      "processors": [
+        {
+          "type": "starcatcher:fishes_processor",
+          "golden_multiplier": 10.0,
+          "percentile_increase": 2.0,
+          "fish_of_the_day_multiplier": 10.0
+        },
+        {
+          "type": "selling_bin:quality_foods_processor",
+          "quality_type": {
+            "quality_food:diamond": 2.0,
+            "quality_food:gold": 1.5,
+            "quality_food:iron": 1.25
+          }
+        }
+      ]
+    },
+    "#fabled_wylds:bin_fish_legendary": {
+      "base_value": 200,
+      "processors": [
+        {
+          "type": "starcatcher:fishes_processor",
+          "golden_multiplier": 10.0,
+          "percentile_increase": 2.0,
+          "fish_of_the_day_multiplier": 10.0
+        },
+        {
+          "type": "selling_bin:quality_foods_processor",
+          "quality_type": {
+            "quality_food:diamond": 2.0,
+            "quality_food:gold": 1.5,
+            "quality_food:iron": 1.25
+          }
+        }
+      ]
+    },
     "minecraft:cake": {
       "base_value": 200,
+      "processors": []
+    },
+    "minecraft:egg": {
+      "base_value": 5,
+      "processors": []
+    },
+    "minecraft:milk_bucket": {
+      "base_value": 25,
       "processors": []
     },
     "minecraft:enchanted_golden_apple": {

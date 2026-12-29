@@ -7,6 +7,7 @@ LootJS.modifiers((event) => {
         'minecraft:podzol',
         'minecraft:rooted_dirt',
         'minecraft:mud',
+        'minecraft:farmland',
     ]
 
     dirts.forEach((dirt) => {

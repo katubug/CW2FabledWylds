@@ -1,0 +1,22 @@
+{
+  "type": "enchanted:wheel",
+  "ingredients": [
+    {
+      "count": 1,
+      "id": "farmersdelight:straw"
+    },
+    {
+      "count": 1,
+      "id": "farmersdelight:straw"
+    },
+    {
+      "count": 1,
+      "id": "farmersdelight:straw"
+    }
+  ],
+  "power": 0,
+  "result": {
+    "count": 1,
+    "id": "kubejs:golden_thread"
+  }
+}

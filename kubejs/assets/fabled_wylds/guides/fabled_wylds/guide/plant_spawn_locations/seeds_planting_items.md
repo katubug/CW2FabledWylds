@@ -71,7 +71,7 @@ navigation:
 
 | Item | ID | Where it spawns / how to get it | Notes |
 | --------------------- | --------------------------------- | ------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Belladonna Seeds | `enchanted:belladonna_seeds` | Grass loot drop, Overworld | Breaking short/tall grass, 10% chance, 1-of-6 pool (with snowbell/wolfsbane/water_artichoke seeds + garlic; the mandrake seeds entry is a nuked item in this pack). |
+| Belladonna Seeds | `hexerei:belladonna_seeds` | Grass loot drop, Overworld | Breaking short/tall grass, 10% chance, 1-of-6 pool (with snowbell/wolfsbane/water_artichoke seeds + garlic; the mandrake seeds entry is a nuked item in this pack). |
 | Garlic | `enchanted:garlic` | Grass loot drop, Overworld | Same grass-seed pool (planted directly). Lead-added. |
 | Snowbell Seeds | `enchanted:snowbell_seeds` | Grass loot drop, Overworld | Same 6-item grass-seed pool, 10% chance. |
 | Water Artichoke Seeds | `enchanted:water_artichoke_seeds` | Grass loot drop, Overworld | Same pool, 10% chance. |

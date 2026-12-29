@@ -1,0 +1,21 @@
+{
+  "description": {
+    "translate": "enchantment.tombstone.blessing"
+  },
+  "supported_items": "#minecraft:enchantable/armor",
+  "slots": [
+    "armor"
+  ],
+  "max_level": 10,
+  "min_cost": {
+    "base": 10000,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 10000,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 0,
+  "weight": 5,
+  "effects": {}
+}

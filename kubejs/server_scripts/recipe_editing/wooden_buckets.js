@@ -11,6 +11,7 @@ ServerEvents.recipes(event => {
     // these fill a bucket or use it as the pot container, wooden in = iron out
     const skip = [
         'farmersdelight:milk_bucket_from_bottles',
+        'kubejs:goat_milk_bucket_from_bottles',
         'mynethersdelight:crafting/hotcream_bucket',
         'mynethersdelight:crafting/hot_wings_bucket',
         'mynethersdelight:cooking/hotcream',
@@ -25,5 +26,6 @@ ServerEvents.recipes(event => {
     const notSkipped = { not: skip.map(id => ({ id: id })) }
     event.replaceInput(notSkipped, 'minecraft:bucket', '#c:buckets/empty')
     event.replaceInput(notSkipped, 'minecraft:water_bucket', '#c:buckets/water')
-    event.replaceInput(notSkipped, 'minecraft:milk_bucket', '#c:buckets/milk')
+    // exact or it eats every milk tag, bottles and all
+    event.replaceInput(notSkipped, { match: 'minecraft:milk_bucket', exact: true }, '#c:buckets/milk')
 })

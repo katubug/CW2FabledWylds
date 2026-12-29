@@ -45,6 +45,30 @@
 			x: 0.0d
 			y: -12.5d
 		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.5:20:fabled_wylds:alagardSeeking the Eyes"
+			color: 11296702
+			height: 0.6111111111111112d
+			id: "3BED79F8C191B66F"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 4.944444444444445d
+			x: 0.0d
+			y: -9.5d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.5:20:fabled_wylds:alagardEnder Activities"
+			color: 11296702
+			height: 0.6111111111111112d
+			id: "251B8D076F0A9916"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 4.944444444444445d
+			x: 10.0d
+			y: -13.0d
+		}
 	]
 	order_index: 1
 	quest_enhance_decorative_lines: [ ]
@@ -77,7 +101,7 @@
 						count: 1
 						id: "minecraft:ender_pearl"
 					}
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel"
 				}
@@ -88,9 +112,23 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 5770973074849872376L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
+				}
+				{
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "249F3F95881489BA"
+					is_ender: false
+					is_team_reward: false
+					item: {
+						count: 1
+						id: "explorerscompass:explorerscompass"
+					}
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel"
 				}
 			]
 			shape: "rsquare"
@@ -113,7 +151,7 @@
 				type: "advancement"
 			}]
 			x: -3.0d
-			y: -10.0d
+			y: -8.0d
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
@@ -138,7 +176,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 7707783220386620668L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -149,7 +187,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 5770973074849872376L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -171,8 +209,8 @@
 				item: { count: 1, id: "endrem:old_eye" }
 				type: "item"
 			}]
-			x: -2.5d
-			y: -7.5d
+			x: 0.0d
+			y: -5.5d
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
@@ -197,7 +235,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 7707783220386620668L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -208,7 +246,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 5770973074849872376L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -230,8 +268,8 @@
 				item: { count: 1, id: "endrem:nether_eye" }
 				type: "item"
 			}]
-			x: -1.0d
-			y: -7.0d
+			x: 1.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
@@ -271,7 +309,7 @@
 				type: "item"
 			}]
 			x: 3.5d
-			y: -10.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
@@ -296,7 +334,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 7707783220386620668L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -307,7 +345,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 5770973074849872376L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -329,8 +367,8 @@
 				item: { count: 1, id: "endrem:rogue_eye" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: -11.0d
+			x: 1.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
@@ -355,7 +393,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 7707783220386620668L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -366,7 +404,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 5770973074849872376L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -388,8 +426,8 @@
 				item: { count: 1, id: "endrem:black_eye" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: -10.0d
+			x: 3.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
@@ -414,7 +452,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 7707783220386620668L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -425,7 +463,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 5770973074849872376L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -448,7 +486,7 @@
 				type: "item"
 			}]
 			x: 2.5d
-			y: -10.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
@@ -473,7 +511,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 7707783220386620668L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -484,7 +522,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 5770973074849872376L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -506,8 +544,8 @@
 				item: { count: 1, id: "endrem:lost_eye" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: -11.0d
+			x: 0.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
@@ -532,7 +570,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 7707783220386620668L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -543,7 +581,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 5770973074849872376L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -565,8 +603,8 @@
 				item: { count: 1, id: "endrem:corrupted_eye" }
 				type: "item"
 			}]
-			x: -1.5d
-			y: -8.0d
+			x: 1.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
@@ -591,7 +629,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 7707783220386620668L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -602,7 +640,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 5770973074849872376L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -624,8 +662,8 @@
 				item: { count: 1, id: "endrem:guardian_eye" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: -6.5d
+			x: -0.5d
+			y: -4.5d
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
@@ -650,7 +688,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 7707783220386620668L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -661,7 +699,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 5770973074849872376L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -683,8 +721,8 @@
 				item: { count: 1, id: "endrem:witch_eye" }
 				type: "item"
 			}]
-			x: 1.0d
-			y: -9.0d
+			x: 2.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
@@ -709,7 +747,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 7707783220386620668L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -720,7 +758,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 5770973074849872376L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -742,8 +780,8 @@
 				item: { count: 1, id: "endrem:cursed_eye" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: -6.5d
+			x: 0.5d
+			y: -4.5d
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
@@ -782,8 +820,8 @@
 				item: { count: 1, id: "endrem:evil_eye" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: -9.0d
+			x: 3.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
@@ -808,7 +846,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 7707783220386620668L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -819,7 +857,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 5770973074849872376L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -841,8 +879,8 @@
 				item: { count: 1, id: "endrem:undead_eye" }
 				type: "item"
 			}]
-			x: -1.5d
-			y: -5.5d
+			x: 1.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
@@ -867,7 +905,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 7707783220386620668L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -878,7 +916,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 5770973074849872376L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -900,8 +938,8 @@
 				item: { count: 1, id: "endrem:exotic_eye" }
 				type: "item"
 			}]
-			x: -3.5d
-			y: -5.5d
+			x: -1.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["09ED0DFEB72DFD71"]
@@ -954,8 +992,8 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 1.5d
-			y: -4.5d
+			x: 7.5d
+			y: -8.5d
 		}
 		{
 			dependencies: ["2499CAE3934539A8"]
@@ -988,7 +1026,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 5167086515396975209L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -1014,11 +1052,10 @@
 				type: "kill"
 				value: 2L
 			}]
-			x: 1.5d
-			y: -2.25d
+			x: 7.5d
+			y: -6.25d
 		}
 		{
-			dependencies: ["19ED6330FD3E968C"]
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
@@ -1048,7 +1085,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 7159471207534106979L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -1069,8 +1106,8 @@
 				id: "4B187CE8DA0DF7C5"
 				type: "dimension"
 			}]
-			x: 1.5d
-			y: -7.5d
+			x: 7.5d
+			y: -11.5d
 		}
 		{
 			dependencies: ["09ED0DFEB72DFD71"]
@@ -1113,8 +1150,8 @@
 				item: { count: 1, id: "minecraft:dragon_egg" }
 				type: "item"
 			}]
-			x: 3.5d
-			y: -6.0d
+			x: 9.5d
+			y: -10.0d
 		}
 		{
 			dependencies: ["09ED0DFEB72DFD71"]
@@ -1131,17 +1168,27 @@
 			id: "47639E492B01312E"
 			preset: "advancement"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				exclude_from_claim_all: true
-				hide_contents: false
-				id: "6FD5D5A851D87166"
-				is_ender: false
-				is_team_reward: false
-				table_id: 7328857662613080212L
-				target_addressee: "Katu Starshine"
-				team_reward_multiplier: 1.0f
-				type: "contactquests:parcel_random"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "6FD5D5A851D87166"
+					is_ender: false
+					is_team_reward: false
+					table_id: 7328857662613080212L
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel_random"
+				}
+				{
+					id: "39559D64A7296316"
+					item: {
+						count: 1
+						id: "farm_and_charm:oatmeal_with_strawberries"
+					}
+					type: "item"
+				}
+			]
 			shape: "octagon"
 			tasks: [{
 				advancement: "minecraft:end/find_end_city"
@@ -1160,10 +1207,11 @@
 				id: "754AB385A44018C4"
 				type: "advancement"
 			}]
-			x: 3.5d
-			y: -7.5d
+			x: 9.5d
+			y: -11.5d
 		}
 		{
+			dependencies: ["19ED6330FD3E968C"]
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
@@ -1187,7 +1235,7 @@
 					count: 1
 					id: "minecraft:cobweb"
 				}
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel"
 			}]
@@ -1208,8 +1256,8 @@
 				item: { count: 1, id: "minecraft:ender_eye" }
 				type: "item"
 			}]
-			x: -0.5d
-			y: -6.0d
+			x: 2.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
@@ -1234,7 +1282,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 7707783220386620668L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -1245,7 +1293,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 5770973074849872376L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -1266,8 +1314,8 @@
 				item: { count: 1, id: "endrem:trial_eye" }
 				type: "item"
 			}]
-			x: 1.0d
-			y: -11.0d
+			x: 2.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
@@ -1292,7 +1340,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 7707783220386620668L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -1303,7 +1351,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 5770973074849872376L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -1324,8 +1372,8 @@
 				item: { count: 1, id: "endrem:sculk_eye" }
 				type: "item"
 			}]
-			x: -3.5d
-			y: -7.5d
+			x: -1.0d
+			y: -5.5d
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
@@ -1350,7 +1398,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 7707783220386620668L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -1361,7 +1409,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 5770973074849872376L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -1382,8 +1430,8 @@
 				item: { count: 1, id: "endrem:potato_eye" }
 				type: "item"
 			}]
-			x: -2.5d
-			y: -5.5d
+			x: 0.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["19ED6330FD3E968C"]
@@ -1408,7 +1456,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 7707783220386620668L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -1419,7 +1467,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 5770973074849872376L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -1441,7 +1489,7 @@
 				type: "item"
 			}]
 			x: 3.0d
-			y: -9.0d
+			y: -3.0d
 		}
 		{
 			always_invisible: true
@@ -1475,6 +1523,213 @@
 			}]
 			x: 5.0d
 			y: -7.0d
+		}
+		{
+			dependencies: ["19ED6330FD3E968C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "2B9333FE9D4A71A2"
+			preset: "item"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "5CFA5397A12B4323"
+					is_ender: false
+					is_team_reward: false
+					table_id: 7707783220386620668L
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel_random"
+				}
+				{
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "61B0EEDC6BFB8B8C"
+					is_ender: false
+					is_team_reward: false
+					table_id: 5770973074849872376L
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel_random"
+				}
+			]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "6253326174CC842A"
+				item: { count: 1, id: "endrem:ominous_eye" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["19ED6330FD3E968C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "3290FA316E0DACF7"
+			preset: "item"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "25766B20D424B3F1"
+					is_ender: false
+					is_team_reward: false
+					table_id: 7707783220386620668L
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel_random"
+				}
+				{
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "2DC256C913A03A2F"
+					is_ender: false
+					is_team_reward: false
+					table_id: 5770973074849872376L
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel_random"
+				}
+			]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "101E81CA3CDA8C0F"
+				item: { count: 1, id: "endrem:cryptic_eye" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["19ED6330FD3E968C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "3D9E366EE991F649"
+			preset: "item"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "3CD75CEE2D98065E"
+					is_ender: false
+					is_team_reward: false
+					table_id: 7707783220386620668L
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel_random"
+				}
+				{
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "30A1B057E1CA5A17"
+					is_ender: false
+					is_team_reward: false
+					table_id: 5770973074849872376L
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel_random"
+				}
+			]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "7EEDEA29BF0B227F"
+				item: { count: 1, id: "endrem:wither_eye" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "7C0BAA3031326533"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				advancement: "betterend:portal"
+				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "4A576623216036FE"
+				type: "advancement"
+			}]
+			x: 16.0d
+			y: -10.0d
 		}
 	]
 }

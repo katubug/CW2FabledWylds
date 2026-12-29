@@ -77,7 +77,7 @@
 						count: 1
 						id: "minecraft:netherite_block"
 					}
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel"
 				}
@@ -88,7 +88,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 5167086515396975209L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -237,7 +237,7 @@
 					count: 1
 					id: "minecraft:emerald"
 				}
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel"
 			}]
@@ -285,7 +285,7 @@
 					count: 1
 					id: "betterarcheology:archeology_table"
 				}
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel"
 			}]
@@ -330,7 +330,7 @@
 				is_ender: false
 				is_team_reward: false
 				table_id: 5770973074849872376L
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel_random"
 			}]
@@ -379,7 +379,7 @@
 					count: 1
 					id: "twilightdelight:plate_of_fiery_snakes"
 				}
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel"
 			}]
@@ -466,7 +466,7 @@
 				is_ender: false
 				is_team_reward: false
 				table_id: 5770973074849872376L
-				target_addressee: "Katu Starshine"
+				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel_random"
 			}]
@@ -517,7 +517,7 @@
 						count: 1
 						id: "minecraft:leather"
 					}
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel"
 				}
@@ -528,7 +528,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 7328857662613080212L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -620,7 +620,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 5770973074849872376L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -634,7 +634,7 @@
 						count: 1
 						id: "quark:forgotten_hat"
 					}
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel"
 				}
@@ -691,7 +691,7 @@
 					is_ender: false
 					is_team_reward: false
 					table_id: 7328857662613080212L
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel_random"
 				}
@@ -780,7 +780,7 @@
 						count: 1
 						id: "minecraft:gold_nugget"
 					}
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel"
 				}
@@ -795,7 +795,7 @@
 						count: 1
 						id: "minecraft:brick"
 					}
-					target_addressee: "Katu Starshine"
+					target_addressee: "Starshine Post"
 					team_reward_multiplier: 1.0f
 					type: "contactquests:parcel"
 				}
@@ -906,10 +906,10 @@
 					id: "minecraft:suspicious_gravel"
 				}
 				id: "081CB8C8D3170C0B"
-				observation_type: "block"
-				observe_type: 0
+				observation_type: "block_tag"
+				observe_type: 1
 				timer: 0L
-				to_observe: "minecraft:suspicious_gravel"
+				to_observe: "fabled_wylds:suspicious_blocks"
 				type: "observation"
 			}]
 			x: -4.5d

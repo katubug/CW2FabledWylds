@@ -7,6 +7,14 @@ event.create('arcane_coin').displayName('Arcane Coin').tooltip('A coin infused w
 event.create('lunar_coin').displayName('Lunar Coin').tooltip('A coin infused with lunar energy.').maxStackSize(64)
 event.create('solar_coin').displayName('Solar Coin').tooltip('A coin infused with solar energy.').maxStackSize(64)
 
+	// spun from straw, for poppets
+	event.create('golden_thread')
+		.displayName('Golden Thread')
+		.tooltip('Spun from Straw on a Spinning Wheel. No strange little men required.')
+
+	event.create('pizza_sauce').displayName('Pizza Sauce')
+	event.create('pizza_dough').displayName('Pizza Dough')
+
 	event.create('hearth_recall')
 		.displayName('Hearth Recall')
 		.tooltip('Right click to use. Shift + right click to switch between Set and Teleport mode.')

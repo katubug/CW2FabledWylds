@@ -15,6 +15,7 @@ ServerEvents.recipes(event => {
 		{ id: 'regions_unexplored:barley_smoking' },
 		{ id: 'hexalia:leather_from_salt'},
 		{ id: 'livestock:salt_from_water' }, // h&h salt only
+		{ id: 'minecraft:lodestone' }, // keep the iron one, uncrafting this gave netherite
 		{ output: 'broom_closet:cat_ears'},
 		{ output: 'broom_closet:demon_horns'},
 		{ output: 'broom_closet:druid_horns'},

@@ -329,6 +329,8 @@ ServerEvents.tags('item', event => {
 		'reanimal:cooked_seal_meat'
 	)
 
+	event.add('c:foods', 'kubejs:pickled_aubergine', 'kubejs:pickled_chanterelles', 'kubejs:salted_milkcaps')
+
 	//strawberry cow meat works as beef
 	event.add('c:foods/raw_beef', 'kubejs:strawberry_beef')
 	event.add('c:foods/raw_meat', 'kubejs:strawberry_beef')
@@ -401,7 +403,10 @@ ServerEvents.tags('item', event => {
 		'delicate_dyes:rose_bed'
 	)
 
-	event.add('fabled_wylds:thread', 'crittersandcompanions:silk', 'plushie_buddies:thread', 'twilightforest:red_thread')
+	event.add('fabled_wylds:thread', 'crittersandcompanions:silk', 'plushie_buddies:thread', 'twilightforest:red_thread', 'kubejs:golden_thread')
+
+	// the mods' own herb tags have belladonna and tree leaves in them
+	event.add('fabled_wylds:cooking_herbs', 'hexerei:sage', 'hexerei:dried_sage', 'hexerei:mugwort_leaves', 'hexerei:dried_mugwort_leaves')
 	
     event.add('fabled_wylds:sweeteners', 'hearthandharvest:syrup_bottle', 'roots:cactus_syrup', 'hearthandharvest:sugar_cubes', 'minecraft:sugar', 'the_bumblezone:sugar_water_bottle', 'minecraft:honey_bottle')
 
@@ -415,4 +420,56 @@ ServerEvents.tags('item', event => {
     event.add('fabled_wylds:roots', 'minecraft:hanging_roots', 'twilightforest:liveroot', 'twilightforest:root_strand', 'moresnifferflowers:flavorful_roots', 'betterend:amber_root_raw')
 
     event.add('fabled_wylds:bone_needles', 'tombstone:bone_needle', 'enchanted:bone_needle', 'enchanted:icy_needle')
+
+	// mushroom species, either mod's version works in the mushroom dishes
+	event.add('fabled_wylds:morels', 'mushroomquest:true_morel', 'dreamwoods:morels')
+	event.add('fabled_wylds:chicken_of_the_woods', 'mushroomquest:chickenofthe_woods', 'dreamwoods:chicken_of_the_woods')
+	event.add('fabled_wylds:chanterelles', 'mushroomquest:golden_chanterelle', 'dreamwoods:chanterelle')
+	event.add('fabled_wylds:boletes', 'mushroomquest:penny_bun', 'mushroomquest:bay_bolete', 'dreamwoods:bolete')
+	event.add('fabled_wylds:shiitake', 'mushroomquest:shiitake', 'dreamwoods:shiitake')
+	event.add('fabled_wylds:beefsteak_fungi', 'mushroomquest:beefsteak_fungus', 'dreamwoods:beefsteak_fungus')
+	event.add('fabled_wylds:parasols', 'mushroomquest:parasol_mushroom', 'dreamwoods:shaggy_parasol')
+	event.add('fabled_wylds:veiled_ladies', 'mushroomquest:veiled_lady', 'dreamwoods:veiled_lady')
+	event.add('fabled_wylds:truffles', 'mushroomquest:black_truffle', 'environmental:truffle')
+
+	// safe mushroom quest ones count as cooking mushrooms. no poison or bad-raw ones
+	event.add('c:mushrooms',
+		'mushroomquest:true_morel',
+		'mushroomquest:henofthe_woods',
+		'mushroomquest:golden_chanterelle',
+		'mushroomquest:penny_bun',
+		'mushroomquest:bay_bolete',
+		'mushroomquest:birch_bolete',
+		'mushroomquest:lions_mane',
+		'mushroomquest:oyster_mushroom',
+		'mushroomquest:king_trumpet',
+		'mushroomquest:matsutake',
+		'mushroomquest:black_truffle',
+		'mushroomquest:shiitake',
+		'mushroomquest:enoki',
+		'mushroomquest:nameko',
+		'mushroomquest:portobello',
+		'mushroomquest:wood_hedgehog',
+		'mushroomquest:hornof_plenty',
+		'mushroomquest:yellow_foot',
+		'mushroomquest:saffron_milkcap',
+		'mushroomquest:lobster_mushroom',
+		'mushroomquest:caesars_mushroom',
+		'mushroomquest:cauliflower_fungus',
+		'mushroomquest:beefsteak_fungus',
+		'mushroomquest:wine_cap',
+		'mushroomquest:wood_ears',
+		'mushroomquest:golden_oyster',
+		'mushroomquest:honey_mushroom',
+		'mushroomquest:horse_mushroom',
+		'mushroomquest:meadow_mushroom',
+		'mushroomquest:beech_mushrooms',
+		'mushroomquest:chestnut_mushroom',
+		'mushroomquest:pheasant_back',
+		'mushroomquest:fairy_ring_mushroom',
+		'mushroomquest:coral_tooth_fungus',
+		'mushroomquest:slippery_jack',
+		'mushroomquest:candy_cap',
+		'mushroomquest:the_prince'
+	)
 })

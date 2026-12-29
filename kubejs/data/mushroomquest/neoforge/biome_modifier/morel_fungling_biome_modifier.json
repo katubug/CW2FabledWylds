@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#fabled_wylds:mushroomquest/morel_fungling",
+  "spawners": {
+    "type": "mushroomquest:morel_fungling",
+    "weight": 3,
+    "minCount": 1,
+    "maxCount": 2
+  }
+}

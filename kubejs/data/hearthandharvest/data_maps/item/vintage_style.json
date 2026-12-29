@@ -1,0 +1,19 @@
+{
+  "values": {
+    "kubejs:pickled_aubergine": {
+      "mark": "hearthandharvest:item/vintage/jar",
+      "overlay": "jar",
+      "show_fresh": true
+    },
+    "kubejs:pickled_chanterelles": {
+      "mark": "hearthandharvest:item/vintage/jar",
+      "overlay": "jar",
+      "show_fresh": true
+    },
+    "kubejs:salted_milkcaps": {
+      "mark": "hearthandharvest:item/vintage/jar",
+      "overlay": "jar",
+      "show_fresh": true
+    }
+  }
+}

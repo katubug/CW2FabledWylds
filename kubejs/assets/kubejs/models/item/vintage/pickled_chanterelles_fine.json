@@ -1,0 +1,29 @@
+{
+  "parent": "minecraft:item/generated",
+  "loader": "neoforge:separate_transforms",
+  "base": {
+    "loader": "neoforge:composite",
+    "children": {
+      "base": {
+        "parent": "kubejs:block/pickled_chanterelles_jar"
+      },
+      "seal": {
+        "parent": "hearthandharvest:display/vintage/jar_fine"
+      }
+    }
+  },
+  "perspectives": {
+    "fixed": {
+      "parent": "kubejs:item/2d_pickled_chanterelles"
+    },
+    "ground": {
+      "parent": "kubejs:item/2d_pickled_chanterelles"
+    },
+    "gui": {
+      "parent": "kubejs:item/2d_pickled_chanterelles"
+    }
+  },
+  "textures": {
+    "particle": "kubejs:item/pickled_chanterelles"
+  }
+}

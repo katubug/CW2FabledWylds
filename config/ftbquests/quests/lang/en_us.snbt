@@ -50,9 +50,9 @@
 	quest.00BDE15DD24045A6.title: "Capture Time in a Bottle"
 	quest.010D5F21ACF6C3D0.title: "Obtain a Spell"
 	quest.01857CFB5A5785DD.quest_desc: [
-		"The &bSpinning Wheel&r can be used to &aspin straw into gol&r - wait, no, that's another fable entirely."
+		"The &bSpinning Wheel&r is used to make &bPoppets&r!"
 		""
-		"Instead, this one is used to make &bPoppets&r!"
+		"And you can &aspin &bStraw&a into gold&r! Wait, no, that would be ridiculous...wouldn't it?"
 	]
 	quest.0191F41344B7250D.quest_desc: [
 		"What's a witch without &bCandles&r? Well, still pretty great. But not as well-lit!"
@@ -160,7 +160,7 @@
 	quest.03FE65A89FCCC2B2.quest_desc: [
 		"To get up and running quickly, the witches of Sabbath Central have invented a device called an &bInstant Archive&r, which will &aautomatically build you a basic storage system&r and even grant you a &bGlyphstone&r to use in it."
 		""
-		"You'll need to gather some materials, and &amail them to me&r - &eKatu Starshine&r. Once received, I'll mail you the &bInstant Archive&r - which you can then &6right click on the block you'd like to place it on&r. It requires 2 blocks, stacked vertically, to be open. The &bGlyphstone&r you receive after placing the archive should be &6inserted into the Repository&r so that you can use it!"
+		"You'll need to gather some materials, and &amail them to me&r - send them via &eStarshine Post&r. Once received, I'll mail you the &bInstant Archive&r - which you can then &6right click on the block you'd like to place it on&r. It requires 2 blocks, stacked vertically, to be open. The &bGlyphstone&r you receive after placing the archive should be &6inserted into the Repository&r so that you can use it!"
 		""
 		"The &bGlyphic Repository&r is a block that holds up to 8 &bGlyphstones&r, each capable of holding anywhere between &a1,000 and 64,000 items&r. You can connect as many Repositories to your system as you like."
 		""
@@ -639,7 +639,12 @@
 		"You can use the reward from this quest to &aset your respawn point in the Nether&r, if you so choose. Simply &6place it down&r and &6feed it &bGlowstone&r."
 	]
 	quest.13C0DC76BB0AD7CB.quest_subtitle: "welcome to hell"
-	quest.13E89130C46234E0.quest_desc: ["Crafting &bFlying Salve&r with your &bBroom&r lets the broom ride in your &aCurios broom slot&r. From there, the &6Summon Broom&r key pops it right under you."]
+	quest.13E89130C46234E0.quest_desc: [
+		"&bHexWax&r is a versatile little spell component that can be used to &acraft &bRunes&r and also &bUmbral Ointment&r - but perhaps most importantly, it makes your broom &away more portable&r."
+		""
+		""
+		"Combining &bHexWax&r with your &bBroom&r in a crafting grid lets the broom ride in your &aCurios broom slot&r. From there, the &6Summon Broom&r key pops it right under you."
+	]
 	quest.13E89130C46234E0.title: "Witch's Flight Kit"
 	quest.141887F26E89BAE8.quest_desc: ["&bRope&r can be used to make tools such as the &bSafety Net&r, which &anegates falling damage when landed on&r. It can also be crafted into &bRope Arrows&r, which will unroll a length of rope to the ground beneath where the arrow lands, allowing you to climb up it."]
 	quest.141887F26E89BAE8.quest_subtitle: "Always practice rope safety"
@@ -700,7 +705,7 @@
 		""
 		"Should you find a &eZombie Villager&r, &6hit them with a Splash Potion of Weakness&r, and then &6give them a golden apple&r. After a time, they will be cured!"
 		""
-		"Once you've done this, you will be rewarded with a &bConverter&r, which can be used to &aconvert zombie villagers automatically&r by providing it with a &bPotion of Weakness&r and a &bGolden Apple&r."
+		"Once you've done this, you will be rewarded with a &bConverter&r, which can be used to &azombify and cure &eVillagers&a automatically&r by providing it with a &bPotion of Weakness&r and a &bGolden Apple&r."
 	]
 	quest.16797E1EF5450E7E.quest_subtitle: "extreme couponing"
 	quest.1689A10C4DBBE5B0.quest_desc: ["The first of these new items is called &bThe Old Eye&r, which once belonged to one of the now-extinct Great Sandworms. This sallow eye can be looted from &dDesert Temple&r chests."]
@@ -743,12 +748,17 @@
 	]
 	quest.178EB94C72B16D88.title: "Scavenger Hunt: Bucket of Tadpole"
 	quest.17B0994740977E5A.quest_desc: [
-		"The &bChicken Coop&r is a block in which &ayour chickens can live&r! Similar to a &bBeehive&r, your chickens will pop inside, lay eggs, and leave when they feel like it."
+		"The &bChicken House&r is a cozy little home for your hens! Each one &ashelters 1 hen&r and &aholds 20 eggs&r. &6Place two of the same wood side by side, facing the same way&r, and they'll join up into a double house for 2 hens."
 		""
-		"You can &aeject your chickens&r by &6right clicking a &bPitchfork&r onto the &bCoop&r."
+		"&bNests&r work too:"
+		"- &lHay Nest&r: craft it with &bWheat&r and &bSticks&r. Holds &a10 eggs&r."
+		"- &lTwig Nest&r: a hen may build one herself if she can't find a place to lay. Holds &a5 eggs&r."
 		""
-		"Note that currently &da bug makes it so that if a coop is broken and placed elsewhere, its chickens will never enter it - or any other coop - again&r."
+		"&6Right click a nest or house with an empty hand&r to collect the eggs and feathers."
+		""
+		"&dEach hen needs her own nest or house&r, and she'll only use it if she has &aa trough of seeds and a trough of water nearby&r. Otherwise, you'll find eggs all over the ground! (An &bAttraction-Charmed Egg Nest&r can help tidy those up.)"
 	]
+	quest.17B0994740977E5A.title: "Home Is Where the Hen Is"
 	quest.17B1B60D2637200D.quest_desc: [
 		"&eStag Beetles&r are majestic, horned bug-beasts, and can be found in &cforests&r."
 		""
@@ -855,9 +865,12 @@
 	]
 	quest.19ED6330FD3E968C.quest_desc: [
 		"Normally, to get to &dThe End&r requires regular old &bEnder Eyes&r, for both seeking and filling the portal frames. However, magic has warped this world, making it more difficult to face the final dimension."
-		"There are, instead, 20 other eyes (of which you need 12), which can be found in various ways. &6See the following quests&r for more information on them."
+		""
+		"There are, instead, 20 other eyes (of which you need 12), which can be found in various ways, and in order to &afind the Stronghold&r, you'll want a &bExplorer's Compass&r."
+		""
+		"&6See the following quests&r for more information on them."
 	]
-	quest.19ED6330FD3E968C.quest_subtitle: "I've got my eye on the End"
+	quest.19ED6330FD3E968C.quest_subtitle: "grant us eyes"
 	quest.19ED6330FD3E968C.title: "Obtain an End Eye"
 	quest.1A0276ECB2AFC94E.quest_desc: [
 		"&aFound:&r Plains and forests, near farms with lots of crops or near crow nests."
@@ -881,6 +894,8 @@
 	]
 	quest.1A9F05789FCD9BFA.quest_desc: [
 		"Sometimes two recipes share the same ingredients! When that happens, the &bRecipe Selection&r button on the &6left side of your Crafting Runic Console&r will &aglow gold&r."
+		""
+		"{\"fit\":false,\"click_action\":\"none:\",\"width\":345,\"height\":91,\"align\":\"center\",\"image_id\":\"fabled_wylds:textures/questimages/cw2recipeselection.png\",\"ftb:custom\":\"image\"}"
 		""
 		"Click it to pick what you'd like to craft, and the Console will remember your choice. If you're used to picking from the output slot, this one's a little different!"
 	]
@@ -970,6 +985,23 @@
 		"It will &aretain its image when broken&r, but can be crafted with a &bWater Bucket&r to clear it."
 	]
 	quest.1E53C205AD76513E.quest_subtitle: "Finally, your schoolhouse will be complete"
+	quest.1E7A4D90B6C3F825.quest_desc: [
+		"Found a chest with a &bbig lock&r floating over it? Chests and barrels with good loot are often &alocked&r, and you can't open or break them until you've dealt with the lock. Luckily, there's more than one way in!"
+		""
+		"&lPick it yourself&r: &6Right click the chest&r, and you'll see an arrow spinning around a gear. &6Left click when the arrow points at a pin with a red dot&r to turn it green. Turn them all green, and you're in!"
+		""
+		"{\"fit\":false,\"click_action\":\"none:\",\"width\":245,\"height\":245,\"align\":\"center\",\"image_id\":\"fabled_wylds:textures/questimages/cw2clavislockpicking.png\",\"ftb:custom\":\"image\"}"
+		""
+		"You have 5 hearts, and you'll lose one if you &amiss&r or &aclick a pin that's already green&r. Keep all 5 and you'll get &adouble the loot&r! Each lost heart makes that bonus smaller, but &deven if you lose them all, the chest still opens&r with its normal loot."
+		""
+		"Every lock has a trick or two, so &6read the notes beside the gear&r before you start. And take your time - the clock is just for show!"
+		""
+		"&lUse a Lock Pick&r: &6Right click the chest with a &bLock Pick&6 in your hand&r to skip the game and get the full double loot. Each pick works once. You can craft 4 of them from 4 &bCopper Ingots&r, or find some in &cvillage&r and &cdungeon&r chests."
+		""
+		"Locks in &cThe End&r work differently: there, you'll be smashing meteors with a mirrored cursor. Playing with friends? Everyone gets their own lock, and their own loot!"
+	]
+	quest.1E7A4D90B6C3F825.quest_subtitle: "click out of one, two is binding"
+	quest.1E7A4D90B6C3F825.title: "Under Lock and Pick"
 	quest.1EB356C76B9C0AB2.quest_desc: [
 		"&aFound:&r Swamps, forests and Lush Caves."
 		""
@@ -1241,7 +1273,11 @@
 	]
 	quest.24C19E2033095FFA.quest_subtitle: "pester a mortal"
 	quest.24C19E2033095FFA.title: "Obtain a Pestle and Mortar"
-	quest.252C5BD652764DB8.quest_desc: ["You've found a &aLittle Joy&r! The &lLittle Joys&r mod provides little &adig spots&r, &afishing boost spots&r, and more! Seek them out and get a little extra reward out of your day. :)"]
+	quest.252C5BD652764DB8.quest_desc: [
+		"You've found a &aLittle Joy&r! The &lLittle Joys&r mod provides little &adig spots&r, &afishing boost spots&r, and more! Seek them out and get a little extra reward out of your day. :)"
+		""
+		"{\"fit\":false,\"click_action\":\"none:\",\"width\":245,\"height\":245,\"align\":\"center\",\"image_id\":\"fabled_wylds:textures/questimages/cw2littlejoy.png\",\"ftb:custom\":\"image\"}"
+	]
 	quest.257F1DCDEC619664.quest_desc: ["The &bReplacer Satchel&r is incredibly useful, as it will &areplace broken &bBroom Brushes&r with ones in its inventory, beginning with the &6top left&r."]
 	quest.25C521A4BFCBEA8E.quest_desc: [
 		"&aFound:&r Cherry Groves, taigas and Groves."
@@ -1291,8 +1327,15 @@
 	]
 	quest.2615CD06E32EC741.quest_subtitle: "Despite the name, it's not for cooking pot."
 	quest.2615CD06E32EC741.title: "Obtain a Cooking Pot"
-	quest.264135E887281098.quest_desc: ["The &bMarket&r is a stall which allows you to &abuy seeds, soils, and saplings&r without needing to traverse the whole world finding them. However, this convenience will cost a pretty &bgem or two&r."]
+	quest.264135E887281098.quest_desc: ["The &bMarket&r is a stall which allows you to &abuy seeds, soils, and saplings&r without needing to traverse the whole world finding them. However, this convenience will cost a pretty &bpenny (or gem)&r."]
 	quest.264135E887281098.title: "The Stalk Market"
+	quest.26481B3D17537EFC.quest_desc: [
+		"Almost everything a witch picks up has hidden &aalchemical aspects&r. &6Picking up an ingredient&r reveals its first aspect, and you can look up everything you've learned in the &bBiblos Alchemeia&r, inside your &bEccentric Tome&r."
+		""
+		"Try some &bNether Wart&r, &bSweet Berries&r, or a &bRed Mushroom&r to get started."
+	]
+	quest.26481B3D17537EFC.quest_subtitle: "a pinch of this..."
+	quest.26481B3D17537EFC.title: "Alchemical Properties"
 	quest.26D8EAD9D892805E.quest_desc: [
 		"If you want your base to stay active even when you're not there, you want &achunk loading&r. This will also help if you &ahave a vanilla-style mob farm&r."
 		""
@@ -1360,6 +1403,8 @@
 		""
 		"With the &bSoulKey&r in your main hand, &6hold down right click&r for a few seconds to open a portal to your innermost being. *"
 		""
+		"{\"fit\":false,\"click_action\":\"none:\",\"width\":245,\"height\":157,\"align\":\"center\",\"image_id\":\"fabled_wylds:textures/questimages/soulhome.png\",\"ftb:custom\":\"image\"}"
+		""
 		"It's a surprisingly pleasant place! Some sunshine, grass, flowers, and even a small pond. It's an excellent place to &abegin a garden&r or &borganize your goods&r as you explore. And you can easily put down a &bCrafting Table&r and a &bFurnace&r without the need to pick them back up when it's time to move on!"
 		""
 		"&dWant to invite others to your &bSoulHome&r? Craft a &bBound Soul Key&r and gift it to them (perhaps via mailbox)!"
@@ -1380,7 +1425,11 @@
 	quest.2973338AB622C5D6.title: "Sack Up"
 	quest.29A6066615C12448.quest_desc: ["Obtain a full set of &bDiamond Armor&r to keep those cute cheeks of yours safe and sound."]
 	quest.29A6066615C12448.title: "The Full Set: Diamond Armor"
-	quest.29F23D241449D04C.quest_desc: ["&6Right click&r to throw a pair of &bDice&r. A witch makes her own luck, though. Try &6renaming them in an Anvil&r to something like &d\"rigged 6\"&r and see what happens..."]
+	quest.29F23D241449D04C.quest_desc: [
+		"&6Right click&r to throw a pair of &bDice&r and test your luck! Cross your fingers, right?"
+		""
+		"Wrong. A witch makes her own luck. Perhaps there's something you could do to improve your odds... Try &6renaming them in an Anvil&r perhaps?"
+	]
 	quest.29F23D241449D04C.title: "Loaded Dice"
 	quest.2A171EE16DA22152.quest_desc: [""]
 	quest.2A171EE16DA22152.quest_subtitle: "compact deez"
@@ -1483,7 +1532,7 @@
 	quest.2B9333FE9D4A71A2.quest_desc: [
 		"The &bOminous Eye&r watched the last banner fall - and if you want it, you'll need to see that happen too."
 		""
-		"Drink an &bOminous Bottle&r and walk into a &cVillage&r to &abring a raid down on it&r. Fight off every wave, and the eye is your reward for &awinning the raid&r."
+		"Bring a &bRaid&r to a &cVillage&r - perhaps by &6drinking an &bOminous Bottle&r - and fight off every wave. Your reward for winning may be this &bOminous Eye&r."
 	]
 	quest.2BB8D1410BD7C040.quest_desc: [
 		"In addition to your spyglass, you can also &aresearch using your &bCamera&r! Anything you snap a photo of will be unlocked in your &bField Guide&r, all at once!"
@@ -1514,6 +1563,17 @@
 	quest.2C2D6CE0A2EC3305.quest_desc: ["These fish are located in the &cOverworld&r, in &anegative y levels&r."]
 	quest.2C2D6CE0A2EC3305.title: "Catch Deep Fish"
 	quest.2C5A66D41574D508.title: "Catch Common Fish"
+	quest.2C6A9F31D48B07E5.quest_desc: [
+		"Too busy brewing to stop for lunch? Put a &bFeeding Upgrade&r in your &bBackpack&r, fill it up with &bFood&r, and it will &afeed you automatically&r when you get hungry."
+		""
+		"And yes, this &acounts towards your food diversity&r, exactly like eating by hand!"
+		""
+		"There's one catch: it isn't a picky eater. It &aeats the first food it finds that suits your hunger&r, so a big stack of &bBread&r in the first slot means you're having &bBread&r for breakfast, lunch and dinner. &6Pack small stacks of lots of different foods&r to keep your diversity up, or &6use the upgrade's filter&r to choose what it's allowed to feed you."
+		""
+		"The &bAdvanced Feeding Upgrade&r also lets you choose &ahow hungry you need to be&r before it feeds you, and whether it should &afeed you right away when you're hurt&r."
+	]
+	quest.2C6A9F31D48B07E5.quest_subtitle: "look ma, no hands"
+	quest.2C6A9F31D48B07E5.title: "Lunch on the Go"
 	quest.2C760E07C84C91F2.quest_desc: [
 		"Crows love music! If you ever lose track of them, you can instantly summon them using the &bCrow Flute&r. You'll need &bMahogany Wood&r and some &bDye&r in order to craft."
 		""
@@ -1754,7 +1814,7 @@
 	quest.30EA6BEFEEBF9650.quest_subtitle: "its brewin time"
 	quest.30EA6BEFEEBF9650.title: "Buy an Apothecary Cauldron \\& Mortar"
 	quest.30F902927AAC1B8E.quest_desc: [
-		"In order to fish effectively, you'll need &bBait&r. You'll probably want to begin with &bworms&r, which can be obtained by &6bonemealing farmland or breaking dirt blocks&r. Your chances of receiving &bworms&r increase with &bFortune&r!"
+		"In order to fish effectively, you'll need &bBait&r. You'll probably want to begin with &bworms&r, which can be obtained by &6bonemealing farmland, hoeing soil, or breaking dirt blocks&r. &bFortune&r improves your odds when breaking dirt!"
 		""
 		"Later, you can craft &amore specific baits&r to catch, well, specific fish."
 		""
@@ -1800,7 +1860,11 @@
 	]
 	quest.31CE923007EF1D03.title: "Many Milk Types!"
 	quest.31D3A29B73BE3ABA.title: "Catch Nether Fish"
-	quest.327660E1DFE7C9A0.quest_desc: ["The &bBasic Pipe Upgrade&r allows you to set a &aRedstone Mode&r for the Pipe. You can set it to &aonly be active&r when receiving a signal, or to &astop when it receives a signal&r. By default, it will &aignore Redstone input&r."]
+	quest.327660E1DFE7C9A0.quest_desc: [
+		"The &bBasic Pipe Upgrade&r allows you to set a &aRedstone Mode&r for the Pipe. You can set it to &aonly be active&r when receiving a signal, or to &astop when it receives a signal&r. By default, it will &aignore Redstone input&r."
+		""
+		"{\"fit\":false,\"click_action\":\"none:\",\"width\":245,\"height\":279,\"align\":\"center\",\"image_id\":\"fabled_wylds:textures/questimages/pipezscreen.png\",\"ftb:custom\":\"image\"}"
+	]
 	quest.3278B2F717A8F374.quest_desc: ["The &bBlack Eye&r, which once gave sight to the mighty Black Pearl, is now hidden beneath the surface in some &dBuried Treasure&r."]
 	quest.327D93798A7BE211.quest_desc: [
 		"A cauldron is fine and dandy, but you'll want something a little more magical for your endeavors. "
@@ -1945,7 +2009,7 @@
 	quest.36AECC1DB196BCB0.quest_desc: [
 		"Plain clothes are fine for the average person - but you're not average. You're a little weird. So let's add some color!"
 		""
-		"At the &bDyemaking Table&r, combine a &bWater Bottle&r, an empty &bGlass Bottle&r and some &bDyes&r to make &bBottled Dye&r. Add a &bDye Core&r to give it a &aspecial Dye Type&r, like rainbow. Your &bWeaver's Manual&r lists them all."
+		"At the &bDyemaking Table&r, combine a &bWater Bottle&r, an empty &bGlass Bottle&r and some &bDyes&r to make &bBottled Dye&r. Add a &bDye Core&r to give it a &aspecial Dye Type&r, like rainbow."
 		""
 		"Then &6put your clothing and Bottled Dye in a &bDyeing Barrel&r. Want even &lmore&r color? &bStencils&r let you use two colors on one side."
 	]
@@ -1956,9 +2020,14 @@
 	quest.3722FECDA042AA87.quest_desc: [
 		"Juice goes in, wine comes out! Well, eventually."
 		""
-		"Set the &bKeg&r to &6Drain&r and put your &bGrape Juice&r in the &6middle slot&r to pour it into the tank. The slots on the left are for extra ingredients, and juice won't ferment if you put it there."
+		"Set the &bKeg&r to &aDrain&r and &6put your &bGrape Juice&6 in the &bmiddle-left slot&r to pour it into the tank. The slots on the left are for extra ingredients when &aPickling&r, and juice won't ferment if you put it there."
 		""
-		"After about &aa minute&r, the juice turns into &bWine&r. Switch the Keg to &6Fill&r and put an &bempty bottle&r in the middle slot to bottle it up."
+		"After about &aa minute&r, the juice turns into &bWine&r, and automatically pours into the &atank on the right&r. When the tank is full, that's a full bottle of &bWine&r, which comes with 4 drinks worth. You can also bottle &aonly 1 drink of wine&r, but you &dcan't age that&r, so you'll want to make sure you &6fill it up completely&r."
+		""
+		"Switch the Keg to &6Fill&r mode by clicking the middle button, and put an &bempty bottle&r in the &bmiddle-left slot&r to bottle it up."
+		""
+		""
+		"{\"click_action\":\"none:\",\"width\":245,\"height\":245,\"align\":\"center\",\"image_id\":\"fabled_wylds:textures/questimages/cw2keginterface.png\",\"ftb:custom\":\"image\"}"
 	]
 	quest.3722FECDA042AA87.quest_subtitle: "patience is a virtue (and an ingredient)"
 	quest.3722FECDA042AA87.title: "A Keg of Your Own"
@@ -1998,6 +2067,8 @@
 		"The &bPyre&r is a place where you can &acraft and consecrate special items&r such as &bReagents&r for your spells. To use one, &6right click the crafting components onto the &bPyre&r, and then &6light it with &bFlint and Steel&r. Then, &await a few seconds for the fire to go out&r."
 		""
 		"&dIt is very important that you wait patiently, as right clicking the &bPyre&d while it's working will delete your spell&r! When the spell is completed, the item will pop into existence for you to pick up."
+		""
+		"{\"fit\":false,\"click_action\":\"none:\",\"width\":245,\"height\":188,\"align\":\"center\",\"image_id\":\"fabled_wylds:textures/questimages/cw2pyre.png\",\"ftb:custom\":\"image\"}"
 	]
 	quest.37EB25189E81986C.title: "Pyres and Creation"
 	quest.37FCA731EEAB2C0D.quest_desc: [
@@ -2088,6 +2159,8 @@
 		""
 		"By &6shift right clicking on them&r, you bewitch them into item form, which allows you to carry them around until you have need of them. While in item form, you can &aplace them into a &bTrader&r, which transforms them into a &ehomunculus&r who will then trade with you."
 		""
+		"Your &eVillager&r will also need their &bworkstation&r in there with them, or they &awon't restock their trades&r! Simply &6right click the &bTrader&6 with the workstation&r that matches their profession (a &bLectern&r for a &eLibrarian&r, for example), and they'll &arestock every few minutes&r."
+		""
 		"Should you decide to &arelease them&r, you can &6shift right click&r on the &bTrader&r to remove the &eVillager&r, then &6right click the villager&r onto the ground."
 		""
 		"&bTraders&r, and other blocks from the &lEasy Villagers&r mod, will retain their inventory when broken."
@@ -2162,6 +2235,21 @@
 	quest.3CEDCDDE9BCD7F5F.quest_subtitle: "It's finally done"
 	quest.3D221ECD9106F792.quest_desc: ["The &bPlanter&r is useful both as a decorative block, and as a utility. It can grow crops without the need for water, and without the danger of being trampled. It also just looks cute!"]
 	quest.3D221ECD9106F792.quest_subtitle: "Mmm, so planty"
+	quest.3D61C8A4F7920B5E.quest_desc: [
+		"There's more than one way to strip a log! You always get to keep the &bStripped Log&r, but some methods give you a little extra."
+		""
+		"- &lAxe&r: &6right click a placed log&r. Quick and easy, but &ano bark&r."
+		"- &lUltimine&r: &6hold ~ and right click with your axe&r to strip &aup to 64 connected logs&r at once."
+		"- &lCutting Board&r: &6place a log on it and right click with an axe&r. This gets you &bTree Bark&r!"
+		"- &lMincer&r: &6put in a stack of logs, then hold right click to crank it&r. It's &apicky, and only takes vanilla logs&r."
+		"- &lWoodcutter&r: strips logs one for one, or cuts each one into &a5 planks&r."
+		""
+		"Hang on to that &bTree Bark&r! You can use it to make &bPaper&r, &bOrganic Compost&r, &bMulch&r, and more."
+		""
+		"&dSome witchy trees have &bTree Resin&d in them, too&r. Use a &bKnife&r or &bAthame&r on those logs before you strip them, or you'll miss out!"
+	]
+	quest.3D61C8A4F7920B5E.quest_subtitle: "Yer barking up the wrong tree...heehee"
+	quest.3D61C8A4F7920B5E.title: "Ways to Strip a Log"
 	quest.3D7070B95990779A.quest_desc: [
 		"This backpack is no kid's toy - this thing is multipurpose and heavy duty! With access to a &aplethora of unique upgrades to equip&r and the ability to improve the backpack's storage by &6crafting it with increasingly expensive ingots&r, this is truly an endgame storage solution for on-the-go witches."
 		""
@@ -2399,11 +2487,13 @@
 	quest.45ED6F2E8BA02BE1.quest_desc: ["The &bEnder Watcher&r transmits a Redstone signal when &aa player is looking at it&r. The signal intensity is determined by how far the player is."]
 	quest.45ED6F2E8BA02BE1.title: "Obtain an Ender Watcher"
 	quest.45FAB5C67F4D1847.quest_desc: [
-		"Wine starts the old-fashioned way: with your feet!"
+		"If you'd like to start a winery, you'll have to get your hands dirty. Well, your feet."
 		""
-		"Toss &b4 Grapes&r into a &bStomping Basin&r and &6jump in&r to squish them into &b500 mB of Grape Juice&r. Place four basins in a 2x2 and they'll join into one big basin with room for more grapes."
+		"The &bStomping Basin&r is where you'll begin - fill it with &bGrapes&r (at least 4 per squish) and &6jump up and down on them&r. Need more room? &aYou can combine them up to a 2x2 basin&r for more room!"
 		""
 		"When you're done, &6scoop the juice out&r with a &bGlass Bottle&r or a &bJug&r."
+		""
+		"The basin isn't picky, either. Toss in some &bBeetroot&r and stomp it into &bSugar&r!"
 	]
 	quest.45FAB5C67F4D1847.quest_subtitle: "shoes optional. actually, shoes off"
 	quest.45FAB5C67F4D1847.title: "Grape Expectations"
@@ -2449,7 +2539,11 @@
 		"&aSpecial:&r Breed it with a horse for a Zorse, or a donkey for a Zonkey. Neither can breed, and Zonkeys can carry a chest."
 	]
 	quest.470A6825C49EEFAF.title: "Defeat the Knight Phantoms"
-	quest.47639E492B01312E.quest_desc: ["You discovered an &cEnd City&r! These structures, once occupied by the &aEnder Elite&r, are now home to vicious &eShulkers&r, who want nothing more than to &aensure you never touch solid ground again&r."]
+	quest.47639E492B01312E.quest_desc: [
+		"You discovered an &cEnd City&r! These structures, once occupied by the &aEnder Elite&r, are now home to vicious &eShulkers&r, who want nothing more than to &aensure you never touch solid ground again&r."
+		""
+		"Fill yourself with oatmeal and it might just keep you grounded."
+	]
 	quest.477AFB2C4B39AE1E.quest_desc: ["Toss a &bBone&r into a &bMixing Cauldron&r of &bLava&r with a &aheat source underneath&r to char it. Grind it in a &bPestle and Mortar&r for &bCharred Bone Dust&r, which you'll want for runes."]
 	quest.477AFB2C4B39AE1E.title: "Charred to the Bone"
 	quest.47A3914CBE99E42D.quest_desc: [
@@ -2542,17 +2636,35 @@
 	quest.49EA7F3135E2CC74.title: "Sempiternal Sanctum: Blue"
 	quest.49EE2D61A0D4D01C.title: "The Crock Pot"
 	quest.4A2C47014655841B.quest_desc: [
-		"Your &bMailbox&r only &areceives&r mail. To send something out into the world, you'll need a &bMail Drop Box&r!"
+		"Your &bMailbox&r &donly &lreceives&r&d mail&r. To &lsend&r something out into the world, you'll need a &bMail Drop Box&r!"
 		""
-		"First, get your mail ready: &6seal a &bLetter&r in an &bEnvelope&r, write a &bPostcard&r, or &6right-click &bWrapping Paper&r to pack up to 4 stacks of items into a &bParcel&r."
+		"First, get your mail ready: &6seal a &bLetter&r in an &bEnvelope&r, write a &bPostcard&r, or &6right-click some &bWrapping Paper&r to pack up to 4 stacks of items into a &bParcel&r."
 		""
-		"Then &6right-click the &bMail Drop Box&r, pop your mail in, type the &erecipient's name&r and hit &6Send&r. The farther away they are, the longer the mail takes to arrive. The &bEnder&r versions of &bParcels&r and &bPostcards&r get there &ainstantly&r!"
+		"Then &6right-click the &bMail Drop Box&r, place your mail inside, type/autocomplete the &erecipient's name&r and hit &6Send&r. The farther away they are, the longer the mail takes to arrive. The &bEnder&r versions of &bParcels&r and &bPostcards&r get there &ainstantly&r!"
 		""
 		"&dThe recipient needs a claimed Mailbox, or there's nowhere for the mail to go.&r"
+		""
+		"PS, did you know you can always send &ome&r mail? Even in singleplayer! Address your letters to &eKatu Starshine&r and who knows, maybe you'll get something back..."
 	]
 	quest.4A2C47014655841B.quest_subtitle: "stamps not included"
-	quest.4A2C47014655841B.title: "Snail Mail"
+	quest.4A2C47014655841B.title: "Sending Mail Out"
 	quest.4A605045E159E5BD.quest_desc: ["Use your &bSpyglass&r to research 50 &bPlants&r!"]
+	quest.4A7D13E95C20B68F.quest_desc: [
+		"Is your &bTrader&r all sold out? A &eVillager&r can't restock without their &bworkstation&r, even when they live in a tiny glass box."
+		""
+		"Simply &6right click the &bTrader&6 with the workstation&r that matches their profession, and they'll &arestock every few minutes&r, day or night. If your &eVillager&r doesn't have a job yet, this will give them one!"
+		""
+		"To get everything back out, &6shift + right click&r the &bTrader&r once for the &eVillager&r, and again for the &bworkstation&r."
+		""
+		"There are other boxes to put your &eVillagers&r in, too:"
+		"- &bAuto Trader&r: &atrades automatically&r (this one needs a &bworkstation&r to restock, too)"
+		"- &bBreeder&r: makes &eBaby Villagers&r if you give it two &eVillagers&r and some food"
+		"- &bKindergarten&r: helps &eBaby Villagers&r &agrow up faster&r"
+		"- &bFarmer&r: grows and harvests crops"
+		"- &bConverter&r: turns &eVillagers&r into &eZombie Villagers&r and cures them, for &abetter prices&r"
+	]
+	quest.4A7D13E95C20B68F.quest_subtitle: "nobody wants to work these days"
+	quest.4A7D13E95C20B68F.title: "Villagers at Work"
 	quest.4A8A373C89D91E51.title: "Scavenger Hunt: Sweet Berries"
 	quest.4ABFB1778565B4B7.quest_desc: [
 		"By the time you make yourself some &bstarting tools&r, you may already be hoping for some more storage."
@@ -2654,6 +2766,18 @@
 	]
 	quest.4C4835404E2B4DA3.quest_subtitle: "those sheep won't know what hit em"
 	quest.4C4835404E2B4DA3.title: "Obtain Wooden Shears"
+	quest.4C5E9A27D81F360B.quest_desc: [
+		"Your chickens have their own places to lay, but what about your other feathered friends? This &bPoultry Nest&r is for &eDucks&r and &eTurkeys&r! Craft one with &bStraw&r and &bSticks&r."
+		""
+		"When it's nearly egg time, they'll &awaddle over to a free Poultry Nest within 12 blocks&r and lay their egg right in it."
+		""
+		"Each Poultry Nest &aholds 4 items&r. &6Right click with an empty hand&r to take one, or &6sneak + right click&r to grab everything. You can even &aempty it with a Hopper&r!"
+		""
+		"You can find &eDucks&r in &cswamps&r, and sometimes along &crivers&r. &eTurkeys&r live in the &cMaple Forest&r and &cPumpkin Fields&r."
+		""
+		"&dChickens won't use these ones.&r"
+	]
+	quest.4C5E9A27D81F360B.title: "Birds of a Feather"
 	quest.4CCF9884656CBD33.quest_desc: [
 		"&lFunctional Storage&r also adds &bFramed Drawers&r, which can take on &atextures from blocks&r to help &amatch your decor&r."
 		""
@@ -2861,6 +2985,8 @@
 		"{image:fabled_wylds:textures/questimages/questmenu2.png width:300 height:200 align:1}"
 		""
 		"Be sure to &6click the Pin in the upper right&r to keep this sidebar open permanently!"
+		""
+		"See a &alock&r on a quest? &6Open it and click the little arrow on the left side&r to see which quests you need to finish first. &6Click one&r to jump right to it, even if it's in another chapter!"
 	]
 	quest.51383D499E0DF0DA.title: "Don't Lose Your Place"
 	quest.51F84C9F2CA50DA7.quest_desc: [
@@ -2918,13 +3044,17 @@
 	quest.546DF8992DABB86A.quest_desc: [
 		"&bTree Resin&r is a key component in various spells, and is also a base ingredient for making &bIncense&r."
 		""
-		"You can obtain it by &6right clicking a &bLog&r or &bStripped Log&r with the &bAthame&r. However, not all trees contain resin! Instead, look for the following types of trees:"
+		"You can obtain it by &6right clicking a &bLog&r with an &bAthame&r or a &bKnife&r. Any metal knife or better will do the job, and you'll get some &bTree Bark&r out of it, too!"
+		""
+		"Collecting the resin strips the log, so &ayou'll only get it once per log&r."
+		""
+		"Not all trees contain resin, though! Look for the following types of trees:"
 		""
 		"- Mahogany"
 		"- Witch Willow"
 		"- Witch Hazel"
 		"- Alder"
-		"- Hawthorne"
+		"- Hawthorn"
 		"- Rowan"
 		"- Wildwood"
 		"- Grimholt"
@@ -2973,6 +3103,8 @@
 		"Scattered throughout your world are various &bSky Structures&r, of which &bCloud Islands&r are a part!"
 		""
 		"You may need a &bBroom&r to reach them. Or a whole lot of &bBlocks&r."
+		""
+		"You can also make your own &bCloud Blocks&r by leaving a &bCauldron&r of water or powder snow under open sky at &aY 193 or higher&r."
 	]
 	quest.54B176A22CBFD31F.quest_subtitle: "gamers DO look up"
 	quest.54F9B41F96399DE6.quest_desc: [
@@ -3018,9 +3150,13 @@
 	quest.573269BC454A499D.quest_desc: [
 		"You &aprint your photographs&r using the &bLightroom&r. Here you can &aview your developed negatives&r in detail, as well."
 		""
+		"{\"fit\":false,\"click_action\":\"none:\",\"width\":245,\"height\":233,\"align\":\"center\",\"image_id\":\"fabled_wylds:textures/questimages/lightroomui.png\",\"ftb:custom\":\"image\"}"
+		""
 		"&bBlack and White Film&r requires &bPaper&r and &bBlack Dye&r. Printing in &acolor&r additionally requires &bCyan&r, &bMagenta&r, and &bYellow Dyes&r."
 		""
 		"Once you have &6chosen your photo with left click&r, you can then &6click the checkmark&r to begin printing. And ta-da! Photographs!"
+		""
+		"{\"fit\":false,\"click_action\":\"none:\",\"width\":245,\"height\":225,\"align\":\"center\",\"image_id\":\"fabled_wylds:textures/questimages/printedphoto.png\",\"ftb:custom\":\"image\"}"
 	]
 	quest.573269BC454A499D.title: "Printing Photos"
 	quest.5763626E3E3E440B.quest_desc: [
@@ -3083,6 +3219,17 @@
 	]
 	quest.5842543AA1FF2F36.title: "Keeping Track of One Another"
 	quest.58AA2A38728EC475.title: "Catch Cherry Blossom Fish"
+	quest.58B2D7F1A03C6E94.quest_desc: [
+		"Sometimes &atwo recipes use the exact same ingredients&r. &bPlanks&r, for example, can make a plain &bChest&r or a &bfancier one in their own color&r. So how do you tell your crafting table which one you want?"
+		""
+		"When there's more than one option, a &blittle button with two arrows&r will appear &ajust above the result&r. &6Click it&r to see everything you could make, then &6click the one you want&r. Now take it out of the result slot like usual!"
+		""
+		"{\"fit\":false,\"click_action\":\"none:\",\"width\":245,\"height\":245,\"align\":\"center\",\"image_id\":\"fabled_wylds:textures/questimages/cw2polymorph.png\",\"ftb:custom\":\"image\"}"
+		""
+		"This works in your inventory's crafting grid, too. If you craft something else in between, &dcheck the result before you grab it&r, since your pick may have reset."
+	]
+	quest.58B2D7F1A03C6E94.quest_subtitle: "pick a chest, any chest"
+	quest.58B2D7F1A03C6E94.title: "Two Recipes, One Grid"
 	quest.58F9F0CC133CC7F7.quest_desc: [
 		"&lBetter Archaeology&r catacombs are a winding underground structure with a very modest above-ground entrance. Can you &aplumb the secrets from this place&r?"
 		""
@@ -3098,7 +3245,7 @@
 	]
 	quest.593B80E42F663D6A.quest_subtitle: "These boots were made for witchin'"
 	quest.59B0992CDA1B5797.quest_desc: ["A &bRogue Eye&r can be found in a &dJungle Temple&r, and is rumored to have given our ancestors Redstone."]
-	quest.59EF6646BD7793EF.quest_desc: ["A &bFurnace Amplifier&r clips onto a &bFurnace&r, &bSmoker&r or &bBlast Furnace&r and &aspends grove power to cook faster&r. Any of your groves can pay for it."]
+	quest.59EF6646BD7793EF.quest_desc: ["A &bFurnace Amplifier&r clips onto a &bFurnace&r, &bSmoker&r or &bBlast Furnace&r and &aspends &lRoots&r&a grove power to cook faster&r. Any of your groves can pay for it."]
 	quest.59EF6646BD7793EF.title: "Hurry Up, Oven"
 	quest.59FD460B68190A8A.quest_desc: [
 		"&aFound:&r Snowy Taigas, Frozen Peaks and Ice Spikes."
@@ -3192,6 +3339,15 @@
 	quest.5CC06EBF8D36316A.quest_desc: ["Use your &bSpyglass&r to research 100 &bPlants&r! You madman!"]
 	quest.5CDEB879C7647C83.quest_desc: ["&bJasmine&r grows wild in &cForests&r. &6Harvest it with Shears&r and dry it on a rack. It goes into &bDream Dust&r and a few runes."]
 	quest.5CDEB879C7647C83.title: "Jasmine in the Woods"
+	quest.5CE2CF8305087901.quest_desc: [
+		"Fill a &bCauldron&r with water and &6light a Campfire or fire under it&r. Once it's &aboiling&r, &6toss in up to three ingredients&r."
+		""
+		"An effect only shows up when &atwo ingredients share it&r, and a third makes it stronger. Brewing also &areveals more of each ingredient's aspects&r, so experiment!"
+		""
+		"&dOnly a full cauldron will finish a brew.&r"
+	]
+	quest.5CE2CF8305087901.quest_subtitle: "double, double..."
+	quest.5CE2CF8305087901.title: "A Discovery is Brewing"
 	quest.5D02706F32B44B08.title: "The Simmer Pot"
 	quest.5D1EFA0ECBE9891C.quest_desc: [
 		"The &bEye of Ender&r was once used to find the &cStrongholds&r of old. However, these no longer function the way they once did."
@@ -3341,7 +3497,7 @@
 		""
 		"You'll need to begin with the &bSpinning Jenny&r, and you'll also need a &bSewing Needle&r (to be clear, not a magical one!)."
 		""
-		"Now, the &bSpinning Jenny&r &aspins fibers into Spools&r, the &bClothcrafting Station&r &aweaves Spools into Cloth&r, and a regular &bCrafting Table&r &asews Cloth into clothing&r. If you get lost, don't be afraid to reference your &bWeaver's Manual&r!"
+		"Now, the &bSpinning Jenny&r &aspins fibers into Spools&r, the &bClothcrafting Station&r &aweaves Spools into Cloth&r, and a regular &bCrafting Table&r &asews Cloth into clothing&r."
 		""
 		"&6Craft your &bSewing Needle&6 with &bString&r to get a &bNeedle with Thread&r. Capes, shirts and other fancier pieces need one."
 	]
@@ -3385,6 +3541,19 @@
 	quest.61718919E678F45B.title: "Clay Helper"
 	quest.617540753B3AA2DD.quest_desc: ["Look to the &cSubterranean&r to find these fish..."]
 	quest.617540753B3AA2DD.title: "Catch Cave Fish"
+	quest.61D8F03BC7A9254E.quest_desc: [
+		"The &bSnack Assembly Board&r is where you put together foods that are &astacked, not cooked&r - like &bsandwiches&r!"
+		""
+		"&6Right click the board with an ingredient&r to place it. While you look at the board, a little list shows &awhat's on it&r and &awhat you can add next&r. When your snack is complete, &6right click with an empty hand&r to put it together!"
+		""
+		"{\"fit\":false,\"click_action\":\"none:\",\"width\":245,\"height\":245,\"align\":\"center\",\"image_id\":\"fabled_wylds:textures/questimages/cw2fandccuttingboard.png\",\"ftb:custom\":\"image\"}"
+		""
+		"Changed your mind? &6Crouch and right click with an empty hand&r to take the last ingredient back off."
+		""
+		"&dThis board doesn't do any chopping&r. For that, you'll want a regular &bCutting Board&r and a &bKnife&r."
+	]
+	quest.61D8F03BC7A9254E.quest_subtitle: "the best thing since sliced bread"
+	quest.61D8F03BC7A9254E.title: "Some Assembly Required"
 	quest.61FE7F469313BD70.title: "Center Point"
 	quest.621ACA8319D6CB93.quest_desc: ["The &bDrying Rack&r allows you to &6hang your herbs to dry&r. It also makes a lovely decoration."]
 	quest.62220C57C15A7290.quest_desc: [
@@ -3516,6 +3685,24 @@
 	]
 	quest.647586613ED6570E.quest_subtitle: "no ghasts were harmed"
 	quest.647586613ED6570E.title: "Monster Drops, Minus the Monsters"
+	quest.64759333B20D6CCF.quest_desc: [
+		"The &bBrewing Stand&r doesn't brew anymore - now it's a &bPotion Neutralizer&r. Put a potion on one side and a cleanser potion on the other, and the cleanser will &acancel out opposing effects&r, like &aSpeed&r and &aSlowness&r."
+		""
+		"Effects which cancel each other out are:"
+		""
+		"&4Slowness&r | &2Speed&r"
+		"&4Weakness&r | &2Strength&r"
+		"&4Instant Damage&r | &2Instant Health&r"
+		"&4Blindness&r | &2Night Vision&r"
+		"&4Mining Fatigue&r | &2Haste&r"
+		"&4Bad Luck&r | &2Luck&r"
+		"&4Levitation&r | &2Slow Falling&r"
+		"&4Wither&r | &2Regeneration&r"
+		"&4Poison&r | &2Regeneration&r"
+		""
+		"Handy for scrubbing the &aPoison&r out of an otherwise perfectly serviceable brew! Just &ddon't use too strong a cleanser&r, or things get... smoky."
+	]
+	quest.64759333B20D6CCF.title: "Opposites Attract"
 	quest.649CD989B90CED8A.quest_desc: [
 		"The &cSempiternal Sanctums&r are endgame structures which should not be visited until one has consumed the &bEssence of Bees&r. Visiting without bee pheremones will result in &aMining Fatigue&r, &aincreased damage from &eSentries&r, and &athe inability to trigger &bSanctum Events&r."
 		""
@@ -3614,6 +3801,8 @@
 		"Remember those powerful &bArmors&r I mentioned? The &bWitch's Robe&r and other magical garments are sewn at the &bClothcrafting Station&r too."
 		""
 		"First, &6craft the materials with &bWeavers Shears&r to get &bCut Pieces&r. Then put the &bCut Pieces&r in the &bClothcrafting Station&r and play the minigame. You only get &a30 seconds&r this time!"
+		""
+		"Most &bCut Pieces&r need &bInfused Fabric&r, which you can learn about in the &aWitchery&r chapter."
 		""
 		"The more rows you finish, the &abetter the stitching&r. &bExpertly Stitched&r (6 rows) and &bMasterfully Stitched&r (10 rows) pieces get &abonus armor&r."
 	]
@@ -3737,6 +3926,8 @@
 		"Anyway, where was I? Oh, yes."
 		""
 		"In addition to the chalk circles on the outside, every rite requires a &brune of Golden Chalk&r in the center, which should be &6right clicked&r after the reagents are placed. This will &aactivate the ritual&r."
+		""
+		"{\"fit\":false,\"click_action\":\"none:\",\"width\":245,\"height\":163,\"align\":\"center\",\"image_id\":\"fabled_wylds:textures/questimages/cw2chalkcircle.png\",\"ftb:custom\":\"image\"}"
 		""
 		"A successful ritual will consume your reagents one by one and then provide the desired output. If at the end, your reagents are spat back out, then &dthe ritual has failed&r. Double check your &bingredients&r and that your &bAltar&r is &aclose enough and has enough Power&r."
 		""
@@ -3970,7 +4161,7 @@
 	quest.70ED3A6D5F28525F.quest_desc: ["Grove-craft 3 &bRunestone&r and 1 &bObsidian&r into 4 &bWardstone&r, then chisel or stonecut it into bricks, tiles and chiseled blocks."]
 	quest.70ED3A6D5F28525F.title: "Wardstone Masonry"
 	quest.717B733896BBB2AA.quest_desc: [
-		"Step one on your journey to the ultimate burger is this: the humble &bHamburger&r."
+		"Step one on your journey to the ultimate burger is this: the humble &bHamburger&r. You can put one together on a &bSnack Assembly Board&r."
 		""
 		"The humbleburger, if you will. Hambumble? I don't know."
 	]
@@ -4133,6 +4324,15 @@
 		""
 		"&aSpecial:&r Abilities: Spring Heels, Silent Steps, Feather Fall, Antler Bound, Vanishing Trick."
 	]
+	quest.75E421F19AAAE278.quest_desc: [
+		"Even the most pampered hens sometimes &alay their eggs wherever they please&r. That's where the &bAttraction-Charmed Egg Nest&r comes in! Craft one with &bPlanks&r and a &bHay Bale&r."
+		""
+		"About once a second, it &apulls in any loose egg within 8 blocks&r - chicken, duck, turkey, even one you dropped yourself. It &adoesn't steal from your other nests&r, so it only gathers up the strays."
+		""
+		"It &aholds 4 eggs&r, so check on it often. &6Right click it&r to take one out."
+	]
+	quest.75E421F19AAAE278.quest_subtitle: "finders keepers"
+	quest.75E421F19AAAE278.title: "Charmed, I'm Sure"
 	quest.760D1A66A80E8F51.quest_desc: [
 		"Maybe cables are too limited for what you want. You've got a farm or a second base... whether it's 1000 blocks away or &cin another dimension&r, an attuned messaging system will &aunite your storages&r and allow them to be accessed from the &bConsole&r."
 		""
@@ -4148,6 +4348,8 @@
 		"In order to &aprint your photographs&r, you must first &adevelop the film&r."
 		""
 		"This is done by crafting &bThick&r, &bAwkward&r, and &bMundane Potions&r together with the &bColor Film&r. To develop &bBlack and White Film&r, you only need a &bWater Bottle&r. Simply &6combine them in a crafting grid&r and ta-da!"
+		""
+		"{\"fit\":false,\"click_action\":\"none:\",\"width\":245,\"height\":233,\"align\":\"center\",\"image_id\":\"fabled_wylds:textures/questimages/developingfilm.png\",\"ftb:custom\":\"image\"}"
 	]
 	quest.762A6A61693A5BBA.quest_subtitle: "mundane, thick, and awkward? same tho"
 	quest.762A6A61693A5BBA.title: "Developing Photos"
@@ -4325,18 +4527,22 @@
 	quest.7B8261F4787E6EA7.quest_subtitle: "the color of secrets"
 	quest.7B8261F4787E6EA7.title: "Sempiternal Sanctum: Purple"
 	quest.7B961AF6E8BF8EE0.title: "Tarot Cards 3"
+	quest.7C0BAA3031326533.quest_desc: ["A portal to somewhere long-forgotten..."]
 	quest.7C3678CA1D1245BE.quest_desc: ["Quests of this shape indicate that you can &aturn in&r the tasks for a &areward&r. They are often repeatable."]
 	quest.7C3C2D24D60C6C1F.quest_desc: ["Collect one each of every flower in the game to earn rewards!"]
 	quest.7C3C2D24D60C6C1F.quest_subtitle: "Red for passion, love, blood"
 	quest.7C3C2D24D60C6C1F.title: "Flower Picking: Red"
 	quest.7C42A4CA1E5703D7.quest_desc: [
-		"Good wine gets better with age, and the &bCask&r is where the magic happens."
+		"As with witches, good wine gets better with age, and the &bCask&r is your key to this magic."
 		""
-		"Put your &bWine&r in a &bCask&r and &6seal it&r. Each trip through the cask ages it one step: &aAged&r, then &aFine&r, then &aReserve&r. Every step makes its effects last longer and makes you less likely to get tipsy."
+		"Place your &bWine&r in a &bCask&r and &6seal it&r. Each trip through the cask ages it one step: &aAged&r, then &aFine&r, then &aReserve&r. Every step makes its effects last longer and makes you less likely to get tipsy."
 		""
-		"Aging goes &afaster in the dark&r, so a cozy cellar is the perfect spot."
+		"Aging goes &afaster in the dark&r, so a cozy cellar is the perfect spot. Want to ensure total darkness? Why not craft some &bTinted Glass Doors&r or &bTinted Ethereal Glass&r to keep the &olight&r out, while letting &oyou&r in."
+		""
+		""
+		"{\"fit\":false,\"click_action\":\"none:\",\"width\":245,\"height\":245,\"align\":\"center\",\"image_id\":\"fabled_wylds:textures/questimages/cw2caskinterface.png\",\"ftb:custom\":\"image\"}"
 	]
-	quest.7C42A4CA1E5703D7.quest_subtitle: "the older the better. just like witches"
+	quest.7C42A4CA1E5703D7.quest_subtitle: "the older the better, really"
 	quest.7C42A4CA1E5703D7.title: "Fine Vintage"
 	quest.7C44602D8680B3BB.quest_desc: [
 		"To perform miracles of nature, you'll be wanting a &bRitual Table&r. Yes, you may have already made a &bRitual Pedestal&r - we're very big on ritual around here. This is &odifferent&r - one is a &bRitual &lPedestal&r and one is a &bRitual &lTable&r. Totally different things!"
@@ -4346,6 +4552,8 @@
 		"The &bRitual Table&r requires &b8 fully grown crops&r at &athe same Y level&r to surround it, in order to power your rites. Completing a rite &asacrifices these plants&r and resets them to seedlings."
 		""
 		"Place offerings on &bRitual Braziers&r that have been &aanointed with &bRitual Salt&r, and finally, &6click the &bRitual Table&6 with your &bHex Focus&r."
+		""
+		"{\"fit\":false,\"click_action\":\"none:\",\"width\":245,\"height\":195,\"align\":\"center\",\"image_id\":\"quest_enhance:textures/ftb/clipboard_1790374356249.png\",\"ftb:custom\":\"image\"}"
 	]
 	quest.7C47161393ACC4BE.quest_desc: [
 		"This advancement requires you to &6put all &eFrog&6 variants on a &bLead&r."
@@ -4354,7 +4562,7 @@
 	]
 	quest.7C47161393ACC4BE.quest_subtitle: "squad goals"
 	quest.7C4B0608CCE37793.quest_desc: [
-		"The &eCastle Keeper&r is the &aLord of the Twilight Forest&r, and in him is the power of &aevery boss you've defeated so far&r. Especially &afire&r - good gravy is there ever &a<glow color=\"ff0000\">fire</glow>&r."
+		"The &eCastle Keeper&r is the &aLord of the Twilight Forest&r, and in him is the power of &aevery boss you've defeated so far&r. Especially &afire&r - good gravy is there ever &cfire&r."
 		""
 		"You will want to come to this boss fight well-prepared, as he has an &aenormous health pool&r, is &aimmune to arrows&r, and &ais strongly resistant to physical damage&r."
 		""
@@ -4506,27 +4714,74 @@
 	]
 	quest.7FDCB7F0C6C8EADA.title: "Dyes"
 	quest.7FFDEC31AD094335.title: "Tarot Deck"
+	reward.01C12047F0434416.title: "Rib Armor Trim"
+	reward.080FF6482E529D99.title: "Vex Armor Trim"
+	reward.09813B4268CEE107.title: "Shaper Armor Trim"
 	reward.0984C150FCB14ECD.title: "+1 Heart"
 	reward.0BA894118B4B67FC.title: "Feel Goat Horn"
+	reward.0E0623E983D78E3C.title: "Dune Armor Trim"
+	reward.0F2FB5EF793FB9A1.title: "Runic Etching"
 	reward.1052F2AE3A50A69A.title: "Admire Goat Horn"
 	reward.1104F41355FA27AB.title: "Postcard: Winter Day"
+	reward.113F4B277D6BFAE1.title: "Blast Armor Trim"
+	reward.1185682A788FBA34.title: "Netherite Upgrade"
+	reward.11DFD8242D46B8E9.title: "Netherite Upgrade"
 	reward.1330BC6E52ECCE55.title: "+1 Heart"
 	reward.1477A6964CAB79FD.title: "Postcard: Moonlit Night"
+	reward.14DDE7071B2C2780.title: "Golem Armor Trim"
+	reward.178E3BB556C69B2B.title: "Pine Sapling (Regions Unexplored)"
 	reward.18B04F69523AC89E.title: "Postcard: Summer Night"
+	reward.198386671B3C5610.title: "Flow Armor Trim"
+	reward.1A5BDBE112C20A56.title: "Bolt Armor Trim"
+	reward.1AEEF77ACB8CE5AD.title: "Ashen Sapling (Regions Unexplored)"
+	reward.1BDE52DACB4B6C72.title: "Dots Armor Trim"
+	reward.1DA36D40C25DCA67.title: "Tater Armor Trim"
+	reward.1EFEFB577227C44A.title: "Beat Armor Trim"
 	reward.21C31A3168023DC4.title: "Seek Goat Horn"
+	reward.24C2FCCE746B5025.title: "Maple Sapling (Regions Unexplored)"
+	reward.2667EB6B2D4D23BE.title: "Host Armor Trim"
 	reward.2FF2294412878E26.title: "Dream Goat Horn"
+	reward.34F46F278D2D122B.title: "Pine Sapling (Environmental)"
+	reward.37230F9674FE37B6.title: "Eye Armor Trim"
 	reward.3E9488C221BF6137.title: "+1 Heart"
 	reward.42F457F7FC8B44EB.title: "Postcard: Water Source"
+	reward.439BA5AF30028173.title: "Tide Armor Trim"
 	reward.4474404D206F2FA4.title: "Ponder Goat Horn"
 	reward.447ED0FE4351805A.title: "Sing Goat Horn"
 	reward.4495BB4164A6A98C.title: "Postcard: Spring Day"
 	reward.45BD7F9A30B27B87.title: "Call Goat Horn"
+	reward.46039A93650D70D5.title: "Silence Armor Trim"
+	reward.46D37E4385ECF961.title: "Carotene Armor Trim"
+	reward.4B0337F11E0685F0.title: "Maple Sapling (Autumnity)"
 	reward.4E51BE41D0D30904.title: "Postcard: Summer Flowers"
+	reward.4F89EF8D57552DF5.title: "Pine Sapling (Meadow)"
+	reward.50A441AD5CE3CCC2.title: "Ward Armor Trim"
+	reward.530B666FD4BD5AF8.title: "Poplar Sapling (Vanilla)"
+	reward.542925703F043E0B.title: "Wild Armor Trim"
+	reward.54DA6B66CAF1C2F3.title: "Raiser Armor Trim"
 	reward.561DA697B44480DD.title: "Yearn Goat Horn"
+	reward.5631755435D23914.title: "Wayfinder Armor Trim"
+	reward.582F059612B69DF0.title: "Carnage Armor Trim"
+	reward.58D91BC24EAE7EFA.title: "Rune Armor Trim"
+	reward.59333EAEFAF8E641.title: "Poplar Sapling (Cluttered)"
+	reward.595F1EBD6891EFC4.title: "Orange Maple Sapling (Mystic's Biomes)"
+	reward.59E47B863CA4F503.title: "Snout Armor Trim"
+	reward.5B23B44664702D5B.title: "Cold Armor Trim"
+	reward.5B6BAA171D0A6E80.title: "Spire Armor Trim"
+	reward.5C4847EA968E2DD9.title: "Grain Armor Trim"
+	reward.5F52DFEABEC13C10.title: "Lost Armor Trim"
 	reward.614C849EAD2BC079.title: "Postcard: Stripes"
+	reward.6168E29842C3C7B4.title: "Maple Sapling (Mystic's Biomes)"
+	reward.64CDE82D00F42F74.title: "Sentry Armor Trim"
 	reward.6625B9C381356357.title: "+1 Heart"
+	reward.662D198E0A4F7FD9.title: "Ashen Sapling (Quark)"
 	reward.69C6BA4F3749DE99.title: "Postcard: Autumn Dusk"
+	reward.6BDABA637FF8616A.title: "Nether Wart Armor Trim"
+	reward.71FD9EF998A88D5F.title: "Coast Armor Trim"
 	reward.7485E9BD24FBAA35.title: "+1 Heart"
+	reward.76F60DAF2853EA5C.title: "Shaft Armor Trim"
+	reward.794DD910B417C357.title: "Orange Maple Sapling (Regions Unexplored)"
+	reward.7A382A0ACDC843FD.title: "Aroma Armor Trim"
 	reward_table.0319AB71DBC9C144.title: "Heads"
 	reward_table.080797145F203F85.title: "Hexerei"
 	reward_table.092C7396A90FB8C2.title: "Bucket Animals"
@@ -4568,6 +4823,7 @@
 	task.0410516876EDD498.title: "Mob Charm Fragment"
 	task.05C93FDCDA404989.title: "Any Hanging Sign"
 	task.07C2B6C5EA1F95F7.title: "Costs 5 Cogs"
+	task.081CB8C8D3170C0B.title: "Look at a Suspicious Block"
 	task.0873F112CCF37124.title: "Costs 1 Cog"
 	task.0A21E2BB7F5F01BE.title: "Any #numismatics:coins"
 	task.0A66928C4981F4F9.title: "Any Aetheric Messenger"
@@ -4579,6 +4835,7 @@
 	task.0E18611E95E4E078.title: "Learn about Fantasy Mounts"
 	task.0ECD10CC0F8EC456.title: "Break Wild Carrots"
 	task.0F31736F2F3B8C7C.title: "Costs 1 Cog"
+	task.10AE2F550B0B23B3.title: "A Foray into Alchemy"
 	task.11A03582B84195D4.title: "Pin the Quest Categories"
 	task.12F5988A702EECA7.title: "Break Wild Onion"
 	task.130652635D0C4E6D.title: "Find the Dark Tower"
@@ -4623,6 +4880,7 @@
 	task.2F2E428375378803.title: "Costs 1 Crown"
 	task.2FED61F8E725D1D5.title: "Costs 5 Spurs"
 	task.2FFCBE1976CCD735.title: "Find a Hydra's Lair"
+	task.31D047B19D674F74.title: "Something a bit special"
 	task.325F15EF0F21DBA0.title: "Any Stone Manipulator"
 	task.32C55E94D3799AF0.title: "Costs 1 Cog"
 	task.32CBA3C1C1A87CC4.title: "Any Guardian Ward"
@@ -4680,6 +4938,7 @@
 	task.593D56948811648E.title: "Costs 2 Cogs"
 	task.59BE1B27F161665D.title: "Research all Animals"
 	task.59EA11202D9F3D76.title: "take a selfie"
+	task.5B07F3E8A149D62C.title: "Any Stripped Log"
 	task.5BB17C6CE788EEB2.title: "Any Storage Drawer"
 	task.5C38CC3AC00671E9.title: "Completion Quests"
 	task.5D2A8C4E71F06B39.title: "Brick a Piglin Brute"
@@ -4693,6 +4952,7 @@
 	task.61CD6FB33F9A4C16.title: "Costs 1 Crown"
 	task.622EAF6F71EEB2A7.title: "Location Quests"
 	task.645545C9890030EB.title: "I know about Upgrades now!"
+	task.64845C082A8A3C4B.title: "Opposites Attract"
 	task.657390DB5DD3BE8C.title: "Costs 4 Cogs"
 	task.65C18F6415665884.title: "Pin a Quest or Note"
 	task.65F6811A7FA63CCC.title: "Break Wild Potato"
@@ -4700,6 +4960,7 @@
 	task.6786877EA87F929C.title: "Break Wild Emmer"
 	task.68E66B63ECD84769.title: "Garden Nourished"
 	task.6AF5ACEBEBD9888F.title: "Any Bait"
+	task.6B04E98837BD690F.title: "Any Chicken House"
 	task.6BBAADAD59610B56.title: "Twilight Traversed"
 	task.6C5BC7D99F986162.title: "Catalogue 10 Plants"
 	task.6C5EEE6B30B2E00F.title: "Become an Artist"

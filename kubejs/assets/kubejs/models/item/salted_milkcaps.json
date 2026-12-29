@@ -1,0 +1,41 @@
+{
+  "parent": "minecraft:item/generated",
+  "loader": "neoforge:separate_transforms",
+  "base": {
+    "parent": "kubejs:block/salted_milkcaps_jar"
+  },
+  "perspectives": {
+    "fixed": {
+      "parent": "kubejs:item/2d_salted_milkcaps"
+    },
+    "ground": {
+      "parent": "kubejs:item/2d_salted_milkcaps"
+    },
+    "gui": {
+      "parent": "kubejs:item/2d_salted_milkcaps"
+    }
+  },
+  "textures": {
+    "particle": "kubejs:item/salted_milkcaps"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "hearthandharvest:vintage": 1
+      },
+      "model": "kubejs:item/vintage/salted_milkcaps_aged"
+    },
+    {
+      "predicate": {
+        "hearthandharvest:vintage": 2
+      },
+      "model": "kubejs:item/vintage/salted_milkcaps_fine"
+    },
+    {
+      "predicate": {
+        "hearthandharvest:vintage": 3
+      },
+      "model": "kubejs:item/vintage/salted_milkcaps_reserve"
+    }
+  ]
+}

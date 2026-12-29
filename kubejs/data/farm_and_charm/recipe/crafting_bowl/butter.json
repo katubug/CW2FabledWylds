@@ -1,15 +1,20 @@
 {
   "type": "farm_and_charm:crafting_bowl",
   "ingredients": [
-    {
-      "tag": "c:buckets/milk"
-    },
+    [
+      {
+        "tag": "c:buckets/milk"
+      },
+      {
+        "item": "hearthandharvest:goat_milk_bucket"
+      }
+    ],
     {
       "tag": "c:dusts/salt"
     }
   ],
   "result": {
     "id": "farm_and_charm:butter",
-    "count": 4
+    "count": 8
   }
 }

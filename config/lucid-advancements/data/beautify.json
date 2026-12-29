@@ -1,0 +1,16 @@
+{
+  "mod_id": "beautify",
+  "categories": [
+    {
+      "id": "progression/root",
+      "advancement_root": "beautify:progression/root",
+      "title": "advancements.beautify.root.title",
+      "description": "advancements.beautify.root.description",
+      "icon": {
+        "type": "item",
+        "value": "minecraft:rose_bush"
+      },
+      "enabled": true
+    }
+  ]
+}

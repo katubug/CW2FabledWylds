@@ -1,0 +1,31 @@
+{
+  "assigned_items": [
+    "hexerei:belladonna_flowers",
+    "hexerei:belladonna_seeds"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "hexerei:belladonna_flowers"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Belladonna",
+          "template": "modopedia:page/headered_text",
+          "text": "Atropa bella-donna, commonly known as deadly nightshade, is a poisonous member of the Solanaceae family.\n\nThe berries and foliage of this plant are extremely toxic and should be handled with care."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "block": "hexerei:belladonna_plant[age=5]",
+          "template": "modopedia:page/block",
+          "text": "$(b)Procurement:$(/b)\nFound growing wild in swamps. Seeds are also dropped by tall and short grass"
+        }
+      ]
+    }
+  ],
+  "title": "Belladonna"
+}

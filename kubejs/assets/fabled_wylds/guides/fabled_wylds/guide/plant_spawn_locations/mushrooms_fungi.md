@@ -60,33 +60,33 @@ navigation:
 
 | Item | ID | Where it spawns / how to get it | Notes |
 |---|---|---|---|
-| Beefsteak Fungus | `dreamwoods:beefsteak_fungus` | Autumnal Hills, Dark Forest*, Forest*, Grim Woods, Jungle*, Lush Coniferous Forest, Old Growth Pine Taiga*, Old Growth Spruce Taiga*, Ruby Maple Forest, Snowy Pinelands, Wet Larch Forest (Overworld) |  |
+| Bamboo Fungus | `dreamwoods:veiled_lady` | Autumnal Wood, Elder Woods, Grim Woods, Jungle*, Seasonal Grove, Temperate Hemlock Rainforest, Wet Larch Forest (Overworld) | Also sold at the Market (Mushrooms tab) |
+| Black Forest Mushroom | `dreamwoods:shiitake` | Autumnal Hills, Birch Forest*, Blooming Grove, Cherry Grove*, Elder Woods, Flooded Rainforest, Forest*, Golden Aspen Spinney, Jungle*, Old Growth Birch Forest*, Redwood Forest, Roofed Tropical Forest, Ruby Maple Forest, Seasonal Grove, Spinney, Temperate Hemlock Rainforest, Weeping Grove (Overworld) | Also sold at the Market (Mushrooms tab) |
 | Black Velvet Milkcap | `dreamwoods:black_velvet_milkcap` | Autumnal Hills, Blooming Grove, Cherry Grove*, Elder Woods, Lush Coniferous Forest, Poplar Grove, Redwood Forest, Ruby Maple Forest (Overworld) |  |
 | Bog Glimmer | `dreamwoods:bog_glimmer` | Flooded Rainforest, Grim Woods, Morass, Old Growth Swampland, Swamp* (Overworld) |  |
-| Bolete | `dreamwoods:bolete` | Autumnal Wood, Fall Fruitfull Grove, Forest*, Golden Aspen Spinney, Old Growth Pine Taiga*, Old Growth Spruce Taiga*, Seasonal Grove, Seasonal Taiga, Snowy Taiga*, Taiga* (Overworld) |  |
+| Bolete | `dreamwoods:bolete` | Autumnal Wood, Fall Fruitfull Grove, Forest*, Golden Aspen Spinney, Old Growth Pine Taiga*, Old Growth Spruce Taiga*, Seasonal Grove, Seasonal Taiga, Snowy Taiga*, Taiga* (Overworld) | Also sold at the Market (Mushrooms tab) |
 | Brown Shroom Cap | `dreamwoods:brown_shroom_cap` | Autumnal Wood (Overworld) | Giant-shroom block; 15% chance to drop a Brown Shroom Sapling |
 | Brown Shroom Cap Full | `dreamwoods:brown_shroom_cap_full` | unknown — no worldgen, drop or recipe found; giant brown shrooms use `brown_shroom_cap` instead |  |
 | Brown Shroom Leg | `dreamwoods:brown_shroom_leg` | Autumnal Wood (Overworld) | Structural "stem" of the Brown Shroom giant mushroom tree |
-| Chanterelle | `dreamwoods:chanterelle` | Autumnal Wood, Birch Forest*, Fir Forest, Forest*, Golden Aspen Spinney, Old Growth Birch Forest*, Old Growth Pine Taiga*, Old Growth Spruce Taiga*, Redwood Forest, Seasonal Grove, Snowy Forest, Snowy Pinelands, Snowy Taiga*, Taiga*, Temperate Hemlock Rainforest, Wet Larch Forest (Overworld) |  |
-| Chicken Of The Woods | `dreamwoods:chicken_of_the_woods` | Autumnal Hills, Autumnal Wood, Birch Forest*, Fall Fruitfull Grove, Fall Snowy Grove, Fir Forest, Forest*, Golden Aspen Spinney, Lush Coniferous Forest, Northern Swamp, Old Growth Birch Forest*, Seasonal Grove, Seasonal Taiga, Snowy Pinelands, Temperate Hemlock Rainforest, Wet Larch Forest, Wooded Slopes (Overworld) |  |
+| Chanterelle | `dreamwoods:chanterelle` | Autumnal Wood, Birch Forest*, Fir Forest, Forest*, Golden Aspen Spinney, Old Growth Birch Forest*, Old Growth Pine Taiga*, Old Growth Spruce Taiga*, Redwood Forest, Seasonal Grove, Snowy Forest, Snowy Pinelands, Snowy Taiga*, Taiga*, Temperate Hemlock Rainforest, Wet Larch Forest (Overworld) | Also sold at the Market (Mushrooms tab) |
 | Glimmering Bluecap | `dreamwoods:glimmering_bluecap` | Fairy Garden, Thaumic Grove (Overworld) |  |
 | Gray Bark Shroom | `dreamwoods:gray_bark_shroom` | Autumnal Wood, Birch Forest*, Dark Forest*, Elder Woods, Fall Fruitfull Grove, Grim Woods, Grove*, Northern Swamp, Old Growth Pine Taiga*, Old Growth Spruce Taiga*, Old Growth Swampland, Poplar Grove, Ruby Maple Forest, Seasonal Grove, Seasonal Taiga, Snowy Forest, Snowy Taiga*, Swamp*, Taiga*, Weeping Grove, Wet Larch Forest, Wooded Slopes (Overworld) |  |
 | Green Amanita | `dreamwoods:green_amanita` | Dark Forest*, Grim Woods, Northern Swamp, Old Growth Swampland, Swamp*, Weeping Grove, Wet Larch Forest (Overworld) | Usable in Poison/Long Poison potions if `enableAmanitaPoison` is on (default true) |
 | Green Shroom Cap | `dreamwoods:green_shroom_cap` | Grim Woods (Overworld) | Giant-shroom block; 15% chance to drop a Green Shroom Sapling |
 | Green Shroom Leg | `dreamwoods:green_shroom_leg` | Grim Woods (Overworld) | Structural "stem" of the Green Shroom giant mushroom tree |
-| Morels | `dreamwoods:morels` | Autumnal Hills, Autumnal Wood, Birch Forest*, Dark Forest*, Fall Fruitfull Grove, Fall Snowy Grove, Fir Forest, Golden Aspen Spinney, Grim Woods, Lush Coniferous Forest, Old Growth Birch Forest*, Ruby Maple Forest, Savanna Grove, Seasonal Grove, Temperate Hemlock Rainforest (Overworld) |  |
+| Morels | `dreamwoods:morels` | Autumnal Hills, Autumnal Wood, Birch Forest*, Dark Forest*, Fall Fruitfull Grove, Fall Snowy Grove, Fir Forest, Golden Aspen Spinney, Grim Woods, Lush Coniferous Forest, Old Growth Birch Forest*, Ruby Maple Forest, Savanna Grove, Seasonal Grove, Temperate Hemlock Rainforest (Overworld) | Also sold at the Market (Mushrooms tab) |
+| Ox Tongue Fungus | `dreamwoods:beefsteak_fungus` | Autumnal Hills, Dark Forest*, Forest*, Grim Woods, Jungle*, Lush Coniferous Forest, Old Growth Pine Taiga*, Old Growth Spruce Taiga*, Ruby Maple Forest, Snowy Pinelands, Wet Larch Forest (Overworld) | Also sold at the Market (Mushrooms tab) |
 | Pale Ghostling | `dreamwoods:pale_ghostling` | Flooded Rainforest, Thaumic Grove, Twilight Wetlands (Overworld) | Usable in Invisibility potions if `enableGhostlingInvisibility` is on (default true) |
 | Pink Shroom | `dreamwoods:pink_shroom` | Thaumic Grove (Overworld) |  |
 | Pink Shroom Cap | `dreamwoods:pink_shroom_cap` | Fairy Garden (Overworld) | Giant-shroom block; 15% chance to drop a Pink Shroom Sapling |
 | Pink Shroom Leg | `dreamwoods:pink_shroom_leg` | Fairy Garden (Overworld) | Structural "stem" of the Pink Shroom giant mushroom tree |
 | Purple Shroom Cap | `dreamwoods:purple_shroom_cap` | Twilight Wetlands (Overworld) | Giant-shroom block; 15% chance to drop a Purple Shroom Sapling |
 | Purple Shroom Leg | `dreamwoods:purple_shroom_leg` | Twilight Wetlands (Overworld) | Structural "stem" of the Purple Shroom giant mushroom tree |
-| Russula | `dreamwoods:russula` | Birch Forest*, Blooming Grove, Forest*, Redwood Forest, Taiga*, Wet Larch Forest, Wooded Slopes (Overworld) |  |
+| Russula | `dreamwoods:russula` | Birch Forest*, Blooming Grove, Forest*, Redwood Forest, Taiga*, Wet Larch Forest, Wooded Slopes (Overworld) | Also sold at the Market (Mushrooms tab) |
 | Scarlet Elf Cup | `dreamwoods:scarlet_elf_cup` | Dark Forest*, Elder Woods, Grim Woods, Jungle*, Lush Coniferous Forest, Roofed Tropical Forest, Ruby Maple Forest, Temperate Hemlock Rainforest (Overworld) |  |
-| Shaggy Parasol | `dreamwoods:shaggy_parasol` | Fir Forest, Flooded Rainforest, Golden Aspen Spinney, Jungle*, Morass, Old Growth Birch Forest*, Roofed Tropical Forest, Savanna Grove, Weeping Grove (Overworld) |  |
-| Shiitake | `dreamwoods:shiitake` | Autumnal Hills, Birch Forest*, Blooming Grove, Cherry Grove*, Elder Woods, Flooded Rainforest, Forest*, Golden Aspen Spinney, Jungle*, Old Growth Birch Forest*, Redwood Forest, Roofed Tropical Forest, Ruby Maple Forest, Seasonal Grove, Spinney, Temperate Hemlock Rainforest, Weeping Grove (Overworld) |  |
+| Shaggy Parasol | `dreamwoods:shaggy_parasol` | Fir Forest, Flooded Rainforest, Golden Aspen Spinney, Jungle*, Morass, Old Growth Birch Forest*, Roofed Tropical Forest, Savanna Grove, Weeping Grove (Overworld) | Also sold at the Market (Mushrooms tab) |
+| Sulfur Shelf | `dreamwoods:chicken_of_the_woods` | Autumnal Hills, Autumnal Wood, Birch Forest*, Fall Fruitfull Grove, Fall Snowy Grove, Fir Forest, Forest*, Golden Aspen Spinney, Lush Coniferous Forest, Northern Swamp, Old Growth Birch Forest*, Seasonal Grove, Seasonal Taiga, Snowy Pinelands, Temperate Hemlock Rainforest, Wet Larch Forest, Wooded Slopes (Overworld) | Also sold at the Market (Mushrooms tab) |
 | Twilight Bark Shroom | `dreamwoods:twilight_bark_shroom` | Twilight Wetlands (Overworld) |  |
-| Veiled Lady | `dreamwoods:veiled_lady` | Autumnal Wood, Elder Woods, Grim Woods, Jungle*, Seasonal Grove, Temperate Hemlock Rainforest, Wet Larch Forest (Overworld) |  |
 
 ## Farmer's Delight
 

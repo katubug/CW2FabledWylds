@@ -3,23 +3,14 @@ ServerEvents.tags('block', event => {
     //resin logs for Hexalia
     event.add('hexalia:resin_logs',
         'hexerei:mahogany_log',
-        'hexerei:stripped_mahogany_log',
         'hexerei:willow_log',
-        'hexerei:stripped_willow_log',
         'hexerei:witch_hazel_log',
-        'hexerei:stripped_witch_hazel_log',
         'enchanted:alder_log',
-        'enchanted:stripped_alder_log',
         'enchanted:hawthorn_log',
-        'enchanted:stripped_hawthorn_log',
         'enchanted:rowan_log',
-        'enchanted:stripped_rowan_log',
         'roots:wildwood_log',
-        'roots:stripped_wildwood_log',
         'dreamwoods:grimholt_log',
-        'dreamwoods:stripped_grimholt_log',
-        'dreamwoods:hemlock_log',
-        'dreamwoods:stripped_hemlock_log'
+        'dreamwoods:hemlock_log'
     )
 
 //Altars for power providing

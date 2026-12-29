@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "dusted=0": {
+      "model": "kubejs:block/lootr_digsite_dirt"
+    },
+    "dusted=1": {
+      "model": "kubejs:block/lootr_digsite_dirt"
+    },
+    "dusted=2": {
+      "model": "kubejs:block/lootr_digsite_dirt"
+    },
+    "dusted=3": {
+      "model": "kubejs:block/lootr_digsite_dirt"
+    }
+  }
+}

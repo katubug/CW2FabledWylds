@@ -192,12 +192,14 @@ global.NUKED_ITEMS = [
     // enchanted
     'enchanted:arthana',
     'enchanted:belladonna_flower',
+    'enchanted:belladonna_seeds',
     'enchanted:enchanted_broomstick',
     // farm_and_charm
     'farm_and_charm:bacon',
     'farm_and_charm:beetroot_bag',
     'farm_and_charm:carrot_bag',
     'farm_and_charm:chicken_coop',
+    'farm_and_charm:chicken_nest',
     'farm_and_charm:chicken_parts',
     'farm_and_charm:cooked_bacon',
     'farm_and_charm:cooked_chicken_parts',
@@ -248,6 +250,7 @@ global.NUKED_ITEMS = [
     'functionalstorage:armory_cabinet',
     // hearthandharvest
     'hearthandharvest:apple_crate',
+    'hearthandharvest:butter',
     'hearthandharvest:chocolate_bar',
     'hearthandharvest:glow_berry_crate',
     'hearthandharvest:manure',
@@ -317,6 +320,17 @@ global.NUKED_ITEMS = [
     'plushie_buddies:sewing_needle',
     'plushie_buddies:stuffing',
     'plushie_buddies:workbench',
+    // pikafishing
+    'pikafishing:green_glass_ball',
+    'pikafishing:groudau',
+    'pikafishing:groudau_bucket',
+    'pikafishing:groudau_spawn_egg',
+    'pikafishing:kyogra',
+    'pikafishing:kyogra_bucket',
+    'pikafishing:kyogra_spawn_egg',
+    'pikafishing:raypillar',
+    'pikafishing:raypillar_bucket',
+    'pikafishing:raypillar_spawn_egg',
     // quark
     'quark:calcite_bricks',
     'quark:calcite_bricks_slab',
@@ -776,7 +790,6 @@ global.NUKED_ITEMS = [
     'reliquary:pedestals/umber_pedestal',
     'reliquary:pedestals/wasabi_pedestal',
     'reliquary:pyromancer_staff',
-    'reliquary:rending_gale',
     'reliquary:rod_of_lyssa',
     // roots
     // copper gear cost blocks for iron stats, knife stays

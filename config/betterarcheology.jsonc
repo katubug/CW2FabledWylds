@@ -6,11 +6,11 @@
      * Time between brush uses in ticks. Lower values are faster. The vanilla brush has a speed of 10.
      * Range: 1 - 10
      */
-    "ironBrushTickRate": 7,
+    "ironBrushTickRate": 5,
     // Range: 1 - 10
     "diamondBrushTickRate": 5,
     // Range: 1 - 10
-    "netheriteBrushTickRate": 3,
+    "netheriteBrushTickRate": 2,
     "artifactsEnabled": true,
     "penetratingStrikeEnabled": true,
     /*

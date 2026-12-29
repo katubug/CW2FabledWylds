@@ -1,0 +1,135 @@
+# Bottled Mobs - common config (the server's copy wins in multiplayer)
+#
+# HOW CATCHING WORKS
+# Throw a Stun Stone at a mob. If the stun works, the mob stays still for a few seconds:
+# right click it with an empty Jar before it wakes up.
+#
+#   chance %     = stone power - mob resistance + health_bonus x (missing health / max health)
+#                  (always between min_chance and 100)
+#   duration (s) = stone seconds x (1 - mob resistance / 200)
+#
+# Examples with the default values:
+#   Stun Stone (20) on a cow (passive, 20) at full health:  20 - 20 + 0  = 0  -> 5% (min_chance)
+#   Stun Stone (20) on a cow with half of its health:       20 - 20 + 15 = 15%
+#   Iron Stun Stone (50) on a zombie (hostile, 50), 1/4 health left: 50 - 50 + 22.5 = 22.5%
+#   Netherite Stun Stone (100) on a wolf (neutral, 40):      100 - 40 + 0 = 60%, stunned for 10 x 0.8 = 8 s
+#   Netherite Stun Stone (100) on the Wither (boss, 90), almost dead: 100 - 90 + ~30 = ~40%, stunned for 5.5 s
+#
+# WHICH RESISTANCE A MOB GETS (first match wins)
+#   1) "resistance" of that mob in bottledmobs/mobs.json
+#   2) the category lists below ([categories])
+#   3) automatic: tag c:bosses -> boss; neutral mobs (wolves, bees, endermen...) -> neutral;
+#      monsters -> hostile; everything else -> passive
+#
+
+#Power and stun seconds of every Stun Stone (power is the base chance, see the formula above)
+[stun_stones]
+	#Power of the Stun Stone (default 20)
+	stun_stone_power = 20
+	#Stun seconds of the Stun Stone (default 2.0)
+	stun_stone_seconds = 2.0
+	#Power of the Copper Stun Stone (default 35)
+	copper_stun_stone_power = 35
+	#Stun seconds of the Copper Stun Stone (default 3.5)
+	copper_stun_stone_seconds = 3.5
+	#Power of the Iron Stun Stone (default 50)
+	iron_stun_stone_power = 50
+	#Stun seconds of the Iron Stun Stone (default 5.0)
+	iron_stun_stone_seconds = 5.0
+	#Power of the Obsidian Stun Stone (default 65)
+	obsidian_stun_stone_power = 65
+	#Stun seconds of the Obsidian Stun Stone (default 6.0)
+	obsidian_stun_stone_seconds = 6.0
+	#Power of the Diamond Stun Stone (default 80)
+	diamond_stun_stone_power = 80
+	#Stun seconds of the Diamond Stun Stone (default 8.0)
+	diamond_stun_stone_seconds = 8.0
+	#Power of the Netherite Stun Stone (default 100)
+	netherite_stun_stone_power = 100
+	#Stun seconds of the Netherite Stun Stone (default 10.0)
+	netherite_stun_stone_seconds = 10.0
+	#Bonus chance for a mob with no health left: a mob at half health gets half of it (default 30)
+	health_bonus = 30
+	#Lowest chance a stone can have, whatever the mob (default 5)
+	min_chance = 5
+	#Chance (%) that a thrown stone breaks instead of dropping where it lands (default 0)
+	stone_break_chance = 0
+	#How many tries per chunk to place a loose Stun Stone on the Overworld surface (0 = none, 4 = most; restart the game after changing it)
+	loose_stones_per_chunk = 2
+	#In creative mode any mob can be bottled without stunning it first
+	creative_no_stun = true
+
+#Resistance of every mob category (0-100+): the higher, the harder to stun and the shorter the stun
+[resistance]
+	#Resistance of passive mobs (default 20)
+	passive = 20
+	#Resistance of villager mobs (default 30)
+	villager = 30
+	#Resistance of neutral mobs (default 40)
+	neutral = 40
+	#Resistance of hostile mobs (default 50)
+	hostile = 50
+	#Resistance of mini boss mobs (default 75)
+	mini_boss = 75
+	#Resistance of boss mobs (default 90)
+	boss = 90
+
+#Which mobs belong to each category, as entity ids (mods too): ["minecraft:fox", "othermod:bear"]
+#These lists win over the automatic choice, but a "resistance" in bottledmobs/mobs.json wins over them
+[categories]
+	#Mobs that are always passive
+	passive = []
+	#Mobs that are always villager
+	villager = ["minecraft:villager", "minecraft:wandering_trader"]
+	#Mobs that are always neutral
+	neutral = []
+	#Mobs that are always hostile
+	hostile = []
+	#Mobs that are always mini boss
+	mini_boss = ["minecraft:warden", "minecraft:elder_guardian"]
+	#Mobs that are always boss
+	boss = ["minecraft:wither", "minecraft:ender_dragon"]
+
+#Jars
+[jar]
+	#Mobs that can never be bottled, as entity ids: ["minecraft:wither"]
+	blacklist = []
+	#Mobs that can be bottled even if another mod put them in the c:capturing_not_supported tag (the blacklist still wins)
+	allowlist = []
+	#If false, a tamed pet can only be bottled by its owner
+	allow_other_pets = false
+	#Mobs slowly spin inside the jars; if false they face whoever placed the jar (client side)
+	rotate_mobs = true
+	#A comparator next to a jar (or a shelf or cabinet spot) gives a signal of 15 when there's a mob inside
+	comparator_output = true
+	#Mobs in sealed jars make their sound every now and then
+	ambient_sounds = true
+	#Seconds between two rounds of jar sounds (a little random)
+	ambient_interval_seconds = 30
+	#How many jars near a player can make a sound in the same round (picked at random)
+	ambient_max = 1
+	#Only jars this close to a player (in blocks) make sounds
+	ambient_radius = 12
+	#Seconds a mob stays still after leaving the jar (0 = none)
+	release_confused_seconds = 2
+
+#Jar Shelves, Jar Cabinets and the planks and glass used to craft them and the jars
+[shelf]
+	#Planks from other mods that are not in the minecraft:planks tag, to use them for corks, shelves and cabinets: ["othermod:maple_planks"]
+	extra_planks = []
+	#Glass blocks from other mods that are not in the c:glass_blocks tag, to make jars with them: ["othermod:crystal_glass"]
+	extra_glass = []
+	#Light level of a lit shelf or cabinet lamp (0-15)
+	lamp_light = 14
+
+#Chance (%) of finding Stun Stones and Jars in a chest (0 = never)
+[loot]
+	#Dungeons
+	dungeon = 40
+	#Mineshafts
+	mineshaft = 25
+	#Desert and jungle temples
+	temple = 30
+	#Stronghold corridors
+	stronghold = 20
+

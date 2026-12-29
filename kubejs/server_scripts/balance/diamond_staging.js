@@ -5,6 +5,7 @@
  *
  *   no_iron     — present until "Isn't It Iron Pick?" (minecraft:story/iron_tools)
  *   no_diamonds — present until "Diamonds!"           (minecraft:story/mine_diamond)
+ *   no_nether   — present until "We Need to Go Deeper" (minecraft:story/enter_the_nether)
  *
  * Stages are added on first login (when absent + advancement not yet earned),
  * and removed when the corresponding advancement fires.
@@ -34,6 +35,7 @@ PlayerEvents.loggedIn(event => {
 
     const hasIron     = hasAdvancement(player, 'minecraft:story/iron_tools')
     const hasDiamonds = hasAdvancement(player, 'minecraft:story/mine_diamond')
+    const hasNether   = hasAdvancement(player, 'minecraft:story/enter_the_nether')
 
     if (hasIron && player.stages.has('no_iron')) {
         player.stages.remove('no_iron')
@@ -46,6 +48,12 @@ PlayerEvents.loggedIn(event => {
     } else if (!hasDiamonds && !player.stages.has('no_diamonds')) {
         player.stages.add('no_diamonds')
     }
+
+    if (hasNether && player.stages.has('no_nether')) {
+        player.stages.remove('no_nether')
+    } else if (!hasNether && !player.stages.has('no_nether')) {
+        player.stages.add('no_nether')
+    }
 })
 
 // Remove stage immediately when advancement is earned (no relog required)
@@ -55,4 +63,8 @@ PlayerEvents.advancement('minecraft:story/iron_tools', event => {
 
 PlayerEvents.advancement('minecraft:story/mine_diamond', event => {
     event.player.stages.remove('no_diamonds')
+})
+
+PlayerEvents.advancement('minecraft:story/enter_the_nether', event => {
+    event.player.stages.remove('no_nether')
 })

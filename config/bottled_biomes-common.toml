@@ -1,0 +1,7 @@
+[general]
+	#How long the Biome Extractor is on cooldown after a successful extraction, in ticks. 20 ticks is one second.
+	#The default is 6000 ticks, which is five minutes.
+	#Set to 0 to remove the cooldown entirely.
+	# Default: 6000
+	# Range: 0 ~ 72000
+	extractorCooldownTicks = 6000

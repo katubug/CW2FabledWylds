@@ -154,4 +154,22 @@ ClientEvents.lang("en_us", event => {
 	event.renameBlock('mushroomquest:blue_glowshroom', 'Blue Brightshroom')
 	event.renameBlock('mushroomquest:green_glowshroom', 'Green Brightshroom')
 	event.renameBlock('mushroomquest:magenta_glowshroom', 'Pink Brightshroom')
+
+	// dreamwoods mushrooms that had the same names as mushroom quest ones
+	event.renameItem('dreamwoods:chicken_of_the_woods', 'Sulfur Shelf')
+	event.renameItem('dreamwoods:shiitake', 'Black Forest Mushroom')
+	event.renameItem('dreamwoods:beefsteak_fungus', 'Ox Tongue Fungus')
+	event.renameItem('dreamwoods:veiled_lady', 'Bamboo Fungus')
+	event.renameBlock('dreamwoods:potted_veiled_lady', 'Potted Bamboo Fungus')
+
+	//Hexerei
+	event.renameItem('hexerei:flying_salve', 'HexWax')
+
+	event.add('kubejs', 'item.kubejs.pickled_aubergine', 'Pickled Aubergine')
+	event.add('kubejs', 'item.kubejs.pickled_chanterelles', 'Pickled Chanterelles')
+	event.add('kubejs', 'item.kubejs.salted_milkcaps', 'Salted Milkcaps')
+
+	// two enchants had the same name
+	event.add('redomesticate', 'enchantment.redomesticate.fireproof', 'Fireproof Fur')
+	event.add('aspectalchemy', 'enchantment.aspectalchemy.capacity', 'Bottle Capacity')
 })

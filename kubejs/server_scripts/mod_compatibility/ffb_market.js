@@ -7,7 +7,10 @@ const MARKET_CURRENCY = {
 	the_end: { item: 'betterend:crystal_shards', count: 1 },
 	magic: { item: 'hexalia:celestial_crystal', count: 1 },
 	twilight: { item: 'numismatics:sun', count: 1 },
-	sniffer: { item: 'minecraft:sniffer_egg', count: 1 }
+	sniffer: { item: 'minecraft:sniffer_egg', count: 1 },
+	// pricier stuff
+	overworld_2: { item: 'minecraft:emerald', count: 2 },
+	overworld_3: { item: 'minecraft:emerald', count: 3 }
 }
 
 const MARKET_STOCK = [
@@ -175,11 +178,17 @@ const MARKET_STOCK = [
 			'dreamwoods:yellow_autumnal_sapling',
 			'dreamwoods:yellow_azalea_sapling',
 			'environmental:blue_wisteria_sapling',
+			'environmental:cheerful_plum_sapling',
+			'environmental:moody_plum_sapling',
 			'environmental:pine_sapling',
 			'environmental:pink_wisteria_sapling',
+			'environmental:plum_sapling',
 			'environmental:purple_wisteria_sapling',
 			'environmental:white_wisteria_sapling',
 			'environmental:willow_sapling',
+			'hearthandharvest:apple_sapling',
+			'hearthandharvest:cinnamon_sapling',
+			'hearthandharvest:fruiting_cherry_sapling',
 			'meadow:alpine_birch_sapling',
 			'meadow:pine_sapling',
 			'meadow:yellow_pine_sapling',
@@ -566,7 +575,6 @@ const MARKET_STOCK = [
 		items: [
 			'delighto_flight:thunder_fruit_seeds',
 			'enchanted:alder_sapling',
-			'enchanted:belladonna_seeds',
 			'enchanted:hawthorn_sapling',
 			'enchanted:rowan_sapling',
 			'enchanted:snowbell_seeds',
@@ -581,6 +589,7 @@ const MARKET_STOCK = [
 			'hexalia:spirit_bloom',
 			'hexalia:willow_sapling',
 			'hexalia:witchweed',
+			'hexerei:belladonna_seeds',
 			'hexerei:mahogany_sapling',
 			'hexerei:sage_seeds',
 			'hexerei:willow_sapling',
@@ -616,6 +625,34 @@ const MARKET_STOCK = [
 			'twilightforest:transformation_sapling',
 			'twilightforest:twilight_oak_sapling',
 			'twilightforest:uberous_soil'
+		]
+	},
+	// dreamwoods edible mushrooms, priced by how rare the mushroom quest version is. mushroom quest ones stay find-only
+	{
+		currency: 'overworld',
+		tab: 'fabled_wylds:mushrooms',
+		items: [
+			'dreamwoods:beefsteak_fungus',
+			'dreamwoods:chanterelle',
+			'dreamwoods:chicken_of_the_woods',
+			'dreamwoods:russula',
+			'dreamwoods:shiitake'
+		]
+	},
+	{
+		currency: 'overworld_2',
+		tab: 'fabled_wylds:mushrooms',
+		items: [
+			'dreamwoods:bolete',
+			'dreamwoods:morels',
+			'dreamwoods:shaggy_parasol'
+		]
+	},
+	{
+		currency: 'overworld_3',
+		tab: 'fabled_wylds:mushrooms',
+		items: [
+			'dreamwoods:veiled_lady'
 		]
 	},
 	{
@@ -663,6 +700,4 @@ ServerEvents.recipes(event => {
 		}).id('fabled_wylds:market/' + id.replace(':', '/'))
 		added++
 	})
-
-	console.info('[market] removed ' + removeIds.length + ' jar entries, added ' + added)
 })

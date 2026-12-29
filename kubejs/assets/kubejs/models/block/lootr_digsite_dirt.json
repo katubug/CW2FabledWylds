@@ -1,0 +1,22 @@
+{
+  "parent": "block/block",
+  "loader": "lootr:brushable",
+  "textures": {
+    "particle": "trailsandtalesplus:block/sus_dirt_0"
+  },
+  "opened": {
+    "parent": "kubejs:block/lootr_digsite_dirt_open"
+  },
+  "stage_0": {
+    "parent": "trailsandtalesplus:block/sus_dirt_0"
+  },
+  "stage_1": {
+    "parent": "trailsandtalesplus:block/sus_dirt_1"
+  },
+  "stage_2": {
+    "parent": "trailsandtalesplus:block/sus_dirt_2"
+  },
+  "stage_3": {
+    "parent": "trailsandtalesplus:block/sus_dirt_3"
+  }
+}
