@@ -92,8 +92,7 @@ ServerEvents.recipes(event => {
 		dryingTime: 600
 	})
 
-	// off: rack auto-chains stages and eats the next item (hexerei bug). smoker still does these
-	/*
+	// needs the broom closet rack fix or these eat items
 	event.custom({
 		type: 'hexerei:drying_rack',
 		input: [{
@@ -115,7 +114,17 @@ ServerEvents.recipes(event => {
 		},
 		dryingTime: 600
 	})
-	*/
+
+	// tea in the smoker
+	event.smoking('herbalbrews:dried_green_tea', 'herbalbrews:green_tea_leaf').xp(0.1).cookingTime(100)
+	event.smoking('herbalbrews:dried_oolong_tea', 'herbalbrews:dried_green_tea').xp(0.1).cookingTime(100)
+	event.smoking('herbalbrews:dried_black_tea', 'herbalbrews:dried_oolong_tea').xp(0.1).cookingTime(100)
+	event.smoking('herbalbrews:dried_green_tea_leaf_block', 'herbalbrews:green_tea_leaf_block').xp(0.1).cookingTime(100)
+	event.smoking('herbalbrews:oolong_tea_leaf_block', 'herbalbrews:dried_green_tea_leaf_block').xp(0.1).cookingTime(100)
+	event.smoking('herbalbrews:black_tea_leaf_block', 'herbalbrews:oolong_tea_leaf_block').xp(0.1).cookingTime(100)
+
+	event.shapeless('kubejs:cheeseburger', ['#c:cheese_slices', 'farmersdelight:hamburger']).id('fabled_wylds:cheeseburger')
+	event.shapeless('create:honeyed_apple', ['minecraft:apple', 'minecraft:honey_bottle']).id('fabled_wylds:honeyed_apple')
 
 	//generic fish dishes, kept off the salmon recipes' ingredient lists
 	event.shapeless('kubejs:grilled_fish_plate', [

@@ -17,9 +17,11 @@ const VILLAGER_BED_MODS = [
 
 NativeEvents.onEvent($ExtendPoiTypesEvent, event => {
 	let heads = new $BedHashSet()
-	$BedRegistries.BLOCK.forEach(block => {
+	// ids first, so only these mods' blocks reach js (ram + 1.5s)
+	$BedRegistries.BLOCK.keySet().forEach(key => {
+		if (!VILLAGER_BED_MODS.includes(String(key.getNamespace()))) return
+		let block = $BedRegistries.BLOCK.get(key)
 		if (!(block instanceof $BedBlock)) return
-		if (!VILLAGER_BED_MODS.includes(String($BedRegistries.BLOCK.getKey(block).getNamespace()))) return
 		block.getStateDefinition().getPossibleStates().forEach(state => {
 			// head half only, same as vanilla
 			if (String(state.getValue($BedBlock.PART)) == 'head') heads.add(state)

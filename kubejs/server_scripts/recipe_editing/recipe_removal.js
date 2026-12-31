@@ -100,9 +100,13 @@ ServerEvents.recipes(event => {
 
 	];
 
+	// plain output ones go in one pass, every non-id remove walks all recipes
+	let outputs = [];
 	for (const remove of toRemove) {
-		event.remove(remove);
+		if (remove.output && Object.keys(remove).length == 1) outputs.push(remove.output);
+		else event.remove(remove);
 	}
+	event.remove({ output: outputs.filter(id => Item.exists(id)) });
 
 	event.remove({ output: 'minecraft:green_dye', type: 'minecraft:smoking' })
 

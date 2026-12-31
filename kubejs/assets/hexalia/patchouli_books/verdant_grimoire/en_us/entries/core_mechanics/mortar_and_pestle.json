@@ -1,0 +1,20 @@
+{
+  "name": "Mortar and Pestle",
+  "icon": "hexerei:pestle_and_mortar",
+  "category": "hexalia:core_mechanics",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "text",
+      "title": "Mortar and Pestle",
+      "text": "Many herbs need to be ground into powders, pastes and salves before they're useful in brewing and ritual work."
+    },
+    {
+      "type": "spotlight",
+      "item": "hexerei:pestle_and_mortar",
+      "title": "Pestle and Mortar",
+      "anchor": "processing",
+      "text": "All of this grinding is done in the $(item)Pestle and Mortar$() from $(thing)Hexerei$().$(br2)Check JEI for everything it can make."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "assigned_items": [
+    "enchanted:waystone"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:waystone"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Waymaker",
+          "template": "modopedia:page/headered_text",
+          "text": "Waymakers are a type of stone which can be bound to a location or a pet, and used to represent it in magic.\n\nThis can be accomplished via a $(b)$(cl:circle_magic/binding)rite of binding$(/cl)$(/b)."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "recipe": "enchanted:waystone",
+          "template": "modopedia:page/crafting"
+        }
+      ]
+    }
+  ],
+  "title": "Waymaker"
+}

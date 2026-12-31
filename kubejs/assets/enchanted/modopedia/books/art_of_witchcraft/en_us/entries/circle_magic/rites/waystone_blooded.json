@@ -1,0 +1,33 @@
+{
+  "assigned_items": [
+    "enchanted:blooded_waystone"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "enchanted:blooded_waystone"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Blooded Waymaker",
+          "template": "modopedia:page/headered_text",
+          "text": "A blooded $(b)$(el:items/waystone)waymaker$(/el)$(/b) is bound to one of your pets with a taglock. Hold right click with it for a moment to call your pet to you.\n\nIt only works on your own pets, and can't reach one in unloaded chunks. It cannot be duplicated."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "components": [
+            {
+              "rite": "enchanted:waystone_blooded",
+              "template": "enchanted:page/rite"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title": "Blooded Waymaker"
+}

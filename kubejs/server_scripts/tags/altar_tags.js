@@ -1,5 +1,16 @@
 // numbers + block ids come from startup_scripts/altar_power_data.js
 
+const $AltarBuiltIn = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
+const $AltarResLoc = Java.loadClass('net.minecraft.resources.ResourceLocation')
+
+// item that places a block, null if none
+function altarItemOf(blockId) {
+    let key = $AltarResLoc.parse(blockId)
+    if (!$AltarBuiltIn.BLOCK.containsKey(key)) return null
+    let id = String($AltarBuiltIn.ITEM.getKey($AltarBuiltIn.BLOCK.get(key).asItem()))
+    return id == 'minecraft:air' ? null : id
+}
+
 ServerEvents.tags('item', event => {
     // these are copied from witch_integration_tags.js. keep in sync
     const WITCHY_ALTAR_BLOCKS = [
@@ -15,14 +26,22 @@ ServerEvents.tags('item', event => {
         'hexerei:large_selenite_bud', 'hexerei:medium_selenite_bud', 'hexerei:small_selenite_bud'
     ]
 
+    // table comes from /registrydump, same one the tooltips use. no item/block classes in js (ram)
+    let raw = String(JsonIO.readString('kubejs/config/altar_tooltips.json'))
+    let table = raw && raw != 'null' ? JSON.parse(raw) : {}
+    if (!Object.keys(table).length) console.warn('[altar tags] no kubejs/config/altar_tooltips.json, run /registrydump')
+
     let sources = []
     let upgrades = []
-    Item.list.forEach(stack => {
-        let block = stack.item.block
-        if (!block) return
-        let id = String(block.id)
-        if (global.ALTAR_BLOCKS[id] || WITCHY_ALTAR_BLOCKS.includes(id)) sources.push(String(stack.id))
-        if (global.ALTAR_UPGRADES[id]) upgrades.push(String(stack.id))
+    Object.keys(table).forEach(id => {
+        if (!Item.exists(id)) return // stale table
+        if (table[id].src) sources.push(id)
+        if (table[id].up) upgrades.push(id)
+    })
+    // these aren't in the table, only ~30 so looking them up is fine
+    WITCHY_ALTAR_BLOCKS.forEach(id => {
+        let item = altarItemOf(id)
+        if (item && sources.indexOf(item) == -1) sources.push(item)
     })
 
     event.add('fabled_wylds:altar_power_sources', sources)

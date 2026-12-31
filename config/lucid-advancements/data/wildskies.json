@@ -1,0 +1,16 @@
+{
+  "mod_id": "wildskies",
+  "categories": [
+    {
+      "id": "root",
+      "advancement_root": "wildskies:root",
+      "title": "advancement.wildskies.root",
+      "description": "advancement.wildskies.root.desc",
+      "icon": {
+        "type": "item",
+        "value": "minecraft:spyglass"
+      },
+      "enabled": true
+    }
+  ]
+}

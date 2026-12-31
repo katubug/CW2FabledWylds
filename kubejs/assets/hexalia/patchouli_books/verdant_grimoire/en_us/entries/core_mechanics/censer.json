@@ -1,0 +1,145 @@
+{
+  "name": "Censer Auras",
+  "icon": "hexalia:censer",
+  "category": "hexalia:core_mechanics",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "text",
+      "title": "Censer Auras",
+      "text": "A Censer binds the virtues of two $(l:hexalia:resources/herbs)Herbs$(/l) into an aura. Place one herb at a time into an unlit Censer, then ignite a valid pair with a fire starter. Both herbs are consumed as the aura begins."
+    },
+    {
+      "type": "text",
+      "title": "Tending the Smoke",
+      "anchor": "use",
+      "text": "The Censer burns for a time and carries its effect through the surrounding area. Before lighting, remove the last herb with an empty hand. Extinguish a burning Censer with a shovel."
+    },
+    {
+      "type": "text",
+      "title": "Tidewarden",
+      "anchor": "tidewarden",
+      "text": "$(l:hexalia:resources/herbs#siren_kelp)Siren Kelp$(/l) + $(l:hexalia:resources/herbs#spirit_bloom)Spirit Bloom$(/l)$(br2)Creates a protective aura that grants Resistance and Slow Falling."
+    },
+    {
+      "type": "text",
+      "title": "Undead Veil",
+      "anchor": "undead_veil",
+      "text": "$(l:hexalia:resources/herbs#ghost_fern)Ghost Fern$(/l) + $(l:hexalia:resources/herbs#spirit_bloom)Spirit Bloom$(/l)$(br2)Keeps nearby undead from targeting creatures."
+    },
+    {
+      "type": "text",
+      "title": "Spectral Allure",
+      "anchor": "ethereal_grazing",
+      "text": "$(l:hexalia:resources/herbs#ghost_fern)Ghost Fern$(/l) + $(l:hexalia:resources/herbs#siren_kelp)Siren Kelp$(/l)$(br2)Encourages nearby animals of the same species to breed."
+    },
+    {
+      "type": "text",
+      "title": "Miner's Respite",
+      "anchor": "miners_respite",
+      "text": "$(l:hexalia:resources/herbs#dreamshroom)Dreamshroom$(/l) + $(l:hexalia:resources/herbs#spirit_bloom)Spirit Bloom$(/l)$(br2)Grants Night Vision and Haste II, and may restore damaged anvils."
+    },
+    {
+      "type": "text",
+      "title": "Tide's Memory",
+      "anchor": "tides_memory",
+      "text": "$(l:hexalia:resources/herbs#dreamshroom)Dreamshroom$(/l) + $(l:hexalia:resources/herbs#siren_kelp)Siren Kelp$(/l)$(br2)Releases aquatic loot in large bodies of water and may summon a Guardian."
+    },
+    {
+      "type": "text",
+      "title": "Phantom Drift",
+      "anchor": "phantom_drift",
+      "text": "$(l:hexalia:resources/herbs#dreamshroom)Dreamshroom$(/l) + $(l:hexalia:resources/herbs#ghost_fern)Ghost Fern$(/l)$(br2)Stores nearby items in containers that accept them. Anything that does not fit stays outside."
+    },
+    {
+      "type": "text",
+      "title": "Blighted Bloom",
+      "anchor": "blighted_bloom",
+      "text": "$(l:hexalia:resources/herbs#witchweed)Witchweed$(/l) + $(l:hexalia:resources/herbs#dreamshroom)Dreamshroom$(/l)$(br2)Spreads mycelium, grows mushrooms, and may transform cows into mooshrooms."
+    },
+    {
+      "type": "text",
+      "title": "Tidal Pull",
+      "anchor": "tidal_pull",
+      "text": "$(l:hexalia:resources/herbs#witchweed)Witchweed$(/l) + $(l:hexalia:resources/herbs#siren_kelp)Siren Kelp$(/l)$(br2)Pulls nearby mobs and items toward the Censer, more strongly near its center, even at close range."
+    },
+    {
+      "type": "text",
+      "title": "Withering Calm",
+      "anchor": "withering_calm",
+      "text": "$(l:hexalia:resources/herbs#witchweed)Witchweed$(/l) + $(l:hexalia:resources/herbs#ghost_fern)Ghost Fern$(/l)$(br2)Inflicts Wither II and keeps nearby non-undead mobs from targeting creatures."
+    },
+    {
+      "type": "text",
+      "title": "Hollow Aura",
+      "anchor": "hollow_aura",
+      "text": "$(l:hexalia:resources/herbs#witchweed)Witchweed$(/l) + $(l:hexalia:resources/herbs#spirit_bloom)Spirit Bloom$(/l)$(br2)Removes beneficial and neutral effects within its range while leaving harmful effects."
+    },
+    {
+      "type": "text",
+      "title": "Starlit Mending",
+      "anchor": "starlit_mending",
+      "text": "$(l:hexalia:resources/herbs#celestial_bloom)Celestial Bloom$(/l) + $(l:hexalia:resources/herbs#spirit_bloom)Spirit Bloom$(/l)$(br2)Slowly heals nearby players and animals while night lasts."
+    },
+    {
+      "type": "text",
+      "title": "Sweet Dreams",
+      "anchor": "sweet_dreams",
+      "text": "$(l:hexalia:resources/herbs#celestial_bloom)Celestial Bloom$(/l) + $(l:hexalia:resources/herbs#dreamshroom)Dreamshroom$(/l)$(br2)Keeps nightmares away from anyone sleeping nearby."
+    },
+    {
+      "type": "text",
+      "title": "Moonlit Tide",
+      "anchor": "moonlit_tide",
+      "text": "$(l:hexalia:resources/herbs#celestial_bloom)Celestial Bloom$(/l) + $(l:hexalia:resources/herbs#siren_kelp)Siren Kelp$(/l)$(br2)Grants Luck and makes fish bite sooner. Strongest under a full moon."
+    },
+    {
+      "type": "text",
+      "title": "Wishing Hour",
+      "anchor": "wishing_hour",
+      "text": "$(l:hexalia:resources/herbs#celestial_bloom)Celestial Bloom$(/l) + $(l:hexalia:resources/herbs#ghost_fern)Ghost Fern$(/l)$(br2)At night, a star may fall nearby and leave a small gift where it lands."
+    },
+    {
+      "type": "text",
+      "title": "Witchlight",
+      "anchor": "witchlight",
+      "text": "$(l:hexalia:resources/herbs#celestial_bloom)Celestial Bloom$(/l) + $(l:hexalia:resources/herbs#witchweed)Witchweed$(/l)$(br2)Makes nearby hostile creatures glow, even through walls."
+    },
+    {
+      "type": "text",
+      "title": "Clear Waters",
+      "anchor": "clear_waters",
+      "text": "$(l:hexalia:resources/herbs#lotus_blossom)Lotus Flower$(/l) + $(l:hexalia:resources/herbs#spirit_bloom)Spirit Bloom$(/l)$(br2)Washes harmful effects from players and friendly creatures while leaving the good ones."
+    },
+    {
+      "type": "text",
+      "title": "Garden Reverie",
+      "anchor": "garden_reverie",
+      "text": "$(l:hexalia:resources/herbs#lotus_blossom)Lotus Flower$(/l) + $(l:hexalia:resources/herbs#dreamshroom)Dreamshroom$(/l)$(br2)Hastens the growth of nearby crops and saplings."
+    },
+    {
+      "type": "text",
+      "title": "Lilypad Heart",
+      "anchor": "lilypad_heart",
+      "text": "$(l:hexalia:resources/herbs#lotus_blossom)Lotus Flower$(/l) + $(l:hexalia:resources/herbs#siren_kelp)Siren Kelp$(/l)$(br2)Grants Water Breathing and Dolphin's Grace."
+    },
+    {
+      "type": "text",
+      "title": "Featherfoot",
+      "anchor": "featherfoot",
+      "text": "$(l:hexalia:resources/herbs#lotus_blossom)Lotus Flower$(/l) + $(l:hexalia:resources/herbs#ghost_fern)Ghost Fern$(/l)$(br2)Grants Speed and Jump Boost."
+    },
+    {
+      "type": "text",
+      "title": "Weeds Be Gone",
+      "anchor": "weeds_be_gone",
+      "text": "$(l:hexalia:resources/herbs#lotus_blossom)Lotus Flower$(/l) + $(l:hexalia:resources/herbs#witchweed)Witchweed$(/l)$(br2)Slowly turns mycelium back into grass."
+    },
+    {
+      "type": "text",
+      "title": "Midnight Lotus",
+      "anchor": "midnight_lotus",
+      "text": "$(l:hexalia:resources/herbs#celestial_bloom)Celestial Bloom$(/l) + $(l:hexalia:resources/herbs#lotus_blossom)Lotus Flower$(/l)$(br2)At night, small flowers sprout on nearby grass."
+    }
+  ]
+}

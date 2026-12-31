@@ -3979,8 +3979,8 @@
 					timer_enabled: 0b
 					timer_start: "FIRST_PROGRESS"
 				}
-				id: "4537AE4F85FC53CC"
-				item: { components: { "supplementaries:lunch_basket_content": { items: [ { }, { }, { }, { }, { }, { } ], open: 0b, selected_slot: 1 } }, count: 1, id: "supplementaries:lunch_basket" }
+				id: "0489019250AE172C"
+				item: { components: { "ftbfiltersystem:filter": "or(item(solonion:lunchbag)item(solonion:lunchbox)item(solonion:golden_lunchbox)item(supplementaries:lunch_basket))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: -6.0d
@@ -4446,6 +4446,230 @@
 			}]
 			x: -3.5d
 			y: -0.5d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "kubejs:foragers_medley"
+			}
+			id: "7C0902619C9A1AE8"
+			preset: "progression"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				hide_contents: false
+				id: "6887C78453E6CAD1"
+				is_ender: false
+				is_team_reward: false
+				table_id: 7328857662613080212L
+				target_addressee: "Starshine Post"
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel_random"
+			}]
+			tasks: [
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					icon: {
+						id: "kubejs:dried_morels"
+					}
+					id: "36D398273026C857"
+					item: { components: { "ftbfiltersystem:filter": "or(item(kubejs:dried_morels)item(kubejs:dried_porcini))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					icon: {
+						id: "kubejs:morels_on_toast"
+					}
+					id: "7A0264360527359F"
+					item: { components: { "ftbfiltersystem:filter": "or(item(kubejs:morels_on_toast)item(kubejs:chanterelle_butter_toast)item(kubejs:forest_chicken_sandwich)item(kubejs:beefsteak_carpaccio))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					icon: {
+						id: "kubejs:porcini_soup"
+					}
+					id: "2024FCC0AA3073DF"
+					item: { components: { "ftbfiltersystem:filter": "or(item(kubejs:porcini_soup)item(kubejs:shiitake_ramen)item(kubejs:lobster_mushroom_bisque)item(kubejs:shaggy_mane_soup)item(kubejs:hot_and_sour_soup)item(kubejs:cauliflower_fungus_noodle_soup)item(kubejs:lions_mane_tea))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					icon: {
+						id: "kubejs:creamy_morel_pasta"
+					}
+					id: "216CFADF376D790B"
+					item: { components: { "ftbfiltersystem:filter": "or(item(kubejs:creamy_morel_pasta)item(kubejs:porcini_risotto)item(kubejs:matsutake_rice)item(kubejs:truffle_pasta)item(kubejs:foragers_medley))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					icon: {
+						id: "kubejs:cotw_nuggets"
+					}
+					id: "2325D469A2443786"
+					item: { components: { "ftbfiltersystem:filter": "or(item(kubejs:cotw_nuggets)item(kubejs:woodland_pot_pie)item(kubejs:roasted_maitake_steak)item(kubejs:maitake_tempura)item(kubejs:chanterelle_omelette)item(kubejs:lions_mane_crab_cakes)item(kubejs:lions_mane_steak)item(kubejs:fried_oyster_mushrooms)item(kubejs:king_trumpet_scallops)item(kubejs:truffle_fries)item(kubejs:puffball_schnitzel)item(kubejs:breaded_parasol_caps))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7C0902619C9A1AE8"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "680E67A9D415EAA2"
+			optional: true
+			preset: "item"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				hide_contents: false
+				id: "519B25AFC9D8AE16"
+				is_ender: false
+				is_team_reward: false
+				table_id: 7159471207534106979L
+				target_addressee: "Starshine Post"
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel_random"
+			}]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "kubejs:truffle_pasta"
+				}
+				id: "619324D8069A1D4F"
+				item: { components: { "ftbfiltersystem:filter": "or(item(kubejs:roasted_maitake_steak)item(kubejs:maitake_tempura)item(kubejs:matsutake_rice)item(kubejs:truffle_fries)item(kubejs:truffle_pasta)item(kubejs:hot_and_sour_soup)item(kubejs:puffball_schnitzel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7C42A4CA1E5703D7"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "1B3D50C2802B014B"
+			optional: true
+			preset: "item"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				hide_contents: false
+				id: "2BD8C359842D63F7"
+				is_ender: false
+				is_team_reward: false
+				table_id: 7328857662613080212L
+				target_addressee: "Starshine Post"
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel_random"
+			}]
+			tasks: [{
+				advancement: "hearthandharvest:kitchen/patience_is_a_virtue"
+				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "6F54F29699E8A6A9"
+				type: "advancement"
+			}]
+			x: 7.0d
+			y: 4.0d
 		}
 	]
 }

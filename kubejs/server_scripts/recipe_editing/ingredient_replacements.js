@@ -92,9 +92,7 @@ ServerEvents.recipes(event => {
 	}
 
 	//mandrake seeds (anointing paste)
-	event.replaceInput({
-			input: 'enchanted:mandrake_seeds'
-		},
+	event.replaceInput({},
 		'enchanted:mandrake_seeds',
 		'hexalia:mandrake_seeds'
 	)
@@ -107,95 +105,71 @@ ServerEvents.recipes(event => {
 
 
 	//flour 2
-	event.replaceInput({
-			input: 'create:wheat_flour'
-		}, 
+	event.replaceInput({}, 
 		'create:wheat_flour', 
 		'#c:flour' 
 	)
 
 
 	//dough
-	event.replaceInput({
-			input: 'farm_and_charm:dough'
-		},
+	event.replaceInput({},
 		'farm_and_charm:dough',
 		'#c:foods/dough/wheat'
 	)
 
 	//dough 2
-	event.replaceInput({
-			input: 'create:dough'
-		},
+	event.replaceInput({},
 		'create:dough',
 		'#c:foods/dough/wheat'
 	)
 
 	//sulfur
-	event.replaceInput({
-			input: 'minecraft:sulfur'
-		}, 
+	event.replaceInput({}, 
 		'minecraft:sulfur', 
 		'#fabled_wylds:sulfur' 
 	)
 
 	//sulfur
-	event.replaceInput({
-			input: 'betterend:crystalline_sulphur'
-		}, 
+	event.replaceInput({}, 
 		'betterend:crystalline_sulphur', 
 		'#fabled_wylds:sulfur' 
 	)
 
 	//salt
-	event.replaceInput({
-			input: 'hexalia:salt'
-		}, 
+	event.replaceInput({}, 
 		'hexalia:salt', 
 		'#c:dusts/salt' 
 	)
-	event.replaceInput({
-			input: 'meadow:alpine_salt'
-		}, 
+	event.replaceInput({}, 
 		'meadow:alpine_salt', 
 		'#c:dusts/salt' 
 	)
-	event.replaceInput({
-			input: 'hearthandharvest:salt'
-		}, 
+	event.replaceInput({}, 
 		'hearthandharvest:salt', 
 		'#c:dusts/salt' 
 	)
 
 	//Strawberries
-	event.replaceInput({
-			input: 'mysticsbiomes:strawberry'
-		}, 
+	event.replaceInput({}, 
 		'mysticsbiomes:strawberry', 
 		'#c:fruits/strawberries' 
 	)
 
 	//Recipe Replacements
 	//Strawberries
-	event.replaceInput({
-			input: 'farm_and_charm:strawberry'
-		}, 
+	event.replaceInput({}, 
 		{ match: 'farm_and_charm:strawberry', exact: true }, // or it eats c:crops and c:foods/berry
 		'#c:fruits/strawberries' 
 	)
 
 	//belladonna seeds
-	event.replaceInput({
-			input: 'enchanted:belladonna_seeds'
-		},
+	event.replaceInput({},
 		{ match: 'enchanted:belladonna_seeds', exact: true },
 		'hexerei:belladonna_seeds'
 	)
 
 	//Belladonna Flowers
-	event.replaceInput({
-			input: 'enchanted:belladonna_flower'
-		}, 
+	event.replaceInput({}, 
 		'enchanted:belladonna_flower', 
 		'hexerei:belladonna_flowers' 
 	)
@@ -203,7 +177,6 @@ ServerEvents.recipes(event => {
 
 	//Cheese Slices
 	event.replaceInput({
-			input: 'trailandtales_delight:cheese_slice',
 			not: { id: 'trailandtales_delight:cheese_wheel' } // or any 4 slices make a sweet wheel
 		},
 		'trailandtales_delight:cheese_slice', 
@@ -211,71 +184,53 @@ ServerEvents.recipes(event => {
 	)
 
 	//Bread
-	event.replaceInput({
-			input: 'minecraft:bread'
-		}, 
+	event.replaceInput({}, 
 		'minecraft:bread', 
 		'#c:bread_or_bun' 
 	)
 
 	//Eggs
-	event.replaceInput({
-			input: '#c:eggs'
-		},
+	event.replaceInput({},
 		'#c:eggs',
 		'#c:cooking_eggs'
 	)
 
 	//chocolate (h&h bar is nuked, mostly for the smore)
-	event.replaceInput({
-			input: 'hearthandharvest:chocolate_bar'
-		},
+	event.replaceInput({},
 		'hearthandharvest:chocolate_bar',
 		'#c:chocolate'
 	)
 
 	//syrup (pancake, pumpkin bread)
-	event.replaceInput({
-			input: 'autumnity:syrup_bottle'
-		},
+	event.replaceInput({},
 		'autumnity:syrup_bottle',
 		'hearthandharvest:syrup_bottle'
 	)
 
 	//roasted corn (farmer's breakfast)
-	event.replaceInput({
-			input: 'farm_and_charm:roasted_corn'
-		},
+	event.replaceInput({},
 		'farm_and_charm:roasted_corn',
 		'hearthandharvest:corn'
 	)
 
 	//dot marble -> any marble
-	event.replaceInput({
-			input: 'dawnoftimebuilder:marble'
-		},
+	event.replaceInput({},
 		'dawnoftimebuilder:marble',
 		'#fabled_wylds:marble'
 	)
 
-	event.replaceInput({
-			input: 'dawnoftimebuilder:marble_slab'
-		},
+	event.replaceInput({},
 		'dawnoftimebuilder:marble_slab',
 		'#fabled_wylds:marble_slabs'
 	)
 
 	//quark calcite bricks -> AP ones
-	event.replaceInput({
-			input: 'quark:calcite_bricks'
-		},
+	event.replaceInput({},
 		'quark:calcite_bricks',
 		'architects_palette:calcite_bricks'
 	)
 
-	event.replaceInput({
-			input: 'quark:calcite_bricks_slab'
-		},
+	event.replaceInput({},
 		'quark:calcite_bricks_slab',
 		'architects_palette:calcite_brick_slab'
 	)

@@ -1,6 +1,6 @@
 {
   "version": 11,
-  "generatedAt": "2026-12-29T19:04:00.251568700Z",
+  "generatedAt": "2026-12-31T03:52:18.271607600Z",
   "biomes": [
     {
       "biomeId": "autumnity:maple_forest",
@@ -1327,21 +1327,6 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
-          ]
-        },
-        {
-          "entityId": "minecraft:pig",
-          "category": "creature",
-          "weight": 10,
-          "minCount": 4,
-          "maxCount": 4,
-          "placementType": "on_ground",
-          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
-          "hasPlacement": true,
-          "spawnCharge": "",
-          "spawnEnergyBudget": "",
-          "dropItems": [
-            "minecraft:porkchop"
           ]
         },
         {
@@ -3048,22 +3033,6 @@
           "dropItems": []
         },
         {
-          "entityId": "minecraft:cow",
-          "category": "creature",
-          "weight": 8,
-          "minCount": 4,
-          "maxCount": 4,
-          "placementType": "on_ground",
-          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
-          "hasPlacement": true,
-          "spawnCharge": "",
-          "spawnEnergyBudget": "",
-          "dropItems": [
-            "minecraft:beef",
-            "minecraft:leather"
-          ]
-        },
-        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -3076,21 +3045,6 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
-          ]
-        },
-        {
-          "entityId": "minecraft:sheep",
-          "category": "creature",
-          "weight": 12,
-          "minCount": 4,
-          "maxCount": 4,
-          "placementType": "on_ground",
-          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
-          "hasPlacement": true,
-          "spawnCharge": "",
-          "spawnEnergyBudget": "",
-          "dropItems": [
-            "minecraft:mutton"
           ]
         },
         {
@@ -3669,19 +3623,6 @@
       ],
       "mobSpawns": [
         {
-          "entityId": "cnb:end_whale",
-          "category": "creature",
-          "weight": 35,
-          "minCount": 3,
-          "maxCount": 8,
-          "placementType": "no_restrictions",
-          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
-          "hasPlacement": true,
-          "spawnCharge": "3",
-          "spawnEnergyBudget": "6",
-          "dropItems": []
-        },
-        {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
           "weight": 2,
@@ -3887,19 +3828,6 @@
           ]
         },
         {
-          "entityId": "cnb:end_whale",
-          "category": "creature",
-          "weight": 35,
-          "minCount": 3,
-          "maxCount": 8,
-          "placementType": "no_restrictions",
-          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
-          "hasPlacement": true,
-          "spawnCharge": "3",
-          "spawnEnergyBudget": "6",
-          "dropItems": []
-        },
-        {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
           "weight": 2,
@@ -4061,19 +3989,6 @@
         }
       ],
       "mobSpawns": [
-        {
-          "entityId": "cnb:end_whale",
-          "category": "creature",
-          "weight": 35,
-          "minCount": 3,
-          "maxCount": 8,
-          "placementType": "no_restrictions",
-          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
-          "hasPlacement": true,
-          "spawnCharge": "3",
-          "spawnEnergyBudget": "6",
-          "dropItems": []
-        },
         {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
@@ -4259,19 +4174,6 @@
       ],
       "mobSpawns": [
         {
-          "entityId": "cnb:end_whale",
-          "category": "creature",
-          "weight": 35,
-          "minCount": 3,
-          "maxCount": 8,
-          "placementType": "no_restrictions",
-          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
-          "hasPlacement": true,
-          "spawnCharge": "3",
-          "spawnEnergyBudget": "6",
-          "dropItems": []
-        },
-        {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
           "weight": 2,
@@ -4451,19 +4353,6 @@
       ],
       "mobSpawns": [
         {
-          "entityId": "cnb:end_whale",
-          "category": "creature",
-          "weight": 35,
-          "minCount": 3,
-          "maxCount": 8,
-          "placementType": "no_restrictions",
-          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
-          "hasPlacement": true,
-          "spawnCharge": "3",
-          "spawnEnergyBudget": "6",
-          "dropItems": []
-        },
-        {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
           "weight": 2,
@@ -4618,19 +4507,6 @@
         }
       ],
       "mobSpawns": [
-        {
-          "entityId": "cnb:end_whale",
-          "category": "creature",
-          "weight": 35,
-          "minCount": 3,
-          "maxCount": 8,
-          "placementType": "no_restrictions",
-          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
-          "hasPlacement": true,
-          "spawnCharge": "3",
-          "spawnEnergyBudget": "6",
-          "dropItems": []
-        },
         {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
@@ -4797,19 +4673,6 @@
         }
       ],
       "mobSpawns": [
-        {
-          "entityId": "cnb:end_whale",
-          "category": "creature",
-          "weight": 35,
-          "minCount": 3,
-          "maxCount": 8,
-          "placementType": "no_restrictions",
-          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
-          "hasPlacement": true,
-          "spawnCharge": "3",
-          "spawnEnergyBudget": "6",
-          "dropItems": []
-        },
         {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
@@ -5357,19 +5220,6 @@
       ],
       "mobSpawns": [
         {
-          "entityId": "cnb:end_whale",
-          "category": "creature",
-          "weight": 35,
-          "minCount": 3,
-          "maxCount": 8,
-          "placementType": "no_restrictions",
-          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
-          "hasPlacement": true,
-          "spawnCharge": "3",
-          "spawnEnergyBudget": "6",
-          "dropItems": []
-        },
-        {
           "entityId": "roots:melody_sprout",
           "category": "creature",
           "weight": 2,
@@ -5527,19 +5377,6 @@
           "hasPlacement": true,
           "spawnCharge": "",
           "spawnEnergyBudget": "",
-          "dropItems": []
-        },
-        {
-          "entityId": "cnb:end_whale",
-          "category": "creature",
-          "weight": 35,
-          "minCount": 3,
-          "maxCount": 8,
-          "placementType": "no_restrictions",
-          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
-          "hasPlacement": true,
-          "spawnCharge": "3",
-          "spawnEnergyBudget": "6",
           "dropItems": []
         },
         {
@@ -5766,19 +5603,6 @@
       ],
       "mobSpawns": [
         {
-          "entityId": "cnb:end_whale",
-          "category": "creature",
-          "weight": 35,
-          "minCount": 3,
-          "maxCount": 8,
-          "placementType": "no_restrictions",
-          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
-          "hasPlacement": true,
-          "spawnCharge": "3",
-          "spawnEnergyBudget": "6",
-          "dropItems": []
-        },
-        {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
           "weight": 2,
@@ -5943,19 +5767,6 @@
         }
       ],
       "mobSpawns": [
-        {
-          "entityId": "cnb:end_whale",
-          "category": "creature",
-          "weight": 35,
-          "minCount": 3,
-          "maxCount": 8,
-          "placementType": "no_restrictions",
-          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
-          "hasPlacement": true,
-          "spawnCharge": "3",
-          "spawnEnergyBudget": "6",
-          "dropItems": []
-        },
         {
           "entityId": "roots:melody_sprout",
           "category": "creature",
@@ -6249,19 +6060,6 @@
         }
       ],
       "mobSpawns": [
-        {
-          "entityId": "cnb:end_whale",
-          "category": "creature",
-          "weight": 35,
-          "minCount": 3,
-          "maxCount": 8,
-          "placementType": "no_restrictions",
-          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
-          "hasPlacement": true,
-          "spawnCharge": "3",
-          "spawnEnergyBudget": "6",
-          "dropItems": []
-        },
         {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
@@ -6709,19 +6507,6 @@
           "dropItems": []
         },
         {
-          "entityId": "cnb:end_whale",
-          "category": "creature",
-          "weight": 35,
-          "minCount": 3,
-          "maxCount": 8,
-          "placementType": "no_restrictions",
-          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
-          "hasPlacement": true,
-          "spawnCharge": "3",
-          "spawnEnergyBudget": "6",
-          "dropItems": []
-        },
-        {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
           "weight": 2,
@@ -6941,19 +6726,6 @@
           "dropItems": []
         },
         {
-          "entityId": "cnb:end_whale",
-          "category": "creature",
-          "weight": 35,
-          "minCount": 3,
-          "maxCount": 8,
-          "placementType": "no_restrictions",
-          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
-          "hasPlacement": true,
-          "spawnCharge": "3",
-          "spawnEnergyBudget": "6",
-          "dropItems": []
-        },
-        {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
           "weight": 2,
@@ -7156,19 +6928,6 @@
       ],
       "mobSpawns": [
         {
-          "entityId": "cnb:end_whale",
-          "category": "creature",
-          "weight": 35,
-          "minCount": 3,
-          "maxCount": 8,
-          "placementType": "no_restrictions",
-          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
-          "hasPlacement": true,
-          "spawnCharge": "3",
-          "spawnEnergyBudget": "6",
-          "dropItems": []
-        },
-        {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
           "weight": 2,
@@ -7334,19 +7093,6 @@
       ],
       "mobSpawns": [
         {
-          "entityId": "cnb:end_whale",
-          "category": "creature",
-          "weight": 35,
-          "minCount": 3,
-          "maxCount": 8,
-          "placementType": "no_restrictions",
-          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
-          "hasPlacement": true,
-          "spawnCharge": "3",
-          "spawnEnergyBudget": "6",
-          "dropItems": []
-        },
-        {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
           "weight": 2,
@@ -7509,19 +7255,6 @@
         }
       ],
       "mobSpawns": [
-        {
-          "entityId": "cnb:end_whale",
-          "category": "creature",
-          "weight": 35,
-          "minCount": 3,
-          "maxCount": 8,
-          "placementType": "no_restrictions",
-          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
-          "hasPlacement": true,
-          "spawnCharge": "3",
-          "spawnEnergyBudget": "6",
-          "dropItems": []
-        },
         {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
@@ -7722,19 +7455,6 @@
       ],
       "mobSpawns": [
         {
-          "entityId": "cnb:end_whale",
-          "category": "creature",
-          "weight": 35,
-          "minCount": 3,
-          "maxCount": 8,
-          "placementType": "no_restrictions",
-          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
-          "hasPlacement": true,
-          "spawnCharge": "3",
-          "spawnEnergyBudget": "6",
-          "dropItems": []
-        },
-        {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
           "weight": 2,
@@ -7918,19 +7638,6 @@
       ],
       "mobSpawns": [
         {
-          "entityId": "cnb:end_whale",
-          "category": "creature",
-          "weight": 35,
-          "minCount": 3,
-          "maxCount": 8,
-          "placementType": "no_restrictions",
-          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
-          "hasPlacement": true,
-          "spawnCharge": "3",
-          "spawnEnergyBudget": "6",
-          "dropItems": []
-        },
-        {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
           "weight": 2,
@@ -8082,19 +7789,6 @@
         }
       ],
       "mobSpawns": [
-        {
-          "entityId": "cnb:end_whale",
-          "category": "creature",
-          "weight": 35,
-          "minCount": 3,
-          "maxCount": 8,
-          "placementType": "no_restrictions",
-          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
-          "hasPlacement": true,
-          "spawnCharge": "3",
-          "spawnEnergyBudget": "6",
-          "dropItems": []
-        },
         {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
@@ -8271,19 +7965,6 @@
         }
       ],
       "mobSpawns": [
-        {
-          "entityId": "cnb:end_whale",
-          "category": "creature",
-          "weight": 35,
-          "minCount": 3,
-          "maxCount": 8,
-          "placementType": "no_restrictions",
-          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
-          "hasPlacement": true,
-          "spawnCharge": "3",
-          "spawnEnergyBudget": "6",
-          "dropItems": []
-        },
         {
           "entityId": "roots:melody_sprout",
           "category": "creature",
@@ -24739,6 +24420,22 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
           "entityId": "minecraft:cow",
           "category": "creature",
           "weight": 8,
@@ -24782,6 +24479,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
           ]
         },
         {
@@ -26651,6 +26363,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -26663,6 +26391,36 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -28588,6 +28346,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -28615,6 +28389,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -30365,6 +30154,52 @@
           "dropItems": [
             "minecraft:chicken",
             "minecraft:feather"
+          ]
+        },
+        {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -34638,6 +34473,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -34665,6 +34516,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -36306,6 +36172,38 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -36318,6 +36216,36 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -39735,6 +39663,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -39762,6 +39706,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -41724,6 +41683,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:fox",
           "category": "creature",
           "weight": 8,
@@ -41781,6 +41756,21 @@
             "minecraft:rabbit",
             "minecraft:rabbit_foot",
             "minecraft:rabbit_hide"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -43705,6 +43695,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -43732,6 +43738,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -45668,6 +45689,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:fox",
           "category": "creature",
           "weight": 8,
@@ -45725,6 +45762,21 @@
             "minecraft:rabbit",
             "minecraft:rabbit_foot",
             "minecraft:rabbit_hide"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -47778,6 +47830,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -47805,6 +47873,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -49927,6 +50010,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:ocelot",
           "category": "creature",
           "weight": 2,
@@ -49967,6 +50066,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -52040,6 +52154,22 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
           "entityId": "minecraft:cow",
           "category": "creature",
           "weight": 8,
@@ -52083,6 +52213,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
           ]
         },
         {
@@ -55317,6 +55462,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -55344,6 +55505,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -58586,6 +58762,38 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:frog",
           "category": "creature",
           "weight": 10,
@@ -58597,6 +58805,36 @@
           "spawnCharge": "",
           "spawnEnergyBudget": "",
           "dropItems": []
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
+          ]
         },
         {
           "entityId": "reanimal:butterfly",
@@ -61956,6 +62194,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -61983,6 +62237,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -67022,6 +67291,21 @@
           ]
         },
         {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
           "entityId": "minecraft:sheep",
           "category": "creature",
           "weight": 12,
@@ -70853,6 +71137,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:pig",
           "category": "creature",
           "weight": 10,
@@ -70865,6 +71165,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -72433,6 +72748,22 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
           "entityId": "minecraft:cow",
           "category": "creature",
           "weight": 8,
@@ -72476,6 +72807,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
           ]
         },
         {
@@ -77550,6 +77896,38 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:frog",
           "category": "creature",
           "weight": 10,
@@ -77575,6 +77953,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -79633,6 +80026,38 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:frog",
           "category": "creature",
           "weight": 10,
@@ -79658,6 +80083,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -81702,6 +82142,38 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:frog",
           "category": "creature",
           "weight": 10,
@@ -81727,6 +82199,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -83553,6 +84040,22 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
           "entityId": "minecraft:cow",
           "category": "creature",
           "weight": 8,
@@ -83596,6 +84099,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
           ]
         },
         {
@@ -85393,6 +85911,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:donkey",
           "category": "creature",
           "weight": 1,
@@ -85435,6 +85969,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -88604,6 +89153,22 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
           "entityId": "minecraft:cow",
           "category": "creature",
           "weight": 8,
@@ -88647,6 +89212,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
           ]
         },
         {
@@ -90461,6 +91041,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -90488,6 +91084,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -92312,6 +92923,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -92352,6 +92979,36 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:feather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -94532,6 +95189,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -94559,6 +95232,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -96247,6 +96935,22 @@
           ]
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
           "entityId": "minecraft:cow",
           "category": "creature",
           "weight": 8,
@@ -96290,6 +96994,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
           ]
         },
         {
@@ -98269,6 +98988,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -98296,6 +99031,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -100034,6 +100784,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:fox",
           "category": "creature",
           "weight": 8,
@@ -100062,6 +100828,21 @@
           ]
         },
         {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
           "entityId": "minecraft:rabbit",
           "category": "creature",
           "weight": 4,
@@ -100076,6 +100857,21 @@
             "minecraft:rabbit",
             "minecraft:rabbit_foot",
             "minecraft:rabbit_hide"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -101914,6 +102710,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:fox",
           "category": "creature",
           "weight": 8,
@@ -101971,6 +102783,21 @@
             "minecraft:rabbit",
             "minecraft:rabbit_foot",
             "minecraft:rabbit_hide"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -103777,6 +104604,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:fox",
           "category": "creature",
           "weight": 8,
@@ -103805,6 +104648,21 @@
           ]
         },
         {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
           "entityId": "minecraft:rabbit",
           "category": "creature",
           "weight": 4,
@@ -103819,6 +104677,21 @@
             "minecraft:rabbit",
             "minecraft:rabbit_foot",
             "minecraft:rabbit_hide"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -105687,6 +106560,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:donkey",
           "category": "creature",
           "weight": 1,
@@ -105729,6 +106618,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -107497,6 +108401,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
           ]
         },
         {
@@ -109271,6 +110190,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -109298,6 +110233,36 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -111261,6 +112226,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -111288,6 +112269,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -113346,6 +114342,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -113373,6 +114385,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -115019,6 +116046,38 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -115031,6 +116090,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
           ]
         },
         {
@@ -115048,6 +116122,21 @@
             "minecraft:rabbit",
             "minecraft:rabbit_foot",
             "minecraft:rabbit_hide"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -120826,6 +121915,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -120853,6 +121958,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -124592,6 +125712,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:frog",
           "category": "creature",
           "weight": 10,
@@ -124632,6 +125768,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -126925,6 +128076,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -126952,6 +128119,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -130042,6 +131224,38 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -130069,6 +131283,36 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -133959,6 +135203,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -134001,6 +135261,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -135870,6 +137145,38 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:frog",
           "category": "creature",
           "weight": 10,
@@ -135912,6 +137219,21 @@
             "minecraft:rabbit",
             "minecraft:rabbit_foot",
             "minecraft:rabbit_hide"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -137767,6 +139089,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -137779,6 +139117,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
           ]
         },
         {
@@ -137796,6 +139149,21 @@
             "minecraft:rabbit",
             "minecraft:rabbit_foot",
             "minecraft:rabbit_hide"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -139404,6 +140772,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -139416,6 +140800,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
           ]
         },
         {
@@ -139433,6 +140832,21 @@
             "minecraft:rabbit",
             "minecraft:rabbit_foot",
             "minecraft:rabbit_hide"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -142647,6 +144061,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -142659,6 +144089,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
           ]
         },
         {
@@ -142676,6 +144121,21 @@
             "minecraft:rabbit",
             "minecraft:rabbit_foot",
             "minecraft:rabbit_hide"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -144321,6 +145781,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -144333,6 +145809,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
           ]
         },
         {
@@ -144350,6 +145841,21 @@
             "minecraft:rabbit",
             "minecraft:rabbit_foot",
             "minecraft:rabbit_hide"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -145675,6 +147181,38 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:frog",
           "category": "creature",
           "weight": 10,
@@ -145686,6 +147224,36 @@
           "spawnCharge": "",
           "spawnEnergyBudget": "",
           "dropItems": []
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
+          ]
         },
         {
           "entityId": "minecraft:creeper",
@@ -148785,6 +150353,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:panda",
           "category": "creature",
           "weight": 80,
@@ -148812,6 +150396,36 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:feather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -153292,6 +154906,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -153319,6 +154949,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -155221,6 +156866,21 @@
           ]
         },
         {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 1,
+          "minCount": 1,
+          "maxCount": 2,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
           "entityId": "minecraft:rabbit",
           "category": "creature",
           "weight": 2,
@@ -155235,6 +156895,21 @@
             "minecraft:rabbit",
             "minecraft:rabbit_foot",
             "minecraft:rabbit_hide"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 2,
+          "minCount": 2,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -159419,6 +161094,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:fox",
           "category": "creature",
           "weight": 4,
@@ -159461,6 +161152,21 @@
             "minecraft:rabbit",
             "minecraft:rabbit_foot",
             "minecraft:rabbit_hide"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -161557,22 +163263,6 @@
           "dropItems": []
         },
         {
-          "entityId": "minecraft:chicken",
-          "category": "creature",
-          "weight": 10,
-          "minCount": 4,
-          "maxCount": 4,
-          "placementType": "on_ground",
-          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
-          "hasPlacement": true,
-          "spawnCharge": "",
-          "spawnEnergyBudget": "",
-          "dropItems": [
-            "minecraft:chicken",
-            "minecraft:feather"
-          ]
-        },
-        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -161585,21 +163275,6 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
-          ]
-        },
-        {
-          "entityId": "minecraft:pig",
-          "category": "creature",
-          "weight": 10,
-          "minCount": 4,
-          "maxCount": 4,
-          "placementType": "on_ground",
-          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
-          "hasPlacement": true,
-          "spawnCharge": "",
-          "spawnEnergyBudget": "",
-          "dropItems": [
-            "minecraft:porkchop"
           ]
         },
         {
@@ -173712,19 +175387,6 @@
       ],
       "mobSpawns": [
         {
-          "entityId": "cnb:end_whale",
-          "category": "creature",
-          "weight": 35,
-          "minCount": 3,
-          "maxCount": 8,
-          "placementType": "no_restrictions",
-          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
-          "hasPlacement": true,
-          "spawnCharge": "3",
-          "spawnEnergyBudget": "6",
-          "dropItems": []
-        },
-        {
           "entityId": "roots:melody_sprout",
           "category": "creature",
           "weight": 2,
@@ -173878,19 +175540,6 @@
         }
       ],
       "mobSpawns": [
-        {
-          "entityId": "cnb:end_whale",
-          "category": "creature",
-          "weight": 35,
-          "minCount": 3,
-          "maxCount": 8,
-          "placementType": "no_restrictions",
-          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
-          "hasPlacement": true,
-          "spawnCharge": "3",
-          "spawnEnergyBudget": "6",
-          "dropItems": []
-        },
         {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
@@ -174056,19 +175705,6 @@
         }
       ],
       "mobSpawns": [
-        {
-          "entityId": "cnb:end_whale",
-          "category": "creature",
-          "weight": 35,
-          "minCount": 3,
-          "maxCount": 8,
-          "placementType": "no_restrictions",
-          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
-          "hasPlacement": true,
-          "spawnCharge": "3",
-          "spawnEnergyBudget": "6",
-          "dropItems": []
-        },
         {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
@@ -177259,6 +178895,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:donkey",
           "category": "creature",
           "weight": 1,
@@ -177318,6 +178970,21 @@
             "minecraft:rabbit",
             "minecraft:rabbit_foot",
             "minecraft:rabbit_hide"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -179501,6 +181168,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -179528,6 +181211,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -192224,6 +193922,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:panda",
           "category": "creature",
           "weight": 1,
@@ -192251,6 +193965,36 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:feather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -206128,6 +207872,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -206155,6 +207915,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -207955,6 +209730,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:fox",
           "category": "creature",
           "weight": 8,
@@ -207983,6 +209774,21 @@
           ]
         },
         {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
           "entityId": "minecraft:rabbit",
           "category": "creature",
           "weight": 4,
@@ -207997,6 +209803,21 @@
             "minecraft:rabbit",
             "minecraft:rabbit_foot",
             "minecraft:rabbit_hide"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -209748,6 +211569,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:fox",
           "category": "creature",
           "weight": 8,
@@ -209776,6 +211613,21 @@
           ]
         },
         {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
           "entityId": "minecraft:rabbit",
           "category": "creature",
           "weight": 4,
@@ -209790,6 +211642,21 @@
             "minecraft:rabbit",
             "minecraft:rabbit_foot",
             "minecraft:rabbit_hide"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -213574,6 +215441,22 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
           "entityId": "minecraft:cow",
           "category": "creature",
           "weight": 8,
@@ -213617,6 +215500,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
           ]
         },
         {
@@ -217081,6 +218979,22 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
           "entityId": "minecraft:cow",
           "category": "creature",
           "weight": 8,
@@ -217124,6 +219038,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
           ]
         },
         {
@@ -218915,6 +220844,22 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
           "entityId": "minecraft:cow",
           "category": "creature",
           "weight": 8,
@@ -218973,6 +220918,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
           ]
         },
         {
@@ -219669,19 +221629,6 @@
       "oreBlocks": [],
       "oreDistributions": [],
       "mobSpawns": [
-        {
-          "entityId": "cnb:end_whale",
-          "category": "creature",
-          "weight": 35,
-          "minCount": 3,
-          "maxCount": 8,
-          "placementType": "no_restrictions",
-          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
-          "hasPlacement": true,
-          "spawnCharge": "3",
-          "spawnEnergyBudget": "6",
-          "dropItems": []
-        },
         {
           "entityId": "roots:melody_sprout",
           "category": "creature",
@@ -226018,6 +227965,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:fox",
           "category": "creature",
           "weight": 8,
@@ -226046,6 +228009,21 @@
           ]
         },
         {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
           "entityId": "minecraft:rabbit",
           "category": "creature",
           "weight": 4,
@@ -226060,6 +228038,21 @@
             "minecraft:rabbit",
             "minecraft:rabbit_foot",
             "minecraft:rabbit_hide"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -228469,6 +230462,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -228481,6 +230490,36 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -234772,6 +236811,22 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
           "entityId": "minecraft:cow",
           "category": "creature",
           "weight": 8,
@@ -234815,6 +236870,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
           ]
         },
         {
@@ -236739,6 +238809,38 @@
           ]
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:donkey",
           "category": "creature",
           "weight": 1,
@@ -236779,6 +238881,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -238812,6 +240929,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:fox",
           "category": "creature",
           "weight": 8,
@@ -238840,6 +240973,21 @@
           ]
         },
         {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
           "entityId": "minecraft:rabbit",
           "category": "creature",
           "weight": 4,
@@ -238854,6 +241002,21 @@
             "minecraft:rabbit",
             "minecraft:rabbit_foot",
             "minecraft:rabbit_hide"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -239437,19 +241600,6 @@
       "oreBlocks": [],
       "oreDistributions": [],
       "mobSpawns": [
-        {
-          "entityId": "cnb:end_whale",
-          "category": "creature",
-          "weight": 35,
-          "minCount": 3,
-          "maxCount": 8,
-          "placementType": "no_restrictions",
-          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
-          "hasPlacement": true,
-          "spawnCharge": "3",
-          "spawnEnergyBudget": "6",
-          "dropItems": []
-        },
         {
           "entityId": "roots:melody_sprout",
           "category": "creature",
@@ -243152,6 +245302,38 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:donkey",
           "category": "creature",
           "weight": 1,
@@ -243194,6 +245376,36 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -244804,6 +247016,38 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:donkey",
           "category": "creature",
           "weight": 1,
@@ -244846,6 +247090,36 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -246526,6 +248800,38 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:donkey",
           "category": "creature",
           "weight": 1,
@@ -246568,6 +248874,36 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -248271,6 +250607,22 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
           "entityId": "minecraft:cow",
           "category": "creature",
           "weight": 8,
@@ -248314,6 +250666,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
           ]
         },
         {
@@ -260449,6 +262816,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -260476,6 +262859,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -266660,6 +269058,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -266687,6 +269101,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -268636,6 +271065,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -268678,6 +271123,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -272053,6 +274513,22 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
           "entityId": "minecraft:cow",
           "category": "creature",
           "weight": 8,
@@ -272096,6 +274572,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
           ]
         },
         {
@@ -277899,6 +280390,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:fox",
           "category": "creature",
           "weight": 8,
@@ -277927,6 +280434,21 @@
           ]
         },
         {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
           "entityId": "minecraft:rabbit",
           "category": "creature",
           "weight": 4,
@@ -277941,6 +280463,21 @@
             "minecraft:rabbit",
             "minecraft:rabbit_foot",
             "minecraft:rabbit_hide"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -279575,6 +282112,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:fox",
           "category": "creature",
           "weight": 8,
@@ -279603,6 +282156,21 @@
           ]
         },
         {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
           "entityId": "minecraft:rabbit",
           "category": "creature",
           "weight": 4,
@@ -279617,6 +282185,21 @@
             "minecraft:rabbit",
             "minecraft:rabbit_foot",
             "minecraft:rabbit_hide"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -281059,6 +283642,21 @@
           "spawnCharge": "",
           "spawnEnergyBudget": "",
           "dropItems": []
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
+          ]
         },
         {
           "entityId": "reanimal:butterfly",
@@ -282547,6 +285145,22 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
           "entityId": "minecraft:cow",
           "category": "creature",
           "weight": 8,
@@ -282590,6 +285204,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
           ]
         },
         {
@@ -289219,6 +291848,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -289246,6 +291891,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -292720,6 +295380,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:parrot",
           "category": "creature",
           "weight": 40,
@@ -292732,6 +295408,36 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:feather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -296785,6 +299491,22 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
           "entityId": "minecraft:cow",
           "category": "creature",
           "weight": 8,
@@ -296828,6 +299550,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
           ]
         },
         {
@@ -304141,6 +306878,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:fox",
           "category": "creature",
           "weight": 8,
@@ -304169,6 +306922,21 @@
           ]
         },
         {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
           "entityId": "minecraft:rabbit",
           "category": "creature",
           "weight": 4,
@@ -304183,6 +306951,21 @@
             "minecraft:rabbit",
             "minecraft:rabbit_foot",
             "minecraft:rabbit_hide"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -305767,6 +308550,22 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
           "entityId": "minecraft:cow",
           "category": "creature",
           "weight": 8,
@@ -305810,6 +308609,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
           ]
         },
         {
@@ -307283,6 +310097,21 @@
           "spawnCharge": "",
           "spawnEnergyBudget": "",
           "dropItems": []
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
+          ]
         },
         {
           "entityId": "minecraft:turtle",
@@ -308851,6 +311680,21 @@
           "spawnCharge": "",
           "spawnEnergyBudget": "",
           "dropItems": []
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
+          ]
         },
         {
           "entityId": "quark:crab",
@@ -317264,6 +320108,38 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:donkey",
           "category": "creature",
           "weight": 1,
@@ -317291,6 +320167,36 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -319144,6 +322050,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:fox",
           "category": "creature",
           "weight": 8,
@@ -319184,6 +322106,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -321098,6 +324035,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -321125,6 +324078,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -325261,6 +328229,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -325288,6 +328272,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -332657,6 +335656,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:fox",
           "category": "creature",
           "weight": 8,
@@ -332685,6 +335700,21 @@
           ]
         },
         {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
           "entityId": "minecraft:rabbit",
           "category": "creature",
           "weight": 4,
@@ -332699,6 +335729,21 @@
             "minecraft:rabbit",
             "minecraft:rabbit_foot",
             "minecraft:rabbit_hide"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -334551,6 +337596,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -334578,6 +337639,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -336298,6 +339374,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:fox",
           "category": "creature",
           "weight": 8,
@@ -336326,6 +339418,21 @@
           ]
         },
         {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
           "entityId": "minecraft:rabbit",
           "category": "creature",
           "weight": 4,
@@ -336340,6 +339447,21 @@
             "minecraft:rabbit",
             "minecraft:rabbit_foot",
             "minecraft:rabbit_hide"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -338158,6 +341280,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -338202,6 +341340,21 @@
             "minecraft:rabbit",
             "minecraft:rabbit_foot",
             "minecraft:rabbit_hide"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -339892,6 +343045,38 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:donkey",
           "category": "creature",
           "weight": 1,
@@ -339919,6 +343104,36 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -343151,6 +346366,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:fox",
           "category": "creature",
           "weight": 8,
@@ -343179,6 +346410,21 @@
           ]
         },
         {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
           "entityId": "minecraft:rabbit",
           "category": "creature",
           "weight": 4,
@@ -343193,6 +346439,21 @@
             "minecraft:rabbit",
             "minecraft:rabbit_foot",
             "minecraft:rabbit_hide"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -344865,6 +348126,22 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
           "entityId": "minecraft:cow",
           "category": "creature",
           "weight": 8,
@@ -344908,6 +348185,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
           ]
         },
         {
@@ -346517,6 +349809,22 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
           "entityId": "minecraft:cow",
           "category": "creature",
           "weight": 8,
@@ -346560,6 +349868,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
           ]
         },
         {
@@ -349496,6 +352819,22 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
           "entityId": "minecraft:cow",
           "category": "creature",
           "weight": 8,
@@ -349524,6 +352863,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
           ]
         },
         {
@@ -351245,6 +354599,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:parrot",
           "category": "creature",
           "weight": 40,
@@ -351257,6 +354627,36 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:feather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -354971,6 +358371,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:fox",
           "category": "creature",
           "weight": 8,
@@ -354999,6 +358415,21 @@
           ]
         },
         {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
           "entityId": "minecraft:rabbit",
           "category": "creature",
           "weight": 4,
@@ -355013,6 +358444,21 @@
             "minecraft:rabbit",
             "minecraft:rabbit_foot",
             "minecraft:rabbit_hide"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -356659,6 +360105,38 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
           "entityId": "minecraft:cow",
           "category": "creature",
           "weight": 8,
@@ -356687,6 +360165,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
           ]
         },
         {
@@ -359833,6 +363326,38 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:donkey",
           "category": "creature",
           "weight": 1,
@@ -359860,6 +363385,36 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -362795,6 +366350,22 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
           "entityId": "minecraft:cow",
           "category": "creature",
           "weight": 8,
@@ -362838,6 +366409,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:leather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
           ]
         },
         {
@@ -364662,6 +368248,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -364689,6 +368291,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -366504,6 +370121,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:parrot",
           "category": "creature",
           "weight": 40,
@@ -366516,6 +370149,36 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:feather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -368459,6 +372122,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:fox",
           "category": "creature",
           "weight": 8,
@@ -368487,6 +372166,21 @@
           ]
         },
         {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
           "entityId": "minecraft:rabbit",
           "category": "creature",
           "weight": 4,
@@ -368501,6 +372195,21 @@
             "minecraft:rabbit",
             "minecraft:rabbit_foot",
             "minecraft:rabbit_hide"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -373649,6 +377358,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -373693,6 +377418,21 @@
             "minecraft:rabbit",
             "minecraft:rabbit_foot",
             "minecraft:rabbit_hide"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -375436,6 +379176,38 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:goat",
           "category": "creature",
           "weight": 5,
@@ -375479,6 +379251,21 @@
           ]
         },
         {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
           "entityId": "minecraft:rabbit",
           "category": "creature",
           "weight": 4,
@@ -375493,6 +379280,21 @@
             "minecraft:rabbit",
             "minecraft:rabbit_foot",
             "minecraft:rabbit_hide"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -378697,6 +382499,54 @@
           "dropItems": []
         },
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:parrot",
           "category": "creature",
           "weight": 40,
@@ -378709,6 +382559,36 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:feather"
+          ]
+        },
+        {
+          "entityId": "minecraft:pig",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -381949,6 +385829,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:fox",
           "category": "creature",
           "weight": 10,
@@ -381989,6 +385885,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -383956,6 +387867,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -384000,6 +387927,21 @@
             "minecraft:rabbit",
             "minecraft:rabbit_foot",
             "minecraft:rabbit_hide"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -386008,6 +389950,22 @@
           ]
         },
         {
+          "entityId": "minecraft:cow",
+          "category": "creature",
+          "weight": 8,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:beef",
+            "minecraft:leather"
+          ]
+        },
+        {
           "entityId": "minecraft:horse",
           "category": "creature",
           "weight": 5,
@@ -386035,6 +389993,21 @@
           "spawnEnergyBudget": "",
           "dropItems": [
             "minecraft:porkchop"
+          ]
+        },
+        {
+          "entityId": "minecraft:sheep",
+          "category": "creature",
+          "weight": 12,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:mutton"
           ]
         },
         {
@@ -389078,6 +393051,22 @@
       ],
       "mobSpawns": [
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
           "entityId": "minecraft:wolf",
           "category": "creature",
           "weight": 5,
@@ -390305,6 +394294,22 @@
       ],
       "mobSpawns": [
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
           "entityId": "minecraft:wolf",
           "category": "creature",
           "weight": 5,
@@ -390857,6 +394862,22 @@
       ],
       "mobSpawns": [
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
           "entityId": "minecraft:wolf",
           "category": "creature",
           "weight": 5,
@@ -391396,6 +395417,22 @@
         }
       ],
       "mobSpawns": [
+        {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
         {
           "entityId": "minecraft:wolf",
           "category": "creature",
@@ -392396,6 +396433,22 @@
       ],
       "mobSpawns": [
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
           "entityId": "minecraft:wolf",
           "category": "creature",
           "weight": 5,
@@ -392941,6 +396994,22 @@
         }
       ],
       "mobSpawns": [
+        {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
         {
           "entityId": "minecraft:wolf",
           "category": "creature",
@@ -393667,6 +397736,22 @@
         }
       ],
       "mobSpawns": [
+        {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
         {
           "entityId": "minecraft:wolf",
           "category": "creature",
@@ -394443,6 +398528,22 @@
       ],
       "mobSpawns": [
         {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
+        {
           "entityId": "minecraft:wolf",
           "category": "creature",
           "weight": 5,
@@ -394964,6 +399065,22 @@
         }
       ],
       "mobSpawns": [
+        {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
         {
           "entityId": "minecraft:wolf",
           "category": "creature",
@@ -395488,6 +399605,22 @@
         }
       ],
       "mobSpawns": [
+        {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
         {
           "entityId": "minecraft:wolf",
           "category": "creature",
@@ -396622,6 +400755,22 @@
         }
       ],
       "mobSpawns": [
+        {
+          "entityId": "minecraft:chicken",
+          "category": "creature",
+          "weight": 10,
+          "minCount": 4,
+          "maxCount": 4,
+          "placementType": "on_ground",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "",
+          "spawnEnergyBudget": "",
+          "dropItems": [
+            "minecraft:chicken",
+            "minecraft:feather"
+          ]
+        },
         {
           "entityId": "minecraft:wolf",
           "category": "creature",
@@ -398962,21 +403111,6 @@
           "spawnCharge": "",
           "spawnEnergyBudget": "",
           "dropItems": []
-        },
-        {
-          "entityId": "minecraft:pig",
-          "category": "creature",
-          "weight": 10,
-          "minCount": 4,
-          "maxCount": 4,
-          "placementType": "on_ground",
-          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
-          "hasPlacement": true,
-          "spawnCharge": "",
-          "spawnEnergyBudget": "",
-          "dropItems": [
-            "minecraft:porkchop"
-          ]
         },
         {
           "entityId": "quark:crab",

@@ -1088,7 +1088,17 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["2973338AB622C5D6"]
+			dependencies: [
+				"2973338AB622C5D6"
+				"0545DF70043D964A"
+				"057C8372ED1CBDC0"
+				"134ACEA76F0200AD"
+				"2A171EE16DA22152"
+				"0C66306B20F7844C"
+				"6630D27FC9E3F285"
+				"0496A62983DE2ABB"
+				"3E8BB82A228A4727"
+			]
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
@@ -2996,6 +3006,102 @@
 			}]
 			x: 8.5d
 			y: 1.5d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "6E5DF222C3C745D1"
+			invisible: true
+			optional: true
+			preset: "advancement"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				hide_contents: false
+				id: "632D321EDD8756ED"
+				is_ender: false
+				is_team_reward: false
+				table_id: 5770973074849872376L
+				target_addressee: "Starshine Post"
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel_random"
+			}]
+			tasks: [{
+				advancement: "hearthandharvest:crows/lightning_never_strikes_twice"
+				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "6ED54E83BA0B5EE2"
+				type: "advancement"
+			}]
+			x: 7.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6E5DF222C3C745D1"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			id: "4398F2693072BEE0"
+			optional: true
+			preset: "advancement"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				hide_contents: false
+				id: "6F601EE7CFBC26A1"
+				is_ender: false
+				is_team_reward: false
+				table_id: 7328857662613080212L
+				target_addressee: "Starshine Post"
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel_random"
+			}]
+			tasks: [{
+				advancement: "hearthandharvest:crows/laid_to_rest"
+				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "1B889EF0F4A7A9BE"
+				type: "advancement"
+			}]
+			x: 8.5d
+			y: 4.5d
 		}
 	]
 }

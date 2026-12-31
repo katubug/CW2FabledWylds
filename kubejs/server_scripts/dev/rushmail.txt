@@ -1,0 +1,27 @@
+// dev only - /rushmail delivers all queued contact quests mail
+// untested, rename to .js to use
+// delete before export
+// uses mod internals from contact quests 2.4.1, might break on updates
+// skips choice reward cards and player-to-player mail
+
+const $RushMailRewards = Java.loadClass('com.creeperyang.contactquests.data.RewardDistributionManager')
+const $RushMailTasks = Java.loadClass('com.creeperyang.contactquests.data.TaskDeliverySavedData')
+
+function rushMailTick(level, ticks) {
+	let tasks = $RushMailTasks.Companion.get(level)
+	for (let i = 0; i < ticks; i++) {
+		tasks.tick(level)
+		$RushMailRewards.INSTANCE.onServerTick(level)
+	}
+}
+
+ServerEvents.commandRegistry(event => {
+	event.register(event.commands.literal('rushmail')
+		.requires(s => s.hasPermission(2))
+		.executes(ctx => {
+			// 6000 there, 6000 back
+			rushMailTick(ctx.source.server.overworld(), 12000)
+			ctx.source.sendSystemMessage(Text.of('mail rushed'))
+			return 1
+		}))
+})

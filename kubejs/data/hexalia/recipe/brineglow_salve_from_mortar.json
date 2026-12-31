@@ -1,0 +1,19 @@
+{
+  "type": "hexerei:pestle_and_mortar",
+  "ingredients": [
+    {
+      "item": "hexalia:siren_paste"
+    },
+    {
+      "item": "hexalia:tree_resin"
+    },
+    {
+      "item": "hexalia:lotus_blossom"
+    }
+  ],
+  "output": {
+    "id": "hexalia:brineglow_salve",
+    "count": 1
+  },
+  "grindingTime": 300
+}

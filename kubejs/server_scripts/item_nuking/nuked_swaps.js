@@ -6,6 +6,7 @@ const NUKED_SWAPS = {
 	'mysticsbiomes:cherries': 'hearthandharvest:cherry',
 	'hearthandharvest:apple_crate': 'quark:apple_crate',
 	'enchanted:mandrake_root': 'hexalia:mandrake',
+	'enchanted:earmuffs': 'hexalia:earplugs',
 	'autumnity:syrup_bottle': 'hearthandharvest:syrup_bottle',
 	'enchanted:belladonna_seeds': 'hexerei:belladonna_seeds',
 	'hexalia:mutavis': 'enchanted:mutandis',

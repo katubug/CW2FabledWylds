@@ -1,0 +1,29 @@
+{
+  "assigned_items": [
+    "hexalia:earplugs"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "hexalia:earplugs"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Earplugs",
+          "template": "modopedia:page/headered_text",
+          "text": "When dealing with Mandrakes, protection for your ears is essential.\n\n$(b)Earplugs$(/b) won't make a Mandrake any quieter, but they will keep its scream from hurting, sickening or stunning you."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "recipe": "hexalia:earplugs",
+          "template": "modopedia:page/crafting"
+        }
+      ]
+    }
+  ],
+  "title": "Earplugs"
+}

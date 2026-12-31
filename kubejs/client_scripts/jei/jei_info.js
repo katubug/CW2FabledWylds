@@ -181,11 +181,12 @@ RecipeViewerEvents.addInformation('item', event => {
                         'wooden_victorian_bracket_scroll_shelf', 'wooden_victorian_bracket_star', 'wooden_victorian_bracket_star_scroll'
                 ]
         }
+        // one add per base, every add walks all of jei's items
         Object.keys(drillOnly).forEach(base => {
-                drillOnly[base].forEach(id => {
-                        event.add('cluttered:' + id, [
-                                "Place " + base + ", then right click the block with a Hand Drill. Keep clicking until you get the style you want."
-                        ])
-                })
+                let ids = drillOnly[base].map(id => 'cluttered:' + id).filter(id => Item.exists(id))
+                if (!ids.length) return
+                event.add(ids, [
+                        "Place " + base + ", then right click the block with a Hand Drill. Keep clicking until you get the style you want."
+                ])
         })
 })

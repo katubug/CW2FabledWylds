@@ -33,10 +33,11 @@ function inPoisonPlant(entity) {
 }
 
 NativeEvents.onEvent(MobEffectApplicable, (event) => {
-    let entity = event.getEntity()
-    if (entity.level.isClientSide()) return
+    // effect first, so the entity only reaches js for poison
     // needs String() or the compare never matches
     if (String(event.getEffectInstance().getEffect().getRegisteredName()) != 'minecraft:poison') return
+    let entity = event.getEntity()
+    if (entity.level.isClientSide()) return
     if (!isProtected(entity)) return
     if (inPoisonPlant(entity)) event.setResult(ApplicableResult.DO_NOT_APPLY)
 })

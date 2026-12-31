@@ -41,7 +41,7 @@
 			rotation: 0.0d
 			width: 8.0d
 			x: 5.0d
-			y: -1.0d
+			y: -5.0d
 		}
 		{
 			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:defaultwork in progress"
@@ -107,8 +107,8 @@
 				item: { count: 1, id: "reliquary:pedestals/passive/white_passive_pedestal" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 3.5d
+			x: 2.0d
+			y: -2.5d
 		}
 		{
 			extraquests_calendar: {
@@ -397,8 +397,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 3.5d
+			x: 6.5d
+			y: -2.5d
 		}
 		{
 			extraquests_calendar: {
@@ -445,8 +445,8 @@
 				item: { count: 1, id: "supplementaries:globe" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 3.5d
+			x: 3.5d
+			y: -2.5d
 		}
 		{
 			extraquests_calendar: {
@@ -488,8 +488,8 @@
 				item: { count: 1, id: "supplementaries:pedestal" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 4.5d
+			x: 3.5d
+			y: -1.0d
 		}
 		{
 			extraquests_calendar: {
@@ -534,7 +534,7 @@
 				type: "item"
 			}]
 			x: 6.5d
-			y: 2.5d
+			y: -4.0d
 		}
 		{
 			extraquests_calendar: {
@@ -582,7 +582,7 @@
 				type: "item"
 			}]
 			x: 5.0d
-			y: 3.5d
+			y: -2.5d
 		}
 		{
 			extraquests_calendar: {
@@ -635,8 +635,8 @@
 				item: { count: 1, id: "supplementaries:blackboard" }
 				type: "item"
 			}]
-			x: 5.5d
-			y: 2.5d
+			x: 5.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["7D82FBD000D41F84"]
@@ -688,7 +688,7 @@
 				type: "item"
 			}]
 			x: 2.0d
-			y: 0.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["226368447EC1C9A9"]
@@ -750,8 +750,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 0.0d
+			x: 3.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["32DCF4F0C230C940"]
@@ -801,8 +801,8 @@
 				item: { components: { "ftbfiltersystem:filter": "or(item_tag(handcrafted:trophies))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 0.0d
+			x: 2.0d
+			y: 5.5d
 		}
 		{
 			extraquests_calendar: {
@@ -938,8 +938,8 @@
 					type: "item"
 				}
 			]
-			x: 5.5d
-			y: 0.0d
+			x: 3.5d
+			y: 5.5d
 		}
 		{
 			extraquests_calendar: {
@@ -1071,8 +1071,8 @@
 				type: "stat"
 				value: 50
 			}]
-			x: 7.5d
-			y: 4.5d
+			x: 8.0d
+			y: -1.0d
 		}
 		{
 			extraquests_calendar: {
@@ -1113,8 +1113,8 @@
 				item: { components: { "ftbfiltersystem:filter": "or(item(beautify:warped_trellis)item(beautify:oak_trellis)item(beautify:spruce_trellis)item(beautify:dark_oak_trellis)item(beautify:crimson_trellis)item(beautify:mangrove_trellis)item(beautify:acacia_trellis)item(beautify:jungle_trellis)item(beautify:birch_trellis))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 7.0d
-			y: 3.5d
+			x: 8.0d
+			y: -2.5d
 		}
 		{
 			extraquests_calendar: {
@@ -1189,8 +1189,8 @@
 				item: { components: { "ftbfiltersystem:filter": "or(item(astikorcartsredux:oak_supply_cart)item(astikorcartsredux:spruce_supply_cart)item(astikorcartsredux:birch_supply_cart)item(astikorcartsredux:acacia_supply_cart)item(astikorcartsredux:cherry_supply_cart)item(astikorcartsredux:jungle_supply_cart)item(astikorcartsredux:dark_oak_supply_cart)item(astikorcartsredux:crimson_supply_cart)item(astikorcartsredux:warped_supply_cart)item(astikorcartsredux:mangrove_supply_cart)item(astikorcartsredux:bamboo_supply_cart))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 2.5d
+			x: 8.0d
+			y: -4.0d
 		}
 		{
 			extraquests_calendar: {
@@ -1693,8 +1693,8 @@
 				item: { count: 1, id: "quark:glass_item_frame" }
 				type: "item"
 			}]
-			x: 3.5d
-			y: 4.5d
+			x: 2.0d
+			y: -1.0d
 		}
 		{
 			extraquests_calendar: {
@@ -1737,7 +1737,7 @@
 				type: "item"
 			}]
 			x: 6.5d
-			y: 4.5d
+			y: -1.0d
 		}
 		{
 			extraquests_calendar: {
@@ -1776,8 +1776,8 @@
 				item: { count: 1, id: "serene_shrubbery:bloom_basket" }
 				type: "item"
 			}]
-			x: 5.5d
-			y: 4.5d
+			x: 5.0d
+			y: -1.0d
 		}
 		{
 			extraquests_calendar: {
@@ -1818,8 +1818,69 @@
 				item: { count: 1, id: "whimsy_deco:gatcha_machine" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 2.5d
+			x: 3.5d
+			y: -4.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "4ACB77533A64CA0E"
+			preset: "item"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 5
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "0D7691245D34A2A2"
+					is_ender: false
+					is_team_reward: false
+					item: {
+						count: 1
+						id: "cluttered:diamond_wallpaper_red_mushroom"
+					}
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel"
+				}
+				{
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "4F559220034C1CF0"
+					is_ender: false
+					is_team_reward: false
+					table_id: 5770973074849872376L
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel_random"
+				}
+			]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "27000116A5D68BA3"
+				item: { count: 1, id: "cluttered:hand_drill" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.0d
 		}
 	]
 }

@@ -4,10 +4,10 @@
 const LivingIncomingDamageEvent = Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent')
 
 NativeEvents.onEvent(LivingIncomingDamageEvent, (event) => {
-    let entity = event.getEntity()
-    if (entity.isPlayer()) return
+    // source first, so the entity only reaches js for actual spikes
     let key = event.getSource().typeHolder().unwrapKey()
     if (!key.isPresent()) return
     // needs String() or the compare never matches
-    if (String(key.get().location()) == 'reanimal:hedgehog_spikes') event.setCanceled(true)
+    if (String(key.get().location()) != 'reanimal:hedgehog_spikes') return
+    if (!event.getEntity().isPlayer()) event.setCanceled(true)
 })

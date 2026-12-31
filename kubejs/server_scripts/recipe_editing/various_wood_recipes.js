@@ -52,7 +52,6 @@ ServerEvents.recipes((e) => {
 			ingredients: [{ item: ingredient }],
 			result: [{ item: { count: 1, id: output } }],
 			tool: [
-				{ type: "farmersdelight:item_ability", action: "axe_dig" },
 				{ tag: "minecraft:axes" }
 			],
 		}).id(
@@ -75,7 +74,6 @@ ServerEvents.recipes((e) => {
 			],
 			sound: { sound_id: "minecraft:item.axe.strip" },
 			tool: [
-				{ type: "farmersdelight:item_ability", action: "axe_strip" },
 				{ tag: "minecraft:axes" }
 			],
 		}).id(

@@ -8,7 +8,7 @@ let hierophant = null
 
 NativeEvents.onEvent(PickupXp, event => {
 	const player = event.getEntity()
-	if (player.level().isClientSide()) return
+	if (player.level.isClientSide()) return // rhino sees level as a field, not level()
 	if (!hierophant) hierophant = Item.of('tarotcards:the_hierophant').getItem()
 	if (!TarotItem.hasTarot(player, hierophant)) return
 

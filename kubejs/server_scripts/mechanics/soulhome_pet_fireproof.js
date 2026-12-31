@@ -14,7 +14,7 @@ NativeEvents.onEvent($SoulPetDamageEvent, (event) => {
     if (!SOUL_PET_FIRE_DAMAGE.includes(String(key.get().location()))) return
     if (!(entity instanceof $SoulPetOwnable) || entity.getOwnerUUID() == null) return
     // soulhome dims are soulhome:<player uuid>
-    if (String(entity.level().getDimension().getNamespace()) != 'soulhome') return
+    if (String(entity.level.getDimension().getNamespace()) != 'soulhome') return
 
     event.setCanceled(true)
     entity.clearFire()

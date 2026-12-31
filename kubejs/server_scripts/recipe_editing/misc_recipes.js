@@ -151,6 +151,10 @@ ServerEvents.recipes(event => {
 			B: 'enchanted:mutandis'
 		}
 	)
+	// magic saplings
+	event.shapeless('kubejs:silverwood_sapling', ['minecraft:birch_sapling', 'thaumon:mutagen']).id('fabled_wylds:silverwood_sapling')
+	event.shapeless('kubejs:greatwood_sapling', ['minecraft:dark_oak_sapling', 'thaumon:mutagen']).id('fabled_wylds:greatwood_sapling')
+
 	//tea
 	event.shapeless(
 		Item.of('herbalbrews:tea_leaf_crate'),

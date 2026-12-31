@@ -1,5 +1,6 @@
 {
 	always_invisible: true
+	autofocus_id: "70ED3A6D5F28525F"
 	default_hide_dependency_lines: false
 	default_min_width: 350
 	default_quest_shape: ""
@@ -16,94 +17,6 @@
 	quest_links: [ ]
 	quests: [
 		{
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				hide_inactive: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			id: "130A8A33BCD133FA"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				exclude_from_claim_all: true
-				hide_contents: false
-				id: "612911A69BBFD552"
-				is_ender: false
-				is_team_reward: false
-				table_id: 5770973074849872376L
-				target_addressee: "Starshine Post"
-				team_reward_multiplier: 1.0f
-				type: "contactquests:parcel_random"
-			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "2289C34B76F79ABC"
-				item: { count: 1, id: "hexerei:spell_scroll" }
-				type: "item"
-			}]
-			x: 0.0d
-			y: 5.0d
-		}
-		{
-			dependencies: ["130A8A33BCD133FA"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				hide_inactive: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			id: "4B8CDE5402C84F72"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				exclude_from_claim_all: true
-				hide_contents: false
-				id: "32DFBB4C451444A3"
-				is_ender: false
-				is_team_reward: false
-				table_id: 7328857662613080212L
-				target_addressee: "Starshine Post"
-				team_reward_multiplier: 1.0f
-				type: "contactquests:parcel_random"
-			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "7C4F33C6D88B0A7E"
-				item: { count: 1, id: "hexerei:spellbook" }
-				type: "item"
-			}]
-			x: 2.0d
-			y: 5.0d
-		}
-		{
-			dependencies: ["130A8A33BCD133FA"]
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
@@ -366,92 +279,6 @@
 			y: 9.0d
 		}
 		{
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				hide_inactive: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			id: "6120D82185A7D8E9"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				exclude_from_claim_all: true
-				hide_contents: false
-				id: "2E2F8292D312D260"
-				is_ender: false
-				is_team_reward: false
-				table_id: 5770973074849872376L
-				target_addressee: "Starshine Post"
-				team_reward_multiplier: 1.0f
-				type: "contactquests:parcel_random"
-			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "30D0F9EE6A0B091C"
-				item: { components: { "ftbfiltersystem:filter": "or(item(hexerei:willow_perch)item(hexerei:witch_hazel_perch)item(hexerei:mahogany_perch))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 6.0d
-			y: 5.0d
-		}
-		{
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				hide_inactive: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			id: "5CDEB879C7647C83"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				exclude_from_claim_all: true
-				hide_contents: false
-				id: "36360B60E775DB60"
-				is_ender: false
-				is_team_reward: false
-				table_id: 6895470215093009548L
-				target_addressee: "Starshine Post"
-				team_reward_multiplier: 1.0f
-				type: "contactquests:parcel_random"
-			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "48CC4A2096141504"
-				item: { count: 1, id: "hexerei:jasmine_flowers" }
-				type: "item"
-			}]
-			x: 6.0d
-			y: 7.0d
-		}
-		{
 			dependencies: ["604AD89D9531761B"]
 			extraquests_calendar: {
 				active_quests: 3
@@ -506,142 +333,6 @@
 				weekday: 1
 				weekly: 0b
 			}
-			id: "6E5DF222C3C745D1"
-			invisible: true
-			optional: true
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				exclude_from_claim_all: true
-				hide_contents: false
-				id: "632D321EDD8756ED"
-				is_ender: false
-				is_team_reward: false
-				table_id: 5770973074849872376L
-				target_addressee: "Starshine Post"
-				team_reward_multiplier: 1.0f
-				type: "contactquests:parcel_random"
-			}]
-			tasks: [{
-				advancement: "hearthandharvest:crows/lightning_never_strikes_twice"
-				criterion: ""
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "6ED54E83BA0B5EE2"
-				type: "advancement"
-			}]
-			x: 8.0d
-			y: 12.0d
-		}
-		{
-			dependencies: ["6E5DF222C3C745D1"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				hide_inactive: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			id: "4398F2693072BEE0"
-			invisible: true
-			optional: true
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				exclude_from_claim_all: true
-				hide_contents: false
-				id: "6F601EE7CFBC26A1"
-				is_ender: false
-				is_team_reward: false
-				table_id: 7328857662613080212L
-				target_addressee: "Starshine Post"
-				team_reward_multiplier: 1.0f
-				type: "contactquests:parcel_random"
-			}]
-			tasks: [{
-				advancement: "hearthandharvest:crows/laid_to_rest"
-				criterion: ""
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "1B889EF0F4A7A9BE"
-				type: "advancement"
-			}]
-			x: 10.0d
-			y: 12.0d
-		}
-		{
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				hide_inactive: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			id: "509F0B70A54134DC"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				exclude_from_claim_all: true
-				hide_contents: false
-				id: "5576F483E46B45B1"
-				is_ender: false
-				is_team_reward: false
-				table_id: 7159471207534106979L
-				target_addressee: "Starshine Post"
-				team_reward_multiplier: 1.0f
-				type: "contactquests:parcel_random"
-			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "6F16CE2A681403AC"
-				item: { components: { "ftbfiltersystem:filter": "or(item(roots:bogged_skull)item(roots:drowned_head)item(roots:enderman_head)item(roots:husk_head)item(roots:illusioner_head)item(roots:iron_golem_head)item(roots:piglin_brute_head)item(roots:pillager_head)item(roots:stray_skull)item(roots:villager_head)item(roots:wandering_trader_head)item(roots:witch_head)item(roots:zombie_villager_head)item(roots:zombified_piglin_head))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 2.0d
-			y: 15.0d
-		}
-		{
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				hide_inactive: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
 			id: "70ED3A6D5F28525F"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -671,11 +362,10 @@
 				item: { count: 1, id: "roots:wardstone" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 15.0d
+			x: 3.5d
+			y: 12.0d
 		}
 		{
-			dependencies: ["3A51A2B4DE09D7D7"]
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
@@ -687,17 +377,217 @@
 				weekly: 0b
 			}
 			icon: {
-				id: "easy_villagers:trader"
+				id: "wildskies:star_atlas"
 			}
-			id: "4A7D13E95C20B68F"
+			id: "7D560A693153FA48"
+			preset: "start"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				exclude_from_claim_all: true
 				hide_contents: false
-				id: "3F91C4B7620DE85A"
+				id: "370CA13C7560CF23"
 				is_ender: false
 				is_team_reward: false
 				table_id: 5770973074849872376L
+				target_addressee: "Starshine Post"
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel_random"
+			}]
+			tasks: [
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "31733D675CD134FC"
+					item: { count: 1, id: "wildskies:star_atlas" }
+					type: "item"
+				}
+				{
+					advancement: "wildskies:first_constellation"
+					criterion: ""
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					icon: {
+						id: "minecraft:spyglass"
+					}
+					id: "34D287D428920E52"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["7D560A693153FA48"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "608CB3626E5260E2"
+			preset: "item"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "6DBD7CDDE1A9DD82"
+					is_ender: false
+					is_team_reward: false
+					table_id: 5770973074849872376L
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel_random"
+				}
+				{
+					count: 2
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "23BD407FA9A06048"
+					is_ender: false
+					is_team_reward: false
+					item: {
+						count: 1
+						id: "wildskies:star_shard"
+					}
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel"
+				}
+			]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "2827452258D68F33"
+				item: { count: 1, id: "wildskies:telescope" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["608CB3626E5260E2"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "wildskies:star_lens"
+			}
+			id: "57170E8A64D4B4EC"
+			preset: "progression"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				hide_contents: false
+				id: "364EE441303BC86D"
+				is_ender: false
+				is_team_reward: false
+				table_id: 7328857662613080212L
+				target_addressee: "Starshine Post"
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel_random"
+			}]
+			tasks: [
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "2CFB48E10F63881E"
+					item: { count: 1, id: "wildskies:star_lens" }
+					type: "item"
+				}
+				{
+					advancement: "wildskies:first_hidden"
+					criterion: ""
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					icon: {
+						id: "wildskies:telescope"
+					}
+					id: "5EC68377780AB874"
+					type: "advancement"
+				}
+			]
+			x: 5.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["57170E8A64D4B4EC"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "717DF552F61A2B73"
+			preset: "progression"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				hide_contents: false
+				id: "20FA52D5E8704F14"
+				is_ender: false
+				is_team_reward: false
+				table_id: 7328857662613080212L
 				target_addressee: "Starshine Post"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel_random"
@@ -714,11 +604,206 @@
 					timer_enabled: 0b
 					timer_start: "FIRST_PROGRESS"
 				}
-				id: "5D2E86F1A394C07B"
-				type: "checkmark"
+				id: "62353DC748C46FBE"
+				item: { count: 1, id: "wildskies:orrery" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["7D560A693153FA48"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "35CD790B96EE1A7A"
+			optional: true
+			preset: "advancement"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				hide_contents: false
+				id: "39F9EF27EC77B043"
+				is_ender: false
+				is_team_reward: false
+				table_id: 7159471207534106979L
+				target_addressee: "Starshine Post"
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel_random"
+			}]
+			tasks: [{
+				advancement: "wildskies:all_planets"
+				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "wildskies:planet_mobile"
+				}
+				id: "4D1044FA02399949"
+				type: "advancement"
+			}]
+			x: 2.5d
+			y: 17.0d
+		}
+		{
+			dependencies: ["608CB3626E5260E2"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "77CD58E25993E0D8"
+			optional: true
+			preset: "advancement"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				hide_contents: false
+				id: "63EF97FF8FE5FE1D"
+				is_ender: false
+				is_team_reward: false
+				table_id: 7328857662613080212L
+				target_addressee: "Starshine Post"
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel_random"
+			}]
+			tasks: [{
+				advancement: "wildskies:all_moons"
+				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "minecraft:clock"
+				}
+				id: "49ACD8B8D72070B6"
+				type: "advancement"
+			}]
+			x: 5.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["7D560A693153FA48"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "49567D2BD0E86264"
+			optional: true
+			preset: "advancement"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				hide_contents: false
+				id: "23951EDC28D6E92D"
+				is_ender: false
+				is_team_reward: false
+				table_id: 7328857662613080212L
+				target_addressee: "Starshine Post"
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel_random"
+			}]
+			tasks: [{
+				advancement: "wildskies:comet"
+				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "wildskies:star_shard"
+				}
+				id: "169BFB969B543D99"
+				type: "advancement"
 			}]
 			x: 0.0d
-			y: 21.0d
+			y: 17.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "66538AA85BC2EB13"
+			preset: "item"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				hide_contents: false
+				id: "77C065D4593D1EF5"
+				is_ender: false
+				is_team_reward: false
+				table_id: 6895470215093009548L
+				target_addressee: "Starshine Post"
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel_random"
+			}]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "7D8F8CDFEC712157"
+				item: { count: 1, id: "craftingstation:crafting_station" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 24.0d
 		}
 	]
 }

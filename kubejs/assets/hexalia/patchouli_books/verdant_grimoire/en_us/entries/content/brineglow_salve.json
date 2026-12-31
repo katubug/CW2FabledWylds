@@ -1,0 +1,17 @@
+{
+  "name": "Brineglow Salve",
+  "icon": "hexalia:brineglow_salve",
+  "category": "hexalia:content",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Grants Brineglow for 90 seconds. While submerged, you see farther and mine as if you had Aqua Affinity. The mining bonus does not stack with that enchantment. Swimming still slows mining."
+    },
+    {
+      "type": "text",
+      "title": "Preparation",
+      "text": "Ground in the $(l:hexalia:core_mechanics/mortar_and_pestle)Pestle and Mortar$(/l) from $(thing)Hexerei$(). Check JEI for the recipe."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 ["Circle Magic Options"]
 	#Disabled rite types
-	disabled_rites = []
+	disabled_rites = ["enchanted:waystone_charged", "enchanted:waystone_blooded_charged", "enchanted:transpose_caster_blooded", "enchanted:sky_wrath_blooded", "enchanted:sky_wrath_blooded_charged", "enchanted:protection_temporary_blooded"]
 
 ["Altar Options"]
 	#Range of altars

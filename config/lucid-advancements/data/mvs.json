@@ -1,0 +1,16 @@
+{
+  "mod_id": "mvs",
+  "categories": [
+    {
+      "id": "root",
+      "advancement_root": "mvs:root",
+      "title": "advancements.mvs.root.title",
+      "description": "advancements.mvs.root.description",
+      "icon": {
+        "type": "item",
+        "value": "minecraft:compass"
+      },
+      "enabled": true
+    }
+  ]
+}

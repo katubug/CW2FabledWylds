@@ -1,0 +1,4 @@
+[sync]
+	#When true, every player may use /sga:admin commands while the server is forcing sky sync.
+	#Players with permission level 2 or higher can always use them.
+	allowAdminCommands = false

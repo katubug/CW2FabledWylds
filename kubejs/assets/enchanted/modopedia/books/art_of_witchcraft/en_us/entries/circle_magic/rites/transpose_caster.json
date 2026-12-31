@@ -1,0 +1,31 @@
+{
+  "assigned_items": [],
+  "icon": {
+    "count": 1,
+    "id": "minecraft:ender_pearl"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Transpose Caster",
+          "template": "modopedia:page/headered_text",
+          "text": "Teleports the caster of the rite to the location contained within a $(b)$(el:circle_magic/rites/waystone)bound$(/el)$(/b) waymaker. The rite uses up the waymaker.\n\nThe witches association has reported occasional instances of parts being left behind."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "components": [
+            {
+              "rite": "enchanted:transpose_caster",
+              "template": "enchanted:page/rite"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title": "Transpose Caster"
+}

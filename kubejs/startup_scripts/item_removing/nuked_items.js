@@ -934,7 +934,8 @@ global.NUKED_ITEMS = [
     'hollowmarch:bamboo_bookshelf',
     //enchanted mandrake
     'enchanted:mandrake_root',
-    'enchanted:mandrake_seeds'
+    'enchanted:mandrake_seeds',
+    'enchanted:earmuffs' // hexalia earplugs instead
 ]
 
 // specific variants, only hidden from creative + JEI

@@ -16,7 +16,7 @@ soulhomeResetPhantomTimer = true
 #Requires SoulHome.
 soulhomeIslandPicker = true
 #How far (in blocks) the Wayfarer's Compass looks for structures around the player.
-#Larger values make each search slower.
+#Larger values are slower.
 # Default: 1024
 # Range: 64 ~ 8192
 compassSearchRadius = 1024

@@ -391,9 +391,9 @@
 	},
 	"minecraft:cherry_leaves": {
 		"tag": [
-			"minecraft:flowers",
-			4.0,
-			40.0
+			"minecraft:leaves",
+			2.0,
+			150.0
 		]
 	},
 	"minecraft:dark_oak_leaves": {
@@ -419,9 +419,9 @@
 	},
 	"minecraft:flowering_azalea_leaves": {
 		"tag": [
-			"minecraft:flowers",
-			4.0,
-			40.0
+			"minecraft:leaves",
+			2.0,
+			150.0
 		]
 	},
 	"minecraft:short_grass": {
@@ -1040,9 +1040,9 @@
 	},
 	"colorfulazaleas:magenta_flowering_azalea_leaves": {
 		"tag": [
-			"minecraft:flowers",
-			4.0,
-			40.0
+			"minecraft:leaves",
+			2.0,
+			150.0
 		]
 	},
 	"colorfulazaleas:magenta_blooming_azalea_leaves": {
@@ -1096,9 +1096,9 @@
 	},
 	"colorfulazaleas:light_blue_flowering_azalea_leaves": {
 		"tag": [
-			"minecraft:flowers",
-			4.0,
-			40.0
+			"minecraft:leaves",
+			2.0,
+			150.0
 		]
 	},
 	"colorfulazaleas:light_blue_blooming_azalea_leaves": {
@@ -1208,9 +1208,9 @@
 	},
 	"colorfulazaleas:lime_flowering_azalea_leaves": {
 		"tag": [
-			"minecraft:flowers",
-			4.0,
-			40.0
+			"minecraft:leaves",
+			2.0,
+			150.0
 		]
 	},
 	"colorfulazaleas:lime_blooming_azalea_leaves": {
@@ -1320,9 +1320,9 @@
 	},
 	"colorfulazaleas:gray_flowering_azalea_leaves": {
 		"tag": [
-			"minecraft:flowers",
-			4.0,
-			40.0
+			"minecraft:leaves",
+			2.0,
+			150.0
 		]
 	},
 	"colorfulazaleas:gray_blooming_azalea_leaves": {
@@ -1376,9 +1376,9 @@
 	},
 	"colorfulazaleas:light_gray_flowering_azalea_leaves": {
 		"tag": [
-			"minecraft:flowers",
-			4.0,
-			40.0
+			"minecraft:leaves",
+			2.0,
+			150.0
 		]
 	},
 	"colorfulazaleas:light_gray_blooming_azalea_leaves": {
@@ -1432,9 +1432,9 @@
 	},
 	"colorfulazaleas:cyan_flowering_azalea_leaves": {
 		"tag": [
-			"minecraft:flowers",
-			4.0,
-			40.0
+			"minecraft:leaves",
+			2.0,
+			150.0
 		]
 	},
 	"colorfulazaleas:cyan_blooming_azalea_leaves": {
@@ -1544,9 +1544,9 @@
 	},
 	"colorfulazaleas:blue_flowering_azalea_leaves": {
 		"tag": [
-			"minecraft:flowers",
-			4.0,
-			40.0
+			"minecraft:leaves",
+			2.0,
+			150.0
 		]
 	},
 	"colorfulazaleas:blue_blooming_azalea_leaves": {
@@ -1600,9 +1600,9 @@
 	},
 	"colorfulazaleas:brown_flowering_azalea_leaves": {
 		"tag": [
-			"minecraft:flowers",
-			4.0,
-			40.0
+			"minecraft:leaves",
+			2.0,
+			150.0
 		]
 	},
 	"colorfulazaleas:brown_blooming_azalea_leaves": {
@@ -1656,9 +1656,9 @@
 	},
 	"colorfulazaleas:green_flowering_azalea_leaves": {
 		"tag": [
-			"minecraft:flowers",
-			4.0,
-			40.0
+			"minecraft:leaves",
+			2.0,
+			150.0
 		]
 	},
 	"colorfulazaleas:green_blooming_azalea_leaves": {
@@ -1768,9 +1768,9 @@
 	},
 	"colorfulazaleas:black_flowering_azalea_leaves": {
 		"tag": [
-			"minecraft:flowers",
-			4.0,
-			40.0
+			"minecraft:leaves",
+			2.0,
+			150.0
 		]
 	},
 	"colorfulazaleas:black_blooming_azalea_leaves": {
@@ -2851,6 +2851,20 @@
 			40.0
 		]
 	},
+	"decorative_blocks:dark_oak_beam": {
+		"tag": [
+			"minecraft:logs",
+			4.0,
+			50.0
+		]
+	},
+	"decorative_blocks:oak_beam": {
+		"tag": [
+			"minecraft:logs",
+			4.0,
+			50.0
+		]
+	},
 	"decorative_blocks:spruce_beam": {
 		"tag": [
 			"minecraft:logs",
@@ -2873,20 +2887,6 @@
 		]
 	},
 	"decorative_blocks:jungle_beam": {
-		"tag": [
-			"minecraft:logs",
-			4.0,
-			50.0
-		]
-	},
-	"decorative_blocks:dark_oak_beam": {
-		"tag": [
-			"minecraft:logs",
-			4.0,
-			50.0
-		]
-	},
-	"decorative_blocks:oak_beam": {
 		"tag": [
 			"minecraft:logs",
 			4.0,
@@ -7993,9 +7993,9 @@
 	},
 	"dreamwoods:orange_jungle_leaves": {
 		"tag": [
-			"minecraft:flowers",
-			4.0,
-			40.0
+			"minecraft:leaves",
+			2.0,
+			150.0
 		]
 	},
 	"dreamwoods:palm_leaves": {
@@ -8021,9 +8021,9 @@
 	},
 	"dreamwoods:pink_jungle_leaves": {
 		"tag": [
-			"minecraft:flowers",
-			4.0,
-			40.0
+			"minecraft:leaves",
+			2.0,
+			150.0
 		]
 	},
 	"dreamwoods:poplar_leaves": {
@@ -8161,9 +8161,9 @@
 	},
 	"dreamwoods:white_flowering_leaves": {
 		"tag": [
-			"minecraft:flowers",
-			4.0,
-			40.0
+			"minecraft:leaves",
+			2.0,
+			150.0
 		]
 	},
 	"dreamwoods:willow_leaves": {

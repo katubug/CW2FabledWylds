@@ -59,3 +59,12 @@ ftbTextShadowOffsetY = 1
 #This bypasses FTB's config entirely and cancels death waypoint creation at the source.
 #I wish it hadn't come to this. Requires FTB Chunks.
 disableDeathWaypoints = true
+#Default min opened quest window width for every chapter, so you don't have to set it on each one.
+#If you set a chapter default, that overrides this.
+#Set to 0 to turn this off. Works even if ftbStyling is false. Requires FTB Quests.
+# Default: 0
+# Range: 0 ~ 3000
+defaultMinQuestWindowWidth = 350
+#Whether Field Guide's animal pages get extra icons for taming and breeding foods.
+#Requires Field Guide.
+fieldGuideAnimalInfo = true

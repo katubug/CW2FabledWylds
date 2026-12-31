@@ -4,6 +4,10 @@
 // broom_closet knows where each island's custom spawn is
 const SoulHomeArrival = Java.loadClass('heykatu.broom_closet.soulhome.SoulHomeArrival')
 
+// everything under y 0. 8k out is way past any island, a bigger box gets slow
+const SoulHomeAABB = Java.loadClass('net.minecraft.world.phys.AABB')
+const SOULHOME_VOID_BOX = new SoulHomeAABB(-8192, -2048, -8192, 8192, 0, 8192)
+
 ServerEvents.tick((event) => {
     let server = event.server
     if (server.getTickCount() % 10 != 0) return
@@ -15,7 +19,8 @@ ServerEvents.tick((event) => {
         // only looked up if something actually fell
         let spawn = null
 
-        level.getEntities().forEach((entity) => {
+        // box query so only stuff that actually fell reaches js
+        level.getEntitiesWithin(SOULHOME_VOID_BOX).forEach((entity) => {
             if (entity.isPlayer()) return
             // void kills at -64, nothing can be built below 0
             if (entity.getY() >= 0) return
