@@ -138,6 +138,18 @@ ServerEvents.recipes(event => {
 		crafting_duration: 20
 	}).id('kubejs:mushroom_foods/lions_mane_tea')
 
+	event.custom({
+		type: 'herbalbrews:kettle_brewing',
+		experience: 0.8,
+		fluid_amount: 10,
+		heat_amount: 50,
+		ingredients: [{ item: 'hexerei:dried_jasmine_leaves' }, { item: 'herbalbrews:dried_green_tea' }, { item: 'minecraft:glass_bottle' }],
+		result: { id: 'kubejs:jasmine_tea' },
+		effect: 'farmersdelight:comfort',
+		effect_duration: 4800,
+		crafting_duration: 20
+	}).id('kubejs:jasmine_tea')
+
 	// crafting bowl, nothing else in the bowl takes a truffle
 	event.custom({
 		type: 'farm_and_charm:crafting_bowl',

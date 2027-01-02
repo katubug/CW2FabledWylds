@@ -27,7 +27,8 @@ event.add('fabled_wylds:witchy_plants',
     'hexalia:wild_mandrake',
     'hexerei:belladonna_plant',
     'hexerei:mugwort_bush',
-    'hexerei:yellow_dock_bush'
+    'hexerei:yellow_dock_bush',
+    'hexerei:jasmine_plant'
 )
 
 event.add('fabled_wylds:witchy_upgrades',

@@ -8,7 +8,7 @@ navigation:
 # Owned Some Other Way
 
 | Entity | Source | How | Notes |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **Camel / Camel Husk** | Vanilla / VanillaBackport | Always counts as tamed; just saddle and ride | Camel breeds with cactus. Camel Husk spawns ridden by a husk; not breedable |
 | **Skeleton Horse** | Vanilla / Redomesticate | Skeleton trap horses spawn tamed; or Sinister Carrot on your own tamed zombie horse | Can't be tamed by riding. Not breedable |
 | **Loyal Zombie** | The Twilight Forest | Summoned tamed by the Zombie Scepter | Rotten flesh refreshes its Strength II and heals; without Strength it decays. Not breedable |

@@ -1,0 +1,1016 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tea__pantry"
+	group: "79E8B3CE10E4E368"
+	icon: {
+		id: "herbalbrews:tea_kettle"
+	}
+	id: "2F5D9A30A9A6C278"
+	images: [
+		{
+			height: 0.4d
+			id: "5A9A9305F650982D"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 0.4d
+			x: 7.999999999999998d
+			y: 10.0d
+		}
+		{
+			color: 9921281
+			height: 1.25d
+			id: "4B80A1B98AEA4DC6"
+			image: "fabled_wylds:textures/questui/subtitles/teasundry.png"
+			order: 99
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 8.0d
+			x: -4.0d
+			y: -5.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.5:20:fabled_wylds:alagardKegs & Casks"
+			color: 9921281
+			height: 0.47191110164097866d
+			id: "5AD3B977CFF092BC"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 3.3033777114868506d
+			x: -4.0d
+			y: 1.5d
+		}
+		{
+			click_action: "none:"
+			height: 20.0d
+			id: "396F59B7682844D2"
+			image: "fabled_wylds:textures/questui/bookbgslg/yellow_book_lg.png"
+			order: -9
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 25.0d
+			x: 1.0d
+			y: 1.8000000000000007d
+		}
+	]
+	order_index: 4
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "644439D23D454629"
+			preset: "start"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				exclude_from_claim_all: true
+				hide_contents: false
+				id: "5BAD4FDB4FBD008B"
+				is_ender: false
+				is_team_reward: false
+				item: {
+					count: 1
+					id: "minecraft:glass_bottle"
+				}
+				target_addressee: "Starshine Post"
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel"
+			}]
+			shape: "rsquare"
+			size: 2.0d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "598503BBFEC7C2CF"
+				item: { count: 1, id: "herbalbrews:tea_kettle" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["644439D23D454629"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "34581095B797C667"
+			preset: "progression"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "52A31BF4B79D2088"
+					is_ender: false
+					is_team_reward: false
+					item: {
+						count: 1
+						id: "herbalbrews:dried_green_tea"
+					}
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel"
+				}
+				{
+					count: 4
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "199A3DDA3E3A2525"
+					is_ender: false
+					is_team_reward: false
+					item: {
+						count: 1
+						id: "herbalbrews:dried_black_tea"
+					}
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel"
+				}
+				{
+					count: 4
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "5936A6EE4C22140F"
+					is_ender: false
+					is_team_reward: false
+					item: {
+						count: 1
+						id: "herbalbrews:dried_oolong_tea"
+					}
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel"
+				}
+			]
+			tasks: [
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "191ACF6303DAE599"
+					item: { count: 1, id: "herbalbrews:dried_green_tea" }
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "3C6BEDE98B7BA5F8"
+					item: { count: 1, id: "herbalbrews:dried_black_tea" }
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "6FCCE2F00C9F5A6C"
+					item: { count: 1, id: "herbalbrews:dried_oolong_tea" }
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["34581095B797C667"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "439BC18CF8CE9960"
+			preset: "item"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				hide_contents: false
+				id: "7742C2C93894983F"
+				is_ender: false
+				is_team_reward: false
+				table_id: 7328857662613080212L
+				target_addressee: "Starshine Post"
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel_random"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "60DDCEFA1C34CB4A"
+					item: { count: 1, id: "herbalbrews:green_tea" }
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "5F9FEC0D4DC18253"
+					item: { count: 1, id: "herbalbrews:oolong_tea" }
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "3BEE8359D54162BB"
+					item: { count: 1, id: "herbalbrews:black_tea" }
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["34581095B797C667"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "7B3D377F253BFF4A"
+			preset: "item"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				hide_contents: false
+				id: "448C8F70A7508B5F"
+				is_ender: false
+				is_team_reward: false
+				table_id: 7328857662613080212L
+				target_addressee: "Starshine Post"
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel_random"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "07129676A143B444"
+					item: { count: 1, id: "herbalbrews:yerba_mate_tea" }
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "4E10D561F23166A0"
+					item: { count: 1, id: "herbalbrews:rooibos_tea" }
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "059B6278DE2DA07D"
+					item: { count: 1, id: "herbalbrews:hibiscus_tea" }
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "25234CF9CBC8408E"
+					item: { count: 1, id: "herbalbrews:lavender_tea" }
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "678BC493AD9EA11E"
+					item: { count: 1, id: "trailandtales_delight:cherry_petal_tea" }
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "1ACEA30D057D3DA2"
+					item: { count: 1, id: "farm_and_charm:nettle_tea" }
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "11DA78F7540437EE"
+					item: { count: 1, id: "farm_and_charm:ribwort_tea" }
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["34581095B797C667"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "5490D2048FF6E2AB"
+			preset: "item"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				hide_contents: false
+				id: "012E4B3CBC09D8D7"
+				is_ender: false
+				is_team_reward: false
+				table_id: 7328857662613080212L
+				target_addressee: "Starshine Post"
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel_random"
+			}]
+			tasks: [
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "208517B4D56CF70F"
+					item: { count: 1, id: "farm_and_charm:strawberry_tea" }
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "60CE2FC5C0BE8E52"
+					item: { count: 1, id: "delighto_flight:charged_rose_tea" }
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "6C8C91C6677842FF"
+					item: { count: 1, id: "twilightdelight:thorn_rose_tea" }
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "6C49A61D2C66AC7D"
+					item: { count: 1, id: "twilightdelight:glacier_ice_tea" }
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["48FCB235F26BF282"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "45FAB5C67F4D1847"
+			preset: "progression"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "1E3B02F327BC9A1E"
+					is_ender: false
+					is_team_reward: false
+					item: {
+						count: 1
+						id: "hearthandharvest:green_grapes"
+					}
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel"
+				}
+				{
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "288BC01E6E224879"
+					is_ender: false
+					is_team_reward: false
+					table_id: 5770973074849872376L
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel_random"
+				}
+			]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "293FF9C9796128BB"
+				item: { count: 1, id: "hearthandharvest:stomping_basin" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["48FCB235F26BF282"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "3722FECDA042AA87"
+			preset: "progression"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "5A3C7A162F85BAFD"
+					is_ender: false
+					is_team_reward: false
+					item: {
+						count: 1
+						id: "minecraft:glass_bottle"
+					}
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel"
+				}
+				{
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "6E92B5DDACC1F6A1"
+					is_ender: false
+					is_team_reward: false
+					table_id: 5770973074849872376L
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel_random"
+				}
+			]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "14537EAA9506C6CC"
+				item: { count: 1, id: "hearthandharvest:keg" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"3722FECDA042AA87"
+				"45FAB5C67F4D1847"
+			]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "7C42A4CA1E5703D7"
+			preset: "progression"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "4C20AB1EF4CDB938"
+					is_ender: false
+					is_team_reward: false
+					table_id: 5770973074849872376L
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel_random"
+				}
+				{
+					count: 8
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "1997E9FFEEB60A91"
+					is_ender: false
+					is_team_reward: false
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel"
+				}
+			]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "6B1D484F8C589F94"
+				item: { count: 1, id: "hearthandharvest:cask" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7C42A4CA1E5703D7"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "1B3D50C2802B014B"
+			optional: true
+			preset: "item"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				hide_contents: false
+				id: "2BD8C359842D63F7"
+				is_ender: false
+				is_team_reward: false
+				table_id: 7328857662613080212L
+				target_addressee: "Starshine Post"
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel_random"
+			}]
+			tasks: [{
+				advancement: "hearthandharvest:kitchen/patience_is_a_virtue"
+				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "6F54F29699E8A6A9"
+				type: "advancement"
+			}]
+			x: -3.0d
+			y: 5.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "6A71E1C275F02732"
+			preset: "item"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "221F119891D4666B"
+				item: {
+					count: 1
+					id: "farmersdelight:hot_cocoa"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "65057C003DB715B6"
+				item: { count: 1, id: "farmersdelight:hot_cocoa" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 0.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "47D3C476999959D4"
+			preset: "item"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				hide_contents: false
+				id: "6B648BF5D8BE89DD"
+				is_ender: false
+				is_team_reward: false
+				table_id: 5770973074849872376L
+				target_addressee: "Starshine Post"
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel_random"
+			}]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "109E3EE620764572"
+				item: { components: { "ftbfiltersystem:filter": "or(item(hearthandharvest:eggnog)item(hearthandharvest:mulled_cider)item(hearthandharvest:mulled_wine))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["34581095B797C667"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "25082A4EDCFF0A25"
+			preset: "item"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				hide_contents: false
+				id: "43011B4AEF3A0EA1"
+				is_ender: false
+				is_team_reward: false
+				item: {
+					count: 1
+					id: "cluttered:coffee_grinder"
+				}
+				target_addressee: "Starshine Post"
+				team_reward_multiplier: 1.0f
+				type: "contactquests:parcel"
+			}]
+			tasks: [
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "36DB9E1D7E14453A"
+					item: { count: 1, id: "herbalbrews:coffee" }
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "12C9A07DA2F94EC2"
+					item: { count: 1, id: "herbalbrews:milk_coffee" }
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: -1.5d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "48FCB235F26BF282"
+			preset: "start"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 5
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "783265946A4C9D76"
+					is_ender: false
+					is_team_reward: false
+					item: {
+						count: 1
+						id: "minecraft:sugar"
+					}
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel"
+				}
+				{
+					exclude_from_claim_all: true
+					hide_contents: false
+					id: "57B54E6516521112"
+					is_ender: false
+					is_team_reward: false
+					table_id: 7328857662613080212L
+					target_addressee: "Starshine Post"
+					team_reward_multiplier: 1.0f
+					type: "contactquests:parcel_random"
+				}
+			]
+			tasks: [
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "5E3461DD666E3BB7"
+					item: { components: { "ftbfiltersystem:filter": "or(item(hearthandharvest:red_grapes)item(hearthandharvest:green_grapes)item(hearthandharvest:raspberry)item(hearthandharvest:blueberries)item(minecraft:sweet_berries)item(minecraft:apple)item(hearthandharvest:cherry)item(environmental:plum))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "235E457C745B97B1"
+					item: { components: { "ftbfiltersystem:filter": "or(item(hearthandharvest:hops)item(minecraft:honey_bottle)item(hearthandharvest:corn_meal))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: 3.0d
+		}
+	]
+}

@@ -2,14 +2,42 @@
 	id: "635B8D2178B51963"
 	loot_size: 1
 	order_index: 26
-	rewards: [{
-		count: 3
-		id: "7893A4FAE62BF16C"
-		item: {
-			count: 1
-			id: "numismatics:cog"
+	rewards: [
+		{
+			command: "/numismatics pay {p} 192"
+			console: true
+			feedback_message: "3 Cogs were added to your bank account!"
+			icon: {
+				id: "numismatics:cog"
+			}
+			id: "6E8E184B5B223800"
+			permission_level: 4
+			team_reward: false
+			type: "command"
 		}
-		random_bonus: 2
-		weight: 10.0f
-	}]
+		{
+			command: "/numismatics pay {p} 256"
+			console: true
+			feedback_message: "4 Cogs were added to your bank account!"
+			icon: {
+				id: "numismatics:cog"
+			}
+			id: "6815219D0AA273A2"
+			permission_level: 4
+			team_reward: false
+			type: "command"
+		}
+		{
+			command: "/numismatics pay {p} 320"
+			console: true
+			feedback_message: "5 Cogs were added to your bank account!"
+			icon: {
+				id: "numismatics:cog"
+			}
+			id: "510F53DC6F9E34AF"
+			permission_level: 4
+			team_reward: false
+			type: "command"
+		}
+	]
 }

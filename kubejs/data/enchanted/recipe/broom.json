@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " # ",
+    " # ",
+    "AAA"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:stick"
+    },
+    "A": {
+      "tag": "minecraft:saplings"
+    }
+  },
+  "result": {
+    "id": "enchanted:broom",
+    "count": 1
+  }
+}

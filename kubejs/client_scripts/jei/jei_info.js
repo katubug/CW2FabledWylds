@@ -8,6 +8,73 @@ RecipeViewerEvents.addInformation('item', event => {
                 "Hold in your hand and hold right click to enter or exit your Soul Home."
         ])
 
+        event.add('hearthandharvest:jar', [
+                "For jams, peanut butter and pickles. Fits 4 to a block!",
+                "Hold a full jar and right click to eat from it. Each jar has a few servings, and you get the empty jar back at the end."
+        ])
+
+        event.add('bakery:jar', [
+                "For Bakery jams, chocolate and pudding."
+        ])
+
+        event.add('hexalia:herb_jar', [
+                "Shows off up to 8 of one herb."
+        ])
+
+        event.add('enchanted:clay_jar', [
+                "Pop these in a Witch's Oven to catch fumes."
+        ])
+
+        event.add('longwings:glass_jar', [
+                "A cozy spot for a butterfly. Right click to open or close the lid."
+        ])
+
+        event.add('twilightforest:mason_jar', [
+                "Holds and shows off one stack of almost anything."
+        ])
+
+        event.add('supplementaries:jar', [
+                "Holds 3 buckets of liquid, or 12 bottles or potions. It can also store cookies, and small mobs like Slimes and Bees."
+        ])
+
+        event.add('bottledmobs:jar', [
+                "Right click a stunned mob to bottle it."
+        ])
+
+        event.add('hexerei:herb_jar', [
+                "Stores herbs. Hold Shift over it to see how it works."
+        ])
+
+        event.add('relics:ghostly_mantle', [
+                "Grave Mist can suffocate other players! Your own FTB team is safe.",
+                "To spare everyone else too, open the mantle's relic screen, find Grave Mist, and turn off \"Affects players on other teams\" under Ability Targeting."
+        ])
+
+        event.add('bottled_biomes:golden_feather', [
+                "Chickens drop these once in a blue moon! About 1 in 100."
+        ])
+
+        event.add('icys-better-horses:horse_hooves_gear', [
+                "Use an anvil to put these enchantments on a Horseshoe: Frost Walker, Feather Falling, Soul Speed, Depth Strider, Fire Aspect, Knockback and Momentum."
+        ])
+
+        event.add('enchanted:blood_poppy', [
+                "Right click a red or brown mushroom with Mutandis Extremis, then give it about 30 seconds."
+        ])
+
+        event.add('enchanted:ember_moss', [
+                "Right click a planted Snowbell with Mutandis, then give it about 30 seconds."
+        ])
+
+        event.add('enchanted:glint_weed', [
+                "Right click cave vines with Mutandis, then give them about 30 seconds."
+        ])
+
+        event.add('hexalia:silkworm', [
+                "Put a Silkworm and any leaves in a crafting grid to get 2 Silk Fiber. 3 Silk Fiber in a Spinning Wheel make Silk Thread.",
+                "You can find Silkworms by breaking Silk Cocoons, or the Silkworm Cocoons on the sides of Cottonwood and Dark Oak trees."
+        ])
+
         event.add('waystones:twinbound_feather', [
                 "Can be equipped as a charm! While you're wearing it, linked friends can teleport to you, and you can pick them as a destination in your own waystone menus.",
                 "To link feathers, you and a friend both need to hold one. Face each other up close and hold right click."

@@ -1,0 +1,47 @@
+{
+  "assigned_items": [
+    "enchanted:tongue_of_dog",
+    "enchanted:wool_of_bat",
+    "enchanted:creeper_heart"
+  ],
+  "icon": {
+    "count": 1,
+    "id": "hexalia:athame"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Ritual Knives",
+          "template": "modopedia:page/headered_text",
+          "text": "Some ingredients need a sharp edge. Use an $(b)athame$(/b) on a cutting board to cut $(b)Tongue of Dog$(/b) from a wolfsbane flower, and $(b)Wool of Bat$(/b) from a bat wing.\n\nCertain mobs can also drop rare materials when killed with any kitchen $(b)knife$(/b)."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "components": [
+            {
+              "entity": "minecraft:bat",
+              "scale": 0.75,
+              "template": "modopedia:page/entity",
+              "text": "$(b)Drops:$(/b)\nWool of Bat"
+            },
+            {
+              "entity": "minecraft:creeper",
+              "template": "modopedia:page/entity",
+              "text": "$(b)Drops:$(/b)\nCreeper Heart"
+            },
+            {
+              "entity": "minecraft:skeleton",
+              "template": "modopedia:page/entity",
+              "text": "$(b)Drops:$(/b)\nSkeleton Skull"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title": "Ritual Knives"
+}

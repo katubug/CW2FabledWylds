@@ -7,7 +7,7 @@
     {
       "type": "text",
       "title": "Mutation",
-      "text": "$(item)Mutandis$() awakens hidden possibilities in certain plants and blocks. Use it on a compatible block and it transforms on the spot - no waiting required!"
+      "text": "$(item)Mutandis$() awakens hidden possibilities in certain plants and blocks. Use it on a compatible block, watch it sparkle, and about 30 seconds later it turns into something new!"
     },
     {
       "type": "text",
@@ -25,7 +25,7 @@
       "type": "text",
       "title": "Witchy Saplings",
       "anchor": "enchanted",
-      "text": "Some plants follow different rules. $(item)Oak$(), $(item)Birch$() and $(item)Acacia Saplings$() mutate into Rowan, Hawthorn or Alder, but only with the right herbs growing nearby, and the change takes a little while.$(br2)$(thing)The Art of Witchcraft$() has the details."
+      "text": "Saplings can change too! $(item)Oak$() becomes Rowan, $(item)Birch$() becomes Hawthorn, and $(item)Acacia$() becomes Alder.$(br2)$(thing)The Art of Witchcraft$() has more mutations to try."
     },
     {
       "type": "hexalia:recipe_page",

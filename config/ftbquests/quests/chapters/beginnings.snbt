@@ -11,16 +11,6 @@
 	id: "6D161680F9560DBA"
 	images: [
 		{
-			height: 10.0d
-			id: "649689396F3F0D07"
-			image: "fabled_wylds:textures/questui/logo.png"
-			quest_enhance_exclude_from_box_selection: 0b
-			rotation: 0.0d
-			width: 10.0d
-			x: 0.1d
-			y: -17.6d
-		}
-		{
 			height: 20.0d
 			id: "6BFA195E3BC50932"
 			image: "fabled_wylds:textures/questui/bookbgslg/green_book_lg.png"

@@ -3,6 +3,7 @@
     "minecraft:horse",
     "minecraft:donkey",
     "minecraft:mule",
+    { "id": "#icys-better-horses:horses", "required": false },
     "fantasy:bog_toad",
     "fantasy:crystal_stag",
     "fantasy:doom_horse",

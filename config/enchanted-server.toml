@@ -14,7 +14,7 @@
 
 ["Kettle Options"]
 	#Allow incorrect items to spoil brew
-	kettle_item_spoil = true
+	kettle_item_spoil = false
 
 ["Miscellaneous Options"]
 	#Only drop modded seeds when a hoe is used to break grass.

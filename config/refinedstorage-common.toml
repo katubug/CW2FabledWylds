@@ -141,7 +141,7 @@ autocraftingPreviewStyle = "LIST"
 	creativeRangeUpgradeEnergyUsage = 0
 	# Default: 8
 	# Range: > 0
-	rangeUpgradeRange = 8
+	rangeUpgradeRange = 64
 	# Default: 8
 	# Range: 0 ~ 9223372036854775807
 	autocraftingUpgradeUsage = 8
@@ -191,7 +191,7 @@ autocraftingPreviewStyle = "LIST"
 	energyUsage = 16
 	# Default: 16
 	# Range: > 0
-	baseRange = 16
+	baseRange = 64
 
 [storageMonitor]
 	# Default: 4

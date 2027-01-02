@@ -259,7 +259,7 @@
 	#ENOUGH = on one stretch in five (default). NORMAL = on many a stretch. OFTEN = on more
 	#stretches than not. New chunks only.
 	#Allowed Values: OFF, VERY_RARE, RARE, ENOUGH, NORMAL, OFTEN
-	riverSplits = "ENOUGH"
+	riverSplits = "NORMAL"
 	#How often a fallen trunk lies over the water, of the wood of the trees around it: between a
 	#lowland river's islands (only with riverSplits on, not with lowlandRiverTunnels = OLD), and across a
 	#narrow stretch of a mountain river from bank to bank. New chunks only.

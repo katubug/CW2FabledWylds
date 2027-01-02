@@ -12,6 +12,8 @@ event.create('solar_coin').displayName('Solar Coin').tooltip('A coin infused wit
 		.displayName('Golden Thread')
 		.tooltip('Spun from Straw on a Spinning Wheel. No strange little men required.')
 
+	event.create('golden_shears', 'shears').displayName('Golden Shears').maxDamage(32)
+
 	event.create('pizza_sauce').displayName('Pizza Sauce')
 	event.create('pizza_dough').displayName('Pizza Dough')
 

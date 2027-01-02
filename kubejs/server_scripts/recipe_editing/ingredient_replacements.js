@@ -69,6 +69,27 @@ ServerEvents.recipes(event => {
 		{ from: 'enchanted:belladonna_flower', to: 'hexerei:belladonna_flowers' }, // replaceInput misses kettle stacks
 	]
 
+	// brewing stands don't brew anymore, so show the cauldron brew instead
+	// broom closet does the actual matching
+	const brew = (name, effect, amplifier, color) => ({
+		'minecraft:custom_name': JSON.stringify({ text: name, color: 'blue', italic: false }),
+		'minecraft:potion_contents': {
+			custom_color: color,
+			custom_effects: [{ id: 'minecraft:' + effect, amplifier: amplifier, duration: effect.startsWith('instant_') ? 1 : 3600, show_icon: true }]
+		}
+	})
+	const brews = {
+		'minecraft:long_swiftness': brew('Potion of Speed', 'speed', 0, 0x33EBFF),
+		'minecraft:long_night_vision': brew('Potion of Night Vision', 'night_vision', 0, 0xC2FF66),
+		'minecraft:strong_strength': brew('Potion of Strength II', 'strength', 1, 0xFFC700),
+		'minecraft:long_regeneration': brew('Potion of Regeneration', 'regeneration', 0, 0xCD5CAB),
+		'minecraft:long_slow_falling': brew('Potion of Slow Falling', 'slow_falling', 0, 0xF3CFB9),
+		'minecraft:long_fire_resistance': brew('Potion of Fire Resistance', 'fire_resistance', 0, 0xFF9900),
+		'minecraft:long_water_breathing': brew('Potion of Water Breathing', 'water_breathing', 0, 0x98DAC0),
+		'minecraft:strong_harming': brew('Bane of Harming II', 'instant_damage', 1, 0xA9656A),
+		'minecraft:strong_healing': brew('Potion of Healing II', 'instant_health', 1, 0xF82423)
+	}
+
 	for (const type of ['enchanted:kettle', 'enchanted:wheel']) {
 		event.forEachRecipe({ type }, r => {
 			const json = JSON.parse(r.json.toString())
@@ -81,6 +102,11 @@ ServerEvents.recipes(event => {
 						changed = true
 						break
 					}
+				}
+				let potion = ing.components && ing.components['minecraft:potion_contents']
+				if (potion && brews[potion.potion]) {
+					ing.components = brews[potion.potion]
+					changed = true
 				}
 			}
 

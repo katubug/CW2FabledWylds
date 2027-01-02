@@ -1,6 +1,6 @@
 ---
 navigation:
-  title: "Welcome"
+  title: Welcome
   parent: index.md
   position: 0
   icon: minecraft:grass_block

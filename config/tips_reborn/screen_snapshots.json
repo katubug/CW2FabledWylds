@@ -1,115 +1,25 @@
 {
   "snapshots": {
-    "traben.entity_texture_features.config.screens.ETFConfigScreenMain": {
-      "key": "traben.entity_texture_features.config.screens.ETFConfigScreenMain",
-      "displayName": "Entity Features mod settings",
-      "screenWidth": 700,
-      "screenHeight": 450,
-      "widgets": [
-        {
-          "x": 489,
-          "y": 405,
-          "width": 140,
-          "height": 20,
-          "label": "Done",
-          "panel": false
-        },
-        {
-          "x": 280,
-          "y": 405,
-          "width": 154,
-          "height": 20,
-          "label": "Reset to Default",
-          "panel": false
-        },
-        {
-          "x": 70,
-          "y": 405,
-          "width": 140,
-          "height": 20,
-          "label": "Undo changes",
-          "panel": false
-        },
-        {
-          "x": 420,
-          "y": 67,
-          "width": 210,
-          "height": 315,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 70,
-          "y": 30,
-          "width": 140,
-          "height": 20,
-          "label": "§4Warnings",
-          "panel": false
-        }
-      ],
-      "liveCaptured": true
-    },
-    "com.craisinlord.controlfreak.client.ControlFreakScreen": {
-      "key": "com.craisinlord.controlfreak.client.ControlFreakScreen",
-      "displayName": "Key Binds",
-      "screenWidth": 700,
-      "screenHeight": 450,
-      "widgets": [
-        {
-          "x": 7,
-          "y": 21,
-          "width": 108,
-          "height": 14,
-          "label": "Search",
-          "panel": false
-        },
-        {
-          "x": 616,
-          "y": 428,
-          "width": 80,
-          "height": 20,
-          "label": "Done",
-          "panel": false
-        },
-        {
-          "x": 522,
-          "y": 428,
-          "width": 90,
-          "height": 20,
-          "label": "Reset all ▾",
-          "panel": false
-        },
-        {
-          "x": 448,
-          "y": 428,
-          "width": 70,
-          "height": 20,
-          "label": "Undo",
-          "panel": false
-        }
-      ],
-      "liveCaptured": true
-    },
-    "net.minecraft.client.gui.screens.options.controls.ControlsScreen": {
-      "key": "net.minecraft.client.gui.screens.options.controls.ControlsScreen",
-      "displayName": "Controls",
+    "minecraft:sleeping": {
+      "key": "minecraft:sleeping",
+      "displayName": "Chat screen",
       "screenWidth": 700,
       "screenHeight": 450,
       "widgets": [
         {
           "x": 250,
-          "y": 424,
+          "y": 410,
           "width": 200,
           "height": 20,
-          "label": "Done",
+          "label": "Leave Bed",
           "panel": false
         }
       ],
       "liveCaptured": true
     },
-    "com.flechazo.contact.client.gui.screen.PostboxScreen": {
-      "key": "com.flechazo.contact.client.gui.screen.PostboxScreen",
-      "displayName": "container.contact.postbox",
+    "lain.mods.cos.impl.client.gui.GuiCosArmorInventory": {
+      "key": "lain.mods.cos.impl.client.gui.GuiCosArmorInventory",
+      "displayName": "InventoryCosArmor",
       "screenWidth": 700,
       "screenHeight": 450,
       "widgets": [
@@ -118,24 +28,81 @@
           "y": 142,
           "width": 176,
           "height": 166,
-          "label": "container.contact.postbox",
+          "label": "InventoryCosArmor",
           "panel": true
         },
         {
           "x": 359,
-          "y": 184,
-          "width": 10,
-          "height": 9,
-          "label": "Send",
+          "y": 203,
+          "width": 5,
+          "height": 5,
+          "label": "",
           "panel": false
         },
         {
-          "x": 304,
-          "y": 184,
-          "width": 44,
-          "height": 9,
-          "label": "Addressee",
+          "x": 377,
+          "y": 203,
+          "width": 5,
+          "height": 5,
+          "label": "",
           "panel": false
+        },
+        {
+          "x": 395,
+          "y": 203,
+          "width": 5,
+          "height": 5,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 413,
+          "y": 203,
+          "width": 5,
+          "height": 5,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 85,
+          "height": 51,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 327,
+          "y": 209,
+          "width": 10,
+          "height": 10,
+          "label": "Normal",
+          "panel": false
+        },
+        {
+          "x": 321,
+          "y": 214,
+          "width": 5,
+          "height": 5,
+          "label": "",
+          "panel": false
+        }
+      ],
+      "liveCaptured": true
+    },
+    "xox.labvorty.weaversparadise.gui.screen.CosmeticStitchingScreen": {
+      "key": "xox.labvorty.weaversparadise.gui.screen.CosmeticStitchingScreen",
+      "displayName": "Cosmetic Stitching Table",
+      "screenWidth": 700,
+      "screenHeight": 450,
+      "widgets": [
+        {
+          "x": 238,
+          "y": 112,
+          "width": 224,
+          "height": 226,
+          "label": "Cosmetic Stitching Table",
+          "panel": true
         },
         {
           "x": 0,
@@ -148,655 +115,294 @@
       ],
       "liveCaptured": true
     },
-    "com.evandev.fieldguide.client.gui.screens.FieldGuideJournalScreen": {
-      "key": "com.evandev.fieldguide.client.gui.screens.FieldGuideJournalScreen",
-      "displayName": "Journal",
+    "net.favouriteless.enchanted.client.screens.modopedia.EClassicLandingScreen": {
+      "key": "net.favouriteless.enchanted.client.screens.modopedia.EClassicLandingScreen",
+      "displayName": "Art of Witchcraft",
       "screenWidth": 700,
       "screenHeight": 450,
       "widgets": [
         {
-          "x": 192,
-          "y": 157,
-          "width": 24,
-          "height": 24,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 192,
-          "y": 180,
-          "width": 24,
-          "height": 24,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 192,
-          "y": 203,
-          "width": 24,
-          "height": 24,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 192,
-          "y": 226,
-          "width": 24,
-          "height": 24,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 192,
-          "y": 249,
-          "width": 24,
-          "height": 24,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 233,
-          "y": 180,
+          "x": 359,
+          "y": 211,
           "width": 100,
-          "height": 9,
-          "label": "My Field Guide",
+          "height": 11,
+          "label": "Herbology",
           "panel": false
         },
         {
-          "x": 357,
-          "y": 152,
-          "width": 122,
-          "height": 9,
-          "label": "",
+          "x": 359,
+          "y": 223,
+          "width": 100,
+          "height": 11,
+          "label": "Brewing",
           "panel": false
         },
         {
-          "x": 357,
-          "y": 183,
-          "width": 122,
-          "height": 114,
-          "label": "",
+          "x": 359,
+          "y": 247,
+          "width": 100,
+          "height": 11,
+          "label": "Circle Magic",
           "panel": false
         },
         {
-          "x": 470,
-          "y": 293,
-          "width": 16,
-          "height": 16,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 284,
-          "y": 336,
-          "width": 132,
-          "height": 12,
-          "label": "Search...",
-          "panel": false
-        }
-      ],
-      "liveCaptured": true
-    },
-    "com.evandev.fieldguide.client.gui.screens.FieldGuideCategoryScreen": {
-      "key": "com.evandev.fieldguide.client.gui.screens.FieldGuideCategoryScreen",
-      "displayName": "Field Guide",
-      "screenWidth": 700,
-      "screenHeight": 450,
-      "widgets": [
-        {
-          "x": 192,
-          "y": 157,
-          "width": 24,
-          "height": 24,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 192,
-          "y": 180,
-          "width": 24,
-          "height": 24,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 192,
-          "y": 203,
-          "width": 24,
-          "height": 24,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 192,
-          "y": 226,
-          "width": 24,
-          "height": 24,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 192,
-          "y": 249,
-          "width": 24,
-          "height": 24,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 470,
-          "y": 293,
-          "width": 16,
-          "height": 16,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 487,
-          "y": 151,
-          "width": 24,
-          "height": 24,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 284,
-          "y": 336,
-          "width": 132,
-          "height": 12,
-          "label": "Search...",
-          "panel": false
-        }
-      ],
-      "liveCaptured": true
-    },
-    "com.evandev.fieldguide.client.gui.screens.FieldGuideEntryScreen": {
-      "key": "com.evandev.fieldguide.client.gui.screens.FieldGuideEntryScreen",
-      "displayName": "Horse",
-      "screenWidth": 700,
-      "screenHeight": 450,
-      "widgets": [
-        {
-          "x": 192,
-          "y": 157,
-          "width": 24,
-          "height": 24,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 192,
-          "y": 180,
-          "width": 24,
-          "height": 24,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 192,
-          "y": 203,
-          "width": 24,
-          "height": 24,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 192,
-          "y": 226,
-          "width": 24,
-          "height": 24,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 192,
-          "y": 249,
-          "width": 24,
-          "height": 24,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 213,
-          "y": 203,
-          "width": 16,
-          "height": 16,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 337,
-          "y": 203,
-          "width": 16,
-          "height": 16,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 357,
-          "y": 152,
-          "width": 109,
-          "height": 9,
-          "label": "Horse",
-          "panel": false
-        },
-        {
-          "x": 357,
-          "y": 163,
-          "width": 122,
-          "height": 9,
-          "label": "White",
-          "panel": false
-        },
-        {
-          "x": 357,
+          "x": 359,
           "y": 199,
-          "width": 122,
-          "height": 80,
-          "label": "A passive mob found in Plains and Savannas that can be tamed through riding.",
+          "width": 100,
+          "height": 11,
+          "label": "Material Processing",
           "panel": false
         },
         {
-          "x": 353,
-          "y": 275,
-          "width": 130,
+          "x": 359,
+          "y": 187,
+          "width": 100,
+          "height": 11,
+          "label": "Getting Started",
+          "panel": false
+        },
+        {
+          "x": 359,
+          "y": 235,
+          "width": 100,
+          "height": 11,
+          "label": "Poppetry",
+          "panel": false
+        }
+      ],
+      "liveCaptured": true
+    },
+    "net.favouriteless.modopedia.client.screens.books.CategoryScreen": {
+      "key": "net.favouriteless.modopedia.client.screens.books.CategoryScreen",
+      "displayName": "Getting Started",
+      "screenWidth": 700,
+      "screenHeight": 450,
+      "widgets": [
+        {
+          "x": 359,
+          "y": 223,
+          "width": 100,
+          "height": 11,
+          "label": "Brooms",
+          "panel": false
+        },
+        {
+          "x": 359,
+          "y": 247,
+          "width": 100,
+          "height": 11,
+          "label": "Bone Needles",
+          "panel": false
+        },
+        {
+          "x": 359,
+          "y": 199,
+          "width": 100,
+          "height": 11,
+          "label": "Ritual Knives",
+          "panel": false
+        },
+        {
+          "x": 359,
+          "y": 187,
+          "width": 100,
+          "height": 11,
+          "label": "Altars",
+          "panel": false
+        },
+        {
+          "x": 359,
+          "y": 211,
+          "width": 100,
+          "height": 11,
+          "label": "Earplugs",
+          "panel": false
+        },
+        {
+          "x": 359,
+          "y": 271,
+          "width": 100,
+          "height": 11,
+          "label": "Waymaker",
+          "panel": false
+        },
+        {
+          "x": 359,
+          "y": 283,
+          "width": 100,
+          "height": 11,
+          "label": "Wood Ash",
+          "panel": false
+        },
+        {
+          "x": 359,
+          "y": 235,
+          "width": 100,
+          "height": 11,
+          "label": "Taglocks",
+          "panel": false
+        },
+        {
+          "x": 359,
+          "y": 259,
+          "width": 100,
+          "height": 11,
+          "label": "Attuned Stones",
+          "panel": false
+        },
+        {
+          "x": 479,
+          "y": 325,
+          "width": 18,
+          "height": 10,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 341,
+          "y": 325,
+          "width": 18,
+          "height": 11,
+          "label": "",
+          "panel": false
+        }
+      ],
+      "liveCaptured": true
+    },
+    "net.favouriteless.modopedia.client.screens.books.EntryScreen": {
+      "key": "net.favouriteless.modopedia.client.screens.books.EntryScreen",
+      "displayName": "Demonic Blood",
+      "screenWidth": 700,
+      "screenHeight": 450,
+      "widgets": [
+        {
+          "x": 341,
+          "y": 325,
+          "width": 18,
+          "height": 11,
+          "label": "",
+          "panel": false
+        }
+      ],
+      "liveCaptured": true
+    },
+    "io.github.fishstiz.packed_packs.gui.screens.PackedPacksScreen": {
+      "key": "io.github.fishstiz.packed_packs.gui.screens.PackedPacksScreen",
+      "displayName": "Packed Packs",
+      "screenWidth": 700,
+      "screenHeight": 450,
+      "widgets": [
+        {
+          "x": 8,
+          "y": 8,
+          "width": 20,
           "height": 20,
           "label": "",
           "panel": false
         },
         {
-          "x": 218,
-          "y": 275,
-          "width": 130,
+          "x": 36,
+          "y": 8,
+          "width": 20,
           "height": 20,
           "label": "",
           "panel": false
         },
         {
-          "x": 487,
-          "y": 151,
+          "x": 64,
+          "y": 8,
+          "width": 20,
+          "height": 20,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 92,
+          "y": 8,
+          "width": 512,
+          "height": 20,
+          "label": "Recommended",
+          "panel": false
+        },
+        {
+          "x": 612,
+          "y": 8,
           "width": 24,
-          "height": 24,
+          "height": 20,
           "label": "",
           "panel": false
         },
         {
-          "x": 215,
-          "y": 293,
-          "width": 16,
-          "height": 16,
+          "x": 644,
+          "y": 8,
+          "width": 20,
+          "height": 20,
+          "label": "Packed Packs Options",
+          "panel": false
+        },
+        {
+          "x": 672,
+          "y": 8,
+          "width": 20,
+          "height": 20,
           "label": "",
           "panel": false
         },
         {
-          "x": 470,
-          "y": 293,
-          "width": 16,
-          "height": 16,
+          "x": 8,
+          "y": 36,
+          "width": 338,
+          "height": 378,
           "label": "",
           "panel": false
         },
         {
-          "x": 284,
-          "y": 336,
-          "width": 132,
-          "height": 12,
-          "label": "Search...",
-          "panel": false
-        },
-        {
-          "x": 322,
-          "y": 156,
-          "width": 16,
-          "height": 16,
-          "label": "Add Photograph",
-          "panel": false
-        },
-        {
-          "x": 487,
-          "y": 269,
-          "width": 24,
-          "height": 24,
+          "x": 354,
+          "y": 36,
+          "width": 338,
+          "height": 378,
           "label": "",
+          "panel": false
+        },
+        {
+          "x": 8,
+          "y": 422,
+          "width": 338,
+          "height": 20,
+          "label": "Open Pack Folder",
+          "panel": false
+        },
+        {
+          "x": 354,
+          "y": 422,
+          "width": 165,
+          "height": 20,
+          "label": "Apply Packs",
+          "panel": false
+        },
+        {
+          "x": 527,
+          "y": 422,
+          "width": 165,
+          "height": 20,
+          "label": "Done",
           "panel": false
         }
       ],
       "liveCaptured": true
     },
-    "vazkii.patchouli.client.book.gui.GuiBookCategory": {
-      "key": "vazkii.patchouli.client.book.gui.GuiBookCategory",
-      "displayName": "Technical",
+    "punchymoves.client.emote.EmoteWheelScreen": {
+      "key": "punchymoves.client.emote.EmoteWheelScreen",
+      "displayName": "Punchy Emotes",
       "screenWidth": 700,
       "screenHeight": 450,
       "widgets": [
         {
-          "x": 341,
-          "y": 310,
-          "width": 18,
-          "height": 9,
-          "label": "Back",
-          "panel": false
-        },
-        {
-          "x": 210,
-          "y": 309,
-          "width": 18,
-          "height": 10,
-          "label": "Previous",
-          "panel": false
-        },
-        {
-          "x": 472,
-          "y": 309,
-          "width": 18,
-          "height": 10,
-          "label": "Next",
-          "panel": false
-        },
-        {
-          "x": 486,
-          "y": 299,
-          "width": 11,
-          "height": 11,
-          "label": "Mark this category as read",
-          "panel": false
-        },
-        {
-          "x": 355,
-          "y": 173,
-          "width": 116,
-          "height": 10,
-          "label": "Automation",
-          "panel": false
-        },
-        {
-          "x": 355,
-          "y": 184,
-          "width": 116,
-          "height": 10,
-          "label": "Configuration",
-          "panel": false
-        }
-      ],
-      "liveCaptured": true
-    },
-    "vazkii.patchouli.client.book.gui.GuiBookLanding": {
-      "key": "vazkii.patchouli.client.book.gui.GuiBookLanding",
-      "displayName": "Verdant Grimoire",
-      "screenWidth": 700,
-      "screenHeight": 450,
-      "widgets": [
-        {
-          "x": 341,
-          "y": 310,
-          "width": 18,
-          "height": 9,
-          "label": "Back",
-          "panel": false
-        },
-        {
-          "x": 210,
-          "y": 309,
-          "width": 18,
-          "height": 10,
-          "label": "Previous",
-          "panel": false
-        },
-        {
-          "x": 472,
-          "y": 309,
-          "width": 18,
-          "height": 10,
-          "label": "Next",
-          "panel": false
-        },
-        {
-          "x": 486,
-          "y": 299,
-          "width": 11,
-          "height": 11,
-          "label": "Mark all as read",
-          "panel": false
-        },
-        {
-          "x": 239,
-          "y": 290,
-          "width": 11,
-          "height": 11,
-          "label": "Resize UI",
-          "panel": false
-        },
-        {
-          "x": 254,
-          "y": 290,
-          "width": 11,
-          "height": 11,
-          "label": "History",
-          "panel": false
-        },
-        {
-          "x": 269,
-          "y": 290,
-          "width": 11,
-          "height": 11,
-          "label": "Editor",
-          "panel": false
-        },
-        {
-          "x": 365,
-          "y": 178,
-          "width": 20,
-          "height": 20,
-          "label": "Resources",
-          "panel": false
-        },
-        {
-          "x": 389,
-          "y": 178,
-          "width": 20,
-          "height": 20,
-          "label": "Core Mechanics",
-          "panel": false
-        },
-        {
-          "x": 413,
-          "y": 178,
-          "width": 20,
-          "height": 20,
-          "label": "Content",
-          "panel": false
-        },
-        {
-          "x": 437,
-          "y": 178,
-          "width": 20,
-          "height": 20,
-          "label": "Entities",
-          "panel": false
-        },
-        {
-          "x": 365,
-          "y": 202,
-          "width": 20,
-          "height": 20,
-          "label": "Technical",
-          "panel": false
-        },
-        {
-          "x": 389,
-          "y": 202,
-          "width": 20,
-          "height": 20,
-          "label": "Entry Index",
-          "panel": false
-        }
-      ],
-      "liveCaptured": true
-    },
-    "vazkii.patchouli.client.book.gui.GuiBookIndex": {
-      "key": "vazkii.patchouli.client.book.gui.GuiBookIndex",
-      "displayName": "Entry Index",
-      "screenWidth": 700,
-      "screenHeight": 450,
-      "widgets": [
-        {
-          "x": 341,
-          "y": 310,
-          "width": 18,
-          "height": 9,
-          "label": "Back",
-          "panel": false
-        },
-        {
-          "x": 210,
-          "y": 309,
-          "width": 18,
-          "height": 10,
-          "label": "Previous",
-          "panel": false
-        },
-        {
-          "x": 472,
-          "y": 309,
-          "width": 18,
-          "height": 10,
-          "label": "Next",
-          "panel": false
-        },
-        {
-          "x": 229,
-          "y": 153,
-          "width": 116,
-          "height": 10,
-          "label": "Mutation",
-          "panel": false
-        },
-        {
-          "x": 229,
-          "y": 164,
-          "width": 116,
-          "height": 10,
-          "label": "Censer Auras",
-          "panel": false
-        },
-        {
-          "x": 229,
-          "y": 175,
-          "width": 116,
-          "height": 10,
-          "label": "Weapons",
-          "panel": false
-        },
-        {
-          "x": 229,
-          "y": 186,
-          "width": 116,
-          "height": 10,
-          "label": "Enchanted Plants",
-          "panel": false
-        },
-        {
-          "x": 229,
-          "y": 197,
-          "width": 116,
-          "height": 10,
-          "label": "Throwable Sacs",
-          "panel": false
-        },
-        {
-          "x": 229,
-          "y": 208,
-          "width": 116,
-          "height": 10,
-          "label": "Brews",
-          "panel": false
-        },
-        {
-          "x": 229,
-          "y": 219,
-          "width": 116,
-          "height": 10,
-          "label": "Veilroot Gateways",
-          "panel": false
-        },
-        {
-          "x": 229,
-          "y": 230,
-          "width": 116,
-          "height": 10,
-          "label": "Functional Blocks",
-          "panel": false
-        },
-        {
-          "x": 229,
-          "y": 241,
-          "width": 116,
-          "height": 10,
-          "label": "Gale Sac",
-          "panel": false
-        },
-        {
-          "x": 229,
-          "y": 252,
-          "width": 116,
-          "height": 10,
-          "label": "Brineglow Salve",
-          "panel": false
-        },
-        {
-          "x": 229,
-          "y": 263,
-          "width": 116,
-          "height": 10,
-          "label": "Structures",
-          "panel": false
-        },
-        {
-          "x": 229,
-          "y": 274,
-          "width": 116,
-          "height": 10,
-          "label": "Automation",
-          "panel": false
-        },
-        {
-          "x": 229,
-          "y": 285,
-          "width": 116,
-          "height": 10,
-          "label": "Silk Moth",
-          "panel": false
-        },
-        {
-          "x": 355,
-          "y": 153,
-          "width": 116,
-          "height": 10,
-          "label": "Cacofey",
-          "panel": false
-        },
-        {
-          "x": 355,
-          "y": 164,
-          "width": 116,
-          "height": 10,
-          "label": "Configuration",
-          "panel": false
-        },
-        {
-          "x": 355,
-          "y": 175,
-          "width": 116,
-          "height": 10,
-          "label": "Rituals",
-          "panel": false
-        },
-        {
-          "x": 355,
-          "y": 186,
-          "width": 116,
-          "height": 10,
-          "label": "Idols",
+          "x": 339,
+          "y": 217,
+          "width": 22,
+          "height": 22,
+          "label": "Close",
           "panel": false
         }
       ],
@@ -827,165 +433,827 @@
       ],
       "liveCaptured": true
     },
-    "minecraft:sleeping": {
-      "key": "minecraft:sleeping",
-      "displayName": "Chat screen",
+    "heykatu.broom_closet.soulhome.client.SoulIslandPickerScreen": {
+      "key": "heykatu.broom_closet.soulhome.client.SoulIslandPickerScreen",
+      "displayName": "Pick Your Soul Home",
+      "screenWidth": 700,
+      "screenHeight": 450,
+      "widgets": [
+        {
+          "x": 188,
+          "y": 182,
+          "width": 23,
+          "height": 13,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 489,
+          "y": 182,
+          "width": 23,
+          "height": 13,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 266,
+          "y": 330,
+          "width": 80,
+          "height": 20,
+          "label": "Exit",
+          "panel": false
+        },
+        {
+          "x": 354,
+          "y": 330,
+          "width": 80,
+          "height": 20,
+          "label": "Select",
+          "panel": false
+        }
+      ],
+      "liveCaptured": true
+    },
+    "net.minecraft.client.gui.screens.ConfirmScreen": {
+      "key": "net.minecraft.client.gui.screens.ConfirmScreen",
+      "displayName": "Move into Blank Slate?",
+      "screenWidth": 700,
+      "screenHeight": 450,
+      "widgets": [
+        {
+          "x": 195,
+          "y": 171,
+          "width": 150,
+          "height": 20,
+          "label": "Yes",
+          "panel": false
+        },
+        {
+          "x": 355,
+          "y": 171,
+          "width": 150,
+          "height": 20,
+          "label": "No",
+          "panel": false
+        }
+      ],
+      "liveCaptured": true
+    },
+    "com.refinedmods.refinedstorage.common.storage.diskdrive.DiskDriveScreen": {
+      "key": "com.refinedmods.refinedstorage.common.storage.diskdrive.DiskDriveScreen",
+      "displayName": "Glyphic Repository",
+      "screenWidth": 700,
+      "screenHeight": 450,
+      "widgets": [
+        {
+          "x": 262,
+          "y": 113,
+          "width": 176,
+          "height": 223,
+          "label": "Glyphic Repository",
+          "panel": true
+        },
+        {
+          "x": 242,
+          "y": 119,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 242,
+          "y": 139,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 242,
+          "y": 159,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 242,
+          "y": 179,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 242,
+          "y": 199,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 242,
+          "y": 219,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 85,
+          "height": 51,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 50,
+          "y": 424,
+          "width": 20,
+          "height": 20,
+          "label": "Just Enough Structures",
+          "panel": false
+        }
+      ],
+      "liveCaptured": true
+    },
+    "com.refinedmods.refinedstorage.common.autocrafting.patterngrid.PatternGridScreen": {
+      "key": "com.refinedmods.refinedstorage.common.autocrafting.patterngrid.PatternGridScreen",
+      "displayName": "Pattern Grid",
+      "screenWidth": 700,
+      "screenHeight": 450,
+      "widgets": [
+        {
+          "x": 253,
+          "y": 28,
+          "width": 193,
+          "height": 394,
+          "label": "Pattern Grid",
+          "panel": true
+        },
+        {
+          "x": 233,
+          "y": 34,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 427,
+          "y": 48,
+          "width": 12,
+          "height": 196,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 348,
+          "y": 35,
+          "width": 67,
+          "height": 9,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 233,
+          "y": 54,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 233,
+          "y": 74,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 233,
+          "y": 94,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 233,
+          "y": 114,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 233,
+          "y": 134,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 233,
+          "y": 154,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 332,
+          "y": 33,
+          "width": 12,
+          "height": 12,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 233,
+          "y": 174,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 233,
+          "y": 194,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 265,
+          "y": 310,
+          "width": 70,
+          "height": 9,
+          "label": "Fuzzy mode",
+          "panel": false
+        },
+        {
+          "x": 405,
+          "y": 277,
+          "width": 16,
+          "height": 16,
+          "label": "Create pattern",
+          "panel": false
+        },
+        {
+          "x": 425,
+          "y": 249,
+          "width": 16,
+          "height": 16,
+          "label": "Crafting Pattern",
+          "panel": false
+        },
+        {
+          "x": 425,
+          "y": 268,
+          "width": 16,
+          "height": 16,
+          "label": "Processing Pattern",
+          "panel": false
+        },
+        {
+          "x": 425,
+          "y": 287,
+          "width": 16,
+          "height": 16,
+          "label": "Stonecutter Pattern",
+          "panel": false
+        },
+        {
+          "x": 425,
+          "y": 306,
+          "width": 16,
+          "height": 16,
+          "label": "Smithing Table Pattern",
+          "panel": false
+        },
+        {
+          "x": 321,
+          "y": 254,
+          "width": 7,
+          "height": 7,
+          "label": "Clear",
+          "panel": false
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 85,
+          "height": 51,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 50,
+          "y": 424,
+          "width": 20,
+          "height": 20,
+          "label": "Just Enough Structures",
+          "panel": false
+        }
+      ],
+      "liveCaptured": true
+    },
+    "com.refinedmods.refinedstorage.common.grid.screen.CraftingGridScreen": {
+      "key": "com.refinedmods.refinedstorage.common.grid.screen.CraftingGridScreen",
+      "displayName": "Crafting Runic Console",
+      "screenWidth": 700,
+      "screenHeight": 450,
+      "widgets": [
+        {
+          "x": 253,
+          "y": 29,
+          "width": 193,
+          "height": 391,
+          "label": "Crafting Runic Console",
+          "panel": true
+        },
+        {
+          "x": 233,
+          "y": 35,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 427,
+          "y": 49,
+          "width": 12,
+          "height": 214,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 348,
+          "y": 36,
+          "width": 67,
+          "height": 9,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 233,
+          "y": 55,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 233,
+          "y": 75,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 233,
+          "y": 95,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 233,
+          "y": 115,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 233,
+          "y": 135,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 233,
+          "y": 155,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 332,
+          "y": 34,
+          "width": 12,
+          "height": 12,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 233,
+          "y": 175,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 233,
+          "y": 195,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 334,
+          "y": 268,
+          "width": 7,
+          "height": 7,
+          "label": "Move items to system\nCTRL + X",
+          "panel": false
+        },
+        {
+          "x": 343,
+          "y": 268,
+          "width": 7,
+          "height": 7,
+          "label": "Move items to inventory",
+          "panel": false
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 85,
+          "height": 51,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 50,
+          "y": 424,
+          "width": 20,
+          "height": 20,
+          "label": "Just Enough Structures",
+          "panel": false
+        }
+      ],
+      "liveCaptured": true
+    },
+    "net.p3pp3rf1y.sophisticatedbackpacks.client.gui.BackpackScreen": {
+      "key": "net.p3pp3rf1y.sophisticatedbackpacks.client.gui.BackpackScreen",
+      "displayName": "Backpack",
+      "screenWidth": 700,
+      "screenHeight": 450,
+      "widgets": [
+        {
+          "x": 262,
+          "y": 141,
+          "width": 176,
+          "height": 168,
+          "label": "Backpack",
+          "panel": true
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 85,
+          "height": 51,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 50,
+          "y": 424,
+          "width": 20,
+          "height": 20,
+          "label": "Just Enough Structures",
+          "panel": false
+        }
+      ],
+      "liveCaptured": true
+    },
+    "com.refinedmods.refinedstorage.common.grid.screen.GridScreen": {
+      "key": "com.refinedmods.refinedstorage.common.grid.screen.GridScreen",
+      "displayName": "Runic Console",
+      "screenWidth": 700,
+      "screenHeight": 450,
+      "widgets": [
+        {
+          "x": 253,
+          "y": 31,
+          "width": 193,
+          "height": 388,
+          "label": "Runic Console",
+          "panel": true
+        },
+        {
+          "x": 427,
+          "y": 51,
+          "width": 12,
+          "height": 268,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 348,
+          "y": 38,
+          "width": 67,
+          "height": 9,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 233,
+          "y": 37,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 233,
+          "y": 57,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 233,
+          "y": 77,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 233,
+          "y": 97,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 233,
+          "y": 117,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 233,
+          "y": 137,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 332,
+          "y": 36,
+          "width": 12,
+          "height": 12,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 233,
+          "y": 157,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 233,
+          "y": 177,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 85,
+          "height": 51,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 50,
+          "y": 424,
+          "width": 20,
+          "height": 20,
+          "label": "Just Enough Structures",
+          "panel": false
+        }
+      ],
+      "liveCaptured": true
+    },
+    "net.bivrik.fancytoasts.client.gui.screen.ToastConfigScreen": {
+      "key": "net.bivrik.fancytoasts.client.gui.screen.ToastConfigScreen",
+      "displayName": "Visual Settings",
+      "screenWidth": 700,
+      "screenHeight": 450,
+      "widgets": [
+        {
+          "x": 221,
+          "y": 424,
+          "width": 100,
+          "height": 20,
+          "label": "Back",
+          "panel": false
+        },
+        {
+          "x": 329,
+          "y": 424,
+          "width": 150,
+          "height": 20,
+          "label": "Done",
+          "panel": false
+        },
+        {
+          "x": 290,
+          "y": 60,
+          "width": 402,
+          "height": 328,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 290,
+          "y": 32,
+          "width": 248,
+          "height": 20,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 544,
+          "y": 32,
+          "width": 60,
+          "height": 20,
+          "label": "A-Z",
+          "panel": false
+        },
+        {
+          "x": 8,
+          "y": 32,
+          "width": 274,
+          "height": 356,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 612,
+          "y": 32,
+          "width": 80,
+          "height": 20,
+          "label": "Textures",
+          "panel": false
+        },
+        {
+          "x": 299,
+          "y": 396,
+          "width": 86,
+          "height": 20,
+          "label": "Configs Folder",
+          "panel": false
+        },
+        {
+          "x": 393,
+          "y": 396,
+          "width": 86,
+          "height": 20,
+          "label": "Reload Customs",
+          "panel": false
+        },
+        {
+          "x": 221,
+          "y": 396,
+          "width": 70,
+          "height": 20,
+          "label": "Task",
+          "panel": false
+        }
+      ],
+      "liveCaptured": true
+    },
+    "net.bivrik.fancytoasts.client.gui.screen.ToastsFilteringScreen": {
+      "key": "net.bivrik.fancytoasts.client.gui.screen.ToastsFilteringScreen",
+      "displayName": "Toasts Filtering",
+      "screenWidth": 700,
+      "screenHeight": 450,
+      "widgets": [
+        {
+          "x": 217,
+          "y": 424,
+          "width": 75,
+          "height": 20,
+          "label": "Back",
+          "panel": false
+        },
+        {
+          "x": 300,
+          "y": 424,
+          "width": 50,
+          "height": 20,
+          "label": "Reset",
+          "panel": false
+        },
+        {
+          "x": 358,
+          "y": 424,
+          "width": 125,
+          "height": 20,
+          "label": "Done",
+          "panel": false
+        }
+      ],
+      "liveCaptured": true
+    },
+    "net.bivrik.fancytoasts.client.gui.screen.FancyToastsScreen": {
+      "key": "net.bivrik.fancytoasts.client.gui.screen.FancyToastsScreen",
+      "displayName": "Fancy Toasts",
       "screenWidth": 700,
       "screenHeight": 450,
       "widgets": [
         {
           "x": 250,
-          "y": 410,
+          "y": 197,
           "width": 200,
           "height": 20,
-          "label": "Leave Bed",
-          "panel": false
-        }
-      ],
-      "liveCaptured": true
-    },
-    "org.betterx.bclib.client.gui.screens.ConfirmFixScreen": {
-      "key": "org.betterx.bclib.client.gui.screens.ConfirmFixScreen",
-      "displayName": "Guardian detected an incompatible World",
-      "screenWidth": 700,
-      "screenHeight": 450,
-      "widgets": [],
-      "liveCaptured": true
-    },
-    "org.betterx.bclib.client.gui.screens.ProgressScreen": {
-      "key": "org.betterx.bclib.client.gui.screens.ProgressScreen",
-      "displayName": "Fixing World",
-      "screenWidth": 700,
-      "screenHeight": 450,
-      "widgets": [],
-      "liveCaptured": true
-    },
-    "vazkii.patchouli.client.book.gui.GuiBookEntry": {
-      "key": "vazkii.patchouli.client.book.gui.GuiBookEntry",
-      "displayName": "Automation",
-      "screenWidth": 700,
-      "screenHeight": 450,
-      "widgets": [
-        {
-          "x": 341,
-          "y": 310,
-          "width": 18,
-          "height": 9,
-          "label": "Back",
+          "label": "Visual Settings...",
           "panel": false
         },
         {
-          "x": 210,
-          "y": 309,
-          "width": 18,
-          "height": 10,
-          "label": "Previous",
-          "panel": false
-        },
-        {
-          "x": 472,
-          "y": 309,
-          "width": 18,
-          "height": 10,
-          "label": "Next",
-          "panel": false
-        },
-        {
-          "x": 486,
-          "y": 153,
-          "width": 13,
-          "height": 10,
-          "label": "Add Bookmark",
-          "panel": false
-        }
-      ],
-      "liveCaptured": true
-    },
-    "com.mrcrayfish.configured.client.screen.ConfigScreen": {
-      "key": "com.mrcrayfish.configured.client.screen.ConfigScreen",
-      "displayName": "Starstruck > Common",
-      "screenWidth": 700,
-      "screenHeight": 450,
-      "widgets": [
-        {
-          "x": 0,
-          "y": 50,
-          "width": 700,
-          "height": 364,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 240,
-          "y": 22,
-          "width": 220,
+          "x": 250,
+          "y": 225,
+          "width": 200,
           "height": 20,
-          "label": "Search...",
+          "label": "General Settings...",
           "panel": false
         },
         {
-          "x": 210,
-          "y": 421,
-          "width": 90,
+          "x": 250,
+          "y": 253,
+          "width": 96,
           "height": 20,
-          "label": "",
+          "label": "Toasts Filtering...",
           "panel": false
         },
         {
-          "x": 305,
-          "y": 421,
-          "width": 90,
+          "x": 354,
+          "y": 253,
+          "width": 96,
           "height": 20,
-          "label": "",
+          "label": "Credits",
           "panel": false
         },
         {
-          "x": 400,
-          "y": 421,
-          "width": 90,
-          "height": 20,
-          "label": "Cancel",
-          "panel": false
-        },
-        {
-          "x": 465,
-          "y": 25,
-          "width": 14,
-          "height": 14,
-          "label": "",
-          "panel": false
-        }
-      ],
-      "liveCaptured": true
-    },
-    "com.mrcrayfish.configured.client.screen.ModConfigSelectionScreen": {
-      "key": "com.mrcrayfish.configured.client.screen.ModConfigSelectionScreen",
-      "displayName": "Starstruck",
-      "screenWidth": 700,
-      "screenHeight": 450,
-      "widgets": [
-        {
-          "x": 0,
-          "y": 50,
-          "width": 700,
-          "height": 364,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 240,
-          "y": 22,
-          "width": 220,
-          "height": 20,
-          "label": "Search...",
-          "panel": false
-        },
-        {
-          "x": 275,
-          "y": 421,
-          "width": 150,
+          "x": 250,
+          "y": 414,
+          "width": 200,
           "height": 20,
           "label": "Back",
+          "panel": false
+        },
+        {
+          "x": 458,
+          "y": 197,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 458,
+          "y": 220,
+          "width": 18,
+          "height": 18,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 458,
+          "y": 243,
+          "width": 18,
+          "height": 18,
+          "label": "",
           "panel": false
         }
       ],
@@ -1064,91 +1332,237 @@
       ],
       "liveCaptured": true
     },
-    "net.minecraft.client.gui.screens.debug.GameModeSwitcherScreen": {
-      "key": "net.minecraft.client.gui.screens.debug.GameModeSwitcherScreen",
-      "displayName": "GameModeSwitcherScreen",
-      "screenWidth": 700,
-      "screenHeight": 450,
-      "widgets": [],
-      "liveCaptured": true
-    },
-    "dev.ftb.mods.ftbfiltersystem.client.gui.ItemTagConfigScreen": {
-      "key": "dev.ftb.mods.ftbfiltersystem.client.gui.ItemTagConfigScreen",
-      "displayName": "Item Tag",
+    "net.rasanovum.viaromana.client.gui.ChartingScreen": {
+      "key": "net.rasanovum.viaromana.client.gui.ChartingScreen",
+      "displayName": "Charting Screen",
       "screenWidth": 700,
       "screenHeight": 450,
       "widgets": [
         {
-          "x": 265,
-          "y": 308,
-          "width": 70,
-          "height": 20,
-          "label": "Done",
+          "x": 245,
+          "y": 152,
+          "width": 64,
+          "height": 64,
+          "label": "Sever Path",
           "panel": false
         },
         {
-          "x": 365,
-          "y": 308,
-          "width": 70,
-          "height": 20,
-          "label": "Cancel",
+          "x": 391,
+          "y": 152,
+          "width": 64,
+          "height": 64,
+          "label": "Remove Branch",
           "panel": false
         },
         {
-          "x": 431,
-          "y": 120,
-          "width": 16,
+          "x": 310,
+          "y": 232,
+          "width": 80,
+          "height": 80,
+          "label": "Start Charting",
+          "panel": false
+        },
+        {
+          "x": 403,
+          "y": 296,
+          "width": 62,
           "height": 16,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 258,
-          "y": 135,
-          "width": 88,
-          "height": 13,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 258,
-          "y": 149,
-          "width": 176,
-          "height": 148,
-          "label": "",
+          "label": "Tutorial",
           "panel": false
         }
       ],
       "liveCaptured": true
     },
-    "alabaster.hearthandharvest.client.gui.CaskGUI": {
-      "key": "alabaster.hearthandharvest.client.gui.CaskGUI",
-      "displayName": "Cask",
+    "com.craisinlord.controlfreak.client.ControlFreakScreen": {
+      "key": "com.craisinlord.controlfreak.client.ControlFreakScreen",
+      "displayName": "Key Binds",
       "screenWidth": 700,
       "screenHeight": 450,
       "widgets": [
         {
-          "x": 262,
-          "y": 142,
-          "width": 176,
-          "height": 166,
-          "label": "Cask",
-          "panel": true
-        },
-        {
-          "x": 328,
-          "y": 198,
-          "width": 44,
-          "height": 16,
-          "label": "Seal",
+          "x": 7,
+          "y": 21,
+          "width": 108,
+          "height": 14,
+          "label": "Search",
           "panel": false
         },
         {
-          "x": 0,
-          "y": 0,
-          "width": 85,
-          "height": 51,
-          "label": "",
+          "x": 616,
+          "y": 428,
+          "width": 80,
+          "height": 20,
+          "label": "Done",
+          "panel": false
+        },
+        {
+          "x": 522,
+          "y": 428,
+          "width": 90,
+          "height": 20,
+          "label": "Reset all ▾",
+          "panel": false
+        },
+        {
+          "x": 448,
+          "y": 428,
+          "width": 70,
+          "height": 20,
+          "label": "Undo",
+          "panel": false
+        }
+      ],
+      "liveCaptured": true
+    },
+    "net.minecraft.client.gui.screens.options.controls.ControlsScreen": {
+      "key": "net.minecraft.client.gui.screens.options.controls.ControlsScreen",
+      "displayName": "Controls",
+      "screenWidth": 700,
+      "screenHeight": 450,
+      "widgets": [
+        {
+          "x": 250,
+          "y": 424,
+          "width": 200,
+          "height": 20,
+          "label": "Done",
+          "panel": false
+        }
+      ],
+      "liveCaptured": true
+    },
+    "minecraft:options": {
+      "key": "minecraft:options",
+      "displayName": "Options",
+      "screenWidth": 700,
+      "screenHeight": 450,
+      "widgets": [
+        {
+          "x": 508,
+          "y": 29,
+          "width": 20,
+          "height": 20,
+          "label": "MidnightConfig Overview",
+          "panel": false
+        },
+        {
+          "x": 196,
+          "y": 29,
+          "width": 150,
+          "height": 20,
+          "label": "FOV: 83",
+          "panel": false
+        },
+        {
+          "x": 354,
+          "y": 29,
+          "width": 130,
+          "height": 20,
+          "label": "Difficulty: Normal",
+          "panel": false
+        },
+        {
+          "x": 484,
+          "y": 29,
+          "width": 20,
+          "height": 20,
+          "label": "Difficulty lock",
+          "panel": false
+        },
+        {
+          "x": 196,
+          "y": 91,
+          "width": 150,
+          "height": 20,
+          "label": "Skin Customization...",
+          "panel": false
+        },
+        {
+          "x": 354,
+          "y": 91,
+          "width": 150,
+          "height": 20,
+          "label": "Music & Sounds...",
+          "panel": false
+        },
+        {
+          "x": 196,
+          "y": 115,
+          "width": 150,
+          "height": 20,
+          "label": "Video Settings...",
+          "panel": false
+        },
+        {
+          "x": 354,
+          "y": 115,
+          "width": 150,
+          "height": 20,
+          "label": "Controls...",
+          "panel": false
+        },
+        {
+          "x": 196,
+          "y": 139,
+          "width": 150,
+          "height": 20,
+          "label": "Language...",
+          "panel": false
+        },
+        {
+          "x": 354,
+          "y": 139,
+          "width": 150,
+          "height": 20,
+          "label": "Chat Settings...",
+          "panel": false
+        },
+        {
+          "x": 196,
+          "y": 163,
+          "width": 150,
+          "height": 20,
+          "label": "Resource Packs...",
+          "panel": false
+        },
+        {
+          "x": 354,
+          "y": 163,
+          "width": 150,
+          "height": 20,
+          "label": "Accessibility Settings...",
+          "panel": false
+        },
+        {
+          "x": 196,
+          "y": 187,
+          "width": 150,
+          "height": 20,
+          "label": "Telemetry Data...",
+          "panel": false
+        },
+        {
+          "x": 354,
+          "y": 187,
+          "width": 150,
+          "height": 20,
+          "label": "Credits & Attribution...",
+          "panel": false
+        },
+        {
+          "x": 196,
+          "y": 211,
+          "width": 150,
+          "height": 20,
+          "label": "Spyglass Improvements Settings",
+          "panel": false
+        },
+        {
+          "x": 250,
+          "y": 424,
+          "width": 200,
+          "height": 20,
+          "label": "Done",
           "panel": false
         }
       ],
@@ -1572,130 +1986,26 @@
       ],
       "liveCaptured": true
     },
-    "xaero.map.gui.GuiMap": {
-      "key": "xaero.map.gui.GuiMap",
-      "displayName": "World Map Screen",
+    "dev.ftb.mods.ftblibrary.ui.ScreenWrapper": {
+      "key": "dev.ftb.mods.ftblibrary.ui.ScreenWrapper",
+      "displayName": "ScreenWrapper",
+      "screenWidth": 700,
+      "screenHeight": 450,
+      "widgets": [],
+      "liveCaptured": true
+    },
+    "mezz.jei.gui.recipes.RecipesGui": {
+      "key": "mezz.jei.gui.recipes.RecipesGui",
+      "displayName": "Recipes",
       "screenWidth": 700,
       "screenHeight": 450,
       "widgets": [
         {
-          "x": 0,
-          "y": 430,
+          "x": 50,
+          "y": 424,
           "width": 20,
           "height": 20,
-          "label": "Map Switching Options",
-          "panel": false
-        },
-        {
-          "x": 0,
-          "y": 410,
-          "width": 20,
-          "height": 20,
-          "label": "Cave Mode",
-          "panel": false
-        },
-        {
-          "x": 0,
-          "y": 390,
-          "width": 20,
-          "height": 20,
-          "label": "(unset)§r Toggle dimension (hold shift to reverse)",
-          "panel": false
-        },
-        {
-          "x": 0,
-          "y": 350,
-          "width": 20,
-          "height": 20,
-          "label": "Hop to specified coordinates",
-          "panel": false
-        },
-        {
-          "x": 0,
-          "y": 330,
-          "width": 20,
-          "height": 20,
-          "label": "Camera is not attached to your character",
-          "panel": false
-        },
-        {
-          "x": 0,
-          "y": 0,
-          "width": 30,
-          "height": 30,
-          "label": "]§r Open settings",
-          "panel": false
-        },
-        {
-          "x": 680,
-          "y": 430,
-          "width": 20,
-          "height": 20,
-          "label": "Open waypoint mini-menu",
-          "panel": false
-        },
-        {
-          "x": 680,
-          "y": 410,
-          "width": 20,
-          "height": 20,
-          "label": "(unset) Rendering waypoints",
-          "panel": false
-        },
-        {
-          "x": 680,
-          "y": 390,
-          "width": 20,
-          "height": 20,
-          "label": "Open tracked player menu",
-          "panel": false
-        },
-        {
-          "x": 680,
-          "y": 370,
-          "width": 20,
-          "height": 20,
-          "label": "(unset) Minimap entity radar is displayed (requires Xaero's Minimap)",
-          "panel": false
-        },
-        {
-          "x": 680,
-          "y": 350,
-          "width": 20,
-          "height": 20,
-          "label": "The chunk claim feature requires the Open Parties and Claims mod!",
-          "panel": false
-        },
-        {
-          "x": 680,
-          "y": 330,
-          "width": 20,
-          "height": 20,
-          "label": "Export the map as a PNG file",
-          "panel": false
-        },
-        {
-          "x": 680,
-          "y": 310,
-          "width": 20,
-          "height": 20,
-          "label": "Controls \n \n Click and drag to scroll the map. \n Scroll the mouse wheel to zoom in and out (CTRL for precise). \n Right-click the map for some useful shortcuts. \n Hold right-click and drag the mouse to select an area for an action (e.g claiming). \n Some UI buttons have additional key bindings displayed in their tooltip. \n \n Right-click a map element (e.g. waypoint) for options. \n (unset)§r to create a new waypoint. \n (unset)§r to create a quick temporary waypoint. \n (unset)§r to switch the waypoint set. \n (unset)§r to toggle rendering all waypoint sets. \n (unset)§r to open the full waypoint menu. \n \n Click here to edit the key bindings.",
-          "panel": false
-        },
-        {
-          "x": 680,
-          "y": 290,
-          "width": 20,
-          "height": 20,
-          "label": "(unset) Zoom out \n (or mouse wheel)",
-          "panel": false
-        },
-        {
-          "x": 680,
-          "y": 270,
-          "width": 20,
-          "height": 20,
-          "label": "(unset) Zoom in \n (or mouse wheel)",
+          "label": "Just Enough Structures",
           "panel": false
         }
       ],
@@ -2002,316 +2312,313 @@
       ],
       "liveCaptured": true
     },
-    "io.github.fishstiz.packed_packs.gui.screens.PackedPacksScreen": {
-      "key": "io.github.fishstiz.packed_packs.gui.screens.PackedPacksScreen",
-      "displayName": "Packed Packs",
-      "screenWidth": 700,
-      "screenHeight": 450,
-      "widgets": [
-        {
-          "x": 8,
-          "y": 8,
-          "width": 20,
-          "height": 20,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 36,
-          "y": 8,
-          "width": 20,
-          "height": 20,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 64,
-          "y": 8,
-          "width": 20,
-          "height": 20,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 92,
-          "y": 8,
-          "width": 512,
-          "height": 20,
-          "label": "Recommended",
-          "panel": false
-        },
-        {
-          "x": 612,
-          "y": 8,
-          "width": 24,
-          "height": 20,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 644,
-          "y": 8,
-          "width": 20,
-          "height": 20,
-          "label": "Packed Packs Options",
-          "panel": false
-        },
-        {
-          "x": 672,
-          "y": 8,
-          "width": 20,
-          "height": 20,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 8,
-          "y": 36,
-          "width": 338,
-          "height": 378,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 354,
-          "y": 36,
-          "width": 338,
-          "height": 378,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 8,
-          "y": 422,
-          "width": 338,
-          "height": 20,
-          "label": "Open Pack Folder",
-          "panel": false
-        },
-        {
-          "x": 354,
-          "y": 422,
-          "width": 165,
-          "height": 20,
-          "label": "Apply Packs",
-          "panel": false
-        },
-        {
-          "x": 527,
-          "y": 422,
-          "width": 165,
-          "height": 20,
-          "label": "Done",
-          "panel": false
-        }
-      ],
-      "liveCaptured": true
-    },
-    "minecraft:options": {
-      "key": "minecraft:options",
-      "displayName": "Options",
-      "screenWidth": 700,
-      "screenHeight": 450,
-      "widgets": [
-        {
-          "x": 508,
-          "y": 29,
-          "width": 20,
-          "height": 20,
-          "label": "MidnightConfig Overview",
-          "panel": false
-        },
-        {
-          "x": 196,
-          "y": 29,
-          "width": 150,
-          "height": 20,
-          "label": "FOV: 83",
-          "panel": false
-        },
-        {
-          "x": 354,
-          "y": 29,
-          "width": 130,
-          "height": 20,
-          "label": "Difficulty: Normal",
-          "panel": false
-        },
-        {
-          "x": 484,
-          "y": 29,
-          "width": 20,
-          "height": 20,
-          "label": "Difficulty lock",
-          "panel": false
-        },
-        {
-          "x": 196,
-          "y": 91,
-          "width": 150,
-          "height": 20,
-          "label": "Skin Customization...",
-          "panel": false
-        },
-        {
-          "x": 354,
-          "y": 91,
-          "width": 150,
-          "height": 20,
-          "label": "Music & Sounds...",
-          "panel": false
-        },
-        {
-          "x": 196,
-          "y": 115,
-          "width": 150,
-          "height": 20,
-          "label": "Video Settings...",
-          "panel": false
-        },
-        {
-          "x": 354,
-          "y": 115,
-          "width": 150,
-          "height": 20,
-          "label": "Controls...",
-          "panel": false
-        },
-        {
-          "x": 196,
-          "y": 139,
-          "width": 150,
-          "height": 20,
-          "label": "Language...",
-          "panel": false
-        },
-        {
-          "x": 354,
-          "y": 139,
-          "width": 150,
-          "height": 20,
-          "label": "Chat Settings...",
-          "panel": false
-        },
-        {
-          "x": 196,
-          "y": 163,
-          "width": 150,
-          "height": 20,
-          "label": "Resource Packs...",
-          "panel": false
-        },
-        {
-          "x": 354,
-          "y": 163,
-          "width": 150,
-          "height": 20,
-          "label": "Accessibility Settings...",
-          "panel": false
-        },
-        {
-          "x": 196,
-          "y": 187,
-          "width": 150,
-          "height": 20,
-          "label": "Telemetry Data...",
-          "panel": false
-        },
-        {
-          "x": 354,
-          "y": 187,
-          "width": 150,
-          "height": 20,
-          "label": "Credits & Attribution...",
-          "panel": false
-        },
-        {
-          "x": 196,
-          "y": 211,
-          "width": 150,
-          "height": 20,
-          "label": "Spyglass Improvements Settings",
-          "panel": false
-        },
-        {
-          "x": 250,
-          "y": 424,
-          "width": 200,
-          "height": 20,
-          "label": "Done",
-          "panel": false
-        }
-      ],
-      "liveCaptured": true
-    },
-    "dev.ftb.mods.ftblibrary.ui.ScreenWrapper": {
-      "key": "dev.ftb.mods.ftblibrary.ui.ScreenWrapper",
-      "displayName": "ScreenWrapper",
+    "minecraft:chat": {
+      "key": "minecraft:chat",
+      "displayName": "Chat screen",
       "screenWidth": 700,
       "screenHeight": 450,
       "widgets": [],
       "liveCaptured": true
     },
-    "com.niixlabs.lucidadvancements.client.gui.screen.LucidAdvancementsScreen": {
-      "key": "com.niixlabs.lucidadvancements.client.gui.screen.LucidAdvancementsScreen",
-      "displayName": "Lucid Advancements",
+    "net.shiroha233.roadweaver.client.map.screen.RoadMapScreen": {
+      "key": "net.shiroha233.roadweaver.client.map.screen.RoadMapScreen",
+      "displayName": "Road Map",
       "screenWidth": 700,
       "screenHeight": 450,
-      "widgets": [
-        {
-          "x": 666,
-          "y": 16,
-          "width": 16,
-          "height": 16,
-          "label": "⚙",
-          "panel": false
-        },
-        {
-          "x": 647,
-          "y": 16,
-          "width": 16,
-          "height": 16,
-          "label": "✦",
-          "panel": false
-        },
-        {
-          "x": 521,
-          "y": 16,
-          "width": 120,
-          "height": 16,
-          "label": "Search...",
-          "panel": false
-        },
-        {
-          "x": 405,
-          "y": 16,
-          "width": 114,
-          "height": 16,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 359,
-          "y": 16,
-          "width": 45,
-          "height": 16,
-          "label": "",
-          "panel": false
-        }
-      ],
+      "widgets": [],
       "liveCaptured": true
     },
-    "io.github.mortuusars.scholar.client.gui.screen.view.InHandSpreadBookViewScreen": {
-      "key": "io.github.mortuusars.scholar.client.gui.screen.view.InHandSpreadBookViewScreen",
-      "displayName": "InHandSpreadBookViewScreen",
+    "top.theillusivec4.curios.client.gui.CuriosScreen": {
+      "key": "top.theillusivec4.curios.client.gui.CuriosScreen",
+      "displayName": "CuriosScreen",
       "screenWidth": 700,
       "screenHeight": 450,
       "widgets": [
         {
-          "x": 472,
-          "y": 291,
-          "width": 13,
-          "height": 15,
+          "x": 262,
+          "y": 142,
+          "width": 176,
+          "height": 166,
+          "label": "",
+          "panel": true
+        },
+        {
+          "x": 290,
+          "y": 152,
+          "width": 10,
+          "height": 10,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 235,
+          "y": 124,
+          "width": 20,
+          "height": 17,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 195,
+          "y": 149,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 213,
+          "y": 149,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 231,
+          "y": 149,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 249,
+          "y": 149,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 195,
+          "y": 167,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 213,
+          "y": 167,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 231,
+          "y": 167,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 249,
+          "y": 167,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 195,
+          "y": 185,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 213,
+          "y": 185,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 231,
+          "y": 185,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 249,
+          "y": 185,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 195,
+          "y": 203,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 213,
+          "y": 203,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 231,
+          "y": 203,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 249,
+          "y": 203,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 195,
+          "y": 221,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 213,
+          "y": 221,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 231,
+          "y": 221,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 249,
+          "y": 221,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 195,
+          "y": 239,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 213,
+          "y": 239,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 231,
+          "y": 239,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 249,
+          "y": 239,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 195,
+          "y": 257,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 213,
+          "y": 257,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 231,
+          "y": 257,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 249,
+          "y": 257,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 195,
+          "y": 275,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 213,
+          "y": 275,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 231,
+          "y": 275,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 249,
+          "y": 275,
+          "width": 8,
+          "height": 8,
+          "label": "",
+          "panel": false
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 85,
+          "height": 51,
           "label": "",
           "panel": false
         }
@@ -2431,146 +2738,9 @@
       ],
       "liveCaptured": true
     },
-    "com.finndog.justenoughstructures.client.screen.JesScreen": {
-      "key": "com.finndog.justenoughstructures.client.screen.JesScreen",
-      "displayName": "Just Enough Structures",
-      "screenWidth": 700,
-      "screenHeight": 450,
-      "widgets": [
-        {
-          "x": 16,
-          "y": 424,
-          "width": 151,
-          "height": 12,
-          "label": "Search structures",
-          "panel": false
-        },
-        {
-          "x": 193,
-          "y": 24,
-          "width": 13,
-          "height": 13,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 481,
-          "y": 24,
-          "width": 13,
-          "height": 13,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 193,
-          "y": 39,
-          "width": 13,
-          "height": 13,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 481,
-          "y": 39,
-          "width": 13,
-          "height": 13,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 466,
-          "y": 24,
-          "width": 13,
-          "height": 13,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 472,
-          "y": 57,
-          "width": 20,
-          "height": 20,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 450,
-          "y": 57,
-          "width": 20,
-          "height": 20,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 193,
-          "y": 418,
-          "width": 84,
-          "height": 20,
-          "label": "New layout",
-          "panel": false
-        },
-        {
-          "x": 279,
-          "y": 418,
-          "width": 20,
-          "height": 20,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 301,
-          "y": 418,
-          "width": 20,
-          "height": 20,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 323,
-          "y": 418,
-          "width": 20,
-          "height": 20,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 345,
-          "y": 418,
-          "width": 20,
-          "height": 20,
-          "label": "",
-          "panel": false
-        },
-        {
-          "x": 383,
-          "y": 418,
-          "width": 111,
-          "height": 20,
-          "label": "All",
-          "panel": false
-        },
-        {
-          "x": 608,
-          "y": 21,
-          "width": 72,
-          "height": 18,
-          "label": "Pack tools",
-          "panel": false
-        },
-        {
-          "x": 680,
-          "y": 21,
-          "width": 12,
-          "height": 18,
-          "label": "Open this structure in Pack tools",
-          "panel": false
-        }
-      ],
-      "liveCaptured": true
-    },
-    "minecraft:chat": {
-      "key": "minecraft:chat",
-      "displayName": "Chat screen",
+    "net.minecraft.client.gui.screens.debug.GameModeSwitcherScreen": {
+      "key": "net.minecraft.client.gui.screens.debug.GameModeSwitcherScreen",
+      "displayName": "GameModeSwitcherScreen",
       "screenWidth": 700,
       "screenHeight": 450,
       "widgets": [],
@@ -2578,32 +2748,32 @@
     },
     "minecraft:container": {
       "key": "minecraft:container",
-      "displayName": "CreativeModeInventoryScreen",
+      "displayName": "InventoryScreen",
       "screenWidth": 700,
       "screenHeight": 450,
       "widgets": [
         {
-          "x": 252,
-          "y": 157,
-          "width": 195,
-          "height": 136,
+          "x": 262,
+          "y": 142,
+          "width": 176,
+          "height": 166,
           "label": "",
           "panel": true
         },
         {
-          "x": 252,
-          "y": 107,
-          "width": 20,
-          "height": 20,
-          "label": "<",
+          "x": 337,
+          "y": 149,
+          "width": 11,
+          "height": 11,
+          "label": "",
           "panel": false
         },
         {
-          "x": 427,
-          "y": 107,
+          "x": 388,
+          "y": 203,
           "width": 20,
-          "height": 20,
-          "label": ">",
+          "height": 18,
+          "label": "",
           "panel": false
         },
         {
@@ -2623,28 +2793,35 @@
           "panel": false
         },
         {
+          "x": 362,
+          "y": 204,
+          "width": 24,
+          "height": 16,
+          "label": "SOL",
+          "panel": false
+        },
+        {
           "x": 327,
-          "y": 165,
-          "width": 8,
-          "height": 8,
+          "y": 209,
+          "width": 10,
+          "height": 10,
+          "label": "CosmeticArmor",
+          "panel": false
+        },
+        {
+          "x": 321,
+          "y": 214,
+          "width": 5,
+          "height": 5,
           "label": "",
           "panel": false
-        }
-      ],
-      "liveCaptured": true
-    },
-    "mezz.jei.gui.recipes.RecipesGui": {
-      "key": "mezz.jei.gui.recipes.RecipesGui",
-      "displayName": "Recipes",
-      "screenWidth": 700,
-      "screenHeight": 450,
-      "widgets": [
+        },
         {
-          "x": 50,
-          "y": 424,
-          "width": 20,
-          "height": 20,
-          "label": "Just Enough Structures",
+          "x": 290,
+          "y": 152,
+          "width": 10,
+          "height": 10,
+          "label": "",
           "panel": false
         }
       ],
@@ -2652,29 +2829,29 @@
     }
   },
   "recentCustomKeys": [
+    "top.theillusivec4.curios.client.gui.CuriosScreen",
+    "net.shiroha233.roadweaver.client.map.screen.RoadMapScreen",
     "mezz.jei.gui.recipes.RecipesGui",
-    "com.finndog.justenoughstructures.client.screen.JesScreen",
-    "io.github.mortuusars.scholar.client.gui.screen.view.InHandSpreadBookViewScreen",
-    "com.niixlabs.lucidadvancements.client.gui.screen.LucidAdvancementsScreen",
     "dev.ftb.mods.ftblibrary.ui.ScreenWrapper",
-    "io.github.fishstiz.packed_packs.gui.screens.PackedPacksScreen",
-    "xaero.map.gui.GuiMap",
     "dev.ftb.mods.ftbfiltersystem.client.gui.FilterScreen",
     "dev.ftb.mods.ftbfiltersystem.client.gui.ItemConfigScreen",
-    "alabaster.hearthandharvest.client.gui.CaskGUI",
-    "dev.ftb.mods.ftbfiltersystem.client.gui.ItemTagConfigScreen",
+    "com.craisinlord.controlfreak.client.ControlFreakScreen",
+    "net.rasanovum.viaromana.client.gui.ChartingScreen",
     "net.neoforged.neoforge.client.gui.ModListScreen",
-    "com.mrcrayfish.configured.client.screen.ModConfigSelectionScreen",
-    "com.mrcrayfish.configured.client.screen.ConfigScreen",
-    "vazkii.patchouli.client.book.gui.GuiBookEntry",
-    "org.betterx.bclib.client.gui.screens.ProgressScreen",
-    "org.betterx.bclib.client.gui.screens.ConfirmFixScreen",
-    "vazkii.patchouli.client.book.gui.GuiBookIndex",
-    "vazkii.patchouli.client.book.gui.GuiBookLanding",
-    "vazkii.patchouli.client.book.gui.GuiBookCategory",
-    "com.evandev.fieldguide.client.gui.screens.FieldGuideEntryScreen",
-    "com.evandev.fieldguide.client.gui.screens.FieldGuideCategoryScreen",
-    "com.evandev.fieldguide.client.gui.screens.FieldGuideJournalScreen",
-    "com.flechazo.contact.client.gui.screen.PostboxScreen"
+    "net.bivrik.fancytoasts.client.gui.screen.FancyToastsScreen",
+    "net.bivrik.fancytoasts.client.gui.screen.ToastsFilteringScreen",
+    "net.bivrik.fancytoasts.client.gui.screen.ToastConfigScreen",
+    "com.refinedmods.refinedstorage.common.grid.screen.GridScreen",
+    "net.p3pp3rf1y.sophisticatedbackpacks.client.gui.BackpackScreen",
+    "com.refinedmods.refinedstorage.common.grid.screen.CraftingGridScreen",
+    "com.refinedmods.refinedstorage.common.autocrafting.patterngrid.PatternGridScreen",
+    "com.refinedmods.refinedstorage.common.storage.diskdrive.DiskDriveScreen",
+    "heykatu.broom_closet.soulhome.client.SoulIslandPickerScreen",
+    "punchymoves.client.emote.EmoteWheelScreen",
+    "io.github.fishstiz.packed_packs.gui.screens.PackedPacksScreen",
+    "net.favouriteless.modopedia.client.screens.books.EntryScreen",
+    "net.favouriteless.modopedia.client.screens.books.CategoryScreen",
+    "net.favouriteless.enchanted.client.screens.modopedia.EClassicLandingScreen",
+    "xox.labvorty.weaversparadise.gui.screen.CosmeticStitchingScreen"
   ]
 }

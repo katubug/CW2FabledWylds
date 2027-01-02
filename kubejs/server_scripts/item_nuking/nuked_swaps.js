@@ -11,7 +11,10 @@ const NUKED_SWAPS = {
 	'enchanted:belladonna_seeds': 'hexerei:belladonna_seeds',
 	'hexalia:mutavis': 'enchanted:mutandis',
 	'farm_and_charm:chicken_nest': 'livestock:farm_nest',
-	'farm_and_charm:chicken_coop': 'livestock:chicken_house'
+	'farm_and_charm:chicken_coop': 'livestock:chicken_house',
+	'supplementaries:rope': 'farmersdelight:rope',
+	'create:dough': 'farmersdelight:wheat_dough',
+	'farm_and_charm:dough': 'farmersdelight:wheat_dough'
 }
 
 PlayerEvents.inventoryChanged(event => {

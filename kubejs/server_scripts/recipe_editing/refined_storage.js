@@ -163,19 +163,17 @@ ServerEvents.recipes(event => {
 		' B '
 	], {
 		B: 'refinedstorage:range_upgrade',
-		C: 'minecraft:nether_star'
+		C: 'minecraft:ender_eye'
 	}).id('fabled_wylds:refinedstorage/infinity_card')
 
-	// a bit of every dimension. bee essence replaces deeper darker's heart
+	// ehwaz is the teleport home rune
 	event.shaped('rsinfinitybooster:dimension_card', [
-		' A ',
-		'BCD',
-		' E '
+		'ERE',
+		'NCN'
 	], {
-		A: 'twilightforest:maze_map_focus',
-		B: 'the_bumblezone:essence_of_the_bees',
-		C: 'rsinfinitybooster:infinity_card',
-		D: 'minecraft:dragon_egg',
-		E: '#c:ingots/netherite'
+		E: 'minecraft:ender_eye',
+		R: 'hexerei:rune[hexerei:rune={type:"EHWAZ"}]',
+		N: '#c:ingots/netherite',
+		C: 'rsinfinitybooster:infinity_card'
 	}).id('fabled_wylds:refinedstorage/dimension_card')
 })

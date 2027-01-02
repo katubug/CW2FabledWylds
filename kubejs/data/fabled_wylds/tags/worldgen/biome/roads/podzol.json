@@ -1,0 +1,113 @@
+{
+  "values": [
+    "minecraft:taiga",
+    "minecraft:old_growth_pine_taiga",
+    "minecraft:old_growth_spruce_taiga",
+    "minecraft:dark_forest",
+    "minecraft:bamboo_jungle",
+    {
+      "id": "dreamwoods:autumnal_hills",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:fir_forest",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:grim_woods",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:lush_coniferous_forest",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:redwood_forest",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:ruby_maple_forest",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:seasonal_taiga",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:spruce_lowlands",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:spruce_slopes",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:temperate_hemlock_rainforest",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:wet_larch_forest",
+      "required": false
+    },
+    {
+      "id": "environmental:old_growth_pine_barrens",
+      "required": false
+    },
+    {
+      "id": "environmental:pine_barrens",
+      "required": false
+    },
+    {
+      "id": "environmental:pine_slopes",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:autumnal_maple_forest",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:bamboo_forest",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:blackwood_taiga",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:boreal_taiga",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:golden_boreal_taiga",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:old_growth_boreal_taiga",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:old_growth_forest",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:old_growth_golden_boreal_taiga",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:pine_slopes",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:pine_taiga",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:redwoods",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:sparse_redwoods",
+      "required": false
+    }
+  ]
+}

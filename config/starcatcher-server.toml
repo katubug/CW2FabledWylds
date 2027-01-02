@@ -155,6 +155,18 @@
 	natural_spawning_max_rarity = "UNCOMMON"
 	#Right clicking targeted bait throws it, with a chance to spawn its fish when it lands on water or lava
 	enable_targeted_bait_throwing = true
+	#Naturally spawned fish drop a Starcaught Fish when killed, instead of the actual fish
+	natural_spawning_drop_starcaught_fish = false
+	#Naturally spawned fish have a random size and weight
+	natural_spawning_size_and_weight = false
+	#Biggest percentile naturally spawned fish can have, 0% is the biggest and heaviest, 50% is average
+	# Default: 50
+	# Range: 0 ~ 100
+	natural_spawning_max_size_and_weight = 50
+	#The % chance for naturally spawned fish to be golden, golden fish are always the biggest
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	natural_spawning_golden_chance = 1.0
 
 #Rewards for solving Mora Jai boxes
 [mora_jai]

@@ -1,0 +1,53 @@
+{
+  "assigned_items": [],
+  "icon": {
+    "count": 1,
+    "id": "minecraft:chorus_fruit"
+  },
+  "pages": [
+    {
+      "components": [
+        {
+          "header": "Mutations",
+          "template": "modopedia:page/headered_text",
+          "text": "While many plants are naturally occurring, herbology often requires witches to mutate existing plants to suit their needs.\n\nThis is done using $(c:#582C69)$(b)$(el:items/mutandis)mutandis$(/el)$(/b)$(/c) or $(c:#582C69)$(b)$(el:items/mutandis_extremis)mutandis extremis$(/el)$(/b)$(/c)."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "header": "Mutandis",
+          "template": "modopedia:page/headered_text",
+          "text": "Using mutandis on the right plant will make it start $(b)mutating$(/b). Magic swirls around it while it works, and about 30 seconds later it turns into something new."
+        },
+        {
+          "images": [
+            "enchanted:textures/gui/modopedia/mutation.png"
+          ],
+          "template": "enchanted:framed_image",
+          "x": 10,
+          "y": 78
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "header": "Results",
+          "template": "modopedia:page/headered_text",
+          "text": "Each plant always mutates into the same thing, and it doesn't need anything special growing nearby.\n\nThe block in the center of the picture is the plant to use mutandis on. Some mutations only work with $(c:#582C69)$(b)$(el:items/mutandis_extremis)mutandis extremis$(/el)$(/b)$(/c)."
+        }
+      ]
+    },
+    {
+      "components": [
+        {
+          "result": "enchanted:rowan_sapling",
+          "template": "enchanted:page/mutagen"
+        }
+      ]
+    }
+  ],
+  "title": "Mutations"
+}

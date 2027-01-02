@@ -484,7 +484,7 @@
 					timer_start: "FIRST_PROGRESS"
 				}
 				id: "0410516876EDD498"
-				item: { count: 1, id: "reliquary:mob_charm_fragment" }
+				item: { components: { "reliquary:entity_name": "minecraft:zombie" }, count: 1, id: "reliquary:mob_charm_fragment" }
 				type: "item"
 			}]
 			x: -2.5d
@@ -547,7 +547,7 @@
 					timer_start: "FIRST_PROGRESS"
 				}
 				id: "27224224B5A34F0A"
-				item: { count: 1, id: "reliquary:mob_charm" }
+				item: { components: { "reliquary:entity_name": "minecraft:zombie" }, count: 1, id: "reliquary:mob_charm" }
 				type: "item"
 			}]
 			x: 0.0d

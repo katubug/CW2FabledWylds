@@ -11,5 +11,25 @@
   "block": "environmental:dwarf_spruce",
   "input": {
     "item": "environmental:dwarf_spruce"
-  }
+  },
+  "drops": [
+    {
+      "type": "botanypots:items",
+      "items": [
+        {
+          "result": {
+            "id": "environmental:dwarf_spruce",
+            "count": 1
+          }
+        },
+        {
+          "result": {
+            "id": "minecraft:stick",
+            "count": 1
+          },
+          "chance": 0.5
+        }
+      ]
+    }
+  ]
 }

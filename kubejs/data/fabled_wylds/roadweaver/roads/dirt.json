@@ -1,0 +1,16 @@
+{
+  "type": "natural",
+  "biomes": [
+    "#minecraft:is_overworld"
+  ],
+  "priority": 5,
+  "materials": [
+    "minecraft:dirt_path",
+    "minecraft:coarse_dirt",
+    "minecraft:rooted_dirt",
+    "environmental:dirt_path"
+  ],
+  "slabs": [
+    "minecraft:oak_slab"
+  ]
+}

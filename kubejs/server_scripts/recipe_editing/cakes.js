@@ -276,7 +276,7 @@ ServerEvents.recipes(event => {
 			'BA',
 			'C '
 		], {
-			A: 'bakery:cake_dough',
+			A: 'bakery:sweet_dough',
 			B: 'minecraft:sweet_berries',
 			C: '#fabled_wylds:sweeteners'
 		}

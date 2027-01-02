@@ -1,0 +1,15 @@
+{
+  "text": "No Nausea",
+  "description": "Turn off the animations that can make you feel queasy.",
+  "entries": [
+    {
+      "text": "Motion",
+      "description": "Pick No Nausea to turn off Punchy and Fancy World Animations. Punchy Moves stays on. Restart the game to apply.",
+      "targets": [
+        "Fancy Animations",
+        "No Nausea"
+      ],
+      "type": "choice"
+    }
+  ]
+}

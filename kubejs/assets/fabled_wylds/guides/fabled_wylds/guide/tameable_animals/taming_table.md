@@ -8,7 +8,7 @@ navigation:
 # Taming Table
 
 | Entity | Source | Taming Item(s) | Chance | Notes |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | **Wolf** | Vanilla | Bone | ~33% | Standard taming; any bone item |
 | **Cat** (stray) | Vanilla | Raw Cod, Raw Salmon | ~33% | Only untamed stray cats |
 | **Parrot** | Vanilla | Wheat Seeds, Melon Seeds, Pumpkin Seeds, Beetroot Seeds, Torchflower Seeds | ~33% | Perches on shoulder |

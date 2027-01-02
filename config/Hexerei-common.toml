@@ -59,3 +59,6 @@
 	give_starter_spell_scrolls = true
 	#List of spell IDs to disable (e.g. "hexerei:gebo")
 	disabled_spells = []
+	#Number of spell casts per consumed rune/item for each spell (0 = never consume, 1 = consume 1 per cast, 4 = 4 casts per rune)
+	#Example entry: hexerei:ehwaz=4
+	spell_casts_per_consume = ["hexerei:othala=4", "hexerei:algiz=4", "hexerei:fehu=4", "hexerei:thurisaz=4", "hexerei:jera=4", "hexerei:gebo=4", "hexerei:naudiz=4", "hexerei:ehwaz=4", "hexerei:berkana=4", "hexerei:raidho=4", "hexerei:eihwaz=4", "hexerei:ingwaz=4", "hexerei:dagaz=4", "hexerei:teiwaz=4", "hexerei:uruz=4", "hexerei:mannaz=4", "hexerei:hagalaz=4", "hexerei:isa=4", "hexerei:laguz=4", "hexerei:perthro=4", "hexerei:ansuz=4", "hexerei:kaunaz=4", "hexerei:sowulo=4", "hexerei:wunjo=4"]

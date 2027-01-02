@@ -1,5 +1,5 @@
 # This file stores configuration options for the IrisAdditions mod
-# Made for version 1.7.1+mc1.21.1-neoforge
+# Made for version 1.7.2+mc1.21.1-neoforge
 # Thank you for using IrisAdditions - SpacEagle17
 
 [features]
@@ -51,6 +51,10 @@
 	# Default = true
 	entityIdBackports = true
 
+	# Adds shader programs of newer Iris versions. Changing this needs the shaders to be reloaded.
+	# Default = true
+	programBackports = true
+
 	# Much faster first load on AMD, and faster reloads on 1.20.1. Reload shaders to apply.
 	# Default = true
 	parallelShaderCompile = true
@@ -59,6 +63,10 @@
 	# Stops the shader settings from jumping back to the main screen when hiding the GUI after applying changes.
 	# Default = true
 	hideGUIMenuJumpFix = true
+
+	# Fixes Distant Horizons terrain drawing over nearby blocks
+	# Default = true
+	dhLodDepthFix = true
 
 	# Fixes blocks drawn outside of chunks, such as ones from mods, having a light level of 1 in at_midBlock.w. Changing this needs the game to be restarted.
 	# Default = true

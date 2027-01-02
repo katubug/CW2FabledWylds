@@ -1,31 +1,36 @@
 {
 	chapter.003A4E5F254DDA49.title: "Witch's Garden"
+	chapter.08F625A53E233874.title: "Discovery: Travel"
 	chapter.0B597438B33910F1.title: "Brewing \\& Enchanting"
 	chapter.0EA36044FA2961FB.title: "Grove \\& Ritual"
 	chapter.0F5FCDF7AD60349B.title: "Miscellaneous"
+	chapter.144DD4FF6A7D1E8C.title: "Cooking Basics"
 	chapter.166D3820236F493E.title: "Ancient Roots"
+	chapter.1A50927029E5A3B0.title: "Cheesemaking"
 	chapter.1E6C7DB3D27545CE.title: "Farming \\& Gardening"
 	chapter.1E938731722C44F1.title: "Taming the Wylds"
 	chapter.20C131FAFAF3F980.title: "Storage"
 	chapter.23CEC5718927D582.title: "Twilight Forest"
 	chapter.23E8B59B6CD79A23.title: "Fishing"
-	chapter.305A3D4D3A205E4A.title: "Culinary Arts"
+	chapter.2F5D9A30A9A6C278.title: "Tea \\& Pantry"
 	chapter.33C7BF2F89A8D67C.title: "WIP"
 	chapter.33D0BE0C8570F275.title: "Arts \\& Witchcrafts"
 	chapter.356633F9DEF81E33.title: "Witch's Altar"
 	chapter.37F503706CE1D7D6.title: "General Witchery"
 	chapter.3E1D90FE6819501F.title: "Building \\& Decorating"
+	chapter.478C80CD481B4E4B.title: "Exotic Foods"
 	chapter.4DB925317B421272.title: "Wildlife"
 	chapter.525A3F37A27EBC86.title: "Welcome"
 	chapter.5A00BD04AD81F733.title: "Collections"
 	chapter.5AD825CF5F17FD1D.title: "The Bumblezone"
 	chapter.5CD8650A590340E5.title: "The End"
+	chapter.67FE0D8649592C00.title: "Discovery: Research"
 	chapter.6D161680F9560DBA.title: "Beginnings"
 	chapter.6F5FBAB7310F03D1.title: "Witch's Familiars"
 	chapter.7401E53A08F6CC5E.title: "Scavenger Hunt"
 	chapter.7853699FB0092DA9.title: "Mail-Order Catalogue"
 	chapter.7945F0FF12C496EA.title: "Equipment \\& Gear"
-	chapter.7F553DB3A577011E.title: "Discovery"
+	chapter.7AB7857B4CF756B4.title: "Bakery"
 	chapter_group.104B7FB59504D4DD.title: "Witchery"
 	chapter_group.181D7A6A92948264.title: "Magic \\& The Arcane"
 	chapter_group.33A91E268D63CB12.title: "Agriculture"
@@ -33,6 +38,7 @@
 	chapter_group.4E9968A53CD6CA57.title: "Exploration"
 	chapter_group.691BD44222F33F05.title: "Miscellaneous"
 	chapter_group.6B4E114EC6CDE8EE.title: "Basics"
+	chapter_group.79E8B3CE10E4E368.title: "Culinary Arts"
 	file.0000000000000001.title: "Fabled Wylds"
 	image.3E5ED4E172944013.title: "Click here to join our Discord!"
 	image.4B4A1262804A76C5.title: "support the modpack and play with friends!"
@@ -396,6 +402,15 @@
 		"An &bEnder Chest&r is like cloud storage for your items. This inventory is accessible through any &bEnder Chest&r, anywhere in the world."
 		"It's not a bad idea to fill it with emergency items. You can &again more storage space&r by &6filling it with Shulker Boxes&r."
 	]
+	quest.0B352695B25FDBC3.quest_desc: [
+		"The &bResonating Cooking Pot&r is a particularly interesting piece of equipment. It runs on teleportation and duct tape to allow you to &acook with ingredients inside your &lRefined Storage&r&a system&r."
+		""
+		"Before placing it, &6sneak + right click any block of your storage system&r with the pot in hand to link them. You'll also need a &bResonating Beacon&r on that system, with the pot &ainside its range&r."
+		""
+		"It's still a cooking pot of course, so it &aneeds a heat source below it&r to work. Once that's sorted, open it up and &6click a recipe&r in the panel to load one serving, or &6shift + click&r to load as many as it can. It &achecks your inventory first&r, then your storage."
+		""
+		"Finished meals wait inside the pot until they have something to be served in. Simply add your own &bBowls&r or &bBottles&r, or &6press the request button&r to pull them from storage. Yes, it even does the dishes! Sort of."
+	]
 	quest.0B947B43262CD036.title: "Scavenger Hunt: 5 Disc"
 	quest.0BDF6D5ED0A22E48.quest_desc: [
 		"The &bDis-enchanting Table&r is a very valuable workspace, as it allows you to &atransfer enchantments from items onto books&r. Simply provide it with an &benchanted item&r and a &bBook&r, and copy the magic from one to the other."
@@ -415,11 +430,9 @@
 	quest.0C72B71937E0F79F.quest_desc: [
 		"You can use &bpowdered or magical herbs&r to create &bMutandis&r, a powerful mutagen with the ability to &atransform a mundane plant into a magical one&r. In fact, there are many capabilities of this bizarre powder, but you'll have to experiment with those for yourself."
 		""
-		"Some blocks change &ainstantly&r! Try clicking it on &bGranite&r, &bAndesite&r, &bDiorite&r, &bNetherrack&r, or any kind of &bLimestone&r."
+		"Simply &6right click a plant or block with Mutandis&r. If it can change, it'll &asparkle for about 30 seconds&r, and then - ta-da! - it's something new and altogether more magical."
 		""
-		"Plants are a little more reticent. Mutandis &6marks them to change&r, but the real transformation happens &aslowly over time&r, and only if &bmagical plants&r are growing nearby to guide it. The more helpers around, the sooner it happens, so don't be afraid to plant a lot of herbs."
-		""
-		"&7Saplings may grow up before they get the chance to change. Keeping them somewhere dark or obstructed gives the magic a chance to work.&r"
+		"Try it on a &bBirch Sapling&r to get &bHawthorn&r, an &bOak Sapling&r for &bRowan&r, or an &bAcacia Sapling&r for &bAlder&r. It even works on some blocks, like &bGranite&r, &bNetherrack&r, and any kind of &bLimestone&r."
 	]
 	quest.0C72B71937E0F79F.title: "Mutating Plants"
 	quest.0C7EA86F283677BB.quest_desc: [
@@ -483,7 +496,18 @@
 	]
 	quest.0E28D4A9544EAF0E.quest_subtitle: "Show the way"
 	quest.0E28D4A9544EAF0E.title: "Obtain a Sign Post"
-	quest.0E7E3853C02CE06C.quest_desc: ["The &bCenser&r is a device which can &ahold up to 2 herbs for burning&r. Depending on which herbs you use, you can &again different effects&r."]
+	quest.0E7E3853C02CE06C.quest_desc: [
+		"The &bCenser&r burns &atwo different herbs&r together to fill the area with magic. There are &a21 different pairs&r, and every one does something different!"
+		""
+		"Simply &6right click with each herb&r to add it, then &6light it with a &bFlint and Steel&r. The herbs are used up, and the effect lasts &a6 minutes&r and reaches &a16 blocks&r in every direction."
+		""
+		"You can burn &bSpirit Bloom&r, &bDreamshroom&r, &bSiren Kelp&r, &bGhost Fern&r, &bCelestial Bloom&r, &bWitchweed&r, and &bLotus Flower&r. Look up &aCenser Auras&r in your &bVerdant Grimoire&r to see what each pair does."
+		""
+		"The herbs you'll get from this quest make a good first burn: &bCelestial Bloom&r and &bSiren Kelp&r grant &aLuck&r and make &efish&r bite sooner, especially under a full moon. Light it by the water and go fishing!"
+		""
+		"&dDon't burn Ghost Fern with Witchweed unless you mean it&r - it will &awither almost everything nearby, including you&r. If you have regrets, &6right click the Censer with a Shovel&r to put it out."
+	]
+	quest.0E7E3853C02CE06C.quest_subtitle: "it just makes scents"
 	quest.0ED4E7CE946E5F48.quest_desc: ["You can perhaps guess where the &bGuardian Eye&r can be located. Beneath the surface of the choppy sea, in the belly of an &eElder Guardian&r."]
 	quest.0F55C73877E7FD90.quest_desc: [
 		"Craft a &bMagic Map Focus&r with a &bRaven Feather&r, some &bGlowstone Dust&r, and &bTorchberries&r (which can be found in Twilight Forest caves)."
@@ -540,6 +564,8 @@
 		"You see, there will be roads criss-crossing your world, which you can &achart to determine easy paths&r, and &6placing signs along these paths&r will allow you to then &atravel from one sign to another&r."
 		""
 		"Of course, you can &abuild your own path as well&r - who are we witches if not trailblazers - to set up an easy network of instant traversal!"
+		""
+		"You can keep the map in your inventory or its own &bCharting Map&r slot, and &6press F10&r to start charting, then &6press it again&r to finish."
 	]
 	quest.10F079B6E31FCF17.title: "Scavenger Hunt: Clay Ball"
 	quest.1109A266D4045ABD.quest_desc: ["Whether you're visiting to &apay respects&r or to &ado a little graverobbing&r, seek out a &cVillager's Grave&r."]
@@ -614,6 +640,13 @@
 		""
 		"&aSpecial:&r Flies. Abilities: Moon Dust, Eyespot Flash, Moonrise, Feather Fall, Seasonal Flight, Glow."
 	]
+	quest.12EF12DE3866DA25.quest_desc: [
+		"&bButter&r is like the duct tape of the food world. It holds everything together and can help fix even the worst dish. Actually, perhaps that's a description best suited to &bSalt&r..."
+		""
+		"Well, anyway, you'll need &aboth for this quest&r!"
+	]
+	quest.12EF12DE3866DA25.quest_subtitle: "a delicious duo"
+	quest.12EF12DE3866DA25.title: "Salt and Butter"
 	quest.12FEBAA96A443199.quest_desc: ["Once you &acomplete the &lWitchery&r chapter, this quest will be completable!"]
 	quest.130C66471B8C8E27.quest_desc: [
 		"From &lHexalia&r. A small, standalone brewing vessel for Hexalia's custom Herbal Brews."
@@ -738,7 +771,7 @@
 	]
 	quest.16E1276D35BDE7D5.title: "Advanced Poppetry"
 	quest.171D4EACF7B9F4D5.quest_desc: [
-		"This modpack adds a lot of new sounds. So to help you filter the ones you don't like, it also includes &aSuper Sound Muffler&r."
+		"This modpack adds a lot of new sounds. So to help you filter the ones you don't like, it also includes &aExtreme Sound Muffler&r."
 		""
 		"It has no key by default, so &6set one in Controls to open the menu&r. From there, you can click &aRecent&r to see what you've recently heard. You can play the sound to confirm it's the one you don't like, and then &6mute it!&r"
 	]
@@ -789,7 +822,7 @@
 	quest.182C1C3812C31B0B.quest_desc: [
 		"One of the most important tools in a witch's bag is their &bLibrary&r, in which they learn about the magical world around them, and also record their knowledge and experience as they follow their path!"
 		""
-		"As it so happens, you &dalready own these books, they are in your &bEccentric Tome&r. &6Select each book, shift and press Q&r to eject them and get credit for this quest's tasks."
+		"As it so happens, you &dalready own these books&r, they are in your &bEccentric Tome&r! &6Right-click with the Tome and pick each book&r to get credit for this quest's tasks. When you're done reading, &6left-click the air&r to turn the book back into your Tome."
 		""
 		"There are several primary mods which grant you magical powers: &lHexerei&r, &lEnchanted&r, &lHexalia&r, and &lRoots&r. In this modpack, they are &awoven together to provide a cohesive experience&r, and as such may surprise you if you've played them before."
 		""
@@ -1223,6 +1256,12 @@
 	quest.230F870FB86A18B6.quest_desc: ["Similar to the &bPickarang&r, this item can be used to &amine blocks&r and &adefeat enemies&r. However, it also has an &aauto-smelting&r function!"]
 	quest.2317B52DB0B19FE6.quest_desc: ["The &bWitch Pouch&r holds up to &a1,024 of each rune&r and works from your belt, leggings slot or inventory. The &6Deposit&r button scoops your loose runes into it."]
 	quest.2317B52DB0B19FE6.title: "Pouch of Runes"
+	quest.232A3D9EFC0801E1.quest_desc: [
+		"&bDough&r is the source of all bread - this is known. And bread is the source of most joy. Therefore, you should learn to make dough."
+		""
+		"&bWheat Dough&r is used to make"
+	]
+	quest.232A3D9EFC0801E1.title: "Different Doughs"
 	quest.232A634140B19B03.quest_desc: [
 		"To make a &bGrove&r, you'll first need &bGrove Stones&r, which can be crafted on the &bGrove Crafter&r once you've obtained sufficient &areputation&r. However, unlike the &bWild Grove Stone&r, these will not immediately be active once placed."
 		""
@@ -1285,6 +1324,17 @@
 	]
 	quest.24C19E2033095FFA.quest_subtitle: "pester a mortal"
 	quest.24C19E2033095FFA.title: "Obtain a Pestle and Mortar"
+	quest.25082A4EDCFF0A25.quest_desc: [
+		"Tea is lovely, but some mornings call for something...a bit stronger. &bWild Coffee&r grows in &cJungles&r, and its &bCoffee Beans&r can be brewed in your &bKettle&r."
+		""
+		"&bCoffee&r grants &aDeeprush&r, which gives &aHaste&r to other players near you. The &adeeper underground&r you are, the stronger it gets - and it does nothing at all near the surface."
+		""
+		"Add a &bMilk Bucket&r to your finished Coffee to make &bMilk Coffee&r, which &alasts longer&r."
+		""
+		"&dDeeprush doesn't affect the one drinking it&r, so if you're a solitary witch, this one's just for the flavor. Kinda like if you have ADHD."
+	]
+	quest.25082A4EDCFF0A25.quest_subtitle: "don't touch my juice"
+	quest.25082A4EDCFF0A25.title: "Glorious Coffee"
 	quest.252C5BD652764DB8.quest_desc: [
 		"You've found a &aLittle Joy&r! The &lLittle Joys&r mod provides little &adig spots&r, &afishing boost spots&r, and more! Seek them out and get a little extra reward out of your day. :)"
 		""
@@ -1328,17 +1378,6 @@
 		"Entering the Maze without &bProtection of the Hive&r or having consumed the &bEssence of Bees&r (an endgame item) will give you &bWrath of the Hive&r, so be careful! Make sure to bring plenty of &asweet things&r to feed to &eBees&r and &bBrood Blocks&r!"
 	]
 	quest.2602582F440361DB.title: "Find the Cell Maze"
-	quest.2615CD06E32EC741.quest_desc: [
-		"The &bCooking Pot&r will allow you to make uniquely filling and delicious dishes! The more different foods you try, the &amore hearts you'll gain&r, making this an important tool for the kitchen witch adventurer."
-		""
-		"Place the &bCooking Pot&r on top of a heat source such as &bfire&r, &bcampfire&r, &bmagma block&r, or &bstove&r, to heat it. Then, &6place your ingredients inside&r."
-		""
-		"You'll also need something to serve your dish in, such as a &bbowl&r, &bbottle&r, or a &bpumpkin&r!"
-		""
-		"When the &bCooking Pot&r is broken, it retains its contents."
-	]
-	quest.2615CD06E32EC741.quest_subtitle: "Despite the name, it's not for cooking pot."
-	quest.2615CD06E32EC741.title: "Obtain a Cooking Pot"
 	quest.264135E887281098.quest_desc: ["The &bMarket&r is a stall which allows you to &abuy seeds, soils, and saplings&r without needing to traverse the whole world finding them. However, this convenience will cost a pretty &bpenny (or gem)&r."]
 	quest.264135E887281098.title: "The Stalk Market"
 	quest.26481B3D17537EFC.quest_desc: [
@@ -1755,6 +1794,23 @@
 		""
 		"It will &ahelp control what items get placed&r in the storage you use it on."
 	]
+	quest.2F11D1A405906CFF.quest_desc: [
+		"To get started in the kitchen, you'll want a few basic tools."
+		""
+		"First, there's the &bSnack Assembly Board&r, which can be use to &amake &bsandwiches&r, &bpizza&a, and so on. &6Right click the board with an ingredient&r to place it. While you look at the board, a little list shows &awhat's on it&r and &awhat you can add next&r. When your snack is complete, &6right click with an empty hand&r to put it together!"
+		""
+		"{\"fit\":false,\"click_action\":\"none:\",\"width\":245,\"height\":245,\"align\":\"center\",\"image_id\":\"fabled_wylds:textures/questimages/cw2fandccuttingboard.png\",\"ftb:custom\":\"image\"}"
+		""
+		"Changed your mind? &6Crouch and right click with an empty hand&r to take the last ingredient back off."
+		""
+		"Then, the &bCrafting Bowl&r will let you mix up items like &bDough&r, &bSalads&r, &bButter&r, and more! &6Right click items into it&r in-world and &afollow the onscreen prompts&r, the way you would for the &bSnack Assembly Board&r!"
+		""
+		"And of course, you'll need your trusty &bCutting Board&r! A &bcutting board&r will allow you to prepare advanced ingredients for your meals, such as &bbacon&r or &bfish filets&r. Simply &6place the item on the cutting board&r and &6right click it&r with your knife."
+		""
+		"This isn't the only use for the &bcutting board&r! Try experimenting with items like &bwooden logs&r (using an &baxe&r) or even unwanted &bleather armor&r (with &bshears&r)!"
+	]
+	quest.2F11D1A405906CFF.quest_subtitle: "some assembly required"
+	quest.2F11D1A405906CFF.title: "Kitchen Basics"
 	quest.2F267ADA86FA5503.title: "Defeat the Alpha Yeti"
 	quest.2F6C2F4DD36AE5E7.quest_desc: [
 		"Collect a whole set of &bFur Armor&r to complete this quest."
@@ -1962,6 +2018,8 @@
 	quest.34670D78DC22EC27.quest_desc: ["The &bSage Burning Plate&r will allow you to burn &bSage Bundles&r, which &aprevents hostile mobs from spawning&r within a large radius."]
 	quest.34670D78DC22EC27.title: "Obtain a Sage Burning Plate"
 	quest.346AD14E27A84B57.quest_desc: [
+		"&aAny mob's charm will do!&r"
+		""
 		"Now that you've got your charm, you just need a fashionable &bbelt&r to attach it to."
 		""
 		"Craft a &bbelt&r using five charm fragments of any flavour, and three leather. &6By right-clicking with the belt in your hand,&r you can equip as many charms as you'd like!"
@@ -1999,9 +2057,7 @@
 	quest.3571AAEB58389A64.title: "Upgrading Your Storage"
 	quest.358EB6DB33F203FE.title: "Scavenger Hunt: Powder Snow Bucket"
 	quest.35CD790B96EE1A7A.quest_desc: [
-		"Not everything up there is a star. There are &asix planets&r wandering around too, and you'll need to &6spot each one on 3 different nights&r to track it. A &bSpyglass&r works just fine for this."
-		""
-		"They don't all come out every night, and little Cinder is especially shy."
+		"Not everything up there is a star. There are &asix planets&r to be found, and you'll need to &6spot each one on 3 different nights&r to track it. Not all of them will show up any given night, and some are &ararer than others&r."
 		""
 		"Each planet you track earns you its own &blamp&r, and restores the Atlas page for its &bcharm&r!"
 	]
@@ -2053,7 +2109,7 @@
 		"{\"click_action\":\"none:\",\"width\":245,\"height\":245,\"align\":\"center\",\"image_id\":\"fabled_wylds:textures/questimages/cw2keginterface.png\",\"ftb:custom\":\"image\"}"
 	]
 	quest.3722FECDA042AA87.quest_subtitle: "patience is a virtue (and an ingredient)"
-	quest.3722FECDA042AA87.title: "A Keg of Your Own"
+	quest.3722FECDA042AA87.title: "Obtain a Keg"
 	quest.374F93068ED863F7.quest_desc: [
 		"Pottery &bSherds&r are relics of times long past, and also a handy crafting ingredient!"
 		""
@@ -2097,7 +2153,7 @@
 	quest.37FCA731EEAB2C0D.quest_desc: [
 		"The ingredient &bTongue of Dog&r sounds like a rather unpleasant task to obtain, but it is in fact, just a name - it refers to the &abright red stamen&r of the &bWolfsbane Flower&r."
 		""
-		"You can harvest this by &6cutting the flower on a &bCutting Board&6 with an &bArthana&r."
+		"You can harvest this by &6cutting the flower on a &bCutting Board&6 with an &bAthame&r."
 	]
 	quest.37FCA731EEAB2C0D.title: "Tongue of Dog"
 	quest.3801F3578406768D.quest_desc: ["Although it doesn't provide &amuch protection&r, this hat will have you &aslingin' dishes&r and &aslicin' fishes&r like a pro!"]
@@ -2125,6 +2181,12 @@
 	]
 	quest.389B11A75BD59576.quest_subtitle: "obviously you want everything to match"
 	quest.389B11A75BD59576.title: "Aesthetics"
+	quest.392C733CB104C6D9.quest_desc: [
+		"Too polite to have your &eCrow&r pick a &eVillager's&r pocket? For 4 &bCrowns&r, you can learn the &bFehu&r spell right here!"
+		""
+		"&6You only need to buy this once.&r Buying it again won't do anything."
+	]
+	quest.392C733CB104C6D9.title: "Learn Fehu"
 	quest.393CF105AAFA6CF0.quest_desc: [
 		"Don't you get tired of having to &aopen your backpack to get things&r? Isn't it annoying to have to &aput food in your mouth&r every time you're hungry? Who has time to &aswitch between their axe and pickaxe&r when harvesting materials?"
 		""
@@ -2250,6 +2312,21 @@
 	]
 	quest.3C87581273ACB6A0.quest_desc: ["Find two animals and breed them in order to get this advancement and begin these quests!"]
 	quest.3C87581273ACB6A0.quest_subtitle: "Animal husbandry is different than the name sounds"
+	quest.3C899D0C82D9CC81.quest_desc: [
+		"The &bCooking Pot&r will allow you to make uniquely filling and delicious dishes! The more different foods you try, the &amore hearts you'll gain&r, making this an important tool for the kitchen witch adventurer."
+		""
+		"Place the &bCooking Pot&r on top of a heat source such as &bfire&r, &bcampfire&r, &bmagma block&r, or &bstove&r, to heat it. Then, &6place your ingredients inside&r."
+		""
+		"You'll also need something to serve your dish in, such as a &bbowl&r, &bbottle&r, or a &bpumpkin&r!"
+		""
+		"When the &bCooking Pot&r is broken, it retains its contents."
+		""
+		"A &bStove&r is also a useful tool. Thanks to your inherent magic, it is fueled at all times! You can &6place up to 6 food items&r on the grill in order to cook them. They'll pop up into items when they're ready! You can &6place an upside-down &bBasket&r above it to collect them automatically."
+		""
+		"The &bStove&r can also be used as a heat source for the &bCooking Pot&r, but if you do it that way, you cannot place items on the grill."
+	]
+	quest.3C899D0C82D9CC81.quest_subtitle: "now yer cookin' with fire"
+	quest.3C899D0C82D9CC81.title: "The Cooking Pot"
 	quest.3CEDCDDE9BCD7F5F.quest_desc: [
 		"&dCongratulations&r on collecting every item in the hunt! Please enjoy your fabulous prizes (and the sense of personal satisfaction, which is the real treasure)."
 		""
@@ -2461,11 +2538,16 @@
 	quest.435BD760D0F2E010.quest_desc: ["Mushroom colonies can be &agrown in complete darkness&r using &bRich Soil&r. If you &6harvest one with shears&r, you will get the whole colony. &6Harvest it with your hand&r and you will get up to 5 mushrooms. Hooray for mush!"]
 	quest.435BD760D0F2E010.quest_subtitle: "So happy together"
 	quest.435BD760D0F2E010.title: "Obtain a Mushroom Colony"
-	quest.4388413B656A4336.title: "A Well-Equipped Chef"
 	quest.4398F2693072BEE0.quest_desc: ["To lay a haunted &eScarecrow&r to rest, &6shear it&r, then &6restuff it with a &bHay Bale&6 during the day&r."]
 	quest.4398F2693072BEE0.title: "Laid to Rest"
 	quest.439A33514ABCCEFA.quest_desc: ["The &bEpitaph&r is an item that the cautious witch should never be without! Upon death, it &aplaces a &bFleeting Memorial&r in your death location, allowing you to &bteleport directly back to your place of death&r from the nearest &bWaystone&r."]
-	quest.439BC18CF8CE9960.quest_desc: ["These teas may be unflavored, but they're certainly not flavorless! Although &bCeylon Black Tea&r, &bOolong Tea&r, and &bSencha Green Tea&r do not provide ingame effects, they do function as &adecoration blocks&r!"]
+	quest.439BC18CF8CE9960.quest_desc: [
+		"These teas may be unflavored, but they're certainly not flavorless! Each one grants an &aeffect&r when you drink it, and they also function as &adecoration blocks&r!"
+		""
+		"- &bSencha Green Tea&r grants &aBalanced&r, which gives you &aAbsorption&r."
+		"- &bOolong Tea&r grants &aFortune&r, which boosts your &aLuck&r."
+		"- &bCeylon Black Tea&r grants &aTough&r, which gives you &aRegeneration and Resistance&r when you're down to 4 hearts or less."
+	]
 	quest.439BC18CF8CE9960.title: "Plain Teas"
 	quest.43B3A6804B59565E.quest_desc: [
 		"Prove your mettle by killing...wait, just one &ezombie&r and one &eskeleton&r? That seems pretty easy..."
@@ -2517,8 +2599,8 @@
 		""
 		"The basin isn't picky, either. Toss in some &bBeetroot&r and stomp it into &bSugar&r!"
 	]
-	quest.45FAB5C67F4D1847.quest_subtitle: "shoes optional. actually, shoes off"
-	quest.45FAB5C67F4D1847.title: "Grape Expectations"
+	quest.45FAB5C67F4D1847.quest_subtitle: "grape expectations"
+	quest.45FAB5C67F4D1847.title: "Obtain a Stomping Basin"
 	quest.45FE520AC009290F.quest_desc: [
 		"The Red &cSempiternal Sanctum&r grants a chance at the &bEssence of Raging&r."
 		""
@@ -2605,6 +2687,15 @@
 		"&aSpecial:&r Use a &bHex Focus&r to anchor it to a container. It can follow, stay or wander, and harvests crops."
 	]
 	quest.48FB2E853260CF25.title: "Catch Special Fish"
+	quest.48FCB235F26BF282.quest_desc: [
+		"The world has no shortage of &abeautiful ingredients&r that you can use to &amildly poison yourself&r."
+		""
+		"Some will require &astomping&r, and others can be &afermented directly&r."
+		""
+		"You can make &bWine&r out of &bBerries&r and &bGrapes&r, &bBeer&r out of &bWheat + Hops&r, &bMoonshine&r out of &bCornmeal&r, &bMead&r from &bHoney&r, and &bCider&r from &bApples&r."
+	]
+	quest.48FCB235F26BF282.quest_subtitle: "for a night out...or a night in"
+	quest.48FCB235F26BF282.title: "A World of Intoxicants"
 	quest.4918B7871C3246B4.quest_desc: [
 		"Collect a whole set of &bBee Armor&r to complete this quest."
 		""
@@ -2621,13 +2712,6 @@
 		"The boots will also let you briefly hang on walls made of wood, beehive, or honeycomb blocks allowing you to wall jump or wall run!"
 	]
 	quest.4918B7871C3246B4.title: "The Full Set: Bee Armor, Variant 1"
-	quest.492DDC880E65C534.quest_desc: [
-		"A &bStove&r is an incredibly useful tool. Thanks to your inherent magic, it is fueled at all times! You can &6place up to 6 food items&r on the grill in order to cook them. They'll pop up into items when they're ready! You can &6place an upside-down &bBasket&r above it to collect them automatically."
-		""
-		"The &bStove&r can also be used as a heat source for the &bCooking Pot&r, but if you do it that way, you cannot place items on the grill."
-	]
-	quest.492DDC880E65C534.quest_subtitle: "Steve's Stove"
-	quest.492DDC880E65C534.title: "Create a Stove"
 	quest.4930ECD60EA9ED8D.quest_desc: [
 		"You've obtained some &bseeds&r, congratulations! The first step of becoming a successful farmer is to have something to plant."
 		""
@@ -2640,7 +2724,7 @@
 	quest.49567D2BD0E86264.quest_desc: [
 		"Every so often, a comet with a &along blue tail&r shows up in the night sky. It &astays for three nights&r, and then it's gone!"
 		""
-		"There's about a &a1 in 20 chance&r of one arriving each night, so make a habit of looking up. When you see it, &6get it in view of your &bSpyglass&6 or &bTelescope&6 and hold still&r."
+		"There's about a &a1 in 20 chance&r of one arriving each night, so make a habit of looking up. When you see it, &6get it in view of your &bTelescope&6 and hold still&r."
 	]
 	quest.49567D2BD0E86264.quest_subtitle: "do look up"
 	quest.49567D2BD0E86264.title: "Catch a Comet"
@@ -2905,6 +2989,17 @@
 		"This cooking device will help you to &arender &bRennet&r, but it can also &acook simple meats&r and even make some delicious meals."
 	]
 	quest.4E4341D997F9AE98.title: "Obtain a Cooking Frame"
+	quest.4E83D5D042190A24.quest_desc: [
+		"&cAbandoned Graves&r are scattered around the world, both on land and at the bottom of the sea. Nobody's visiting them anymore, so surely nobody will mind...right?"
+		""
+		"Simply &6right click the grave&r to rob it. You might find &bMagic Scrolls&r, &bPotions&r, &bEnchanted Books&r, or even some &aenchanted gear&r!"
+		""
+		"&dCome prepared for a fight, though!&r Graves tend to attract unsavory company, like &eWitches&r, &eSkeletons&r, and even &ePillagers&r, with &eGuardians&r lurking around the sunken ones."
+		""
+		"&dYou won't find any Netherite gear&r until you've been to the &cNether&r. Any that turns up before then will be something humbler."
+	]
+	quest.4E83D5D042190A24.quest_subtitle: "tomb it may concern"
+	quest.4E83D5D042190A24.title: "Rob an Abandoned Grave"
 	quest.4E8C0079E6F9A13A.quest_desc: [
 		"You can obtain a &bCloud in a Bottle&r by ascending to &acloud height&r and &6right clicking the air with a glass bottle&r."
 		""
@@ -3106,7 +3201,7 @@
 		"- Cottonwood"
 		"- Willow"
 		""
-		"Note that &bRowan&r trees can be found growing wild in &cForests&r and &cTaigas&r, but &bAlder&r and &bHawthorn&r saplings &dmust be created through mutation&r. You can do this by &6using &bMutandis&6 on an Oak, Birch, or Acacia Sapling&r with a &bmagical herb&r like &bBelladonna&r or &bWolfsbane&r growing nearby."
+		"Note that &bRowan&r trees can be found growing wild in &cForests&r and &cTaigas&r, but &bAlder&r and &bHawthorn&r saplings &dmust be created through mutation&r. You can do this by &6using &bMutandis&6 on an Acacia Sapling&r for &bAlder&r, or a &6Birch Sapling&r for &bHawthorn&r."
 	]
 	quest.546DF8992DABB86A.title: "Obtain Some Tree Resin"
 	quest.5470141CF083E30C.quest_desc: [
@@ -3131,6 +3226,8 @@
 		"- &bCog&r: 64"
 		"- &bCrown&r: 512"
 		"- &bSun&r: 4,096"
+		""
+		"You can earn coins by selling things in a &bSelling Bin&r. Money from &aquest rewards&r goes &astraight into your bank account&r instead, and you can take it out at a &bBank Terminal&r."
 	]
 	quest.54A7BCDC7909E576.title: "Obtain Special Currency"
 	quest.54AAA9079FF8E65B.quest_desc: [
@@ -3198,8 +3295,8 @@
 		""
 		"&dA bright moon washes out faint stars&r, so you'll have better luck closer to the &anew moon&r."
 	]
-	quest.57170E8A64D4B4EC.quest_subtitle: "squinting will not help"
-	quest.57170E8A64D4B4EC.title: "Hidden in Plain Night"
+	quest.57170E8A64D4B4EC.quest_subtitle: "hidden in plain night"
+	quest.57170E8A64D4B4EC.title: "Upgrade Your Telescope"
 	quest.573269BC454A499D.quest_desc: [
 		"You &aprint your photographs&r using the &bLightroom&r. Here you can &aview your developed negatives&r in detail, as well."
 		""
@@ -3556,12 +3653,16 @@
 	quest.604AD89D9531761B.title: "Circle of Gifts"
 	quest.605D30BFA0C1C6A7.quest_desc: ["The &bEvil Eye&r is a symbol of protection, staring down the foes of its owner. It can be purchase from a &dMaster Cleric&r."]
 	quest.608CB3626E5260E2.quest_desc: [
-		"A &bTelescope&r can &asee further than a Spyglass&r, and it's much easier on your arms."
+		"Since time immemorial, witches have looked to the sky. For insight, inspiration, or simply to be amazed."
+		""
+		"If you'd like to do the same, craft yourself a &bTelescope&r! Eventually, you'll want to &aupgrade it's &bLenses&r, but you can see some basic celestial bodies without upgradng."
 		""
 		"Set it down outside with &anothing blocking the sky&r, then &6right click it at night&r to take a look. &6Scroll&r to zoom, and &6press Shift&r to stand back up."
+		""
+		"There are two things that can hinder your stargazing - &aovercast skies&r and &aa very bright moon&r. But don't let that discourage you, there's always tomorrow night!"
 	]
 	quest.608CB3626E5260E2.quest_subtitle: "enhance. enhance. enhance."
-	quest.608CB3626E5260E2.title: "A Closer Look"
+	quest.608CB3626E5260E2.title: "Obtain a Telescope"
 	quest.60E911F7FF96F190.quest_desc: ["This &bItem Display&r will allow you to, well, display any &bitems&r, &das long as they don't have a &aBlock form&r. For example, you can display a &bCupcake&r or a &bPickaxe&r, but not a &bCake&r or a &bDiamond Block&r."]
 	quest.61101043D3A5BB43.quest_desc: [
 		"Every witch - for that matter, every &operson&r - should know how to &asew&r. It is an endlessly useful skill for mending and altering, and here, it will allow you to &acraft fashionable and powerful &bArmors&r."
@@ -3612,19 +3713,6 @@
 	quest.61718919E678F45B.title: "Clay Helper"
 	quest.617540753B3AA2DD.quest_desc: ["Look to the &cSubterranean&r to find these fish..."]
 	quest.617540753B3AA2DD.title: "Catch Cave Fish"
-	quest.61D8F03BC7A9254E.quest_desc: [
-		"The &bSnack Assembly Board&r is where you put together foods that are &astacked, not cooked&r - like &bsandwiches&r!"
-		""
-		"&6Right click the board with an ingredient&r to place it. While you look at the board, a little list shows &awhat's on it&r and &awhat you can add next&r. When your snack is complete, &6right click with an empty hand&r to put it together!"
-		""
-		"{\"fit\":false,\"click_action\":\"none:\",\"width\":245,\"height\":245,\"align\":\"center\",\"image_id\":\"fabled_wylds:textures/questimages/cw2fandccuttingboard.png\",\"ftb:custom\":\"image\"}"
-		""
-		"Changed your mind? &6Crouch and right click with an empty hand&r to take the last ingredient back off."
-		""
-		"&dThis board doesn't do any chopping&r. For that, you'll want a regular &bCutting Board&r and a &bKnife&r."
-	]
-	quest.61D8F03BC7A9254E.quest_subtitle: "the best thing since sliced bread"
-	quest.61D8F03BC7A9254E.title: "Some Assembly Required"
 	quest.61FE7F469313BD70.title: "Center Point"
 	quest.621ACA8319D6CB93.quest_desc: [
 		"There are two types of &bDrying Racks&r - the one from &lHexerei&r allows you to &adry herbs, tea, &bBroom Brushes&r, &asome &bMushrooms&r, and &bSponges&r."
@@ -3659,13 +3747,13 @@
 		""
 		"{image:fabled_wylds:textures/questimages/jartypes.png width:150 height:100 align:1}"
 		""
-		"The one from &lSupplementaries&r can hold up to &athree buckets of liquid&r and can also hold &bCookies&r, or even &bBucketed Fish&r! You can &aeat edibles&r from the jar by &6right clicking&r."
+		"The one from &lSupplementaries&r can hold up to &athree buckets of liquid&r and can also hold &bCookies&r, or even &bBucketed Fish&r!"
 		""
 		"You can also capture small mobs such as &eSlimes&r and &eBees&r. You can &aplace the jar by crouching and right clicking&r it. If you &6simply right click&r, you will release the creature."
 		""
-		"The &bJar&r from &lBakery&r can hold &bJams&r."
+		"The &bJam Jar&r from &lBakery&r can hold &bJams&r."
 		""
-		"The &bJar&r from &lHearth and Home&r can be used to &acraft jams&r, but can also be &aplaced down&r, fitting up to &a4 jars in one block&r!"
+		"The &bCanning Jar&r from &lHearth and Harvest&r can be used to &acraft jams&r, but can also be &aplaced down&r, fitting up to &a4 jars in one block&r! You can &aeat right out of a full one&r by &6holding right click&r with it in your hand."
 	]
 	quest.62D95F91881F228C.quest_subtitle: "jar jar is the heart of it"
 	quest.62D95F91881F228C.title: "Differentiating Jars"
@@ -4000,7 +4088,7 @@
 	quest.6B3AD3CDE8EC90F1.quest_desc: ["Mushrooms are rad as hell. Why not try collecting all of them? Then you can have a super beautiful mushroom glade."]
 	quest.6B3AD3CDE8EC90F1.quest_subtitle: "Is fungiphilia a thing?"
 	quest.6B3AD3CDE8EC90F1.title: "Cool Mushrooms"
-	quest.6B4301F21F436BE6.quest_desc: ["For the low, low price of only 1 &bCog&r, you can add &ban additional Back Slot&r to your &acurios screen&r!"]
+	quest.6B4301F21F436BE6.quest_desc: ["For the low, low price of only 4 &bCogs&r, you can add &ban additional Back Slot&r to your &acurios screen&r!"]
 	quest.6B4301F21F436BE6.title: "New Back Slot"
 	quest.6BADAB3BD0E50555.quest_desc: [
 		"The Yellow &cSempiternal Sanctum&r grants a chance at the &bEssence of Radiance&r."
@@ -4284,14 +4372,14 @@
 	quest.717CF92CE4A34A5F.quest_subtitle: "you remind me of the babe"
 	quest.717CF92CE4A34A5F.title: "Obtain a Voodoo Poppet"
 	quest.717DF552F61A2B73.quest_desc: [
-		"Some of the pages in your &bStar Atlas&r have been &atorn out&r. Each one comes back when you find the thing it's about!"
+		"Some of the pages in your &bStar Atlas&r have been &atorn out&r. Each one comes back when you find the thing it's about! Huh, I'm a poet and I didn't know it."
 		""
 		"To restore the &bOrrery&r page, &6find the Wagon Wheel constellation&r. Then you can &6make the Orrery right from your Atlas&r. If you can't spot the Wagon Wheel, give the sky some time to turn and try again."
 		""
-		"&6Right click the Orrery with your &bStar Atlas&r to get &aa little stargazing task&r. It's worth &b3 Star Shards&r, and there's a new one every night!"
+		"&6Right click the Orrery with your &bStar Atlas&r to get &aa little stargazing task&r. It'll give you &bStar Shards&r, and there's a new one every night!"
 	]
-	quest.717DF552F61A2B73.quest_subtitle: "homework, but make it sparkly"
-	quest.717DF552F61A2B73.title: "Clockwork Heavens"
+	quest.717DF552F61A2B73.quest_subtitle: "hopefully it's not ornery"
+	quest.717DF552F61A2B73.title: "Obtain the Orrerry"
 	quest.71C35959B472E599.quest_desc: ["&eGiant Spider&r mounts do not naturally spawn, to protect users with arachnophobia. But if you'd like one as a mount, you can purchase one!"]
 	quest.71C35959B472E599.title: "Giant Spider"
 	quest.7232C9D413054886.quest_desc: ["Need to get somewhere in a hurry? Why not try &aslinging&r? The &bSlime Sling&r, when &6pointed at the ground and drawn&r, will shoot the player in the opposite direction upon release. You can achieve &aquite a bit of air time&r this way! And the &bSlime Boots&r make it so you...you know...&adon't die from fall damage&r. A winning combination!"]
@@ -4401,13 +4489,6 @@
 		"Simply &6hold right click with it in your hand&r in order to activate it. If you take damage or let go while it is charging, &dthe warp will cancel&r."
 	]
 	quest.7527E0A9EF5C3697.title: "Obtain a Warp Scroll"
-	quest.7557E8749BF869DF.quest_desc: [
-		"A &bcutting board&r will allow you to prepare advanced ingredients for your meals, such as &bbacon&r or &bfish filets&r. Simply &6place the item on the cutting board&r and &6right click it&r with your knife."
-		""
-		"This isn't the only use for the &bcutting board&r! Try experimenting with items like &bwooden logs&r (using an &baxe&r) or even unwanted &bleather armor&r (with &bshears&r)!"
-	]
-	quest.7557E8749BF869DF.quest_subtitle: "Back to the ol' Cutting Board"
-	quest.7557E8749BF869DF.title: "Obtain a Cutting Board"
 	quest.755902F379AFB989.quest_desc: ["What every witch - every person, really - needs is a &acollection of &bHats&r. Why not accumulate all of them and get a nice reward?"]
 	quest.755902F379AFB989.quest_subtitle: "some very fine hats"
 	quest.755902F379AFB989.title: "Handsome Haberdashery"
@@ -4510,7 +4591,7 @@
 		""
 		"If you live in &ajust one dimension&r, may we recommend the &bInfinity Range Booster&r? This upgrade allows your &bResonating Console&r to &aaccess your storage from any distance&r."
 		""
-		"If you're a bit of a dimension hopper, it's worth shelling out for the &bDimension Card&r, which allows access &aanywhere, any time&r. To obtain the &bDimension Card&r, you'll need &aa little something from every dimension&r (the &cTwilight Forest&r, the &cBumblezone&r, the &cEnd&r and the &cNether&r)... combined into your &bInfinity Range Booster&r!"
+		"If you're a bit of a dimension hopper, it's worth shelling out for the &bDimension Card&r, which allows access &aanywhere, any time&r."
 	]
 	quest.77CCB6AADE2F5679.quest_subtitle: "to infinity and beyond"
 	quest.77CCB6AADE2F5679.title: "The Cadillac of Upgrades"
@@ -4626,15 +4707,21 @@
 	quest.7B3D377F253BFF4A.quest_desc: [
 		"&bHerbal Teas&r are commonly used in witchcraft as &atreatments to various ailments&r."
 		""
-		"&bLavender Tea&r, for example, is good for anxiety and can also call &alove into your life&r. It will boost your &bFortune&r for a while."
+		"&bLavender Tea&r, for example, is good for anxiety and can also call &alove into your life&r. It grants &aFeral&r, which boosts your &aattack damage and max health&r for a while."
 		""
-		"&bYerba Mate&r is a strongly stimulating tea, making it &agood for fatigue&r or other such maladies. It does not grant ingame effects."
+		"&bYerba Mate&r is a strongly stimulating tea, making it &agood for fatigue&r or other such maladies. It grants &aBonding&r, which gives &aAbsorption and Regeneration&r to other players near you (but not to you, so bring a friend)."
 		""
-		"&bRibwort Tea&r"
+		"&bHibiscus Tea&r grants &aLifeleech&r, which slowly &asteals health from nearby monsters&r and gives it to you."
 		""
-		"&bNettle Tea&r"
+		"&bCherry Petal Tea&r is as soothing as it is pretty. It grants &aRegeneration&r, as well as &aComfort&r, which &aslowly heals you even when you're running low on food&r."
+		""
+		"&bRibwort Tea&r will grant you &aa tiny smidge of Regeneration&r."
+		""
+		"&bNettle Tea&r is good for you - it will give you &aInstant Health&r! (Don't worry, it stops stinging once it's brewed.)"
+		""
+		"&bRibwort&r and &bNettle Tea&r come in a whole jug! You can drink it straight from the jug (I won't judge), or &6shift + right click&r to place it and &6right click it with a Glass Bottle&r to pour yourself a cup."
 	]
-	quest.7B3D377F253BFF4A.quest_subtitle: "edit me"
+	quest.7B3D377F253BFF4A.quest_subtitle: "herbal space program"
 	quest.7B3D377F253BFF4A.title: "Herbal Teas"
 	quest.7B4772B066474C41.quest_desc: ["The &bPortstone&r is a method of accessing Waystone travel, but cannot be traveled to, itself."]
 	quest.7B8261F4787E6EA7.quest_desc: [
@@ -4676,7 +4763,7 @@
 		"{\"fit\":false,\"click_action\":\"none:\",\"width\":245,\"height\":245,\"align\":\"center\",\"image_id\":\"fabled_wylds:textures/questimages/cw2caskinterface.png\",\"ftb:custom\":\"image\"}"
 	]
 	quest.7C42A4CA1E5703D7.quest_subtitle: "the older the better, really"
-	quest.7C42A4CA1E5703D7.title: "Fine Vintage"
+	quest.7C42A4CA1E5703D7.title: "Aging Your Products"
 	quest.7C44602D8680B3BB.quest_desc: [
 		"To perform miracles of nature, you'll be wanting a &bRitual Table&r. Yes, you may have already made a &bRitual Pedestal&r - we're very big on ritual around here. This is &odifferent&r - one is a &bRitual &lPedestal&r and one is a &bRitual &lTable&r. Totally different things!"
 		""
@@ -4731,14 +4818,14 @@
 	]
 	quest.7D15924C5AEAC669.quest_subtitle: "Uncraftables are delicious. Wait..."
 	quest.7D560A693153FA48.quest_desc: [
-		"There are &apictures hiding in the night sky&r, and a &bStar Atlas&r will keep track of every one you find."
+		"Old men in Rome insisted they could see virgins in the sky, alongside articles of clothing, and bears, or are those spoons? What I'm trying to say is, finding a constellation is really an exercise in imagination."
 		""
-		"On a clear night in the &cOverworld&r, &6look up through a &bSpyglass&r. If the stars start to &apulse&r, you're close to something new! &6Fit the whole shape in your view and hold still&r to add it to your Atlas."
+		"Nevertheless, &bconstellations&r are a marvellous find when you spot on! Your &bStar Atlas&r will keep track of the ones you've seen so far."
 		""
-		"Every new find leaves a few &bStar Shards&r in your pocket. Hang onto those - you'll want them soon."
+		"On a clear night in the &cOverworld&r, &6look up through a &bTelescope&r. If the stars start to &apulse&r, you're close to something new! &6Fit the whole shape in your view and hold still&r to add it to your Atlas (you may need to &azoom in&r, and you may be warned you need to &6use a different lens&r."
 	]
-	quest.7D560A693153FA48.quest_subtitle: "connect the dots, la la la la"
-	quest.7D560A693153FA48.title: "Written in the Stars"
+	quest.7D560A693153FA48.quest_subtitle: "it's written in the stars"
+	quest.7D560A693153FA48.title: "Find a Constellation"
 	quest.7D82FBD000D41F84.quest_desc: ["You can &6right click the &bHammer&r on Handcrafted blocks to &achange their appearance&r."]
 	quest.7D82FBD000D41F84.title: "Handcraft your Home"
 	quest.7D8C4B6A4AD7C2E8.quest_desc: ["&bWolfsbane&r is a rather niche flower which does little on its own. However, &ait's what you get when processing it&r that's important."]
@@ -4755,7 +4842,7 @@
 	quest.7DD6F4241CB977F5.quest_desc: [
 		"A crafty witch knows that being able to &astore things in a convenient pocket dimension&r is a must."
 		""
-		"Placing a &bResonating Beacon&r anywhere on your system will &atransmit access to your storage&r within 16 blocks of the &bBeacon&r. You can use &bmultiple Beacons&r for a &awider range of coverage&r, and each &bRange Upgrade&r you give a &bBeacon&r adds &a8 more blocks&r."
+		"Placing a &bResonating Beacon&r anywhere on your system will &atransmit access to your storage&r within 64 blocks of the &bBeacon&r. You can use &bmultiple Beacons&r for a &awider range of coverage&r, and each &bRange Upgrade&r you give a &bBeacon&r adds &a64 more blocks&r."
 		""
 		"To make use of the &bBeacon&r, you will need to &6craft&r a &bResonating Console&r. Simply &6shift + right click&r the &bConsole&r &6on any block of your system&r to connect them."
 		""
@@ -4849,6 +4936,12 @@
 		""
 		"There is also the &bHero's Medallion&r, which you can &6right click or shift right click&r to deposit/retrieve experience."
 	]
+	quest.7F7AAE4D66BA9CDF.quest_desc: [
+		"For only 1 &bCog&r, you can add &a5 minutes&r to your &bTime in a Bottle&r!"
+		""
+		"&6Keep your bottle on you when you claim the reward&r, or the time will go to waste."
+	]
+	quest.7F7AAE4D66BA9CDF.title: "5 Minutes of Bottled Time"
 	quest.7FD16DAD74E1E3AC.quest_desc: ["For the low, low price of only 4 &bCogs&r, you can add &ban additional Necklace Slot&r to your &acurios screen&r!"]
 	quest.7FD16DAD74E1E3AC.title: "New Necklace Slot"
 	quest.7FDCB7F0C6C8EADA.quest_desc: [
@@ -4875,6 +4968,7 @@
 	reward.14DDE7071B2C2780.title: "Golem Armor Trim"
 	reward.178E3BB556C69B2B.title: "Pine Sapling (Regions Unexplored)"
 	reward.18B04F69523AC89E.title: "Postcard: Summer Night"
+	reward.190D5C3602F70F25.title: "4 Cogs (to your bank)"
 	reward.198386671B3C5610.title: "Flow Armor Trim"
 	reward.1A5BDBE112C20A56.title: "Bolt Armor Trim"
 	reward.1AEEF77ACB8CE5AD.title: "Ashen Sapling (Regions Unexplored)"
@@ -4884,9 +4978,12 @@
 	reward.21C31A3168023DC4.title: "Seek Goat Horn"
 	reward.24C2FCCE746B5025.title: "Maple Sapling (Regions Unexplored)"
 	reward.2667EB6B2D4D23BE.title: "Host Armor Trim"
+	reward.2CA0E2EDE9775AF2.title: "2 Cogs (to your bank)"
 	reward.2FF2294412878E26.title: "Dream Goat Horn"
 	reward.34F46F278D2D122B.title: "Pine Sapling (Environmental)"
 	reward.37230F9674FE37B6.title: "Eye Armor Trim"
+	reward.38FF59FBD7ABC42B.title: "5 Cogs (to your bank)"
+	reward.3E837EA981B568B8.title: "1 Cog (to your bank)"
 	reward.3E9488C221BF6137.title: "+1 Heart"
 	reward.42F457F7FC8B44EB.title: "Postcard: Water Source"
 	reward.439BA5AF30028173.title: "Tide Armor Trim"
@@ -4896,11 +4993,16 @@
 	reward.45BD7F9A30B27B87.title: "Call Goat Horn"
 	reward.46039A93650D70D5.title: "Silence Armor Trim"
 	reward.46D37E4385ECF961.title: "Carotene Armor Trim"
+	reward.4837282D0AA79F88.title: "1 Sprocket (to your bank)"
 	reward.4B0337F11E0685F0.title: "Maple Sapling (Autumnity)"
 	reward.4E51BE41D0D30904.title: "Postcard: Summer Flowers"
 	reward.4F89EF8D57552DF5.title: "Pine Sapling (Meadow)"
+	reward.4FDCEEC4A676AD36.title: "1 Sprocket (to your bank)"
+	reward.4FE8B274C764326A.title: "2 Sprockets (to your bank)"
 	reward.50A441AD5CE3CCC2.title: "Ward Armor Trim"
+	reward.510F53DC6F9E34AF.title: "5 Cogs (to your bank)"
 	reward.530B666FD4BD5AF8.title: "Poplar Sapling (Vanilla)"
+	reward.5389AB3F930EA8A4.title: "1 Crown (to your bank)"
 	reward.542925703F043E0B.title: "Wild Armor Trim"
 	reward.54DA6B66CAF1C2F3.title: "Raiser Armor Trim"
 	reward.561DA697B44480DD.title: "Yearn Goat Horn"
@@ -4912,6 +5014,7 @@
 	reward.59E47B863CA4F503.title: "Snout Armor Trim"
 	reward.5B23B44664702D5B.title: "Cold Armor Trim"
 	reward.5B6BAA171D0A6E80.title: "Spire Armor Trim"
+	reward.5BDEEFD5951E8B66.title: "1 Bevel (to your bank)"
 	reward.5C4847EA968E2DD9.title: "Grain Armor Trim"
 	reward.5F52DFEABEC13C10.title: "Lost Armor Trim"
 	reward.614C849EAD2BC079.title: "Postcard: Stripes"
@@ -4919,13 +5022,16 @@
 	reward.64CDE82D00F42F74.title: "Sentry Armor Trim"
 	reward.6625B9C381356357.title: "+1 Heart"
 	reward.662D198E0A4F7FD9.title: "Ashen Sapling (Quark)"
+	reward.6815219D0AA273A2.title: "4 Cogs (to your bank)"
 	reward.69C6BA4F3749DE99.title: "Postcard: Autumn Dusk"
 	reward.6BDABA637FF8616A.title: "Nether Wart Armor Trim"
+	reward.6E8E184B5B223800.title: "3 Cogs (to your bank)"
 	reward.71FD9EF998A88D5F.title: "Coast Armor Trim"
 	reward.7485E9BD24FBAA35.title: "+1 Heart"
 	reward.76F60DAF2853EA5C.title: "Shaft Armor Trim"
 	reward.794DD910B417C357.title: "Orange Maple Sapling (Regions Unexplored)"
 	reward.7A382A0ACDC843FD.title: "Aroma Armor Trim"
+	reward.7AA5066B7DC93CBB.title: "6 Cogs (to your bank)"
 	reward_table.0319AB71DBC9C144.title: "Heads"
 	reward_table.080797145F203F85.title: "Hexerei"
 	reward_table.092C7396A90FB8C2.title: "Bucket Animals"
@@ -5011,8 +5117,10 @@
 	task.216EB9C1DCD141C1.title: "Any Importer"
 	task.21800782215F1EBF.title: "Find the Sempirternal Sanctum Purple"
 	task.2244A5E60C4D60CC.title: "Break Wild Cabbage"
+	task.22684EF85CE87FA9.title: "Any #c:salts"
 	task.22838BDA7DB3EA23.title: "Catalogue all Monsters"
 	task.2325D469A2443786.title: "Any Fried, Baked, or Roasted Mushrooms"
+	task.235E457C745B97B1.title: "Something to Ferment"
 	task.23C5964D9AF61295.title: "Let Them Eat Cake"
 	task.24797DD5D4620977.title: "Costs 5 Spurs"
 	task.24ADA1FE7305C9C6.title: "Find the Sempiternal Sanctum White"
@@ -5033,6 +5141,7 @@
 	task.2F2E428375378803.title: "Costs 1 Crown"
 	task.2FED61F8E725D1D5.title: "Costs 5 Spurs"
 	task.2FFCBE1976CCD735.title: "Find a Hydra's Lair"
+	task.318252F1DB845D8F.title: "Costs 1 Cog"
 	task.31D047B19D674F74.title: "Something a bit special"
 	task.325F15EF0F21DBA0.title: "Any Stone Manipulator"
 	task.32C55E94D3799AF0.title: "Costs 1 Cog"
@@ -5056,6 +5165,7 @@
 	task.3FB69B6E90475B69.title: "Saving Experience"
 	task.3FDFA4E6F598EBD6.title: "Break Wild Oat"
 	task.402544C1CEBA1559.title: "Meet Entity Quests"
+	task.405E15049F90E8FC.title: "Costs 4 Crowns"
 	task.41526D10781321D7.title: "Wildlife Tamed"
 	task.42497F16D74CB8FF.title: "Any #c:butter"
 	task.4417CDA281BC8C8D.title: "Any Aetheric Receptor"
@@ -5087,6 +5197,7 @@
 	task.4F49ACCDECAFD028.title: "Some Yellow Dock"
 	task.4F6501A59C2D3B0F.title: "Costs 1 Cog"
 	task.4FA4B92C6339251C.title: "Claim and Load Chunks"
+	task.50F826339358488D.title: "Costs 1 Cog"
 	task.5134A14DA4E223BB.title: "Any Hexerei Drying Rack"
 	task.51A60C30C8FAB640.title: "Costs 1 Crown"
 	task.5203B0AB0D0A3733.title: "Costs 1 Sun"
@@ -5104,6 +5215,7 @@
 	task.5D2A8C4E71F06B39.title: "Brick a Piglin Brute"
 	task.5D2FC3F7E82A27A3.title: "Adding Allies"
 	task.5D7EA7B67F1F9F73.title: "Costs 1 Cog"
+	task.5E3461DD666E3BB7.title: "Something to Juice"
 	task.5E7E3CBE596D78D9.title: "Any #redomesticate:pet_beds"
 	task.5EC68377780AB874.title: "Trace a Hidden Constellation"
 	task.5F248220494492C8.title: "Any #numismatics:cards"
@@ -5118,6 +5230,7 @@
 	task.657390DB5DD3BE8C.title: "Costs 4 Cogs"
 	task.65C18F6415665884.title: "Pin a Quest or Note"
 	task.65F6811A7FA63CCC.title: "Break Wild Potato"
+	task.66688B55D27D93A9.title: "Costs 1 Cog"
 	task.66F5EEDFD6EF728C.title: "Info Quests"
 	task.6786877EA87F929C.title: "Break Wild Emmer"
 	task.68E66B63ECD84769.title: "Garden Nourished"
@@ -5125,9 +5238,11 @@
 	task.6B04E98837BD690F.title: "Any Chicken House"
 	task.6BBAADAD59610B56.title: "Twilight Traversed"
 	task.6C5BC7D99F986162.title: "Catalogue 10 Plants"
+	task.6C5E13DCEDF78E08.title: "Costs 1 Cog"
 	task.6C5EEE6B30B2E00F.title: "Become an Artist"
 	task.6C7C443555A0365C.title: "Costs 4 Spurs"
 	task.6CFA8867F65465D2.title: "Catalogue 5 Plants"
+	task.6D75E9BA69B0171E.title: "Costs 4 Cogs"
 	task.6EC3A1D0F373858B.title: "Costs 1 Cog"
 	task.6F3C9F890655E1C4.title: "Color Formatting Key"
 	task.6F9F475D66C1EE83.title: "Find a Cloud Island"
@@ -5137,13 +5252,14 @@
 	task.70ED8357EEA2ACA4.title: "Get to know the mods"
 	task.718378D88A238D71.title: "Obtain Salt"
 	task.71D8DB66FFBA29DA.title: "Upgrade Your Backpack"
-	task.727C056A5233BCF8.title: "Costs 1 Cog"
+	task.727C056A5233BCF8.title: "Costs 4 Cogs"
 	task.72B0AB04DADAEDAD.title: "Costs 3 Spurs"
 	task.7322E142A1A29576.title: "Break Wild Red Grapes"
 	task.738AD02977D1375C.title: "Boss Quest"
 	task.74CC99CDD7A85AA2.title: "Obtain any End Eye"
 	task.7549AF56D6AC058D.title: "Beta Status"
 	task.7549C9519A09C44D.title: "Any Exporter"
+	task.75A8E7C1CA325356.title: "Costs 1 Cog"
 	task.75D978C04D89D204.title: "Find the Aurora Palace"
 	task.79FA55CD653C94B5.title: "Catalog 100 Plants"
 	task.7A0264360527359F.title: "Any Mushroom Toast, Sandwich, or Carpaccio"

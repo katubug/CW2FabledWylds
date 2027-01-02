@@ -11,5 +11,18 @@
   "block": "mynethersdelight:bullet_pepper",
   "input": {
     "item": "mynethersdelight:bullet_pepper"
-  }
+  },
+  "drops": [
+    {
+      "type": "botanypots:items",
+      "items": [
+        {
+          "result": {
+            "id": "mynethersdelight:bullet_pepper",
+            "count": 1
+          }
+        }
+      ]
+    }
+  ]
 }

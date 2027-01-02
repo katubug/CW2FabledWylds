@@ -24,6 +24,10 @@
 		"//": "If enabled, also gives modded villagers a name. If you've found a 'villager'-entity that isn't named let me know by opening an issue so I can add it in.",
 		"value": true
 	},
+	"nameModdedCharacters": {
+		"//": "Whether unique modded characters are given their own name, e.g. Archie from Archie's Dinosaurs.",
+		"value": true
+	},
 	"extraEntityTypesToName": {
 		"//": "A comma-separated list of entity ids that are also given a name, next to the villagers the mod already names. Use '<modid>:*' to name every entity of a mod.",
 		"value": ""

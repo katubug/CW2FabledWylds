@@ -1,8 +1,8 @@
 ---
 navigation:
-  title: "Cottage Witch 2: Fabled Wylds"
-  icon: minecraft:book
+  title: 'Cottage Witch 2: Fabled Wylds'
   position: 0
+  icon: minecraft:book
 ---
 
 # Cottage Witch 2: Fabled Wylds

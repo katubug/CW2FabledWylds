@@ -1,4 +1,5 @@
 {
+	always_invisible: true
 	default_hide_dependency_lines: false
 	default_min_width: 350
 	default_quest_shape: ""
@@ -94,30 +95,46 @@
 					count: 1
 					id: "kubejs:ravens_quill"
 				}
-				target_addressee: "Starshine Post"
+				target_addressee: "Katu Starshine"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel"
 			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
+			tasks: [
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "555C5CE64AB9754A"
+					type: "checkmark"
 				}
-				id: "555C5CE64AB9754A"
-				type: "checkmark"
-			}]
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "7B462FEED5D7E0F6"
+					type: "custom"
+				}
+			]
 			x: -6.0d
 			y: -2.0d
 		}
 		{
-			dependencies: ["305A3D4D3A205E4A"]
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
@@ -131,6 +148,7 @@
 			hide_dependency_lines: true
 			hide_dependent_lines: true
 			id: "37BD9102ACD4B8F1"
+			preset: "progression"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				exclude_from_claim_all: true
@@ -142,25 +160,42 @@
 					count: 1
 					id: "kubejs:blue_ribbon"
 				}
-				target_addressee: "Starshine Post"
+				target_addressee: "Katu Starshine"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel"
 			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
+			tasks: [
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "16BC6AB9EBCC7B05"
+					type: "checkmark"
 				}
-				id: "16BC6AB9EBCC7B05"
-				type: "checkmark"
-			}]
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "1E7BA0069E76648A"
+					type: "custom"
+				}
+			]
 			x: -3.5d
 			y: -4.0d
 		}
@@ -179,6 +214,7 @@
 			hide_dependency_lines: true
 			hide_dependent_lines: true
 			id: "38DD348249319143"
+			preset: "progression"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				exclude_from_claim_all: true
@@ -190,30 +226,46 @@
 					count: 1
 					id: "kubejs:well_loved_collar"
 				}
-				target_addressee: "Starshine Post"
+				target_addressee: "Katu Starshine"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel"
 			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
+			tasks: [
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "41526D10781321D7"
+					type: "checkmark"
 				}
-				id: "41526D10781321D7"
-				type: "checkmark"
-			}]
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "7B3FCA305A86FBBD"
+					type: "custom"
+				}
+			]
 			x: -3.5d
 			y: -2.0d
 		}
 		{
-			dependencies: ["7F553DB3A577011E"]
 			extraquests_calendar: {
 				active_quests: 3
 				enabled: 0b
@@ -227,6 +279,7 @@
 			hide_dependency_lines: true
 			hide_dependent_lines: true
 			id: "15EE845180912929"
+			preset: "progression"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				exclude_from_claim_all: true
@@ -238,27 +291,44 @@
 					count: 1
 					id: "kubejs:wayfarers_knot"
 				}
-				target_addressee: "Starshine Post"
+				target_addressee: "Katu Starshine"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel"
 			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
+			tasks: [
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "1EDEB9C2CAD1AEF6"
+					type: "checkmark"
 				}
-				id: "1EDEB9C2CAD1AEF6"
-				type: "checkmark"
-			}]
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "2DAF1022D0A12CAD"
+					type: "custom"
+				}
+			]
 			x: 0.5d
-			y: -4.5d
+			y: -4.0d
 		}
 		{
 			dependencies: ["1E6C7DB3D27545CE"]
@@ -275,6 +345,7 @@
 			hide_dependency_lines: true
 			hide_dependent_lines: true
 			id: "70AD5009FFF90827"
+			preset: "progression"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				exclude_from_claim_all: true
@@ -286,27 +357,44 @@
 					count: 1
 					id: "kubejs:pressed_herbarium"
 				}
-				target_addressee: "Starshine Post"
+				target_addressee: "Katu Starshine"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel"
 			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
+			tasks: [
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "68E66B63ECD84769"
+					type: "checkmark"
 				}
-				id: "68E66B63ECD84769"
-				type: "checkmark"
-			}]
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "54B6074BCD4109E1"
+					type: "custom"
+				}
+			]
 			x: 3.0d
-			y: -4.5d
+			y: -4.0d
 		}
 		{
 			dependencies: ["23CEC5718927D582"]
@@ -323,6 +411,7 @@
 			hide_dependency_lines: true
 			hide_dependent_lines: true
 			id: "64A320AB1B9E18CC"
+			preset: "progression"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				exclude_from_claim_all: true
@@ -334,27 +423,44 @@
 					count: 1
 					id: "kubejs:rainbow_fleece"
 				}
-				target_addressee: "Starshine Post"
+				target_addressee: "Katu Starshine"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel"
 			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
+			tasks: [
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "6BBAADAD59610B56"
+					type: "checkmark"
 				}
-				id: "6BBAADAD59610B56"
-				type: "checkmark"
-			}]
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "63EE00F83F2B1AC9"
+					type: "custom"
+				}
+			]
 			x: 0.5d
-			y: -2.5d
+			y: -2.0d
 		}
 		{
 			dependencies: ["5CD8650A590340E5"]
@@ -371,6 +477,7 @@
 			hide_dependency_lines: true
 			hide_dependent_lines: true
 			id: "7A44191DEEF62AA7"
+			preset: "progression"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				exclude_from_claim_all: true
@@ -382,27 +489,44 @@
 					count: 1
 					id: "kubejs:bottled_starlight"
 				}
-				target_addressee: "Starshine Post"
+				target_addressee: "Katu Starshine"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel"
 			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
+			tasks: [
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "53773968F8C7ABD5"
+					type: "checkmark"
 				}
-				id: "53773968F8C7ABD5"
-				type: "checkmark"
-			}]
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "65C74CC57C0B0ECD"
+					type: "custom"
+				}
+			]
 			x: 3.0d
-			y: -2.5d
+			y: -2.0d
 		}
 		{
 			dependencies: ["33D0BE0C8570F275"]
@@ -419,6 +543,7 @@
 			hide_dependency_lines: true
 			hide_dependent_lines: true
 			id: "1A71F79049845E78"
+			preset: "progression"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				exclude_from_claim_all: true
@@ -430,25 +555,42 @@
 					count: 1
 					id: "kubejs:patchwork_quilt"
 				}
-				target_addressee: "Starshine Post"
+				target_addressee: "Katu Starshine"
 				team_reward_multiplier: 1.0f
 				type: "contactquests:parcel"
 			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
+			tasks: [
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "53254B767AE641D6"
+					type: "checkmark"
 				}
-				id: "53254B767AE641D6"
-				type: "checkmark"
-			}]
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "10F4927DC1B41F53"
+					type: "custom"
+				}
+			]
 			x: -6.0d
 			y: 0.0d
 		}

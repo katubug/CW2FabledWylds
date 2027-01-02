@@ -78,6 +78,18 @@ const rdPlacedBlock = rdItem => {
 	return rdId == 'minecraft:air' ? null : rdId
 }
 
+// [light when placed, brightest it gets]. candles and lamps are off by default
+const rdLight = rdItem => {
+	let rdBlock = $DumpBlock.byItem(rdItem)
+	let rdMax = 0
+	rdBlock.getStateDefinition().getPossibleStates().forEach(rdS => { rdMax = Math.max(rdMax, rdS.getLightEmission()) })
+	return [rdBlock.defaultBlockState().getLightEmission(), rdMax]
+}
+
+const rdLightSafe = rdItem => {
+	try { return rdLight(rdItem) } catch (rdErr) { return null }
+}
+
 const rdDumpItems = rdSrv => {
 	const rdOut = []
 	rdSrv.registryAccess().registryOrThrow($RegistryDumpKeys.ITEM).holders().toList().forEach(rdH => {
@@ -89,6 +101,7 @@ const rdDumpItems = rdSrv => {
 			name: String(rdItem.getDescription().getString()),
 			food: rdFood,
 			block: rdPlacedBlock(rdItem),
+			light: rdLightSafe(rdItem),
 			tags: rdDumpTags(rdH)
 		})
 	})
@@ -108,10 +121,31 @@ const rdDumpNamed = (rdSrv, rdKey) => {
 	return rdOut
 }
 
+// only recipe types that can make food, the rest is just ids
+const RD_COOKING = /^(minecraft:(crafting|smelting|smoking|campfire_cooking)|(farmersdelight|farm_and_charm|bakery|meadow|herbalbrews|hearthandharvest):.*|create:(mixing|filling|compacting|milling|crushing|deploying|pressing))$/
+
+// what goes in and what comes out
+const rdRecipeIo = (rdRow, rdRecipe, rdSrv) => {
+	let rdItem = rdRecipe.getResultItem(rdSrv.registryAccess()).getItem()
+	rdRow.out = String($DumpBuiltIn.ITEM.getKey(rdItem))
+	// block crafting is most of the list and none of it is food
+	if (rdRow.type == 'minecraft:crafting' && rdPlacedBlock(rdItem) && !rdItem.components().has($DumpComponents.FOOD)) return
+	rdRow.in = []
+	rdRecipe.getIngredients().forEach(rdIng => {
+		const rdIds = []
+		rdIng.getItemIds().forEach(rdId => rdIds.push(String(rdId)))
+		rdRow.in.push(rdIds)
+	})
+}
+
 const rdDumpRecipes = rdSrv => {
 	const rdOut = []
 	rdSrv.getRecipeManager().getRecipes().forEach(rdH => {
-		rdOut.push({ id: String(rdH.id()), type: String($DumpBuiltIn.RECIPE_TYPE.getKey(rdH.value().getType())) })
+		const rdRow = { id: String(rdH.id()), type: String($DumpBuiltIn.RECIPE_TYPE.getKey(rdH.value().getType())) }
+		if (RD_COOKING.test(rdRow.type)) {
+			try { rdRecipeIo(rdRow, rdH.value(), rdSrv) } catch (rdErr) { rdRow.error = String(rdErr) }
+		}
+		rdOut.push(rdRow)
 	})
 	return rdOut
 }

@@ -8,7 +8,7 @@ navigation:
 # Hostile Mobs
 
 | Name | Mod | Status | Tameable | Breedable |
-| ------- | ------- | ------- | ------- | ------- |
+| --- | --- | --- | --- | --- |
 | Adherent | The Twilight Forest | Hostile |  |  |
 | Alpha Yeti | The Twilight Forest | Hostile |  |  |
 | Armored Giant | The Twilight Forest | Hostile |  |  |

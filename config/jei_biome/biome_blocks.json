@@ -1,6 +1,6 @@
 {
   "version": 11,
-  "generatedAt": "2026-12-31T03:52:18.271607600Z",
+  "generatedAt": "2027-01-02T04:31:59.401777200Z",
   "biomes": [
     {
       "biomeId": "autumnity:maple_forest",
@@ -3623,6 +3623,19 @@
       ],
       "mobSpawns": [
         {
+          "entityId": "cnb:end_whale",
+          "category": "creature",
+          "weight": 35,
+          "minCount": 3,
+          "maxCount": 8,
+          "placementType": "no_restrictions",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "3",
+          "spawnEnergyBudget": "6",
+          "dropItems": []
+        },
+        {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
           "weight": 2,
@@ -3828,6 +3841,19 @@
           ]
         },
         {
+          "entityId": "cnb:end_whale",
+          "category": "creature",
+          "weight": 35,
+          "minCount": 3,
+          "maxCount": 8,
+          "placementType": "no_restrictions",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "3",
+          "spawnEnergyBudget": "6",
+          "dropItems": []
+        },
+        {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
           "weight": 2,
@@ -3989,6 +4015,19 @@
         }
       ],
       "mobSpawns": [
+        {
+          "entityId": "cnb:end_whale",
+          "category": "creature",
+          "weight": 35,
+          "minCount": 3,
+          "maxCount": 8,
+          "placementType": "no_restrictions",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "3",
+          "spawnEnergyBudget": "6",
+          "dropItems": []
+        },
         {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
@@ -4174,6 +4213,19 @@
       ],
       "mobSpawns": [
         {
+          "entityId": "cnb:end_whale",
+          "category": "creature",
+          "weight": 35,
+          "minCount": 3,
+          "maxCount": 8,
+          "placementType": "no_restrictions",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "3",
+          "spawnEnergyBudget": "6",
+          "dropItems": []
+        },
+        {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
           "weight": 2,
@@ -4353,6 +4405,19 @@
       ],
       "mobSpawns": [
         {
+          "entityId": "cnb:end_whale",
+          "category": "creature",
+          "weight": 35,
+          "minCount": 3,
+          "maxCount": 8,
+          "placementType": "no_restrictions",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "3",
+          "spawnEnergyBudget": "6",
+          "dropItems": []
+        },
+        {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
           "weight": 2,
@@ -4507,6 +4572,19 @@
         }
       ],
       "mobSpawns": [
+        {
+          "entityId": "cnb:end_whale",
+          "category": "creature",
+          "weight": 35,
+          "minCount": 3,
+          "maxCount": 8,
+          "placementType": "no_restrictions",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "3",
+          "spawnEnergyBudget": "6",
+          "dropItems": []
+        },
         {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
@@ -4673,6 +4751,19 @@
         }
       ],
       "mobSpawns": [
+        {
+          "entityId": "cnb:end_whale",
+          "category": "creature",
+          "weight": 35,
+          "minCount": 3,
+          "maxCount": 8,
+          "placementType": "no_restrictions",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "3",
+          "spawnEnergyBudget": "6",
+          "dropItems": []
+        },
         {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
@@ -5220,6 +5311,19 @@
       ],
       "mobSpawns": [
         {
+          "entityId": "cnb:end_whale",
+          "category": "creature",
+          "weight": 35,
+          "minCount": 3,
+          "maxCount": 8,
+          "placementType": "no_restrictions",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "3",
+          "spawnEnergyBudget": "6",
+          "dropItems": []
+        },
+        {
           "entityId": "roots:melody_sprout",
           "category": "creature",
           "weight": 2,
@@ -5377,6 +5481,19 @@
           "hasPlacement": true,
           "spawnCharge": "",
           "spawnEnergyBudget": "",
+          "dropItems": []
+        },
+        {
+          "entityId": "cnb:end_whale",
+          "category": "creature",
+          "weight": 35,
+          "minCount": 3,
+          "maxCount": 8,
+          "placementType": "no_restrictions",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "3",
+          "spawnEnergyBudget": "6",
           "dropItems": []
         },
         {
@@ -5603,6 +5720,19 @@
       ],
       "mobSpawns": [
         {
+          "entityId": "cnb:end_whale",
+          "category": "creature",
+          "weight": 35,
+          "minCount": 3,
+          "maxCount": 8,
+          "placementType": "no_restrictions",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "3",
+          "spawnEnergyBudget": "6",
+          "dropItems": []
+        },
+        {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
           "weight": 2,
@@ -5767,6 +5897,19 @@
         }
       ],
       "mobSpawns": [
+        {
+          "entityId": "cnb:end_whale",
+          "category": "creature",
+          "weight": 35,
+          "minCount": 3,
+          "maxCount": 8,
+          "placementType": "no_restrictions",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "3",
+          "spawnEnergyBudget": "6",
+          "dropItems": []
+        },
         {
           "entityId": "roots:melody_sprout",
           "category": "creature",
@@ -6060,6 +6203,19 @@
         }
       ],
       "mobSpawns": [
+        {
+          "entityId": "cnb:end_whale",
+          "category": "creature",
+          "weight": 35,
+          "minCount": 3,
+          "maxCount": 8,
+          "placementType": "no_restrictions",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "3",
+          "spawnEnergyBudget": "6",
+          "dropItems": []
+        },
         {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
@@ -6507,6 +6663,19 @@
           "dropItems": []
         },
         {
+          "entityId": "cnb:end_whale",
+          "category": "creature",
+          "weight": 35,
+          "minCount": 3,
+          "maxCount": 8,
+          "placementType": "no_restrictions",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "3",
+          "spawnEnergyBudget": "6",
+          "dropItems": []
+        },
+        {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
           "weight": 2,
@@ -6726,6 +6895,19 @@
           "dropItems": []
         },
         {
+          "entityId": "cnb:end_whale",
+          "category": "creature",
+          "weight": 35,
+          "minCount": 3,
+          "maxCount": 8,
+          "placementType": "no_restrictions",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "3",
+          "spawnEnergyBudget": "6",
+          "dropItems": []
+        },
+        {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
           "weight": 2,
@@ -6928,6 +7110,19 @@
       ],
       "mobSpawns": [
         {
+          "entityId": "cnb:end_whale",
+          "category": "creature",
+          "weight": 35,
+          "minCount": 3,
+          "maxCount": 8,
+          "placementType": "no_restrictions",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "3",
+          "spawnEnergyBudget": "6",
+          "dropItems": []
+        },
+        {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
           "weight": 2,
@@ -7093,6 +7288,19 @@
       ],
       "mobSpawns": [
         {
+          "entityId": "cnb:end_whale",
+          "category": "creature",
+          "weight": 35,
+          "minCount": 3,
+          "maxCount": 8,
+          "placementType": "no_restrictions",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "3",
+          "spawnEnergyBudget": "6",
+          "dropItems": []
+        },
+        {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
           "weight": 2,
@@ -7255,6 +7463,19 @@
         }
       ],
       "mobSpawns": [
+        {
+          "entityId": "cnb:end_whale",
+          "category": "creature",
+          "weight": 35,
+          "minCount": 3,
+          "maxCount": 8,
+          "placementType": "no_restrictions",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "3",
+          "spawnEnergyBudget": "6",
+          "dropItems": []
+        },
         {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
@@ -7455,6 +7676,19 @@
       ],
       "mobSpawns": [
         {
+          "entityId": "cnb:end_whale",
+          "category": "creature",
+          "weight": 35,
+          "minCount": 3,
+          "maxCount": 8,
+          "placementType": "no_restrictions",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "3",
+          "spawnEnergyBudget": "6",
+          "dropItems": []
+        },
+        {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
           "weight": 2,
@@ -7638,6 +7872,19 @@
       ],
       "mobSpawns": [
         {
+          "entityId": "cnb:end_whale",
+          "category": "creature",
+          "weight": 35,
+          "minCount": 3,
+          "maxCount": 8,
+          "placementType": "no_restrictions",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "3",
+          "spawnEnergyBudget": "6",
+          "dropItems": []
+        },
+        {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
           "weight": 2,
@@ -7789,6 +8036,19 @@
         }
       ],
       "mobSpawns": [
+        {
+          "entityId": "cnb:end_whale",
+          "category": "creature",
+          "weight": 35,
+          "minCount": 3,
+          "maxCount": 8,
+          "placementType": "no_restrictions",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "3",
+          "spawnEnergyBudget": "6",
+          "dropItems": []
+        },
         {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
@@ -7965,6 +8225,19 @@
         }
       ],
       "mobSpawns": [
+        {
+          "entityId": "cnb:end_whale",
+          "category": "creature",
+          "weight": 35,
+          "minCount": 3,
+          "maxCount": 8,
+          "placementType": "no_restrictions",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "3",
+          "spawnEnergyBudget": "6",
+          "dropItems": []
+        },
         {
           "entityId": "roots:melody_sprout",
           "category": "creature",
@@ -29069,7 +29342,7 @@
     {
       "biomeId": "dreamwoods:azure_cove",
       "allowsSurfaceSlimeSpawns": false,
-      "placedFeatureCount": 100,
+      "placedFeatureCount": 99,
       "placedFeatureIds": [
         "artifacts:underground_campsite",
         "artifacts:underground_minimalist_campsite",
@@ -29086,7 +29359,6 @@
         "environmental:patch_giant_tall_grass_jungle",
         "environmental:patch_large_fern_jungle",
         "farm_and_charm:wild_strawberry_chance",
-        "farmersdelight:patch_wild_tomatoes",
         "fintastic:amazon_sword_placed",
         "fintastic:anubias_placed",
         "fintastic:aquatic_moss_placed",
@@ -29178,7 +29450,6 @@
         "environmental:patch_giant_tall_grass",
         "environmental:patch_jungle_large_fern",
         "farm_and_charm:wild_strawberry_chance",
-        "farmersdelight:patch_wild_tomatoes",
         "fintastic:amazon_sword_key",
         "fintastic:anubias_key",
         "fintastic:aquatic_moss_patch_bonemeal",
@@ -66072,7 +66343,7 @@
     {
       "biomeId": "dreamwoods:jungle_bushland",
       "allowsSurfaceSlimeSpawns": false,
-      "placedFeatureCount": 113,
+      "placedFeatureCount": 112,
       "placedFeatureIds": [
         "artifacts:underground_campsite",
         "artifacts:underground_minimalist_campsite",
@@ -66093,7 +66364,6 @@
         "environmental:patch_giant_tall_grass_plains",
         "environmental:patch_large_fern_jungle",
         "farm_and_charm:wild_strawberry_chance",
-        "farmersdelight:patch_wild_tomatoes",
         "fintastic:amazon_sword_placed",
         "fintastic:anubias_placed",
         "fintastic:aquatic_moss_placed",
@@ -66199,7 +66469,6 @@
         "environmental:patch_giant_tall_grass",
         "environmental:patch_jungle_large_fern",
         "farm_and_charm:wild_strawberry_chance",
-        "farmersdelight:patch_wild_tomatoes",
         "fintastic:amazon_sword_key",
         "fintastic:anubias_key",
         "fintastic:aquatic_moss_patch_bonemeal",
@@ -68171,7 +68440,7 @@
     {
       "biomeId": "dreamwoods:jungle_shore",
       "allowsSurfaceSlimeSpawns": false,
-      "placedFeatureCount": 101,
+      "placedFeatureCount": 100,
       "placedFeatureIds": [
         "artifacts:underground_campsite",
         "artifacts:underground_minimalist_campsite",
@@ -68190,7 +68459,6 @@
         "environmental:patch_giant_tall_grass_jungle",
         "environmental:patch_large_fern_jungle",
         "farm_and_charm:wild_strawberry_chance",
-        "farmersdelight:patch_wild_tomatoes",
         "fintastic:amazon_sword_placed",
         "fintastic:anubias_placed",
         "fintastic:aquatic_moss_placed",
@@ -68280,7 +68548,6 @@
         "environmental:patch_giant_tall_grass",
         "environmental:patch_jungle_large_fern",
         "farm_and_charm:wild_strawberry_chance",
-        "farmersdelight:patch_wild_tomatoes",
         "fintastic:amazon_sword_key",
         "fintastic:anubias_key",
         "fintastic:aquatic_moss_patch_bonemeal",
@@ -91764,7 +92031,7 @@
     {
       "biomeId": "dreamwoods:roofed_tropical_forest",
       "allowsSurfaceSlimeSpawns": false,
-      "placedFeatureCount": 121,
+      "placedFeatureCount": 120,
       "placedFeatureIds": [
         "artifacts:underground_campsite",
         "artifacts:underground_minimalist_campsite",
@@ -91800,7 +92067,6 @@
         "environmental:patch_giant_tall_grass_jungle",
         "environmental:patch_large_fern_jungle",
         "farm_and_charm:wild_strawberry_chance",
-        "farmersdelight:patch_wild_tomatoes",
         "fintastic:amazon_sword_placed",
         "fintastic:anubias_placed",
         "fintastic:aquatic_moss_placed",
@@ -91918,7 +92184,6 @@
         "environmental:patch_giant_tall_grass",
         "environmental:patch_jungle_large_fern",
         "farm_and_charm:wild_strawberry_chance",
-        "farmersdelight:patch_wild_tomatoes",
         "fintastic:amazon_sword_key",
         "fintastic:anubias_key",
         "fintastic:aquatic_moss_patch_bonemeal",
@@ -116656,7 +116921,7 @@
     {
       "biomeId": "dreamwoods:tropical_river",
       "allowsSurfaceSlimeSpawns": false,
-      "placedFeatureCount": 92,
+      "placedFeatureCount": 91,
       "placedFeatureIds": [
         "artifacts:underground_campsite",
         "artifacts:underground_minimalist_campsite",
@@ -116669,7 +116934,6 @@
         "environmental:flower_cartwheel",
         "farmersdelight:patch_wild_carrots",
         "farmersdelight:patch_wild_onions",
-        "farmersdelight:patch_wild_tomatoes",
         "fintastic:fossil_stromatolite_placed",
         "hearthandharvest:patch_blueberry_bush",
         "hearthandharvest:patch_raspberry_bush",
@@ -116752,7 +117016,6 @@
         "environmental:flower_cartwheel",
         "farmersdelight:patch_wild_carrots",
         "farmersdelight:patch_wild_onions",
-        "farmersdelight:patch_wild_tomatoes",
         "fintastic:fossil_stromatolite_decoration",
         "fintastic:fossil_stromatolite_patch",
         "hearthandharvest:patch_blueberry_bush",
@@ -151844,7 +152107,7 @@
     {
       "biomeId": "minecraft:beach",
       "allowsSurfaceSlimeSpawns": false,
-      "placedFeatureCount": 102,
+      "placedFeatureCount": 101,
       "placedFeatureIds": [
         "artifacts:underground_campsite",
         "artifacts:underground_minimalist_campsite",
@@ -151858,7 +152121,6 @@
         "farmersdelight:patch_wild_cabbages",
         "farmersdelight:patch_wild_carrots",
         "farmersdelight:patch_wild_onions",
-        "farmersdelight:patch_wild_rice",
         "fintastic:fossil_stromatolite_placed",
         "fintastic:stromatolite_placed",
         "hearthandharvest:patch_blueberry_bush",
@@ -151951,7 +152213,6 @@
         "farmersdelight:patch_wild_cabbages",
         "farmersdelight:patch_wild_carrots",
         "farmersdelight:patch_wild_onions",
-        "farmersdelight:patch_wild_rice",
         "fintastic:fossil_stromatolite_decoration",
         "fintastic:fossil_stromatolite_patch",
         "fintastic:stromatolite_decoration",
@@ -152037,7 +152298,6 @@
       "surfaceFeatureBlocks": [
         "bottledmobs:loose_stun_stone",
         "environmental:cartwheel",
-        "farmersdelight:wild_rice",
         "fintastic:fossil_stromatolite",
         "fintastic:fossil_stromatolite_growths",
         "fintastic:stromatolite",
@@ -153350,7 +153610,6 @@
       "featureBlocks": [
         "bottledmobs:loose_stun_stone",
         "environmental:cartwheel",
-        "farmersdelight:wild_rice",
         "fintastic:fossil_stromatolite",
         "fintastic:fossil_stromatolite_growths",
         "fintastic:stromatolite",
@@ -153406,7 +153665,6 @@
         "create:deepslate_zinc_ore",
         "create:zinc_ore",
         "environmental:cartwheel",
-        "farmersdelight:wild_rice",
         "fintastic:fossil_stromatolite",
         "fintastic:fossil_stromatolite_block",
         "fintastic:fossil_stromatolite_growths",
@@ -175387,6 +175645,19 @@
       ],
       "mobSpawns": [
         {
+          "entityId": "cnb:end_whale",
+          "category": "creature",
+          "weight": 35,
+          "minCount": 3,
+          "maxCount": 8,
+          "placementType": "no_restrictions",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "3",
+          "spawnEnergyBudget": "6",
+          "dropItems": []
+        },
+        {
           "entityId": "roots:melody_sprout",
           "category": "creature",
           "weight": 2,
@@ -175540,6 +175811,19 @@
         }
       ],
       "mobSpawns": [
+        {
+          "entityId": "cnb:end_whale",
+          "category": "creature",
+          "weight": 35,
+          "minCount": 3,
+          "maxCount": 8,
+          "placementType": "no_restrictions",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "3",
+          "spawnEnergyBudget": "6",
+          "dropItems": []
+        },
         {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
@@ -175705,6 +175989,19 @@
         }
       ],
       "mobSpawns": [
+        {
+          "entityId": "cnb:end_whale",
+          "category": "creature",
+          "weight": 35,
+          "minCount": 3,
+          "maxCount": 8,
+          "placementType": "no_restrictions",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "3",
+          "spawnEnergyBudget": "6",
+          "dropItems": []
+        },
         {
           "entityId": "fantasy:crystal_stag",
           "category": "creature",
@@ -221630,6 +221927,19 @@
       "oreDistributions": [],
       "mobSpawns": [
         {
+          "entityId": "cnb:end_whale",
+          "category": "creature",
+          "weight": 35,
+          "minCount": 3,
+          "maxCount": 8,
+          "placementType": "no_restrictions",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "3",
+          "spawnEnergyBudget": "6",
+          "dropItems": []
+        },
+        {
           "entityId": "roots:melody_sprout",
           "category": "creature",
           "weight": 2,
@@ -231361,7 +231671,7 @@
     {
       "biomeId": "minecraft:stony_peaks",
       "allowsSurfaceSlimeSpawns": false,
-      "placedFeatureCount": 81,
+      "placedFeatureCount": 80,
       "placedFeatureIds": [
         "artifacts:underground_campsite",
         "artifacts:underground_minimalist_campsite",
@@ -231372,7 +231682,6 @@
         "create:striated_ores_overworld",
         "create:zinc_ore",
         "environmental:flower_cartwheel",
-        "farmersdelight:patch_wild_tomatoes",
         "fintastic:fossil_stromatolite_placed",
         "hearthandharvest:patch_wild_green_grapes",
         "herbalbrews:lavender_flower_patch_chance",
@@ -231444,7 +231753,6 @@
         "create:striated_ores_overworld",
         "create:zinc_ore",
         "environmental:flower_cartwheel",
-        "farmersdelight:patch_wild_tomatoes",
         "fintastic:fossil_stromatolite_decoration",
         "fintastic:fossil_stromatolite_patch",
         "hearthandharvest:patch_wild_green_grapes",
@@ -241601,6 +241909,19 @@
       "oreDistributions": [],
       "mobSpawns": [
         {
+          "entityId": "cnb:end_whale",
+          "category": "creature",
+          "weight": 35,
+          "minCount": 3,
+          "maxCount": 8,
+          "placementType": "no_restrictions",
+          "heightmapType": "MOTION_BLOCKING_NO_LEAVES",
+          "hasPlacement": true,
+          "spawnCharge": "3",
+          "spawnEnergyBudget": "6",
+          "dropItems": []
+        },
+        {
           "entityId": "roots:melody_sprout",
           "category": "creature",
           "weight": 2,
@@ -241726,7 +242047,7 @@
     {
       "biomeId": "minecraft:warm_ocean",
       "allowsSurfaceSlimeSpawns": false,
-      "placedFeatureCount": 93,
+      "placedFeatureCount": 92,
       "placedFeatureIds": [
         "artifacts:underground_campsite",
         "artifacts:underground_minimalist_campsite",
@@ -241737,7 +242058,6 @@
         "environmental:flower_cartwheel",
         "farmersdelight:patch_wild_carrots",
         "farmersdelight:patch_wild_onions",
-        "farmersdelight:patch_wild_tomatoes",
         "fintastic:fossil_stromatolite_placed",
         "fintastic:live_rock_boulder_placed",
         "hearthandharvest:patch_blueberry_bush",
@@ -241821,7 +242141,6 @@
         "environmental:flower_cartwheel",
         "farmersdelight:patch_wild_carrots",
         "farmersdelight:patch_wild_onions",
-        "farmersdelight:patch_wild_tomatoes",
         "fintastic:fossil_stromatolite_decoration",
         "fintastic:fossil_stromatolite_patch",
         "fintastic:live_rock_boulder",
@@ -307482,7 +307801,7 @@
     {
       "biomeId": "regions_unexplored:grassland",
       "allowsSurfaceSlimeSpawns": false,
-      "placedFeatureCount": 97,
+      "placedFeatureCount": 96,
       "placedFeatureIds": [
         "artifacts:underground_campsite",
         "artifacts:underground_minimalist_campsite",
@@ -307494,7 +307813,6 @@
         "environmental:patch_giant_tall_grass_plains",
         "farmersdelight:patch_wild_carrots",
         "farmersdelight:patch_wild_onions",
-        "farmersdelight:patch_wild_tomatoes",
         "fintastic:fossil_stromatolite_placed",
         "hearthandharvest:nest",
         "hearthandharvest:patch_blueberry_bush",
@@ -307582,7 +307900,6 @@
         "environmental:patch_giant_tall_grass",
         "farmersdelight:patch_wild_carrots",
         "farmersdelight:patch_wild_onions",
-        "farmersdelight:patch_wild_tomatoes",
         "fintastic:fossil_stromatolite_decoration",
         "fintastic:fossil_stromatolite_patch",
         "hearthandharvest:nest",

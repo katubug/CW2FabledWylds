@@ -1,0 +1,16 @@
+{
+  "type": "natural",
+  "biomes": [
+    "#fabled_wylds:roads/muddy"
+  ],
+  "priority": 10,
+  "materials": [
+    "minecraft:mud",
+    "minecraft:packed_mud",
+    "minecraft:dirt_path",
+    "minecraft:rooted_dirt"
+  ],
+  "slabs": [
+    "minecraft:mud_brick_slab"
+  ]
+}

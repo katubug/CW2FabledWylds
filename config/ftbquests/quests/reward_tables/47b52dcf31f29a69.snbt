@@ -4,15 +4,56 @@
 	order_index: 25
 	rewards: [
 		{
-			count: 4
-			id: "377669A10A8647C2"
-			item: {
-				count: 1
+			command: "/numismatics pay {p} 256"
+			console: true
+			feedback_message: "4 Cogs were added to your bank account!"
+			icon: {
 				id: "numismatics:cog"
 			}
-			random_bonus: 2
+			id: "190D5C3602F70F25"
+			permission_level: 4
+			team_reward: false
+			type: "command"
 			weight: 10.0f
 		}
-		{ id: "1461B9A34322E900", item: { count: 1, id: "numismatics:crown" } }
+		{
+			command: "/numismatics pay {p} 320"
+			console: true
+			feedback_message: "5 Cogs were added to your bank account!"
+			icon: {
+				id: "numismatics:cog"
+			}
+			id: "38FF59FBD7ABC42B"
+			permission_level: 4
+			team_reward: false
+			type: "command"
+			weight: 10.0f
+		}
+		{
+			command: "/numismatics pay {p} 384"
+			console: true
+			feedback_message: "6 Cogs were added to your bank account!"
+			icon: {
+				id: "numismatics:cog"
+			}
+			id: "7AA5066B7DC93CBB"
+			permission_level: 4
+			team_reward: false
+			type: "command"
+			weight: 10.0f
+		}
+		{
+			command: "/numismatics pay {p} 512"
+			console: true
+			feedback_message: "1 Crown was added to your bank account!"
+			icon: {
+				id: "numismatics:crown"
+			}
+			id: "5389AB3F930EA8A4"
+			permission_level: 4
+			team_reward: false
+			type: "command"
+			weight: 3.0f
+		}
 	]
 }

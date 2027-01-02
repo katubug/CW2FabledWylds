@@ -10,7 +10,7 @@ navigation:
 ## content
 
 | Mod | Libraries freed | Notes |
-|---|---|---|
+| --- | --- | --- |
 | BotanyTrees |  | Existing worlds: deletes this mod's placed blocks and items. Multiplayer: must match the server. |
 | Exposure Polaroid |  | Existing worlds: deletes this mod's placed blocks and items. Multiplayer: must match the server. |
 | Flight Affinity |  | Existing worlds: deletes this mod's placed blocks and items. Multiplayer: must match the server. |
@@ -26,7 +26,7 @@ navigation:
 ## cosmetic
 
 | Mod | Libraries freed | Notes |
-|---|---|---|
+| --- | --- | --- |
 | Atmosfera |  |  |
 | CleanView |  |  |
 | Drippy Loading Screen | FancyMenu, Konkrete |  |
@@ -47,7 +47,7 @@ navigation:
 ## decoration
 
 | Mod | Libraries freed | Notes |
-|---|---|---|
+| --- | --- | --- |
 | Decorative Railings |  | Existing worlds: deletes this mod's placed blocks and items. Multiplayer: must match the server. |
 | Diagonal Fences | Puzzles Lib | Existing worlds: deletes this mod's placed blocks and items. Multiplayer: must match the server. |
 | Diagonal Walls | Puzzles Lib | Existing worlds: deletes this mod's placed blocks and items. Multiplayer: must match the server. |
@@ -63,29 +63,28 @@ navigation:
 ## modpack utility
 
 | Mod | Libraries freed | Notes |
-|---|---|---|
-| Certain Questing Additions |  |  |
-| Crash Assistant |  |  |
+| --- | --- | --- |
+| Certain Questing Additions |  | Do not remove, would break quests. |
+| Crash Assistant |  | Safe to remove but makes crash reporting harder for you. |
 | InControl |  | Not recommended: carries the pack's spawn rules. Removing it changes mob spawning. |
-| KubeJSDelight |  |  |
-| Packed Packs |  |  |
-| Quests Visual |  |  |
-| Simple RPC | CraterLib |  |
+| KubeJSDelight |  | Do not remove, would break scripts. |
+| Packed Packs |  | Not recommended: makes resource pack application MUCH easier. |
+| Simple RPC | CraterLib | Can be removed, only adds Discord Rich Presence. |
 | Structurify |  | Not recommended: carries the pack's world-gen structure config. |
 | WITS |  |  |
 
 ## player utility
 
 | Mod | Libraries freed | Notes |
-|---|---|---|
-| BlockPalette Studio |  |  |
+| --- | --- | --- |
+| BlockPalette Studio |  | Can be removed, just makes building easier. Some wheel keybinds will break.<br />Change needs to match your multiplayer server. |
 | Easy Shulker Boxes | Puzzles Lib |  |
-| Refined Schematics |  |  |
+| Refined Schematics |  | Can be removed, just makes Create Schematicannon draw from Refined Storage. <br />Change needs to match your multiplayer server. |
 
 ## qol
 
 | Mod | Libraries freed | Notes |
-|---|---|---|
+| --- | --- | --- |
 | Advanced Loot Info | AdvancedCoreInfo |  |
 | AppleSkin |  |  |
 | AttributeFix |  |  |
@@ -93,7 +92,7 @@ navigation:
 | Bow Infinity Fix |  |  |
 | Compass to Map (Xaero's) |  |  |
 | Controlling | Searchables |  |
-| Equipment Compare |  | Iceberg stays (All The Leaks references it). |
+| Equipment Compare |  | Iceberg library stays (All The Leaks uses it). |
 | FallingTree |  |  |
 | JEIWorldGen |  |  |
 | Keybind Atlas |  |  |
@@ -110,7 +109,7 @@ navigation:
 ## utility
 
 | Mod | Libraries freed | Notes |
-|---|---|---|
+| --- | --- | --- |
 | Areas | Collective |  |
 | Autochef's Delight |  |  |
 | Bad Wither No Cookie Reloaded |  |  |
@@ -178,7 +177,7 @@ navigation:
 ## world-gen
 
 | Mod | Libraries freed | Notes |
-|---|---|---|
+| --- | --- | --- |
 | Better Village | Library Ferret | Only affects newly generated chunks. Multiplayer: server-side, must match the server. |
 | BiggerBetterEndCities |  | Only affects newly generated chunks. Multiplayer: server-side, must match the server. |
 | Dungeons and Taverns Stronghold Overhaul |  | Only affects newly generated chunks. Multiplayer: server-side, must match the server. |

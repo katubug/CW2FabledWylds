@@ -1,0 +1,17 @@
+{
+  "type": "built",
+  "biomes": [
+    "#fabled_wylds:roads/stony"
+  ],
+  "priority": 10,
+  "materials": [
+    "minecraft:stone_bricks",
+    "minecraft:cobblestone",
+    "minecraft:mossy_cobblestone",
+    "minecraft:polished_andesite"
+  ],
+  "slabs": [
+    "minecraft:stone_brick_slab",
+    "minecraft:cobblestone_slab"
+  ]
+}

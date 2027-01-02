@@ -187,6 +187,17 @@ global.NUKED_ITEMS = [
     'dawnoftimebuilder:marble_pillar',
     'dawnoftimebuilder:marble_slab',
     'dawnoftimebuilder:marble_stairs',
+    // deck_the_fir
+    'deck_the_fir:blurple_bauble',
+    'deck_the_fir:canary_bauble',
+    'deck_the_fir:coral_bauble',
+    'deck_the_fir:lavender_bauble',
+    'deck_the_fir:rose_bauble',
+    'deck_the_fir:sacramento_bauble',
+    'deck_the_fir:sangria_bauble',
+    'deck_the_fir:sky_bauble',
+    'deck_the_fir:umber_bauble',
+    'deck_the_fir:wasabi_bauble',
     // easy_villagers
     'easy_villagers:iron_farm',
     // enchanted

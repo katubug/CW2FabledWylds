@@ -1,0 +1,50 @@
+{
+  "values": [
+    "minecraft:desert",
+    "minecraft:beach",
+    {
+      "id": "dreamwoods:arid_plains",
+      "required": false
+    },
+    {
+      "id": "dreamwoods:azure_cove",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:grassy_beach",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:joshua_desert",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:saguaro_desert",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:rocky_reef",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:tropical_river",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:tropics",
+      "required": false
+    },
+    {
+      "id": "mysticsbiomes:lagoon",
+      "required": false
+    },
+    {
+      "id": "mysticsbiomes:lush_oasis",
+      "required": false
+    },
+    {
+      "id": "mysticsbiomes:tropics",
+      "required": false
+    }
+  ]
+}

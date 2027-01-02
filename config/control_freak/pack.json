@@ -4,13 +4,14 @@
     "key.punchy_moves.emote.hello": "none",
     "key.punchy_moves.emote.hello_b": "none",
     "key.punchy_moves.camera_editor": "none",
-    "key.punchy_moves.emote_menu": "none",
+    "key.punchy_moves.emote_menu": "1:93",
     "key.punchy_moves.camera_toggle_v": "none",
     "key.punchy_moves.free_camera": "none",
     "key.punchy_moves.emote.cool_emote": "none",
     "key.punchy_moves.emote.shuuba_dance": "none",
     "key.punchy.triggerable.punchy_sword_inspect_old": "none",
-    "key.punchy.triggerable.punchy_sword_inspect_rework": "none"
+    "key.punchy.triggerable.punchy_sword_inspect_rework": "none",
+    "key.aspectalchemy.place_bottle": "none"
   },
   "startOpen": [
     "key.categories.movement",
@@ -349,9 +350,7 @@
           },
           {
             "name": "",
-            "binds": [
-              "key.punchy_moves.camera_editor"
-            ]
+            "binds": []
           }
         ]
       ]
@@ -380,18 +379,6 @@
           {
             "name": "",
             "binds": [
-              "quark.emote.wave"
-            ]
-          },
-          {
-            "name": "",
-            "binds": [
-              "key.punchy_moves.emote_menu"
-            ]
-          },
-          {
-            "name": "",
-            "binds": [
               "key.personality.crawl"
             ]
           },
@@ -400,85 +387,6 @@
             "binds": [
               "key.personality.sit"
             ]
-          },
-          {
-            "name": "",
-            "binds": [
-              "quark.emote.facepalm"
-            ]
-          },
-          {
-            "name": "",
-            "binds": [
-              "quark.emote.salute"
-            ]
-          },
-          {
-            "name": "",
-            "binds": [
-              "quark.emote.cheer"
-            ]
-          },
-          {
-            "name": "",
-            "binds": [
-              "quark.emote.shrug"
-            ]
-          },
-          {
-            "name": "",
-            "binds": [
-              "quark.emote.think"
-            ]
-          },
-          {
-            "name": "",
-            "icon": "contactquests:team_binding_card",
-            "binds": [
-              "key.ftbteams.open_gui"
-            ]
-          }
-        ],
-        [
-          {
-            "name": "",
-            "binds": [
-              "key.punchy_moves.emote.hello"
-            ]
-          },
-          {
-            "name": "",
-            "binds": [
-              "key.punchy_moves.emote.hello_b"
-            ]
-          },
-          {
-            "name": "",
-            "binds": [
-              "key.punchy_moves.emote.cool_emote"
-            ]
-          },
-          {
-            "name": "",
-            "binds": [
-              "key.punchy_moves.emote.shuuba_dance"
-            ]
-          },
-          {
-            "name": "",
-            "binds": []
-          },
-          {
-            "name": "",
-            "binds": []
-          },
-          {
-            "name": "",
-            "binds": []
-          },
-          {
-            "name": "",
-            "binds": []
           }
         ]
       ]
@@ -577,12 +485,6 @@
             "binds": [
               "key.hexerei.broomActivate"
             ]
-          },
-          {
-            "name": "",
-            "binds": [
-              "key.hexerei.spell_wheel"
-            ]
           }
         ]
       ]
@@ -594,12 +496,6 @@
       "fire": "NOW",
       "pages": [
         [
-          {
-            "name": "",
-            "binds": [
-              "key.inventoryessentials.dump_to_container"
-            ]
-          },
           {
             "name": "",
             "binds": [
@@ -615,12 +511,6 @@
           {
             "name": "",
             "binds": [
-              "create.keyinfo.toolbelt"
-            ]
-          },
-          {
-            "name": "",
-            "binds": [
               "cos.key.opencosarmorinventory"
             ]
           },
@@ -628,30 +518,6 @@
             "name": "",
             "binds": [
               "key.curios.open.desc"
-            ]
-          },
-          {
-            "name": "",
-            "binds": [
-              "keybind.luggage.call"
-            ]
-          },
-          {
-            "name": "",
-            "binds": [
-              "keybind.luggage.wait"
-            ]
-          },
-          {
-            "name": "",
-            "binds": [
-              "key.inventoryessentials.restock_inventory"
-            ]
-          },
-          {
-            "name": "",
-            "binds": [
-              "key.inventoryessentials.restock_container"
             ]
           }
         ]
@@ -664,12 +530,6 @@
       "fire": "NOW",
       "pages": [
         [
-          {
-            "name": "BG2: Settings",
-            "binds": [
-              "key.buildinggadgets2.settings_menu"
-            ]
-          },
           {
             "name": "BG2: Undo",
             "binds": [
@@ -749,19 +609,7 @@
           {
             "name": "",
             "binds": [
-              "key.whisper"
-            ]
-          },
-          {
-            "name": "",
-            "binds": [
               "key.voice_chat_toggle_recording"
-            ]
-          },
-          {
-            "name": "",
-            "binds": [
-              "key.push_to_talk"
             ]
           },
           {
@@ -797,7 +645,7 @@
           {
             "name": "",
             "binds": [
-              "talking_huds.keybinding.settings"
+              "talking_huds.keybinding.config"
             ]
           }
         ]

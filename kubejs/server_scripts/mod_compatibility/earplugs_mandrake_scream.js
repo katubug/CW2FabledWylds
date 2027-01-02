@@ -16,7 +16,7 @@ NativeEvents.onEvent($ScreamDamageEvent, (event) => {
     // needs String() or the compare never matches
     if (String(key.get().location()) != 'enchanted:sound') return
     if (!$HexaliaAccessories.isWearingEarplugs(entity)) return
-    blockedScreams[String(entity.uuid)] = Number(entity.level.getGameTime())
+    blockedScreams[String(entity.uuid)] = Number(entity.level.getTime())
     event.setCanceled(true)
 })
 
@@ -25,6 +25,6 @@ NativeEvents.onEvent($ScreamEffectEvent, (event) => {
     let entity = event.getEntity()
     if (!entity.isPlayer() || entity.level.isClientSide()) return
     if (String(event.getEffectInstance().getEffect().getRegisteredName()) != 'minecraft:nausea') return
-    if (blockedScreams[String(entity.uuid)] !== Number(entity.level.getGameTime())) return
+    if (blockedScreams[String(entity.uuid)] !== Number(entity.level.getTime())) return
     event.setResult($ScreamEffectResult.DO_NOT_APPLY)
 })

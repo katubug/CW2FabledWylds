@@ -3285,28 +3285,6 @@
       ]
     },
     {
-      "tagId": "streamsreflowing:always_generates",
-      "displayName": "#Always Generates",
-      "structureIds": [
-        "minecraft:village_desert",
-        "minecraft:village_plains",
-        "minecraft:village_savanna",
-        "minecraft:village_snowy",
-        "minecraft:village_taiga",
-        "lios_outlandish_villages:spiral_tower_village",
-        "lios_outlandish_villages:spiral_tower_village_sea",
-        "ribbits:ribbit_village",
-        "trek:overworld/medium/igloo_village",
-        "trek:village/cherry",
-        "trek:village/desert",
-        "trek:village/plains",
-        "trek:village/savanna",
-        "trek:village/snowy",
-        "trek:village/swamp_vanilla",
-        "trek:village/taiga"
-      ]
-    },
-    {
       "tagId": "quark:ancient_chest_structures",
       "displayName": "#Ancient Chest Structures",
       "structureIds": [
@@ -3704,7 +3682,22 @@
       "tagId": "utilitarian:outposts",
       "displayName": "#Outposts",
       "structureIds": [
-        "minecraft:pillager_outpost"
+        "minecraft:pillager_outpost",
+        "minecraft:pillager_outpost_dark_forest",
+        "minecraft:pillager_outpost_forest",
+        "minecraft:pillager_outpost_mangrove",
+        "minecraft:pillager_outpost_swamp",
+        "trek:overworld/common/elven_pillars",
+        "trek:overworld/medium/base_pillager",
+        "trek:overworld/medium/desert_outpost",
+        "trek:overworld/medium/fort",
+        "trek:overworld/medium/jungle_outpost",
+        "trek:overworld/medium/mangrove_watchtower",
+        "trek:overworld/medium/offshore_platform_pillager",
+        "trek:overworld/medium/pillager_old_camp",
+        "trek:overworld/medium/ship_pillager",
+        "trek:overworld/rare/castle",
+        "trek:overworld/rare/pillager_mansion"
       ]
     },
     {

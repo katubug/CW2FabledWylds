@@ -8,7 +8,7 @@ navigation:
 # Dependency libraries
 
 | Mod | Needed only by | Notes |
-|---|---|---|
+| --- | --- | --- |
 | AdvancedCoreInfo | Advanced Loot Info |  |
 | Carrascon Lib | Structure Credits |  |
 | Collective | Areas, Dismount Entity, Scaffolding Drops Nearby |  |

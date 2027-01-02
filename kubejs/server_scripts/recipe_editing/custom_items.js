@@ -1,5 +1,12 @@
 ServerEvents.recipes(event => {
 
+	event.shaped('kubejs:golden_shears', [
+		' G',
+		'G '
+	], {
+		G: '#c:ingots/gold'
+	}).id('fabled_wylds:golden_shears')
+
 	const netherWoods = new Set(['crimson', 'warped'])
 
 	// Returns the minecraft log/stem ID for a given wood type

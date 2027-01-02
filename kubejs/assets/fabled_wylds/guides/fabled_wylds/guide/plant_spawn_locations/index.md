@@ -12,26 +12,27 @@ Where every sapling, seed, flower, plant and mushroom in the pack comes from: th
 
 **As of 2026-09-26, updated 2026-12-09.**
 
-1015 entries · Saplings: 215 · Seeds & Planting Items: 78 · Flowers: 268 · Plants: 388 · Mushrooms & Fungi: 66
+1014 entries · Saplings: 215 · Seeds & Planting Items: 78 · Flowers: 268 · Plants: 387 · Mushrooms & Fungi: 66
 
 > **Note:** How to read this
 >
 > - **Saplings** list the biomes where their *tree* generates. The sapling itself drops from that tree's leaves.
-> - **Dreamwoods saplings:** a `*` after a biome name marks a vanilla biome that Dreamwoods adds the tree to; unmarked names are Dreamwoods' own biomes. Several Dreamwoods saplings don't come from leaves: the giant flowers, giant shrooms and Giant Horsetail drop theirs through code, and the "DW" reskin saplings are crafted from vanilla ones.
+> - **Dreamwoods plants:** a `*` after a biome means it's a vanilla biome that Dreamwoods adds the plant to. Biomes without one are Dreamwoods' own. Giant flower, giant shroom and Horsetail saplings come from breaking the giant plant instead of leaves (15% chance for shrooms), and the "Dw" saplings are crafted from vanilla ones.
 > - **Wild crops** list the biomes where the wild plant generates; the seed/produce comes from breaking it.
-> - **Biome tags** are summarised in plain English (e.g. `#c:is_swamp` = Swamp, Mangrove Swamp). Mods that tag their own biomes into those tags spread the plant further than the vanilla list shows.
-> - **"Not natural"** means no worldgen source; the row says how it's actually obtained.
-> - **"unknown"** means no source turned up in worldgen, loot, structures or recipes. Worth checking in game with JEI.
-> - Vanilla-plant biome counts cover vanilla + Dreamwoods biomes. Other biome mods (Regions Unexplored, Mystic's Biomes, Better End/Nether, etc.) also place vanilla flowers and grass in their own biomes.
+> - **"All Forest biomes"** and so on include the modded ones.
+> - **Rarity 1/40** means it tries to grow in about 1 in every 40 chunks. Bigger number = rarer.
+> - **"Not natural"** means it doesn't grow in the wild. The row says how you DO get it.
+> - **"Unknown"** means we haven't found a way to get it. Try looking it up in JEI.
+> - Biome counts for vanilla plants only cover vanilla and Dreamwoods biomes. Other biome mods, like Regions Unexplored and Mystic's Biomes, grow vanilla flowers and grass too.
 
 > **Note:** Mutandis in this pack
 >
-> Enchanted's Mutandis is **not** a random swap within the sapling/flower tags. The `enchanted:mutandis` tags exist but the mod's code never reads them. A block only mutates if it has an entry in Enchanted's mutagen data, and the result depends on which catalyst blocks are nearby. Mutation also waits for a vanilla random tick, so only random-ticking blocks (saplings, mushrooms, vines, crops) ever change.
+> Enchanted's Mutandis doesn't swap plants at random in this pack. Only certain plants change, and each one always turns into the same thing. It takes about 30 seconds, and they sparkle while they change.
 
-**Instant swaps from the pack's KubeJS bridge**:
+**What turns into what**:
 
 | Target | Becomes |
-| -------------- | -------------------------- |
+| --- | --- |
 | Cherry Sapling | Hexalia Cottonwood Sapling |
 | Mangrove Propagule | Hexalia Willow Sapling |
 | Warped Fungus | Hexalia Dreamshroom |
@@ -43,16 +44,16 @@ Where every sapling, seed, flower, plant and mushroom in the pack comes from: th
 | Azure Bluet | Hexalia Witchweed |
 | Any Tulip | Hexalia Celestial Bloom |
 
-Enchanted's own mutagens (everything the bridge doesn't catch):
+And for Enchanted plants:
 
-| Target | Needs nearby | Becomes |
-|---|---|---|
-| Oak Sapling | Belladonna, Mandrake, Wolfsbane or Water Artichoke | Rowan (weight 20), Hawthorn (5), Alder (5) Sapling |
-| Birch Sapling | Belladonna, Mandrake, Wolfsbane or Water Artichoke | Hawthorn (weight 20), Rowan (5), Alder (5) Sapling |
-| Acacia Sapling | Belladonna, Mandrake, Wolfsbane or Water Artichoke | Alder (weight 20), Hawthorn (5), Rowan (5) Sapling |
-| Red or Brown Mushroom (Extremis) | Sculk Shrieker | Blood Poppy |
-| Vine | Glow Lichen or Spanish Moss | Spanish Moss |
-| Cave Vines | Rowan Log or Leaves | Glint Weed |
-| Snowbell | Netherrack, Crimson or Warped Nylium | Ember Moss |
+| Target | Becomes |
+| --- | --- |
+| Oak Sapling | Rowan Sapling |
+| Birch Sapling | Hawthorn Sapling |
+| Acacia Sapling | Alder Sapling |
+| Red or Brown Mushroom (Mutandis Extremis only) | Blood Poppy |
+| Vine | Spanish Moss |
+| Cave Vines | Glint Weed |
+| Snowbell | Ember Moss |
 
 <SubPages />

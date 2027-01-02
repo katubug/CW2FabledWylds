@@ -15,6 +15,7 @@
   "disableChestModels": false,
   "disableEnchantingTableModels": false,
   "disableBoatFirstPersonAnimations": false,
+  "disableMinecartFirstPersonAnimations": false,
   "disableEnhancedFireArmEffects": false,
   "enableCrawlAnimation": true,
   "enableClimbAnimation": true,
@@ -70,5 +71,6 @@
   "animationPackSelections": {},
   "animationPackTypeSelections": {},
   "mixSpecificForceOverride": {},
-  "compatDefaults": true
+  "compatDefaults": true,
+  "compatDefaultsAgain": true
 }

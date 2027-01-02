@@ -1,5 +1,8 @@
 ServerEvents.tags('block', event => {
 
+	// needs a proper tool but shears didn't count
+	event.add('minecraft:mineable/shear', 'betternether:agave')
+
 	//pancakes
 	    event.add('fabled_wylds:pancakes', 'autumnity:pancake', 'delighto_flight:cloud_berry_pancake_tower', 'farm_and_charm:oat_pancake_block', 'supplementaries:pancake')
 
@@ -90,6 +93,9 @@ ServerEvents.tags('block', event => {
 
 	// little joys dig spots only dig on shovel blocks
 	event.add('minecraft:mineable/shovel', 'minecraft:moss_block')
+
+	// had no tool tag, dropped nothing
+	event.add('minecraft:mineable/pickaxe', 'hexerei:charred_bone_block')
 
 	// raked gravel counts as road for via romana
 	event.add('via_romana:path_block', 'supplementaries:raked_gravel', 'dawnoftimebuilder:straight_raked_gravel', 'dawnoftimebuilder:curved_raked_gravel')

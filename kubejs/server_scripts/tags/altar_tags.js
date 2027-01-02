@@ -17,6 +17,7 @@ ServerEvents.tags('item', event => {
         'hexerei:mahogany_altar', 'hexerei:willow_altar', 'hexerei:witch_hazel_altar',
         'hexerei:sage_crop', 'hexerei:mandrake_plant', 'hexalia:mandrake_crop', 'hexalia:wild_mandrake',
         'hexerei:belladonna_plant', 'hexerei:mugwort_bush', 'hexerei:yellow_dock_bush',
+        'hexerei:jasmine_plant',
         'hexerei:mahogany_broom_stand', 'hexerei:willow_broom_stand', 'hexerei:witch_hazel_broom_stand',
         'hexerei:pestle_and_mortar', 'hexerei:willow_courier_depot', 'hexerei:mahogany_courier_depot',
         'hexerei:witch_hazel_courier_depot', 'roots:animate_grove_stone', 'roots:unity_grove_stone',
@@ -45,6 +46,11 @@ ServerEvents.tags('item', event => {
     })
 
     event.add('fabled_wylds:altar_power_sources', sources)
+    // block lookup only finds the plant item, not the seeds
+    event.add('fabled_wylds:altar_power_sources', [
+        'hexerei:belladonna_seeds', 'hexerei:mugwort_seeds', 'hexerei:yellow_dock_seeds',
+        'hexerei:jasmine_seeds', 'hexerei:sage_seeds'
+    ])
     // vanilla + enchanted tag sources have matching item tags
     event.add('fabled_wylds:altar_power_sources', ['#minecraft:flowers', '#minecraft:leaves', '#minecraft:logs', '#minecraft:saplings', '#enchanted:leaves', '#enchanted:logs'])
     event.add('fabled_wylds:altar_upgrades', upgrades)

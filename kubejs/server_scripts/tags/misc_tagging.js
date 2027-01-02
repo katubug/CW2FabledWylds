@@ -7,6 +7,11 @@ ServerEvents.tags('item', event => {
 		'roots:wooden_knife'
 	)
 
+	// piglin_loved is what the magician tarot checks
+	;['minecraft:piglin_loved', 'minecraft:enchantable/durability', 'minecraft:enchantable/mining'].forEach(tag => {
+		event.add(tag, 'kubejs:golden_shears')
+	})
+
 	//hexerei sage seeds
 	event.add('c:seeds',
 		'hexerei:sage_seeds'
@@ -67,9 +72,48 @@ ServerEvents.tags('item', event => {
 	event.add('autumnity:turkey_food', '#c:seeds')
 	event.add('crittersandcompanions:ferret_food', '#c:foods/raw_chicken')
 
+	// supplementaries still uses better end's old mod id
+	event.add('supplementaries:flower_box_plantable',
+		'betterend:bushy_grass',
+		'betterend:amaranita_fur',
+		'betterend:amber_grass',
+		'betterend:blue_vine_fur',
+		'betterend:cave_grass',
+		'betterend:chorus_grass',
+		'betterend:crystal_grass',
+		'betterend:filalux',
+		'betterend:filalux_wings',
+		'betterend:glowing_pillar_leaves',
+		'betterend:jungle_grass',
+		'betterend:lucernia_outer_leaves',
+		'betterend:mossy_glowshroom_fur',
+		'betterend:murkweed',
+		'betterend:needlegrass',
+		'betterend:neon_cactus',
+		'betterend:shadow_plant',
+		'betterend:small_jellyshroom',
+		'betterend:tenanea_outer_leaves',
+		'betterend:twisted_umbrella_moss',
+		'betterend:twisted_umbrella_moss_tall',
+		'betterend:vaiolush_fern'
+	)
+
 	//witch hat tagging
 	event.add('minecraft:small_flowers',
 		'betterend:small_amaranita_mushroom',
+		'betterend:aeridium',
+		'betterend:lamellarium',
+		'betterend:bolux_mushroom',
+		'betterend:lutebus',
+		'betterend:blooming_cooksonia',
+		'betterend:salteago',
+		'betterend:fracturn',
+		'betterend:clawfern',
+		'betterend:globulagus',
+		'betterend:orango',
+		'betterend:flamaea',
+		'betterend:inflexia',
+		'betterend:flammalix',
 		'minecraft:cactus_flower',
 		'delighto_flight:lotus_flower',
 		'hollowmarch:desert_lily',
@@ -148,7 +192,7 @@ ServerEvents.tags('item', event => {
 
 	// Golden Things for Tarot
 	// the magician card actually checks piglin_loved
-	event.add('minecraft:piglin_loved', ['enchanted:golden_chalk', 'minecraft:golden_spear', 'betterend:golden_hammer'])
+	event.add('minecraft:piglin_loved', ['enchanted:golden_chalk', 'minecraft:golden_spear', 'betterend:golden_hammer', 'reliquary:mercy_cross', 'reliquary:magicbane'])
 
 
 	//Creeper Drop Music Discs

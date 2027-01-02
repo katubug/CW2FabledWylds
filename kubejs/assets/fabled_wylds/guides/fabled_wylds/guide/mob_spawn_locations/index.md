@@ -8,30 +8,28 @@ navigation:
 
 # Mob Spawn Locations
 
-Where every living mob in the pack spawns naturally: the biomes, dimension and structures, plus the ground, light and other conditions. If a mob doesn't spawn naturally, its row says how you get it instead.
+**Last updated**: 12/30/2026
 
-**As of 2026-12-16.** Covers all 435 living entities in the pack (registry dump from 2026-12-09). Names and statuses are in [All Entities Registry](/all_entities/index.md).
+Every living mob in the pack (435 of them), in alphabetical order, and where to find it! The mod it's from is under its name. If a mob doesn't spawn naturally, "Where" says how you DO get it. Has this not been updated in a while, or you found something empirically wrong? Contact Katu on discord or github and MAKE HER FIX IT.
 
-367 with a natural spawn (7 of those are blocked in the pack by InControl) · 68 not natural (summoned, bred, placed, converted or unused) · 0 unknown
+Looking for something specific? Use the search button up top, or type `/wiki` and its name.
 
 > **Note:** How to read this
 >
-> - **Where:** Overworld unless a dimension is named. Biome tags are summarised in plain English (`#c:is_swamp` = Swamps). Mods that add their own biomes to those tags spread the mob further than the names listed. Regions Unexplored still tags 14 legacy biomes it no longer generates (Scorching Caves, Mauve Hills, etc.); some rows may still name them.
-> - **Conditions:** "Monster rules" = vanilla hostile rules (block light 0, dark sky light). "Animal rules" = on grass-type ground (`#minecraft:animals_spawnable_on`: grass block, podzol, coarse dirt and RU soils, **no sand**) with light >8. So desert animals using animal rules only spawn on grassy patches.
-> - **Group:** group size, then spawn weight (`wt`) where known. Higher weight = more common relative to the other mobs in that biome and category.
-> - **Structure-placed** mobs (villagers, Twilight Forest bosses, Hollowmarch NPCs) are placed once at worldgen and count as natural. Respawning Structures is enabled with no blacklist, so structures regenerate after 96h of inactivity and re-place them.
+> - **Where:** Overworld unless a dimension is specified. "Swamps", "Forests" and so on include the modded ones.
+> - **Conditions:** "Monster rules" = in the dark (block light 0). "Animal rules" = on grassy ground (no sand!) with light >8.
+> - **Group:** how many spawn together, then the spawn weight (`wt`) where known. Higher weight = more common.
+> - **Placed in structures:** these mobs are there when the structure generates. Structures regenerate after 96 hours of nobody being around, and the mobs come back with them.
 
 > **Note:** Pack-wide spawn changes
 >
-> - **No hostile spawns in claimed chunks.** FTB Chunks claims block natural hostile spawns. Spawners, eggs and TF bosses still work.
-> - **InControl** blocks baby zombies/husks/drowned/zombie villagers, baby Ashen, and every Roots Owl, Mystic's Butterfly, Mystic's Caterpillar and Re:Animal Butterfly. It also caps total mobs, and Fintastic fish at 60.
-> - **Drowned only in oceans**, except in structures with their own spawn lists: DnT Strongholds still spawn drowned (wt 95).
-> - **No vanilla cod or salmon**. Fintastic replaces them. Dynamic Waters adds squid and glow squid to every Overworld biome.
-> - **Environmental cuts vanilla farm animals back:** cows/sheep only in plains, savanna and meadow biomes, pigs only in forests and swamps, chickens only in forest, taiga and jungle biomes (never Grove). This also removes Twilight Forest's chickens and many Dreamwoods/RU ones.
-> - **Creeper Overhaul and Enderman Overhaul** replace the vanilla creeper and enderman in most biomes with their variants. Vanilla endermen still spawn in the End.
-> - **Icy's Better Horses** turns every vanilla horse into a breed on its first tick.
-> - **VanillaBackport** adds the newer vanilla mobs (creaking, happy ghast, copper golem, nautilus, zombie nautilus, parched, camel husk, sulfur cube), natural zombie horses with riders, and natural desert camels.
-> - **Twilight Forest:** structure monsters stop spawning once that structure's boss is beaten. TF monsters can spawn at block light up to 7.
-> - **Aurora Palace - Regeared** (datapack) replaces TF's Aurora Palace in the Glacier with its own jigsaw version. Its spawn list has no unstable ice cores, and TF's progression lock and post-boss spawn shutoff probably don't apply to it (read from code, not tested).
+> - **No hostile spawns in claimed chunks.** Spawners, eggs and Twilight Forest bosses still work.
+> - **No baby hostiles**, and some duplicate mobs are disabled. There's also a cap on total mobs, and on Fintastic fish at 60.
+> - **Drowned only in oceans**, except in Strongholds and Swamp Dungeons.
+> - **No vanilla cod or salmon** cuz Fintastic replaces them.
+> - **Cows, sheep, pigs and chickens** spawn in most grassy biomes, but stay out of Dark Forest, Wetland Whimsy Marsh, Maple Forest and Pumpkin Fields so the animals that live there get some room.
+> - **Creepers and endermen** are replaced by themed versions in most biomes.
+> - **Horses:** every vanilla horse turns into one of Icy's Better Horses as soon as it spawns.
+> - **Twilight Forest:** structure monsters stop spawning once that structure's boss is beaten.
 
 <SubPages />

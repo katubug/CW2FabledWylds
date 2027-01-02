@@ -9,6 +9,11 @@ ClientEvents.lang("en_us", event => {
 	// vanillabackport names these in its own namespace, which loads after minecraft's
 	event.add('vanillabackport', 'item.minecraft.copper_horse_armor', 'Copper Mount Armor')
 	event.add('vanillabackport', 'item.minecraft.netherite_horse_armor', 'Netherite Mount Armor')
+	// cottagecore gui puts the old name back
+	event.renameItem('minecraft:brewing_stand', 'Potion Neutralizer')
+	// too many plain jars
+	event.renameItem('hearthandharvest:jar', 'Canning Jar')
+	event.renameItem('bakery:jar', 'Jam Jar')
 	event.renameItem('architects_palette:calcite_pillar', 'Calcite Patterned Pillar')
 	event.renameItem('architects_palette:dripstone_bricks', 'Dripstone Tiles')
 	event.renameItem('architects_palette:dripstone_brick_slab', 'Dripstone Tile Slab')
@@ -167,6 +172,8 @@ ClientEvents.lang("en_us", event => {
 
 	event.add('kubejs', 'item.kubejs.pickled_aubergine', 'Pickled Aubergine')
 	event.add('kubejs', 'item.kubejs.pickled_chanterelles', 'Pickled Chanterelles')
+	event.add('kubejs', 'item.kubejs.pickled_eggs', 'Pickled Eggs')
+	event.add('kubejs', 'item.kubejs.century_eggs', 'Century Eggs')
 	event.add('kubejs', 'item.kubejs.salted_milkcaps', 'Salted Milkcaps')
 
 	// two enchants had the same name

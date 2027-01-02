@@ -89,7 +89,13 @@
     "key.jei.pauseRecipeCycling|key.relics.research_relic",
     "key.advancements|key.fantasy.mount_attack",
     "key.fantasy.gunner|key.hexerei.broomSummon",
-    "key.fantasy.ability_1|key.hexerei.cast_spell"
+    "key.fantasy.ability_1|key.hexerei.cast_spell",
+    "create.keyinfo.shift_modifier|key.sneak",
+    "create.keyinfo.shift_modifier|equipmentcompare.key.showTooltips",
+    "create.keyinfo.shift_modifier|key.hexerei.broomDismount",
+    "create.keyinfo.shift_modifier|key.jei.pauseRecipeCycling",
+    "create.keyinfo.shift_modifier|key.jade.show_details",
+    "create.keyinfo.shift_modifier|key.relics.research_relic"
   ],
   "real": [
     "key.hexerei.spell_wheel|key.personality.crawl"
@@ -129,7 +135,10 @@
     "key.punchy_moves.emote.cool_emote",
     "key.punchy_moves.emote.shuuba_dance",
     "key.personality.crawl",
-    "key.hexerei.spell_wheel"
+    "key.hexerei.spell_wheel",
+    "gui.xaero_open_settings",
+    "create.keyinfo.shift_modifier",
+    "key.kubejs.charting"
   ],
   "known": [
     "key.personality.crawl",
@@ -654,11 +663,10 @@
     "key.tips_reborn.previous_tip",
     "key.papyrus.configs",
     "key.spawnermod.toggle_compass",
-    "key.wildskies.star_view"
+    "key.wildskies.star_view",
+    "key.kubejs.charting"
   ],
-  "new": [
-    "key.wildskies.star_view"
-  ],
+  "new": [],
   "open": [
     "pinned",
     "c:key.categories.movement",
@@ -669,13 +677,14 @@
     "key.punchy_moves.emote.hello": "none",
     "key.punchy_moves.emote.hello_b": "none",
     "key.punchy_moves.camera_editor": "none",
-    "key.punchy_moves.emote_menu": "none",
+    "key.punchy_moves.emote_menu": "1:93",
     "key.punchy_moves.camera_toggle_v": "none",
     "key.punchy_moves.free_camera": "none",
     "key.punchy_moves.emote.cool_emote": "none",
     "key.punchy_moves.emote.shuuba_dance": "none",
     "key.punchy.triggerable.punchy_sword_inspect_old": "none",
-    "key.punchy.triggerable.punchy_sword_inspect_rework": "none"
+    "key.punchy.triggerable.punchy_sword_inspect_rework": "none",
+    "key.aspectalchemy.place_bottle": "none"
   },
   "appliedPersonal": {
     "key.control_freak.wheel.1": "1:82",
@@ -834,9 +843,7 @@
           },
           {
             "name": "",
-            "binds": [
-              "key.punchy_moves.camera_editor"
-            ]
+            "binds": []
           }
         ]
       ]
@@ -865,12 +872,6 @@
           {
             "name": "",
             "binds": [
-              "key.punchy_moves.emote_menu"
-            ]
-          },
-          {
-            "name": "",
-            "binds": [
               "key.personality.crawl"
             ]
           },
@@ -879,55 +880,6 @@
             "binds": [
               "key.personality.sit"
             ]
-          },
-          {
-            "name": "",
-            "icon": "contactquests:team_binding_card",
-            "binds": [
-              "key.ftbteams.open_gui"
-            ]
-          }
-        ],
-        [
-          {
-            "name": "",
-            "binds": [
-              "key.punchy_moves.emote.hello"
-            ]
-          },
-          {
-            "name": "",
-            "binds": [
-              "key.punchy_moves.emote.hello_b"
-            ]
-          },
-          {
-            "name": "",
-            "binds": [
-              "key.punchy_moves.emote.cool_emote"
-            ]
-          },
-          {
-            "name": "",
-            "binds": [
-              "key.punchy_moves.emote.shuuba_dance"
-            ]
-          },
-          {
-            "name": "",
-            "binds": []
-          },
-          {
-            "name": "",
-            "binds": []
-          },
-          {
-            "name": "",
-            "binds": []
-          },
-          {
-            "name": "",
-            "binds": []
           }
         ]
       ]
@@ -1026,12 +978,6 @@
             "binds": [
               "key.hexerei.broomActivate"
             ]
-          },
-          {
-            "name": "",
-            "binds": [
-              "key.hexerei.spell_wheel"
-            ]
           }
         ]
       ]
@@ -1043,12 +989,6 @@
       "fire": "NOW",
       "pages": [
         [
-          {
-            "name": "",
-            "binds": [
-              "key.inventoryessentials.dump_to_container"
-            ]
-          },
           {
             "name": "",
             "binds": [
@@ -1064,12 +1004,6 @@
           {
             "name": "",
             "binds": [
-              "create.keyinfo.toolbelt"
-            ]
-          },
-          {
-            "name": "",
-            "binds": [
               "cos.key.opencosarmorinventory"
             ]
           },
@@ -1077,30 +1011,6 @@
             "name": "",
             "binds": [
               "key.curios.open.desc"
-            ]
-          },
-          {
-            "name": "",
-            "binds": [
-              "keybind.luggage.call"
-            ]
-          },
-          {
-            "name": "",
-            "binds": [
-              "keybind.luggage.wait"
-            ]
-          },
-          {
-            "name": "",
-            "binds": [
-              "key.inventoryessentials.restock_inventory"
-            ]
-          },
-          {
-            "name": "",
-            "binds": [
-              "key.inventoryessentials.restock_container"
             ]
           }
         ]
@@ -1113,12 +1023,6 @@
       "fire": "NOW",
       "pages": [
         [
-          {
-            "name": "BG2: Settings",
-            "binds": [
-              "key.buildinggadgets2.settings_menu"
-            ]
-          },
           {
             "name": "BG2: Undo",
             "binds": [
@@ -1198,19 +1102,7 @@
           {
             "name": "",
             "binds": [
-              "key.whisper"
-            ]
-          },
-          {
-            "name": "",
-            "binds": [
               "key.voice_chat_toggle_recording"
-            ]
-          },
-          {
-            "name": "",
-            "binds": [
-              "key.push_to_talk"
             ]
           },
           {
@@ -1246,7 +1138,7 @@
           {
             "name": "",
             "binds": [
-              "talking_huds.keybinding.settings"
+              "talking_huds.keybinding.config"
             ]
           }
         ]

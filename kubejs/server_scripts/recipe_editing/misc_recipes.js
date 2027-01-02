@@ -178,5 +178,9 @@ ServerEvents.recipes(event => {
 		]
 	)
 
-
+	//golden feather
+	event.shaped('bottled_biomes:golden_feather', ['GGG', 'GFG', 'GGG'], {
+		G: 'minecraft:gold_ingot',
+		F: 'minecraft:feather'
+	})
 })

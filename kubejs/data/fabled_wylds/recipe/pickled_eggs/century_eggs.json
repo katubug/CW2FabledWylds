@@ -1,0 +1,19 @@
+{
+  "type": "hearthandharvest:aging",
+  "cookingtime": 72000,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "type": "hearthandharvest:vintage",
+      "base": {
+        "item": "kubejs:pickled_eggs"
+      },
+      "vintage": 0
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "kubejs:century_eggs"
+  }
+}

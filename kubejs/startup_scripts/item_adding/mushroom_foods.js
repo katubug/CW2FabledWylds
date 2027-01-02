@@ -49,6 +49,10 @@ global.MUSHROOM_FOODS = [
 	{ id: 'lions_mane_tea', name: 'Lion\'s Mane Tea', nutrition: 2, saturation: 0.4, container: 'minecraft:glass_bottle', drink: true,
 		effects: [['minecraft:haste', 240, 0], ['minecraft:luck', 240, 0]], flavor: 'Folks say it sharpens the mind.' },
 
+	// not a mushroom, just along for the ride
+	{ id: 'jasmine_tea', name: 'Jasmine Tea', nutrition: 2, saturation: 0.4, container: 'minecraft:glass_bottle', drink: true,
+		effects: [['farmersdelight:comfort', 240, 0], ['minecraft:luck', 240, 0]], flavor: 'Uncle would approve.' },
+
 	// oyster + king trumpet
 	{ id: 'fried_oyster_mushrooms', name: 'Fried Oyster Mushrooms', nutrition: 6, saturation: 0.75,
 		effects: [['farmersdelight:nourishment', 120, 0], ['minecraft:night_vision', 180, 0]], flavor: 'Crunchy, golden and gone too fast.' },

@@ -1,0 +1,42 @@
+{
+  "type": "starcatcher:worm",
+  "category": "misc",
+  "ingredients": [
+    [
+      {
+        "item": "starcatcher:worm"
+      },
+      {
+        "item": "pikafishing:angleworm"
+      }
+    ],
+    [
+      {
+        "item": "starcatcher:worm"
+      },
+      {
+        "item": "pikafishing:angleworm"
+      }
+    ],
+    [
+      {
+        "item": "starcatcher:worm"
+      },
+      {
+        "item": "pikafishing:angleworm"
+      }
+    ],
+    [
+      {
+        "item": "starcatcher:worm"
+      },
+      {
+        "item": "pikafishing:angleworm"
+      }
+    ]
+  ],
+  "result": {
+    "count": 1,
+    "id": "starcatcher:almighty_worm"
+  }
+}

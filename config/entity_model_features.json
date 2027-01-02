@@ -11,7 +11,11 @@
   "entityRenderModeOverrides": {},
   "entityPhysicsModPatchOverrides": {},
   "entityVanillaHologramOverrides": {},
-  "modelsNamesDisabled": [],
+  "modelsNamesDisabled": [
+    "longwings:butterfly_model",
+    "longwings:moth_model",
+    "longwings:catching_net_item"
+  ],
   "allowEBEModConfigModify": true,
   "animationLODDistance": 16,
   "retainDetailOnLowFps": false,

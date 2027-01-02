@@ -1,0 +1,65 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minecraft:pillager_outpost_dark_forest",
+      "required": false
+    },
+    {
+      "id": "minecraft:pillager_outpost_forest",
+      "required": false
+    },
+    {
+      "id": "minecraft:pillager_outpost_mangrove",
+      "required": false
+    },
+    {
+      "id": "minecraft:pillager_outpost_swamp",
+      "required": false
+    },
+    {
+      "id": "trek:overworld/common/elven_pillars",
+      "required": false
+    },
+    {
+      "id": "trek:overworld/medium/base_pillager",
+      "required": false
+    },
+    {
+      "id": "trek:overworld/medium/desert_outpost",
+      "required": false
+    },
+    {
+      "id": "trek:overworld/medium/fort",
+      "required": false
+    },
+    {
+      "id": "trek:overworld/medium/jungle_outpost",
+      "required": false
+    },
+    {
+      "id": "trek:overworld/medium/mangrove_watchtower",
+      "required": false
+    },
+    {
+      "id": "trek:overworld/medium/offshore_platform_pillager",
+      "required": false
+    },
+    {
+      "id": "trek:overworld/medium/pillager_old_camp",
+      "required": false
+    },
+    {
+      "id": "trek:overworld/medium/ship_pillager",
+      "required": false
+    },
+    {
+      "id": "trek:overworld/rare/castle",
+      "required": false
+    },
+    {
+      "id": "trek:overworld/rare/pillager_mansion",
+      "required": false
+    }
+  ]
+}

@@ -1,3 +1,6 @@
+// capstones are parked until the questbook settles down. flip to true to turn them back on
+const KEEPSAKES_ON = false
+
 // chapter id -> its Taming the Wylds quest. checkmark stays as the manual fallback
 const KEEPSAKE_QUESTS = {
   '37F503706CE1D7D6': '12FEBAA96A443199', // witchery
@@ -10,7 +13,7 @@ const KEEPSAKE_QUESTS = {
   '305A3D4D3A205E4A': '37BD9102ACD4B8F1', // culinary arts
 }
 
-Object.keys(KEEPSAKE_QUESTS).forEach(chapter => {
+if (KEEPSAKES_ON) Object.keys(KEEPSAKE_QUESTS).forEach(chapter => {
   const quest = KEEPSAKE_QUESTS[chapter]
   FTBQuestsEvents.completed(chapter, event => {
     if (!event.data.isCompleted(quest)) event.data.complete(quest)

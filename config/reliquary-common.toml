@@ -440,7 +440,7 @@ configVersion = 2
 		#Range from pedestals at which players will get buffed with flight
 		# Default: 30
 		# Range: 10 ~ 100
-		pedestalFlightRange = 30
+		pedestalFlightRange = 60
 		#Charge points consumed per second of buffing players with flight
 		# Default: 2
 		# Range: 1 ~ 20

@@ -10,7 +10,7 @@ navigation:
 Status: **Hostile** = attacks on sight · **Neutral** = attacks when provoked · **Passive** = never attacks · **Ambient** = passive background critter · **?** = new since the last update, not researched yet
 
 | Name | Mod | Status | Tameable | Breedable |
-| ------- | ------- | ------- | ------- | ------- |
+| --- | --- | --- | --- | --- |
 | Acorn Weevil | Critters and Companions | Passive | acorn | acorn |
 | Aerolope | Delight o' Flight | Neutral |  | wheat / cloud berries |
 | Allay | Vanilla | Passive |  |  |

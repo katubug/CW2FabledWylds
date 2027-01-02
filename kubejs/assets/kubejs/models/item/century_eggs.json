@@ -1,0 +1,21 @@
+{
+  "parent": "minecraft:item/generated",
+  "loader": "neoforge:separate_transforms",
+  "base": {
+    "parent": "kubejs:block/century_eggs_jar"
+  },
+  "perspectives": {
+    "fixed": {
+      "parent": "kubejs:item/2d_century_eggs"
+    },
+    "ground": {
+      "parent": "kubejs:item/2d_century_eggs"
+    },
+    "gui": {
+      "parent": "kubejs:item/2d_century_eggs"
+    }
+  },
+  "textures": {
+    "particle": "kubejs:item/century_eggs"
+  }
+}

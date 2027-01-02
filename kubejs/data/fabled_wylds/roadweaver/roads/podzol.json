@@ -1,0 +1,16 @@
+{
+  "type": "natural",
+  "biomes": [
+    "#fabled_wylds:roads/podzol"
+  ],
+  "priority": 10,
+  "materials": [
+    "minecraft:podzol",
+    "minecraft:coarse_dirt",
+    "minecraft:rooted_dirt",
+    "environmental:podzol_path"
+  ],
+  "slabs": [
+    "minecraft:spruce_slab"
+  ]
+}

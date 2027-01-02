@@ -285,14 +285,19 @@ ServerEvents.tags('item', event => {
 		'mysticsbiomes:purple_egg',
 		'autumnity:turkey_egg',
 		'reanimal:pigeon_egg',
+		'reanimal:crocodile_egg',
 		'reanimal:kiwi_egg',
 		'reanimal:ostrich_egg',
+		'reanimal:toucan_egg',
 		'reanimal:vulture_egg',
 		'reanimal:penguin_egg'
 	)
 
 	// or the egg replaceInput eats every strider egg recipe
 	event.remove('c:eggs', 'mynethersdelight:strider_egg')
+
+	// strider eggs only, no eating turtles
+	event.remove('mynethersdelight:boiled_egg_candidate', 'minecraft:turtle_egg')
 
 	//re:animal birds are poultry
 	event.add('c:foods/raw_chicken',
@@ -329,7 +334,7 @@ ServerEvents.tags('item', event => {
 		'reanimal:cooked_seal_meat'
 	)
 
-	event.add('c:foods', 'kubejs:pickled_aubergine', 'kubejs:pickled_chanterelles', 'kubejs:salted_milkcaps')
+	event.add('c:foods', 'kubejs:pickled_aubergine', 'kubejs:pickled_chanterelles', 'kubejs:salted_milkcaps', 'kubejs:pickled_eggs', 'kubejs:century_eggs')
 
 	//strawberry cow meat works as beef
 	event.add('c:foods/raw_beef', 'kubejs:strawberry_beef')

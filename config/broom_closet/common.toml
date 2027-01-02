@@ -26,3 +26,6 @@ compassSearchRadius = 1024
 compassCooldownTicks = 20
 #Whether the Wayfarer's Compass shows the distance to the structure in Selective mode.
 compassShowDistance = true
+#Whether everyone can fly like in creative mode while they're in a soul home.
+#Requires SoulHome. Takes effect the next time you enter one.
+soulhomeFlight = true

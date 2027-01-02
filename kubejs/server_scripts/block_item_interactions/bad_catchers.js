@@ -17,6 +17,27 @@ ServerEvents.tags('entity_type', event => {
 		'minecraft:warden',
 		'artifacts:mimic',
 		'#the_bumblezone:bosses',
+		'the_bumblezone:bee_queen',
 		'#fieldguide:bosses',
-		'#roots:bosses')
+		'#roots:bosses',
+		'twilight_forest_final_boss:castle_keeper')
+
+	// bottled mobs jars. elder guardian stays catchable, villain monologue needs one
+	event.add('c:capturing_not_supported',
+		'minecraft:wither',
+		'minecraft:ender_dragon',
+		'minecraft:warden',
+		'twilightforest:naga',
+		'twilightforest:lich',
+		'twilightforest:minoshroom',
+		'twilightforest:hydra',
+		'twilightforest:knight_phantom',
+		'twilightforest:ur_ghast',
+		'twilightforest:alpha_yeti',
+		'twilightforest:snow_queen',
+		'twilightforest:plateau_boss',
+		'twilight_forest_final_boss:castle_keeper',
+		'goblintraders:goblin_trader',
+		'goblintraders:vein_goblin_trader',
+		'the_bumblezone:bee_queen')
 })
